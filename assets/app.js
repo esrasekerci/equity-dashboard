@@ -3239,12 +3239,16 @@
         ? `<span class="ov-news-sym">${esc(item.symbol)}</span><span class="ov-news-sep">·</span>`
         : "";
       return `
-        <article class="ov-news-row" data-ov-news-id="${esc(item.uid)}" role="button" tabindex="0">
+        <article class="ov-news-row sig-${item.sigTier.toLowerCase()}" data-ov-news-id="${esc(item.uid)}" role="button" tabindex="0">
+          <div class="ov-news-labels">
+            ${sigTierBadgeHtml(item.importance)}
+            <span class="news-desk-tag">${esc(NEWS_DESK_LABELS[item.primaryDesk] || "Market")}</span>
+          </div>
+          <div class="ov-news-headline">${esc(item.title)}</div>
           <div class="ov-news-meta">
             <div class="ov-news-meta-l">${symTag}<span>${esc(item.source)}</span></div>
             <time class="ov-news-age">${esc(item.relTime)}</time>
           </div>
-          <div class="ov-news-headline">${esc(item.title)}</div>
         </article>
       `;
     }).join("");

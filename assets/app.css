@@ -365,6 +365,19 @@ body::before {
 .ov-news-row:active {
   background: var(--bg-hover);
 }
+.ov-news-labels {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  overflow: hidden;
+  flex-wrap: nowrap;
+}
+.ov-news-row {
+  border-left: 2.5px solid transparent;
+}
+.ov-news-row.sig-critical { border-left-color: var(--red); }
+.ov-news-row.sig-high { border-left-color: var(--accent); }
 .ov-news-meta {
   display: flex;
   align-items: center;
