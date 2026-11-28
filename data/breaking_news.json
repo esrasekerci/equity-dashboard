@@ -1,8 +1,110 @@
 {
-  "updated_at": "2026-11-28T21:12:18+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-11-28T23:50:39+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "e7289073b8889036",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Tells Partners to Pause Shipments to Southeast Asia",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5",
+      "source": "WSJ",
+      "source_tier": 2,
+      "published": "2026-11-28T23:42:17+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.14,
+      "detected_at": "2026-11-28T23:50:39+00:00"
+    },
+    {
+      "key": "a24d8d06e689c00d",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Elon Musk Faces a Setback as $2.2 Trillion Fund Opposes His Pay Package Ahead of Tesla's AGM",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkZhSUZrTXVjTlVPbFlCY3ljeWlFSURLdGVqcTBITWVJaGpWc1M0YVJNV1RObWhRQWRyamxnTmpSUjhGR2I1REZSZ09XYUY5V0VTNDdxRi1NdmxLWFh6RzEtbFFaek9iR1V6SU53bm9WM3dacVNIOV9ua3Y3MlJLOU50TXVCS21zUi11eXRmQUVSak9SalU3MGRLeTdoQWZ1dFNIcV8zXzNzR3I4Z2N3b1ZzM3NMdUJnRmxjR3VQV2I5RDVITXpsQ25peGo3NERs?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-11-28T22:31:08+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.33,
+      "detected_at": "2026-11-28T23:50:39+00:00"
+    },
+    {
+      "key": "3f8bfc062f134385",
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "title": "Salesforce Q3 Earnings: Here’s What Analysts Expect from CRM Stock",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQkpVWWF4by1WMWFpTDBpUHpPTnpaVDRZRkJvdzlJR1Q1SkwzTDZuRV9GbEtWNGx4TTY4QnpoekJyVmxXTDhFN2c5YXZVVENTS2dBTFRXcGN0UkJTRzVZNFU1enJBc3J5R3MxRVNJXzZMaHNOTWpyUnZZdmFzSTRvVkFwXzExNkdoR2YtdzlYbExaajhXZ09aVzlB?oc=5",
+      "source": "TipRanks",
+      "source_tier": 1,
+      "published": "2026-11-28T22:24:59+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.43,
+      "detected_at": "2026-11-28T23:50:39+00:00"
+    },
+    {
+      "key": "f935ea469b97deb9",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTWRlMDYyRVNMY3hlNVpMelQ4ZkdvdWpNcVV4NEhNZkdGbi1wanY4LVNOdGhtb2oxNUhBUF9abnNKM2trRGNuOEh6RGoySE5wOHB6SXhGX3VvbzEyWmJJbng5U1lXQkh0TDFFcEJHYlJsZmFxazBNak44eWJ6cWdMNmJCNWw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-11-28T22:08:07+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.71,
+      "detected_at": "2026-11-28T23:50:39+00:00"
+    },
+    {
+      "key": "648fc69de392ccfa",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia faces a troubling new threat in four countries",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOV9WZEVPc3hPdzF4OC1uLTB6d00yT3JPSUloNENSMzhfTm5lWnNzZHBRaWl6ZzBYM2VCbnRqZGVZRmY2RnkwM3hvSExwWDlRLTVVVVlVZ2RqOV95a0M1WGhSM0htNmd6ZnJUV2JUR0RONl9YRjNERFpMVzN4T0ZzUjB6czZPTV9nV2gydUdRN0ZXYjA?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-11-28T22:03:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.79,
+      "detected_at": "2026-11-28T23:50:39+00:00"
+    },
+    {
+      "key": "cb89fc167f6eba68",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "AAPL Nov 2026 340.000 call (AAPL261130C00340000) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93dXFpV3NHVnVveFFkQzZfLWxhekpmeW9EMHEtUWF4NE5pVTNQX2VDZDRLZjVuMzkxUVR4aFRnN3NVY2pvZWtSUFU1NzIzYUstTlpsOG5pOGRFOHFhOW8wQnNpbzN5QQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-11-28T21:56:39+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-11-28T23:50:39+00:00"
+    },
     {
       "key": "f7968bba5423981a",
       "symbol": "NVDA",
