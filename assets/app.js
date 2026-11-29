@@ -88,6 +88,19 @@
       } catch {}
       return [];
     })(),
+    watchlistSort: "custom", // "custom" | "chg_desc" | "chg_asc" | "score_desc"
+    recentTickers: (() => {
+      try {
+        const raw = localStorage.getItem("eq_recent_tickers_v1");
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            return parsed.map((x) => String(x || "").trim().toUpperCase()).filter(Boolean).slice(0, 6);
+          }
+        }
+      } catch {}
+      return [];
+    })(),
     authUser: null,
     tvChart: null,
     tvCandles: null,
@@ -1347,15 +1360,45 @@
 
     hydrateWatchlistSparklines();
 
+    const WL_SORT_MODES = [
+      ["custom", "Custom ⇅"],
+      ["chg_desc", "1D % ↓"],
+      ["chg_asc", "1D % ↑"],
+      ["score_desc", "Score ↓"],
+    ];
+    const curSortMode = WL_SORT_MODES.find(([k]) => k === state.watchlistSort)?.[0] || "custom";
+    const curSortLabel = WL_SORT_MODES.find(([k]) => k === curSortMode)?.[1] || "Custom ⇅";
+
+    const sortedItems = [...items];
+    if (curSortMode === "chg_desc") {
+      sortedItems.sort((a, b) => Number(b.change_1d_pct ?? -999) - Number(a.change_1d_pct ?? -999));
+    } else if (curSortMode === "chg_asc") {
+      sortedItems.sort((a, b) => Number(a.change_1d_pct ?? 999) - Number(b.change_1d_pct ?? 999));
+    } else if (curSortMode === "score_desc") {
+      sortedItems.sort((a, b) => Number(b.notable_score ?? 0) - Number(a.notable_score ?? 0));
+    }
+
     if (subEl) {
       const upN = items.filter((r) => (r.change_1d_pct ?? 0) > 0).length;
       const dnN = items.filter((r) => (r.change_1d_pct ?? 0) < 0).length;
       const rets = items.map((r) => Number(r.change_1d_pct)).filter((v) => Number.isFinite(v));
       const avg = rets.length ? rets.reduce((a, b) => a + b, 0) / rets.length : null;
-      subEl.innerHTML = `${items.length} · <span class="pos">${upN}↑</span> <span class="neg">${dnN}↓</span>${avg != null ? ` · Avg <strong class="${clsPct(avg)}">${fmtPct(avg, 2)}</strong>` : ""}`;
+      const sortBtnHtml = items.length >= 2
+        ? ` <button type="button" class="wl-sort-pill" id="wlSortCycleBtn" title="Cycle watchlist order">${esc(curSortLabel)}</button>`
+        : "";
+      subEl.innerHTML = `${items.length} · <span class="pos">${upN}↑</span> <span class="neg">${dnN}↓</span>${avg != null ? ` · Avg <strong class="${clsPct(avg)}">${fmtPct(avg, 2)}</strong>` : ""}${sortBtnHtml}`;
+      const sortBtn = $("wlSortCycleBtn");
+      if (sortBtn) {
+        sortBtn.onclick = (e) => {
+          e.stopPropagation();
+          const idx = WL_SORT_MODES.findIndex(([k]) => k === curSortMode);
+          state.watchlistSort = WL_SORT_MODES[(idx + 1) % WL_SORT_MODES.length][0];
+          renderOverviewWatchlist();
+        };
+      }
     }
 
-    grid.innerHTML = items.map((r) => {
+    grid.innerHTML = sortedItems.map((r) => {
       let microTag = "";
       if (r.earnings_days != null && r.earnings_days >= 0 && r.earnings_days <= 7) {
         microTag = `<span class="wl-micro-tag warn">Earn ${r.earnings_days === 0 ? "today" : `${r.earnings_days}d`}</span>`;
@@ -3932,8 +3975,286 @@
   }
 
   // ---- STOCK DEEP DIVE ----
+  function recordRecentTicker(sym) {
+    const clean = String(sym || "").trim().toUpperCase();
+    if (!clean) return;
+    state.recentTickers = [clean, ...state.recentTickers.filter((x) => x !== clean)].slice(0, 6);
+    try {
+      localStorage.setItem("eq_recent_tickers_v1", JSON.stringify(state.recentTickers));
+    } catch {}
+  }
+
+  function computeStockHorizonReturns(t) {
+    const tech = t?.technical || {};
+    const facts = tech.facts || {};
+    const ind = tech.computed?.indicators || {};
+    const series = Array.isArray(tech.series) ? tech.series : [];
+    const curClose = Number(facts.last_close || series[series.length - 1]?.c || 0);
+    if (!(curClose > 0)) return [];
+
+    const pctFromBarsAgo = (barsBack, fallbackVal = null) => {
+      if (series.length > barsBack) {
+        const refC = Number(series[series.length - 1 - barsBack]?.c);
+        if (refC > 0) return ((curClose - refC) / refC) * 100;
+      }
+      return fallbackVal != null && Number.isFinite(Number(fallbackVal)) ? Number(fallbackVal) : null;
+    };
+
+    // YTD return from last bar of previous calendar year (or first bar of current calendar year)
+    let ytdPct = null;
+    if (series.length >= 2) {
+      const lastDateStr = String(series[series.length - 1]?.t || "");
+      const curYear = lastDateStr.slice(0, 4);
+      if (curYear.length === 4) {
+        let refBar = null;
+        for (let i = series.length - 1; i >= 0; i--) {
+          if (String(series[i]?.t || "").slice(0, 4) < curYear) {
+            refBar = series[i];
+            break;
+          }
+        }
+        if (!refBar) {
+          refBar = series.find((b) => String(b?.t || "").slice(0, 4) === curYear);
+        }
+        if (refBar && Number(refBar.c) > 0) {
+          ytdPct = ((curClose - Number(refBar.c)) / Number(refBar.c)) * 100;
+        }
+      }
+    }
+
+    const r1d = facts.change_1d_pct != null ? Number(facts.change_1d_pct) : pctFromBarsAgo(1, ind.return_1d_pct);
+    const r5d = pctFromBarsAgo(5, ind.return_5d_pct);
+    const r1m = pctFromBarsAgo(21, ind.return_21d_pct);
+    const r3m = pctFromBarsAgo(63, ind.return_63d_pct);
+    const r6m = pctFromBarsAgo(126, null);
+    const r1y = pctFromBarsAgo(Math.min(252, Math.max(1, series.length - 1)), null);
+
+    return [
+      { key: "1D", label: "1D", pct: r1d, range: "1D" },
+      { key: "5D", label: "5D", pct: r5d, range: "5D" },
+      { key: "1M", label: "1M", pct: r1m, range: "1M" },
+      { key: "3M", label: "3M", pct: r3m, range: "3M" },
+      { key: "6M", label: "6M", pct: r6m, range: "6M" },
+      { key: "YTD", label: "YTD", pct: ytdPct, range: "1Y" },
+      { key: "1Y", label: "1Y", pct: r1y, range: "1Y" },
+    ];
+  }
+
+  function renderCompanyProfileHtml(t) {
+    const prof = t?.fundamentals?.profile || {};
+    const summary = String(prof.summary || "").trim();
+    const industry = String(prof.industry || "").trim();
+    const emp = Number(prof.employees || 0);
+    const rawSite = String(prof.website || "").trim();
+    if (!summary && !industry) return "";
+
+    const cleanHost = rawSite.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/.*$/, "");
+    const empTxt = emp >= 1000 ? `${(emp / 1000).toFixed(emp >= 10000 ? 0 : 1)}K employees` : (emp > 0 ? `${emp.toLocaleString()} employees` : "");
+    return `
+      <div class="pro-about-box" id="stkAboutBox" data-expanded="false">
+        <div class="pro-about-top">
+          <div class="pro-about-chips">
+            <span class="pro-about-kicker">About ${esc(t.symbol)}</span>
+            ${industry ? `<span class="pro-about-meta">${esc(industry)}</span>` : ""}
+            ${empTxt ? `<span class="pro-about-meta">· ${esc(empTxt)}</span>` : ""}
+            ${rawSite && cleanHost ? `<a class="pro-about-site" href="${esc(rawSite)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(cleanHost)} ↗</a>` : ""}
+          </div>
+          ${summary.length > 140 ? `<button type="button" class="pro-about-toggle" id="stkAboutToggleBtn">More ▾</button>` : ""}
+        </div>
+        ${summary ? `<p class="pro-about-text" id="stkAboutText">${esc(summary)}</p>` : ""}
+      </div>
+    `;
+  }
+
+  function renderWallStreetAndEarningsHtml(t, resolvedNextEarn) {
+    const an = t?.fundamentals?.analyst || {};
+    const ratings = Array.isArray(t?.fundamentals?.rating_changes) ? t.fundamentals.rating_changes : [];
+    const eh = Array.isArray(t?.fundamentals?.earnings_history) ? t.fundamentals.earnings_history : [];
+    const cal = t?.fundamentals?.calendar || {};
+    const der = t?.fundamentals?.derived || {};
+    const curPrice = Number(t?.technical?.facts?.last_close || an.current_price || 0);
+
+    // 1. Wall Street Consensus & Price Target Corridor
+    const tLow = Number(an.target_low || 0);
+    const tMean = Number(an.target_mean || 0);
+    const tHigh = Number(an.target_high || 0);
+    const nAnalysts = Number(an.n_analysts || 0);
+    const recKey = String(an.recommendation_key || "").toLowerCase();
+    const recMean = an.recommendation_mean != null ? Number(an.recommendation_mean) : null;
+
+    const recMap = {
+      strong_buy: { label: "Strong Buy", cls: "bull" },
+      buy: { label: "Buy", cls: "bull" },
+      outperform: { label: "Outperform", cls: "bull" },
+      hold: { label: "Hold", cls: "amber" },
+      neutral: { label: "Neutral", cls: "amber" },
+      underperform: { label: "Underperform", cls: "bear" },
+      sell: { label: "Sell", cls: "bear" },
+      strong_sell: { label: "Strong Sell", cls: "bear" },
+    };
+    const recInfo = recMap[recKey] || (recMean != null
+      ? (recMean <= 1.8 ? { label: "Strong Buy", cls: "bull" } : recMean <= 2.5 ? { label: "Buy", cls: "bull" } : recMean <= 3.4 ? { label: "Hold", cls: "amber" } : { label: "Underperform", cls: "bear" })
+      : { label: "Consensus", cls: "" });
+
+    const impliedPct = (tMean > 0 && curPrice > 0)
+      ? (((tMean - curPrice) / curPrice) * 100)
+      : (der.target_mean_vs_price_pct != null ? Number(der.target_mean_vs_price_pct) : null);
+
+    let targetGaugeHtml = `<div class="muted">Wall Street price target breakdown unavailable for this instrument.</div>`;
+    if (tMean > 0 && tHigh >= tLow && tLow > 0) {
+      const minBound = Math.min(tLow, curPrice > 0 ? curPrice : tLow) * 0.96;
+      const maxBound = Math.max(tHigh, curPrice > 0 ? curPrice : tHigh) * 1.04;
+      const span = Math.max(1e-6, maxBound - minBound);
+      const curPos = curPrice > 0 ? Math.max(2, Math.min(98, ((curPrice - minBound) / span) * 100)) : 50;
+      const meanPos = Math.max(2, Math.min(98, ((tMean - minBound) / span) * 100));
+      const lowPos = Math.max(0, Math.min(96, ((tLow - minBound) / span) * 100));
+      const highPos = Math.max(4, Math.min(100, ((tHigh - minBound) / span) * 100));
+
+      targetGaugeHtml = `
+        <div class="ws-consensus-top">
+          <div class="ws-rating-block">
+            <span class="tag ${recInfo.cls} ws-rec-pill">${esc(recInfo.label)}</span>
+            ${nAnalysts > 0 ? `<span class="ws-analyst-cnt">${nAnalysts} Analysts</span>` : ""}
+            ${recMean != null ? `<span class="muted">· Score ${fmtNum(recMean, 2)}/5</span>` : ""}
+          </div>
+          <div class="ws-target-headline">
+            <span class="muted">Avg Target</span>
+            <strong>$${fmtNum(tMean, 2)}</strong>
+            ${impliedPct != null ? `<span class="price-pill ${clsPct(impliedPct)}" id="stkWallStUpside" data-ws-mean="${tMean}" style="font-size:11.5px;padding:2px 7px">${fmtPct(impliedPct, 1)}</span>` : ""}
+          </div>
+        </div>
+
+        <div class="ws-corridor-box" id="stkWsCorridor" data-min="${minBound}" data-max="${maxBound}" data-mean="${tMean}">
+          <div class="ws-corridor-labels">
+            <span>Low <strong>$${fmtNum(tLow, 0)}</strong></span>
+            <span>Current <strong id="stkWsCurLbl">$${fmtNum(curPrice, 2)}</strong></span>
+            <span>High <strong>$${fmtNum(tHigh, 0)}</strong></span>
+          </div>
+          <div class="ws-corridor-track">
+            <div class="ws-corridor-band" style="left:${lowPos.toFixed(1)}%;width:${Math.max(2, highPos - lowPos).toFixed(1)}%"></div>
+            <div class="ws-marker-mean" style="left:${meanPos.toFixed(1)}%" title="Consensus Mean Target $${fmtNum(tMean, 2)}"></div>
+            <div class="ws-marker-cur" id="stkWsCurDot" style="left:${curPos.toFixed(1)}%" title="Current Price $${fmtNum(curPrice, 2)}"></div>
+          </div>
+          <div class="ws-corridor-legend">
+            <span><i class="ws-leg-dot cur"></i>Current Price</span>
+            <span><i class="ws-leg-dot mean"></i>Avg Target ($${fmtNum(tMean, 0)})</span>
+          </div>
+        </div>
+      `;
+    }
+
+    const recentCallsHtml = ratings.length
+      ? `
+        <div class="ws-calls-list">
+          <div class="ws-sub-hdr">Recent Wall Street Firm Actions</div>
+          ${ratings.slice(0, 4).map((rc) => {
+            const act = String(rc.action || "").toLowerCase();
+            const actBadge = act === "up"
+              ? `<span class="tag bull">Upgrade</span>`
+              : act === "down"
+                ? `<span class="tag bear">Downgrade</span>`
+                : act === "init"
+                  ? `<span class="tag amber">Initiated</span>`
+                  : `<span class="tag">Maintained</span>`;
+            const ratingFlow = rc.from && rc.from !== rc.to ? `${rc.from} → ${rc.to}` : (rc.to || "");
+            return `
+              <div class="ws-call-row">
+                <div class="ws-call-l">
+                  <strong>${esc(rc.firm || "Analyst")}</strong>
+                  <span class="muted">${esc(rc.date || "")}</span>
+                </div>
+                <div class="ws-call-r">
+                  ${ratingFlow ? `<span class="ws-call-grade">${esc(ratingFlow)}</span>` : ""}
+                  ${actBadge}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `
+      : "";
+
+    // 2. Quarterly Earnings Beat/Miss Track Record & Next Consensus
+    const reportedQuarters = eh
+      .filter((e) => e && e.eps_actual != null && Number.isFinite(Number(e.eps_actual)))
+      .slice(0, 4);
+    const upcomingQ = eh.find((e) => e && e.eps_actual == null && e.eps_estimate != null);
+    const nextEpsEst = cal.eps_avg != null ? Number(cal.eps_avg) : (upcomingQ?.eps_estimate != null ? Number(upcomingQ.eps_estimate) : null);
+    const nextRevEst = cal.revenue_avg != null ? Number(cal.revenue_avg) : null;
+
+    const beatsCount = reportedQuarters.filter((q) => q.eps_estimate != null && Number(q.eps_actual) >= Number(q.eps_estimate)).length;
+
+    const earnTrackHtml = (reportedQuarters.length || nextEpsEst != null)
+      ? `
+        <div class="earn-track-top">
+          <div>
+            <span class="muted">Next Quarter Consensus</span>
+            <div class="earn-next-line">
+              <strong>${esc(resolvedNextEarn || upcomingQ?.date || "Upcoming")}</strong>
+              ${nextEpsEst != null ? `<span class="tag amber">Est EPS $${fmtNum(nextEpsEst, 2)}</span>` : ""}
+              ${nextRevEst != null && nextRevEst > 0 ? `<span class="tag">Est Rev ${fmtCap(nextRevEst)}</span>` : ""}
+            </div>
+          </div>
+          ${reportedQuarters.length ? `<span class="earn-beat-summary">${beatsCount}/${reportedQuarters.length} EPS Beats</span>` : ""}
+        </div>
+
+        ${reportedQuarters.length ? `
+          <div class="earn-q-list">
+            ${reportedQuarters.map((q) => {
+              const act = Number(q.eps_actual);
+              const est = q.eps_estimate != null ? Number(q.eps_estimate) : null;
+              const surp = q.surprise_pct != null
+                ? Number(q.surprise_pct)
+                : (est != null && Math.abs(est) > 1e-6 ? (((act - est) / Math.abs(est)) * 100) : null);
+              const isBeat = surp != null ? surp >= 0 : (est != null ? act >= est : true);
+              const surpTxt = surp != null ? `${surp >= 0 ? "Beat" : "Miss"} ${fmtPct(surp, 1)}` : (isBeat ? "Beat" : "Miss");
+              return `
+                <div class="earn-q-row">
+                  <div class="earn-q-date">
+                    <strong>${esc(q.date || "Quarter")}</strong>
+                  </div>
+                  <div class="earn-q-vals">
+                    <span class="muted">Est ${est != null ? `$${fmtNum(est, 2)}` : "—"}</span>
+                    <span>→</span>
+                    <strong>Act $${fmtNum(act, 2)}</strong>
+                  </div>
+                  <div class="earn-q-badge">
+                    <span class="tag ${isBeat ? "bull" : "bear"}">${esc(surpTxt)}</span>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        ` : `<div class="muted">Historical quarterly EPS comparison unavailable.</div>`}
+
+        ${(der.free_cash_flow_q != null || der.free_cash_flow_ttm != null || cal.ex_dividend) ? `
+          <div class="earn-fin-foot">
+            ${der.free_cash_flow_q != null ? `<span>Latest Qtr FCF: <strong>${fmtCap(der.free_cash_flow_q)}</strong></span>` : ""}
+            ${der.free_cash_flow_ttm != null ? `<span>TTM FCF: <strong>${fmtCap(der.free_cash_flow_ttm)}</strong></span>` : ""}
+            ${cal.ex_dividend ? `<span>Ex-Div: <strong>${esc(cal.ex_dividend)}</strong></span>` : ""}
+          </div>
+        ` : ""}
+      `
+      : `<div class="muted">Quarterly earnings history unavailable for this benchmark.</div>`;
+
+    return `
+      <div class="two-col" id="stk-wallstreet" style="margin-top:14px">
+        <div class="panel pro-panel">
+          <h3>Wall Street Consensus &amp; Price Targets</h3>
+          ${targetGaugeHtml}
+          ${recentCallsHtml}
+        </div>
+        <div class="panel pro-panel">
+          <h3>Earnings Track Record &amp; Consensus</h3>
+          ${earnTrackHtml}
+        </div>
+      </div>
+    `;
+  }
+
   async function openStock(sym, opts = {}) {
     state.activeTicker = sym;
+    recordRecentTicker(sym);
     setView("stock", opts);
     $("stockContent").innerHTML = `<div class="loading-box"><div class="spinner"></div><p>Loading ${esc(sym)}…</p></div>`;
     const cacheKey = `${state.date}:${sym}`;
@@ -4048,14 +4369,33 @@
     const resolvedNextEarn = liveSummaryRow.next_earnings_date || futureFromBundle[0] || null;
     const resolvedLastEarn = liveSummaryRow.last_earnings_date || ehArr.find((e) => e?.date && e.date <= todayIsoFallback && e.eps_actual != null)?.date || null;
 
+    // Prev / Next Stock Stepper (cycles Watchlist if stock is starred & Watchlist >= 2, else cycles active Screener list)
+    const navPool = (isUserStarred(t.symbol) && state.userWatchlist.length >= 2)
+      ? state.userWatchlist
+      : getFilteredRows().map((r) => r.symbol);
+    const curNavIdx = navPool.indexOf(t.symbol);
+    const prevSym = navPool.length >= 2 && curNavIdx >= 0 ? navPool[(curNavIdx - 1 + navPool.length) % navPool.length] : null;
+    const nextSym = navPool.length >= 2 && curNavIdx >= 0 ? navPool[(curNavIdx + 1) % navPool.length] : null;
+    const stepperHtml = (prevSym && nextSym)
+      ? `
+        <div class="pro-stepper" aria-label="Navigate stocks">
+          <button type="button" class="pro-step-btn" data-step-sym="${esc(prevSym)}" title="Previous: ${esc(prevSym)}">‹ ${esc(prevSym)}</button>
+          <button type="button" class="pro-step-btn" data-step-sym="${esc(nextSym)}" title="Next: ${esc(nextSym)}">${esc(nextSym)} ›</button>
+        </div>
+      `
+      : "";
+
     $("stockContent").innerHTML = `
       <div class="stock-hero pro-hero">
         <div class="hero-top">
-          <div style="min-width:0">
-            <div class="pro-hero-kicker">
-              <span class="pro-sector-link sector-link" data-sector="${esc(t.sector)}">${esc(fmtSector(t.sector))}</span>
-              ${t.sector_etf ? `<span class="muted">· ${esc(t.sector_etf)}</span>` : ""}
-              ${resolvedNextEarn ? `<span class="muted">· Next Earnings ${esc(resolvedNextEarn)}</span>` : ""}
+          <div style="min-width:0;flex:1">
+            <div class="pro-hero-kicker-row">
+              <div class="pro-hero-kicker">
+                <span class="pro-sector-link sector-link" data-sector="${esc(t.sector)}">${esc(fmtSector(t.sector))}</span>
+                ${t.sector_etf ? `<span class="muted">· ${esc(t.sector_etf)}</span>` : ""}
+                ${resolvedNextEarn ? `<span class="muted">· Next Earnings ${esc(resolvedNextEarn)}</span>` : ""}
+              </div>
+              ${stepperHtml}
             </div>
             <div class="pro-title-row">
               <h1 class="stock-title">${esc(t.symbol)}</h1>
@@ -4101,6 +4441,7 @@
         </div>` : ""}
         ${legalBarHtml}
         ${rangeHtml}
+        ${renderCompanyProfileHtml(t)}
       </div>
 
       ${hasSeries ? `
@@ -4164,6 +4505,8 @@
         </div>
       </div>
 
+      ${renderWallStreetAndEarningsHtml(t, resolvedNextEarn)}
+
       <div id="stk-network">
         <div id="stockBubbleMount"></div>
       </div>
@@ -4182,6 +4525,21 @@
     `;
 
     wireWatchStarButtons($("stockContent"));
+    $("stockContent")?.querySelectorAll("[data-step-sym]").forEach((btn) => {
+      btn.onclick = (e) => {
+        e.stopPropagation();
+        openStock(btn.dataset.stepSym);
+      };
+    });
+    const aboutBox = $("stkAboutBox");
+    const aboutToggle = $("stkAboutToggleBtn");
+    if (aboutBox && aboutToggle) {
+      aboutBox.onclick = () => {
+        const exp = aboutBox.dataset.expanded !== "true";
+        aboutBox.dataset.expanded = String(exp);
+        aboutToggle.textContent = exp ? "Less ▴" : "More ▾";
+      };
+    }
     $("stockJumpBar")?.querySelectorAll(".jump-pill[data-jump]").forEach((btn) => {
       btn.onclick = () => {
         const el = $(btn.dataset.jump);
@@ -4236,7 +4594,26 @@
         <div class="tv-chart-wrap" id="tvChartWrap">
           <div class="tv-chart-box" id="tvChart"></div>
           <button type="button" class="tv-floating-latest hidden" id="chartFloatingLatestBtn" title="Return to latest">Latest ▶</button>
+        </div>
+        <div class="perf-horizon-strip" id="stkHorizonStrip">
+          ${computeStockHorizonReturns(t).filter((h) => h.key !== "6M").map((h) => `
+            <button type="button" class="perf-h-cell ${state.chartRange === h.key ? "active" : ""}" data-hrange="${esc(h.range)}" data-hkey="${esc(h.key)}">
+              <span class="perf-h-lbl">${esc(h.label)}</span>
+              <span class="perf-h-val ${clsPct(h.pct)}" ${h.key === "1D" ? 'id="stkHorizon1dVal"' : ""}>${h.pct != null ? fmtPct(h.pct, 1) : "—"}</span>
+            </button>
+          `).join("")}
         </div>`;
+
+      $("stkHorizonStrip")?.querySelectorAll("button[data-hrange]").forEach((b) => {
+        b.onclick = () => {
+          const targetRange = b.dataset.hrange;
+          if (ranges.includes(targetRange)) {
+            state.chartRange = targetRange;
+            state.chartInterval = "auto";
+            renderChartBody();
+          }
+        };
+      });
 
       $("rangeBar").querySelectorAll("button[data-range]").forEach((b) => {
         b.onclick = () => {
@@ -4354,25 +4731,60 @@
       } else if (state.stockTab === "peers") {
         const peers = t.sector_context?.peers || [];
         const liveMap = Object.fromEntries((state.summary?.tickers || []).map((x) => [x.symbol, x]));
-        box.innerHTML = peers.length
-          ? `<div class="table-wrap"><table class="data-table">
-              <thead><tr><th>Peer</th><th class="num">Price</th><th class="num">1D</th><th class="num">21D</th><th class="num">63D</th></tr></thead>
-              <tbody>${peers.map((p) => {
-                const lr = liveMap[p.symbol];
-                const r1d = lr?.change_1d_pct != null ? lr.change_1d_pct : p.ret_1d;
-                const pClose = lr?.close != null ? `$${fmtNum(lr.close)}` : "—";
-                return `
-                <tr data-sym="${esc(p.symbol)}" style="cursor:pointer">
-                  <td><strong>${esc(p.symbol)}</strong></td>
-                  <td class="num">${pClose}</td>
-                  <td class="num ${clsPct(r1d)}">${fmtPct(r1d, 2)}</td>
-                  <td class="num ${clsPct(p.ret_21d)}">${fmtPct(p.ret_21d, 1)}</td>
-                  <td class="num ${clsPct(p.ret_63d)}">${fmtPct(p.ret_63d, 1)}</td>
-                </tr>`;
-              }).join("")}</tbody></table></div>`
+        const curSelf = liveMap[t.symbol] || {};
+        const allRows = [
+          {
+            symbol: t.symbol,
+            isSelf: true,
+            ret_1d: curSelf.change_1d_pct ?? facts.change_1d_pct,
+            ret_21d: ind.return_21d_pct,
+            ret_63d: ind.return_63d_pct,
+          },
+          ...peers.filter((p) => p.symbol !== t.symbol),
+        ];
+        box.innerHTML = allRows.length
+          ? `<div class="peer-matrix-list">${allRows.map((p) => {
+              const lr = liveMap[p.symbol] || {};
+              const r1d = lr.change_1d_pct != null ? lr.change_1d_pct : p.ret_1d;
+              const pClose = lr.close != null ? `$${fmtNum(lr.close)}` : (p.isSelf && facts.last_close ? `$${fmtNum(facts.last_close)}` : "—");
+              const mcapTxt = lr.market_cap ? fmtCap(lr.market_cap) : (p.isSelf && val.market_cap ? fmtCap(val.market_cap) : "");
+              const pName = lr.name || (p.isSelf ? t.name : "");
+              return `
+                <div class="peer-card-row ${p.isSelf ? "is-self" : ""}" data-sym="${esc(p.symbol)}">
+                  <div class="peer-row-main">
+                    <div class="peer-sym-wrap">
+                      <strong>${esc(p.symbol)}</strong>
+                      ${p.isSelf ? `<span class="tag amber" style="font-size:10px;padding:1px 6px">Current</span>` : ""}
+                      ${mcapTxt ? `<span class="muted">${esc(mcapTxt)}</span>` : ""}
+                    </div>
+                    <div class="peer-name-sub muted">${esc(pName)}</div>
+                  </div>
+                  <div class="peer-metrics-cols">
+                    <div class="peer-m-cell">
+                      <span class="peer-m-k">Price</span>
+                      <strong class="peer-m-v">${pClose}</strong>
+                    </div>
+                    <div class="peer-m-cell">
+                      <span class="peer-m-k">1D</span>
+                      <strong class="peer-m-v ${clsPct(r1d)}">${fmtPct(r1d, 2)}</strong>
+                    </div>
+                    <div class="peer-m-cell">
+                      <span class="peer-m-k">1M</span>
+                      <strong class="peer-m-v ${clsPct(p.ret_21d)}">${fmtPct(p.ret_21d, 1)}</strong>
+                    </div>
+                    <div class="peer-m-cell">
+                      <span class="peer-m-k">3M</span>
+                      <strong class="peer-m-v ${clsPct(p.ret_63d)}">${fmtPct(p.ret_63d, 1)}</strong>
+                    </div>
+                  </div>
+                </div>
+              `;
+            }).join("")}</div>`
           : `<div class="muted">No peer comparison data.</div>`;
-        box.querySelectorAll("tr[data-sym]").forEach((tr) => {
-          tr.onclick = () => openStock(tr.dataset.sym);
+        box.querySelectorAll(".peer-card-row[data-sym]").forEach((row) => {
+          row.onclick = () => {
+            if (row.dataset.sym !== t.symbol) openStock(row.dataset.sym);
+          };
         });
       }
     };
@@ -5631,6 +6043,23 @@
       searchActiveIdx = -1;
 
       if (!q) {
+        const recentSyms = (state.recentTickers || []).filter((s) => bySym[s]);
+        const recentHtml = recentSyms.length
+          ? `
+            <div class="search-recent-box">
+              <div class="search-recent-hdr">
+                <span>Recent</span>
+                <button type="button" class="search-recent-clear" id="clearRecentSearchBtn">Clear</button>
+              </div>
+              <div class="search-recent-pills">
+                ${recentSyms.map((sym) => {
+                  const r = bySym[sym];
+                  return `<button type="button" class="search-recent-pill" data-recent-sym="${esc(sym)}"><strong>${esc(sym)}</strong><span class="${clsPct(r.change_1d_pct)}">${fmtPct(r.change_1d_pct, 1)}</span></button>`;
+                }).join("")}
+              </div>
+            </div>
+          `
+          : "";
         const savedRows = state.userWatchlist.map((s) => bySym[s]).filter(Boolean);
         const topMovers = [...tickers]
           .filter((t) => !isUserStarred(t.symbol))
@@ -5638,9 +6067,24 @@
           .slice(0, savedRows.length ? 6 : 8);
 
         dd.innerHTML =
+          recentHtml +
           (savedRows.length ? `<div class="search-dd-hdr">Watchlist</div>` + savedRows.map(renderSearchRow).join("") : "") +
           `<div class="search-dd-hdr">${savedRows.length ? "Top Movers" : "Popular & Active"}</div>` +
           topMovers.map(renderSearchRow).join("");
+
+        $("clearRecentSearchBtn")?.addEventListener("click", (e) => {
+          e.stopPropagation();
+          state.recentTickers = [];
+          try { localStorage.removeItem("eq_recent_tickers_v1"); } catch {}
+          renderSearchHits("");
+        });
+        dd.querySelectorAll("[data-recent-sym]").forEach((btn) => {
+          btn.onclick = (e) => {
+            e.stopPropagation();
+            closeSearchOverlay();
+            openStock(btn.dataset.recentSym);
+          };
+        });
       } else {
         const hits = tickers.filter((t) =>
           t.symbol.toLowerCase().includes(q) || (t.name || "").toLowerCase().includes(q)
@@ -6929,6 +7373,26 @@
         if ($("stkTargetImplied") && r.target_upside_pct != null) {
           $("stkTargetImplied").className = `pro-kv-v ${clsPct(r.target_upside_pct)}`;
           $("stkTargetImplied").textContent = fmtPct(r.target_upside_pct, 1);
+        }
+        if ($("stkHorizon1dVal") && r.change_1d_pct != null) {
+          $("stkHorizon1dVal").className = `perf-h-val ${clsPct(r.change_1d_pct)}`;
+          $("stkHorizon1dVal").textContent = fmtPct(r.change_1d_pct, 1);
+        }
+        const wsCorridor = $("stkWsCorridor");
+        if (wsCorridor && r.close > 0) {
+          const minB = Number(wsCorridor.dataset.min);
+          const maxB = Number(wsCorridor.dataset.max);
+          const meanT = Number(wsCorridor.dataset.mean);
+          if (maxB > minB) {
+            const pos = Math.max(2, Math.min(98, ((r.close - minB) / (maxB - minB)) * 100));
+            if ($("stkWsCurDot")) $("stkWsCurDot").style.left = `${pos.toFixed(1)}%`;
+            if ($("stkWsCurLbl")) $("stkWsCurLbl").textContent = `$${fmtNum(r.close, 2)}`;
+          }
+          if (meanT > 0 && $("stkWallStUpside")) {
+            const upPct = ((meanT - r.close) / r.close) * 100;
+            $("stkWallStUpside").className = `price-pill ${clsPct(upPct)}`;
+            $("stkWallStUpside").textContent = fmtPct(upPct, 1);
+          }
         }
         if ($("stkDollarTurnover") && r.dollar_volume_usd > 0) {
           $("stkDollarTurnover").textContent = fmtCap(r.dollar_volume_usd);

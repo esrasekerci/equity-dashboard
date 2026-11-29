@@ -1,6 +1,6 @@
 // Network-first service worker with zero stale-cache leaks on iOS/Android PWAs.
-const CACHE = "eq-app-v64";
-const SHELL = ["./", "./index.html", "./assets/app.css?v=64", "./assets/app.js?v=64", "./assets/auth.js?v=64", "./manifest.webmanifest"];
+const CACHE = "eq-app-v65";
+const SHELL = ["./", "./index.html", "./assets/app.css?v=65", "./assets/app.js?v=65", "./assets/auth.js?v=65", "./manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(

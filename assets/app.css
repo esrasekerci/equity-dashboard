@@ -4926,3 +4926,541 @@ body.chart-fs-open #stockJumpBar {
   margin-top: 11px;
   font-size: 12px;
 }
+
+/* ==========================================================================
+   Public App Store & Google Play Enhancements:
+   1. Interactive Multi-Horizon Return Strip (1D · 5D · 1M · 3M · YTD · 1Y)
+   2. Wall Street Consensus & Price Target Corridor Gauge
+   3. Quarterly Earnings Beat/Miss Track Record
+   4. Collapsible Company Profile & Business Overview
+   5. Watchlist 1-Tap Cycle-Sort, Prev/Next Stock Stepper & Recent Searches
+   ========================================================================== */
+.wl-sort-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  margin-left: 4px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color 0.14s ease, color 0.14s ease;
+}
+.wl-sort-pill:active,
+.wl-sort-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pro-hero-kicker-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 2px;
+}
+.pro-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.pro-step-btn {
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color 0.12s ease, color 0.12s ease;
+}
+.pro-step-btn:active,
+.pro-step-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pro-about-box {
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid var(--border);
+  cursor: pointer;
+}
+.pro-about-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.pro-about-chips {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.pro-about-kicker {
+  font-size: 11.5px;
+  font-weight: 750;
+  color: var(--text);
+}
+.pro-about-meta {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.pro-about-site {
+  font-size: 11.5px;
+  font-weight: 650;
+  color: var(--accent-2);
+  text-decoration: none;
+}
+.pro-about-toggle {
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.pro-about-text {
+  margin: 5px 0 0;
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: var(--text-soft);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.pro-about-box[data-expanded="true"] .pro-about-text {
+  display: block;
+  -webkit-line-clamp: unset;
+}
+
+/* Interactive Multi-Horizon Performance Strip below Chart */
+.perf-horizon-strip {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.perf-h-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 7px 4px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  cursor: pointer;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color 0.14s ease, background 0.14s ease, transform 0.1s ease;
+}
+.perf-h-cell:active {
+  transform: scale(0.96);
+}
+.perf-h-cell.active {
+  border-color: rgba(240, 185, 11, 0.45);
+  background: rgba(240, 185, 11, 0.08);
+}
+.perf-h-lbl {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.perf-h-cell.active .perf-h-lbl {
+  color: var(--accent);
+}
+.perf-h-val {
+  font-size: 12.5px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* Wall Street Consensus & Price Target Corridor Gauge */
+.ws-consensus-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.ws-rating-block {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.ws-rec-pill {
+  font-size: 12px;
+  font-weight: 800;
+  padding: 3px 10px;
+}
+.ws-analyst-cnt {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text);
+}
+.ws-target-headline {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  font-variant-numeric: tabular-nums;
+}
+.ws-corridor-box {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 11px 13px;
+}
+.ws-corridor-labels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 8px;
+}
+.ws-corridor-labels strong {
+  color: var(--text);
+}
+.ws-corridor-track {
+  position: relative;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--bg-card-2);
+  margin: 6px 0 9px;
+}
+.ws-corridor-band {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(246, 70, 93, 0.45), rgba(240, 185, 11, 0.65), rgba(14, 203, 129, 0.65));
+}
+.ws-marker-mean {
+  position: absolute;
+  top: 50%;
+  width: 11px;
+  height: 11px;
+  background: var(--accent);
+  border: 2px solid #050608;
+  transform: translate(-50%, -50%) rotate(45deg);
+  z-index: 2;
+}
+.ws-marker-cur {
+  position: absolute;
+  top: 50%;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2.5px solid #3b82f6;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  z-index: 3;
+}
+.ws-corridor-legend {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--muted);
+}
+.ws-leg-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+.ws-leg-dot.cur {
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid #3b82f6;
+}
+.ws-leg-dot.mean {
+  background: var(--accent);
+  transform: rotate(45deg);
+}
+.ws-calls-list {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.ws-sub-hdr {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+.ws-call-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+}
+.ws-call-l {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.ws-call-r {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.ws-call-grade {
+  font-size: 11.5px;
+  font-weight: 650;
+  color: var(--text-soft);
+}
+
+/* Quarterly Earnings Beat/Miss Track Record */
+.earn-track-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.earn-next-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+  font-size: 13.5px;
+  font-variant-numeric: tabular-nums;
+}
+.earn-beat-summary {
+  font-size: 11.5px;
+  font-weight: 750;
+  color: var(--green);
+  background: var(--green-soft);
+  border: 1px solid rgba(14, 203, 129, 0.3);
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.earn-q-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.earn-q-row {
+  display: grid;
+  grid-template-columns: minmax(82px, auto) 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+.earn-q-vals {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.earn-q-badge {
+  text-align: right;
+}
+.earn-fin-foot {
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 11.8px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.earn-fin-foot strong {
+  color: var(--text);
+}
+
+/* Mobile-Native Peer Comparison Matrix */
+.peer-matrix-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.peer-card-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+.peer-card-row.is-self {
+  border-color: rgba(240, 185, 11, 0.42);
+  background: rgba(240, 185, 11, 0.06);
+  cursor: default;
+}
+@media (hover: hover) {
+  .peer-card-row:not(.is-self):hover {
+    border-color: var(--accent);
+    background: var(--bg-hover);
+  }
+}
+.peer-row-main {
+  min-width: 0;
+  flex: 1;
+}
+.peer-sym-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+}
+.peer-name-sub {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 11.5px;
+  margin-top: 1px;
+}
+.peer-metrics-cols {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(54px, auto));
+  gap: 10px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+.peer-m-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.peer-m-k {
+  font-size: 9.8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.peer-m-v {
+  font-size: 12.2px;
+}
+@media (max-width: 520px) {
+  .peer-card-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  .peer-metrics-cols {
+    grid-template-columns: repeat(4, 1fr);
+    text-align: left;
+    padding-top: 6px;
+    border-top: 1px solid var(--border);
+  }
+}
+
+/* Recent Searches Bar in Spotlight Search */
+.search-recent-box {
+  padding: 10px 13px 8px;
+  border-bottom: 1px solid var(--border);
+}
+.search-recent-hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+.search-recent-clear {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.search-recent-clear:hover {
+  color: var(--text);
+}
+.search-recent-pills {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.search-recent-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.search-recent-pill:active,
+.search-recent-pill:hover {
+  border-color: var(--accent);
+}
