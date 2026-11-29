@@ -177,18 +177,12 @@ function userInitials(user) {
 
 function updateTopbarAccountPill() {
   const btn = $("userAccountBtn");
-  const labelEl = $("userAccountLabel");
   const user = authState.user;
-
-  if (!btn || !labelEl) return;
-
-  if (user) {
-    btn.classList.add("is-authenticated");
-    labelEl.textContent = userDisplayLabel(user);
-  } else {
-    btn.classList.remove("is-authenticated");
-    labelEl.textContent = "Sign In";
-  }
+  if (!btn) return;
+  btn.classList.toggle("is-authenticated", Boolean(user));
+  const title = user ? "Account" : "Sign In";
+  btn.setAttribute("aria-label", title);
+  btn.setAttribute("title", title);
 }
 
 function setBanner(type, msg) {
