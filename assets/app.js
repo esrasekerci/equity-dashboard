@@ -44,11 +44,12 @@
               if (valid.has(s) && !hid.includes(s)) hid.push(s);
             }
             if (hid.length >= defOrder.length) hid.pop();
-            return { order: ord, hidden: hid };
+            const nm = parsed.newsMode === "critical" ? "critical" : "latest";
+            return { order: ord, hidden: hid, newsMode: nm };
           }
         }
       } catch {}
-      return { order: [...defOrder], hidden: [] };
+      return { order: [...defOrder], hidden: [], newsMode: "latest" };
     })(),
     authorityAgency: "all",
     networkCenter: "NVDA",
@@ -435,7 +436,8 @@
     if (hidden.length >= DEFAULT_OVERVIEW_ORDER.length) {
       hidden.pop();
     }
-    return { order, hidden };
+    const newsMode = raw?.newsMode === "critical" ? "critical" : "latest";
+    return { order, hidden, newsMode };
   }
 
   function applyOverviewLayout() {
@@ -467,6 +469,7 @@
       localStorage.setItem("eq_overview_prefs_v1", JSON.stringify(clean));
     } catch {}
     applyOverviewLayout();
+    renderOverviewNews();
     if (!opts.fromCloud) {
       window.EQAuth?.syncOverviewPrefs?.(clean);
     }
@@ -1498,6 +1501,7 @@
     getOverviewPrefs: () => ({
       order: [...state.overviewPrefs.order],
       hidden: [...state.overviewPrefs.hidden],
+      newsMode: state.overviewPrefs.newsMode === "critical" ? "critical" : "latest",
     }),
     setOverviewPrefs: (prefs, opts = {}) => setOverviewPrefs(prefs, opts),
     applyCloudState: ({ user, watchlist, chartOverlays, overviewPrefs } = {}) => {
@@ -3275,8 +3279,24 @@
       grid.innerHTML = `<div class="ov-news-empty muted">Loading market headlines…</div>`;
       return;
     }
-    // Strictly show ONLY the latest 4 headlines ordered newest to oldest with visible news labels
-    const latest4 = pool.slice(0, 4);
+    // Strictly show ONLY the latest 4 headlines (or latest 4 Critical headlines when personalized to "critical") ordered newest to oldest
+    const wantCritical = state.overviewPrefs?.newsMode === "critical";
+    let candidatePool = pool;
+    if (wantCritical) {
+      const critOnly = pool.filter((x) => x.sigTier === "CRITICAL");
+      if (critOnly.length >= 4) {
+        candidatePool = critOnly;
+      } else {
+        if (hasMoreUnhydratedNewsArchives() && !state.olderNewsLoading) {
+          hydrateOlderNewsBatch(12).then((loaded) => {
+            if (loaded > 0 && state.view === "overview") renderOverviewNews();
+          }).catch(() => {});
+        }
+        const restHigh = pool.filter((x) => x.sigTier !== "CRITICAL");
+        candidatePool = [...critOnly, ...restHigh].slice(0, 4).sort((a, b) => b.pubMs - a.pubMs || b.importance - a.importance);
+      }
+    }
+    const latest4 = candidatePool.slice(0, 4);
     grid.innerHTML = latest4.map((item) => `
       <article class="ov-news-row sig-${item.sigTier.toLowerCase()}" data-ov-news-id="${esc(item.uid)}" role="button" tabindex="0">
         <div class="ov-news-meta">
