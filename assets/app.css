@@ -5492,3 +5492,75 @@ body.chart-fs-open #stockJumpBar {
 .search-recent-pill:hover {
   border-color: var(--accent);
 }
+
+/* Overview Institutional Flows Compact Cards */
+.ov-flows-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (max-width: 960px) {
+  .ov-flows-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+.ov-flow-card {
+  padding: 13px 14px;
+}
+.ov-flow-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 10px;
+}
+.ov-flow-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  cursor: pointer;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 0.14s ease, background 0.14s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.ov-flow-row:active,
+.ov-flow-row:hover {
+  border-color: var(--accent);
+  background: var(--bg-hover);
+}
+.ov-flow-l {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+.ov-flow-r {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+}
+.ov-flow-metric {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-soft);
+}
+.ov-flow-sec-link {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(59, 130, 246, 0.12);
+}
+.ov-flow-sec-link:hover {
+  text-decoration: underline;
+}

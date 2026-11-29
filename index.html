@@ -17,7 +17,7 @@
   <meta property="og:title" content="Equity Intelligence" />
   <meta property="og:description" content="Live 100-stock quantitative intelligence, Gold &amp; Silver benchmarks, interactive charts, supply-chain value network, Institutional Flow, official legal authorities &amp; SEC filings." />
   <title>Equity Intelligence</title>
-  <link rel="stylesheet" href="assets/app.css?v=67" />
+  <link rel="stylesheet" href="assets/app.css?v=68" />
   <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js" defer></script>
 </head>
 <body>
@@ -122,6 +122,17 @@
           <button class="link-btn" id="viewAllScreenerBtn">View all →</button>
         </div>
         <div id="notableGrid" class="notable-grid"></div>
+      </div>
+
+      <div class="ov-module" data-ov-section="flows">
+        <div class="section-header" id="sec-ov-flows">
+          <div>
+            <h2>Institutional Flows</h2>
+            <p class="section-sub ov-signals-sub">Session accumulation/distribution surges, Form 4 insider buys &amp; crowded short float</p>
+          </div>
+          <button type="button" class="link-btn" id="viewAllFlowsOverviewBtn">All flows →</button>
+        </div>
+        <div id="overviewFlowsGrid" class="ov-flows-grid"></div>
       </div>
 
       <div class="ov-module" data-ov-section="earnings">
@@ -429,7 +440,7 @@
   <!-- Subtle Status Toast -->
   <div id="appToast" class="app-toast hidden" role="status" aria-live="polite"></div>
 
-  <script src="assets/app.js?v=67"></script>
-  <script type="module" src="assets/auth.js?v=67"></script>
+  <script src="assets/app.js?v=68"></script>
+  <script type="module" src="assets/auth.js?v=68"></script>
 </body>
 </html>

@@ -47,7 +47,7 @@ const FIREBASE_CONFIG = {
 };
 
 const ALLOWED_OVERLAY_KEYS = ["sma20", "sma50", "sma200", "sr", "weekends"];
-const ALLOWED_OVERVIEW_SECTIONS = ["kpis", "watchlist", "news", "signals", "sectors", "movers", "earnings"];
+const ALLOWED_OVERVIEW_SECTIONS = ["kpis", "watchlist", "news", "signals", "sectors", "movers", "flows", "earnings"];
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) =>

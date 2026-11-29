@@ -420,6 +420,7 @@
     { id: "signals", title: "Market Signals", sub: "Breakouts, RSI extremes & Form 4 buys" },
     { id: "sectors", title: "Sector Heatmap", sub: "14 sectors & benchmark ETFs" },
     { id: "movers", title: "Top Notable Movers", sub: "Highest-activity stocks today" },
+    { id: "flows", title: "Institutional Flows", sub: "Volume surges, Form 4 buys & short float" },
     { id: "earnings", title: "Earnings Calendar", sub: "Upcoming & recently reported" },
   ];
   const DEFAULT_OVERVIEW_ORDER = OVERVIEW_SECTION_SPECS.map((s) => s.id);
@@ -1173,6 +1174,124 @@
     // Notable Movers (dynamically ranked & generated from live synchronized ticker state)
     renderOverviewWatchlist();
     renderNotableMoversGrid();
+    renderOverviewFlows();
+  }
+
+  function renderOverviewFlows() {
+    const box = $("overviewFlowsGrid");
+    const s = state.summary;
+    if (!box || !s) return;
+    const sm = s.smart_money || {};
+    const bySym = Object.fromEntries((s.tickers || []).map((t) => [t.symbol, t]));
+
+    // 1. Top Session Volume Surges (Accumulation / Distribution >= 1.35x RVOL)
+    const vf = [...(sm.volume_flow || [])].slice(0, 4);
+    const vfHtml = vf.length
+      ? vf.map((x) => {
+          const lr = bySym[x.symbol] || x;
+          const chg = lr.change_1d_pct ?? x.change_1d_pct ?? 0;
+          const rvol = lr.vol_ratio_20d ?? x.vol_ratio_20d ?? 0;
+          const isAcc = chg >= 0;
+          const turn = lr.dollar_volume_usd || x.dollar_volume_usd || 0;
+          return `
+            <div class="ov-flow-row" data-sym="${esc(x.symbol)}">
+              <div class="ov-flow-l">
+                <strong>${esc(x.symbol)}</strong>
+                <span class="tag ${isAcc ? "bull" : "bear"}">${isAcc ? "Accumulation" : "Distribution"}</span>
+                ${turn > 0 ? `<span class="muted">${fmtCap(turn)}</span>` : ""}
+              </div>
+              <div class="ov-flow-r">
+                <span class="ov-flow-metric">${fmtNum(rvol, 2)}x vol</span>
+                <span class="${clsPct(chg)}"><strong>${fmtPct(chg, 1)}</strong></span>
+              </div>
+            </div>
+          `;
+        }).join("")
+      : `<div class="muted" style="font-size:12px">No session volume surges (&ge;1.35x) detected yet.</div>`;
+
+    // 2. Top Open-Market Form 4 Insider Buys & 13D/13G Whale Filings
+    const insBuys = [...(sm.insider_buys || [])];
+    const whales = [...(sm.whale_filings || [])];
+    const combinedFilings = [
+      ...insBuys.slice(0, 3).map((b) => ({
+        symbol: b.symbol,
+        badge: b.value_usd ? `Buy ${fmtCap(b.value_usd)}` : "Form 4 Buy",
+        badgeCls: "bull",
+        sub: (b.published || "").slice(0, 10),
+        url: secHtmlUrl(b.url || ""),
+        title: b.title || "",
+      })),
+      ...whales.slice(0, 2).map((w) => ({
+        symbol: w.symbol,
+        badge: w.form || "13D/13G",
+        badgeCls: "amber",
+        sub: (w.published || "").slice(0, 10),
+        url: secHtmlUrl(w.url || ""),
+        title: w.title || "",
+      })),
+    ].slice(0, 4);
+
+    const insHtml = combinedFilings.length
+      ? combinedFilings.map((item) => {
+          const lr = bySym[item.symbol] || {};
+          const chg = lr.change_1d_pct;
+          return `
+            <div class="ov-flow-row" data-sym="${esc(item.symbol)}">
+              <div class="ov-flow-l">
+                <strong>${esc(item.symbol)}</strong>
+                <span class="tag ${item.badgeCls}">${esc(item.badge)}</span>
+                <span class="muted">${esc(item.sub)}</span>
+              </div>
+              <div class="ov-flow-r">
+                ${chg != null ? `<span class="${clsPct(chg)}"><strong>${fmtPct(chg, 1)}</strong></span>` : ""}
+                ${item.url ? `<a class="ov-flow-sec-link" href="${esc(item.url)}" target="_blank" rel="noopener" title="${esc(item.title)}" onclick="event.stopPropagation()">SEC ↗</a>` : ""}
+              </div>
+            </div>
+          `;
+        }).join("")
+      : `<div class="muted" style="font-size:12px">No recent open-market Form 4 buys or 13D/13G filings.</div>`;
+
+    // 3. Crowded Short Float & Squeeze Radar
+    const si = [...(sm.short_interest || [])].slice(0, 4);
+    const siHtml = si.length
+      ? si.map((x) => {
+          const lr = bySym[x.symbol] || x;
+          const chg = lr.change_1d_pct ?? x.change_1d_pct ?? 0;
+          const sf = Number(x.short_pct_float || 0);
+          const isSqueeze = sf >= 10 && Number(chg) >= 2.0;
+          return `
+            <div class="ov-flow-row" data-sym="${esc(x.symbol)}">
+              <div class="ov-flow-l">
+                <strong>${esc(x.symbol)}</strong>
+                <span class="tag ${isSqueeze ? "bull" : (sf >= 15 ? "bear" : "amber")}">${isSqueeze ? "Squeeze" : `${fmtNum(sf, 1)}% float`}</span>
+                ${isSqueeze ? `<span class="muted">${fmtNum(sf, 1)}% short</span>` : `<span class="muted">${esc((lr.name || "").split(/\s+/)[0] || "")}</span>`}
+              </div>
+              <div class="ov-flow-r">
+                <span class="${clsPct(chg)}"><strong>${fmtPct(chg, 1)}</strong></span>
+              </div>
+            </div>
+          `;
+        }).join("")
+      : `<div class="muted" style="font-size:12px">Short interest data unavailable.</div>`;
+
+    box.innerHTML = `
+      <div class="panel ov-flow-card">
+        <div class="alert-title" ${tipAttr("vol_ratio")}><span>Volume Accumulation &amp; Distribution</span><span class="alert-count">${(sm.volume_flow || []).length}</span></div>
+        <div class="ov-flow-list">${vfHtml}</div>
+      </div>
+      <div class="panel ov-flow-card">
+        <div class="alert-title" ${tipAttr("form4")}><span>Insider Form 4 Buys &amp; 13D/G Whales</span><span class="alert-count">${(sm.insider_buys || []).length + (sm.whale_filings || []).length}</span></div>
+        <div class="ov-flow-list">${insHtml}</div>
+      </div>
+      <div class="panel ov-flow-card">
+        <div class="alert-title" ${tipAttr("short_float")}><span>Highest Short Float &amp; Squeeze Radar</span><span class="alert-count">${(sm.short_interest || []).length}</span></div>
+        <div class="ov-flow-list">${siHtml}</div>
+      </div>
+    `;
+
+    box.querySelectorAll(".ov-flow-row[data-sym]").forEach((row) => {
+      row.onclick = () => openStock(row.dataset.sym);
+    });
   }
 
   function buildLiveNotableBullets(row, staticWhyMap) {
@@ -6039,6 +6158,7 @@
     if ($("backToOverview")) $("backToOverview").onclick = () => closeStockTab();
     $("viewAllScreenerBtn").onclick = () => setView("screener");
     if ($("viewAllNewsOverviewBtn")) $("viewAllNewsOverviewBtn").onclick = () => setView("breaking");
+    if ($("viewAllFlowsOverviewBtn")) $("viewAllFlowsOverviewBtn").onclick = () => setView("smartmoney");
     const newsInp = $("newsSearchInput");
     if (newsInp) {
       newsInp.addEventListener("input", () => {
@@ -7366,6 +7486,7 @@
     });
     renderOverviewWatchlist();
     renderNotableMoversGrid();
+    renderOverviewFlows();
 
     // Patch open Sector Explorer pop-out modal & open Search Spotlight if visible
     if (state.openSectorModalKey && $("infoModal") && !$("infoModal").classList.contains("hidden")) {
