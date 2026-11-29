@@ -256,9 +256,15 @@
   }
 
   function techScenarioTipAttr(score, comps, sc) {
+    const parts = [];
+    if (comps?.ma_trend?.vote != null) parts.push(`Trend ${fmtNum(comps.ma_trend.vote, 2)}`);
+    if (comps?.momentum?.vote != null) parts.push(`Momentum ${fmtNum(comps.momentum.vote, 2)}`);
+    if (comps?.relative_strength?.vote != null) parts.push(`Rel Strength ${fmtNum(comps.relative_strength.vote, 2)}`);
+    if (comps?.patterns?.vote != null) parts.push(`Patterns ${fmtNum(comps.patterns.vote, 2)}`);
+    const detail = parts.length ? ` (${parts.join(" · ")})` : "";
     const text =
       `20-Day Scenario Split (Bull ${sc?.bullish ?? 0}% · Base ${sc?.base ?? 0}% · Bear ${sc?.bearish ?? 0}%)|` +
-      `Rule-based outlook combining trend lines (30%), momentum (30%), relative strength vs market (25%), and chart patterns (15%). Technical score: ${fmtNum(score, 2)}.`;
+      `Rule-based outlook combining trend lines (30%), momentum (30%), relative strength vs market (25%), and chart patterns (15%). Technical score: ${fmtNum(score, 2)}${detail}.`;
     return `data-tip="${esc(text)}"`;
   }
 
@@ -3565,7 +3571,22 @@
     const r = tickers.find((x) => x.symbol === activeSym) || tickers[0] || {};
     const bd = r.notable_bd || {};
     const tm = bd.terms || {};
-    const jc = r.tech_components || {};
+    const cachedBundle = state.tickerCache[`${state.date}:${r.symbol}`] || state.tickerCache[r.symbol] || null;
+    const jc = r.tech_components && Object.keys(r.tech_components).length
+      ? r.tech_components
+      : (cachedBundle?.technical?.judgment?.score_components || cachedBundle?.technical?.judgment?.components || {});
+    const rRisk = r.risk && Object.keys(r.risk).length
+      ? r.risk
+      : (cachedBundle?.technical?.computed?.risk || {});
+    if (!cachedBundle && r.symbol && state.date && !state._formulaHydrating?.[r.symbol]) {
+      (state._formulaHydrating ||= {})[r.symbol] = true;
+      fetchJson(`data/${state.date}/tickers/${r.symbol}.json`).then((b) => {
+        if (b) {
+          state.tickerCache[`${state.date}:${r.symbol}`] = b;
+          if (state.view === "formulas" && state.formulaTicker === r.symbol) renderFormulasView(r.symbol);
+        }
+      }).catch(() => {});
+    }
     const sc = r.scenarios || { bullish: 0, base: 0, bearish: 0 };
 
     box.innerHTML = `
@@ -3628,8 +3649,8 @@
             <div class="f-step">
               <div class="f-step-main">
                 <div class="f-step-title">3. Structural Chart Breakout / Breakdown</div>
-                <div class="f-step-rule">Formula: <code>+15 pts</code> if breakout/breakdown is volume-confirmed (&ge;1.3x vol), <code>+10 pts</code> unconfirmed, <code>+5 pts</code> failed test</div>
-                <div class="f-step-calc">Live for ${esc(r.symbol)}: <code>${(r.patterns || []).length ? r.patterns.join(", ") : "No active breakout pattern today"}</code></div>
+                <div class="f-step-rule">Formula: <code>+15 pts</code> if breakout/breakdown is volume-confirmed (&ge;1.5x vol), <code>+10 pts</code> unconfirmed, <code>+5 pts</code> failed test</div>
+                <div class="f-step-calc">Live for ${esc(r.symbol)}: <code>${(r.patterns || []).length ? r.patterns.map((p) => typeof p === "string" ? p : (p?.label || p?.kind || "")).filter(Boolean).join(" · ") : "No active breakout pattern today"}</code></div>
               </div>
               <div class="f-step-pts">+${fmtNum(tm.pattern, 1)} pts</div>
             </div>
@@ -3646,7 +3667,7 @@
             <div class="f-step">
               <div class="f-step-main">
                 <div class="f-step-title">5. News Velocity, SEC Filings, Insider Trades &amp; Earnings Window</div>
-                <div class="f-step-rule">Formula: <code>0.25 × Top News Score + 1.5 × (24h Articles) + 8 (SEC 8-K/10-Q/10-K) + 4 (Form 4 &ge; $1M) + 10 (Earnings &le; 7d)</code></div>
+                <div class="f-step-rule">Formula: <code>0.25 × Top News Score + 1.5 × min(5, 24h Articles) + 8 (SEC 8-K/10-Q/10-K) + 4 (Form 4 &ge; $1M) + 10 (Earnings &le; 7d)</code> (Total Score capped at 100)</div>
                 <div class="f-step-calc">Live for ${esc(r.symbol)}: <code>News +${fmtNum(tm.news, 1)} · SEC +${fmtNum(tm.sec, 1)} · Insider/Earnings +${fmtNum((tm.insider || 0) + (tm.earnings || 0), 1)}</code></div>
               </div>
               <div class="f-step-pts">+${fmtNum((tm.news || 0) + (tm.sec || 0) + (tm.insider || 0) + (tm.earnings || 0), 1)} pts</div>
@@ -3679,7 +3700,7 @@
             <div class="f-step">
               <div class="f-step-main">
                 <div class="f-step-title">1. Moving-Average Trend Alignment (30% Weight)</div>
-                <div class="f-step-rule">Checks if Price &gt; SMA-200 (40%), Price &gt; SMA-50 (30%), and SMA-50 &gt; SMA-200 (30%)</div>
+                <div class="f-step-rule">ATR-normalized trend distance: <code>0.4 × tanh((Price − SMA200) ÷ 3·ATR) + 0.3 × tanh((Price − SMA50) ÷ 2·ATR) + 0.3 × tanh((SMA50 − SMA200) ÷ 3·ATR)</code></div>
                 <div class="f-step-calc">Live Vote for ${esc(r.symbol)}: <code>${fmtNum(jc.ma_trend?.vote, 2)} × 0.30</code></div>
               </div>
               <div class="f-step-pts">${fmtNum((jc.ma_trend?.vote || 0) * 0.30, 3)}</div>
@@ -3706,7 +3727,7 @@
             <div class="f-step">
               <div class="f-step-main">
                 <div class="f-step-title">4. Chart Pattern &amp; Logistic Probability Conversion (15% Weight)</div>
-                <div class="f-step-rule"><code>Base % = 45% − 20% × |Score|</code> · Remaining probability splits between Bull and Bear via Sigmoid curve <code>1 ÷ (1 + e^(−3 × Score))</code></div>
+                <div class="f-step-rule"><code>Base % = clip(45% − 20% × |Score| + 10%·[Range], 20%, 55%)</code> · Remaining probability splits via Sigmoid <code>(1 − Base) ÷ (1 + e^(−3 × Score))</code></div>
                 <div class="f-step-calc">Live Result for ${esc(r.symbol)}: <strong class="pos">Bull ${sc.bullish}%</strong> · <strong>Base ${sc.base}%</strong> · <strong class="neg">Bear ${sc.bearish}%</strong></div>
               </div>
               <div class="f-step-pts">${fmtNum((jc.patterns?.vote || 0) * 0.15, 3)}</div>
@@ -3742,14 +3763,14 @@
             <div class="f-step">
               <div class="f-step-main">
                 <div class="f-step-title">2. Volume-at-Price Concentration (30 pts max)</div>
-                <div class="f-step-rule">Share of 180-day share volume traded within <code>±0.5 × ATR</code> of this price level compared to the highest-volume zone.</div>
+                <div class="f-step-rule">Share of 252-trading-day (1-year) volume traded within <code>±0.6 × ATR</code> of this price level compared to the highest-volume Point of Control (POC).</div>
               </div>
               <div class="f-step-pts">30%</div>
             </div>
             <div class="f-step">
               <div class="f-step-main">
                 <div class="f-step-title">3. Recency of Last Test (20 pts max)</div>
-                <div class="f-step-rule"><code>20 × 0.5^(Days Since Last Touch ÷ 60)</code> — Levels tested recently carry more weight than old levels.</div>
+                <div class="f-step-rule"><code>20 × 0.5^(Days Since Last Touch ÷ 120)</code> — Exponential half-life decay (120 days) so recent pivots carry higher weight.</div>
               </div>
               <div class="f-step-pts">20%</div>
             </div>
@@ -3807,6 +3828,60 @@
                 <div class="f-step-calc">Shows how closely a supplier or customer moves with the hub stock day-to-day over the past 60 trading days.</div>
               </div>
               <div class="f-step-pts">60d Window</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODEL 5: INSTITUTIONAL RISK & TAIL-RISK METRICS -->
+        <div class="formula-card">
+          <div class="formula-card-hdr">
+            <div>
+              <span class="formula-badge">Model 5 · Institutional Risk &amp; Tail-Risk Suite</span>
+              <h3>Garman-Klass Vol, CAPM Beta/Alpha, Sharpe, Sortino &amp; 95% CVaR</h3>
+            </div>
+            ${rRisk?.sharpe_1y != null ? `
+            <div class="formula-live-pill">
+              Sharpe: <strong>${fmtNum(rRisk.sharpe_1y, 2)}</strong> ·
+              Sortino: <strong>${fmtNum(rRisk.sortino_1y, 2)}</strong> ·
+              Beta: <strong>${fmtNum(rRisk.capm_beta_60d, 2)}x</strong>
+            </div>` : ""}
+          </div>
+
+          <div class="formula-steps">
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">1. Garman-Klass (1980) Range-Based Realized Volatility (20d &amp; 60d)</div>
+                <div class="f-step-rule"><code>σ_GK = √(252 × Mean[ 0.5·ln(H/L)² − (2·ln(2) − 1)·ln(C/O)² ])</code> — 7.4x more statistically efficient than close-to-close volatility.</div>
+                ${rRisk?.realized_vol_20d_pct != null ? `<div class="f-step-calc">Live for ${esc(r.symbol)}: <strong>20d: ${fmtNum(rRisk.realized_vol_20d_pct, 1)}%</strong> · <strong>60d: ${fmtNum(rRisk.realized_vol_60d_pct, 1)}%</strong></div>` : ""}
+              </div>
+              <div class="f-step-pts">${rRisk?.realized_vol_20d_pct != null ? `${fmtNum(rRisk.realized_vol_20d_pct, 1)}%` : "252d Ann."}</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">2. CAPM Market Beta (β) &amp; Annualized Jensen's Alpha (α) vs SPY</div>
+                <div class="f-step-rule"><code>β = Cov(R_i, R_m) ÷ Var(R_m)</code> · <code>α = 252 × [ (R̄_i − R_f) − β × (R̄_m − R_f) ]</code> using simple daily returns (R_f = 4.2% T-Bill).</div>
+                ${rRisk?.capm_beta_60d != null ? `<div class="f-step-calc">Live for ${esc(r.symbol)}: <strong>60d β = ${fmtNum(rRisk.capm_beta_60d, 2)}x</strong> (1Y β = ${fmtNum(rRisk.capm_beta_252d, 2)}x) · <strong>60d α = ${fmtPct(rRisk.jensen_alpha_60d_pct, 1)}</strong></div>` : ""}
+              </div>
+              <div class="f-step-pts">${rRisk?.capm_beta_60d != null ? `${fmtNum(rRisk.capm_beta_60d, 2)}x` : "OLS CAPM"}</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">3. Sharpe Ratio (1994) &amp; Sortino Ratio (Sortino &amp; van der Meer 1991)</div>
+                <div class="f-step-rule"><code>Sharpe = (Mean Excess ÷ σ_total) × √252</code> · <code>Sortino = (Mean Excess ÷ √[ (1/N) × Σ min(0, R_t − R_f)² ]) × √252</code></div>
+                ${rRisk?.sharpe_1y != null ? `<div class="f-step-calc">Live for ${esc(r.symbol)}: <strong>1Y Sharpe = ${fmtNum(rRisk.sharpe_1y, 2)}</strong> · <strong>1Y Sortino = ${fmtNum(rRisk.sortino_1y, 2)}</strong></div>` : ""}
+              </div>
+              <div class="f-step-pts">${rRisk?.sharpe_1y != null ? `${fmtNum(rRisk.sharpe_1y, 2)} / ${fmtNum(rRisk.sortino_1y, 2)}` : "1Y Risk-Adj"}</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">4. Maximum Drawdown (1Y) &amp; 95% Expected Shortfall (1D CVaR)</div>
+                <div class="f-step-rule"><code>MDD = min(P_t ÷ max_{s≤t} P_s − 1)</code> · <code>CVaR_95% = Mean[ R_t | R_t ≤ Quantile_0.05(R) ]</code> (Basel III / CFA tail-loss standard).</div>
+                ${rRisk?.max_drawdown_1y_pct != null ? `<div class="f-step-calc">Live for ${esc(r.symbol)}: <strong>1Y Max DD = ${fmtNum(rRisk.max_drawdown_1y_pct, 1)}%</strong> · <strong>1D 95% CVaR = ${fmtNum(rRisk.cvar_95_1d_pct, 2)}%</strong></div>` : ""}
+              </div>
+              <div class="f-step-pts">${rRisk?.cvar_95_1d_pct != null ? `${fmtNum(rRisk.cvar_95_1d_pct, 2)}%` : "95% Tail"}</div>
             </div>
           </div>
         </div>
@@ -4471,7 +4546,7 @@
 
       <div class="section-header" id="stk-scenarios">
         <div>
-          <h2 ${techScenarioTipAttr(judg.score, judg.components, scByName)}>20-Day Scenario Matrix <span class="tip-badge">?</span></h2>
+          <h2 ${techScenarioTipAttr(judg.score, judg.score_components || judg.components, scByName)}>20-Day Scenario Matrix <span class="tip-badge">?</span></h2>
           <p class="section-sub">Technical composite ${fmtNum(judg.score, 2)}</p>
         </div>
       </div>
@@ -7012,7 +7087,7 @@
     if (row._baseClose && row._baseMcap) {
       row.market_cap = Math.round(row._baseMcap * (row.close / row._baseClose));
     }
-    if (row._avgVol20d && row._avgVol20d > 0 && row.volume > 0) {
+    if (row._avgVol20d && row._avgVol20d > 0 && row.volume > 0 && row.is_reg_open !== false) {
       row.vol_ratio_20d = Number((row.volume / row._avgVol20d).toFixed(2));
     }
     if (row._impliedTarget && row._impliedTarget > 0) {
