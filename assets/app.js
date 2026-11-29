@@ -3232,26 +3232,24 @@
       grid.innerHTML = `<div class="ov-news-empty muted">Loading market headlines…</div>`;
       return;
     }
-    // Strictly show ONLY the latest 4 headlines ordered newest to oldest (zero labels, zero order numbers)
+    // Strictly show ONLY the latest 4 headlines ordered newest to oldest with visible news labels
     const latest4 = pool.slice(0, 4);
-    grid.innerHTML = latest4.map((item) => {
-      const symTag = item.isWatchlist && item.symbol
-        ? `<span class="ov-news-sym">${esc(item.symbol)}</span><span class="ov-news-sep">·</span>`
-        : "";
-      return `
-        <article class="ov-news-row sig-${item.sigTier.toLowerCase()}" data-ov-news-id="${esc(item.uid)}" role="button" tabindex="0">
-          <div class="ov-news-labels">
+    grid.innerHTML = latest4.map((item) => `
+      <article class="ov-news-row sig-${item.sigTier.toLowerCase()}" data-ov-news-id="${esc(item.uid)}" role="button" tabindex="0">
+        <div class="ov-news-meta">
+          <div class="ov-news-meta-l">
             ${sigTierBadgeHtml(item.importance)}
             <span class="news-desk-tag">${esc(NEWS_DESK_LABELS[item.primaryDesk] || "Market")}</span>
+            ${renderNewsTickerChipHtml(item, false)}
           </div>
-          <div class="ov-news-headline">${esc(item.title)}</div>
-          <div class="ov-news-meta">
-            <div class="ov-news-meta-l">${symTag}<span>${esc(item.source)}</span></div>
-            <time class="ov-news-age">${esc(item.relTime)}</time>
+          <div class="ov-news-meta-r">
+            <span class="news-src-lbl">${esc(item.source)}</span>
+            <time class="news-age-badge${isFreshNewsTimestamp(item.pubMs) ? " is-fresh" : ""}">${esc(item.relTime)}</time>
           </div>
-        </article>
-      `;
-    }).join("");
+        </div>
+        <div class="ov-news-headline">${esc(item.title)}</div>
+      </article>
+    `).join("");
 
     grid.onclick = (e) => {
       const row = e.target.closest(".ov-news-row[data-ov-news-id]");
