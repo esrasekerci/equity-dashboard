@@ -1,8 +1,93 @@
 {
-  "updated_at": "2026-11-29T02:23:01+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-11-29T04:00:02+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "f8302f584d83d405",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "Scaramucci Claims JPMorgan Is Building a Major Bitcoin Business - JPMorgan Chase (NYSE:JPM)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGFHSEs0b2F4RkJQcGtWWWk4YmRvdXVjdTVFcmhNdEQtbUh6Y1M4Y3Z1TUJFV0FvLTl3VTRYa1FBUFZnMlk3UVJkdWtRNEJkM3RVRTZEcndMMHR1VVdjR2VoMmhGOG1hbi1XM0Z6YmxSTGprTFNqaVZaUjB4TzRqVkh0QkdVUlRPZ083NUoxNmhvWGlXSlZURjUtMA?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-11-29T02:43:20+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.28,
+      "detected_at": "2026-11-29T04:00:02+00:00"
+    },
+    {
+      "key": "899b70725a56bc97",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Black Friday Online Spending Hits $13.1 Billion: How ChatGPT, Google Gemini Are Changing the Way Americans Shop",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORFpMVVk0blpGdGp6QklfSV9qeEFKYnh5aFdTY0pMZzd4MVBUUElQQlJlQ0dNUmhqekt0WWt3QzQ2VVBOcEQtQzJxcE50M2tpZkVyNHd2c1ZfbkEyX1ZqZTFqMjJKai1wVVhVcXdZNF96QWxSR3llV0dLb296SHhCSldhWlYyQQ?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-11-29T02:34:31+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.43,
+      "detected_at": "2026-11-29T04:00:02+00:00"
+    },
+    {
+      "key": "5f3ea061cf6c8065",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Trump’s ill-conceived Nvidia intervention can’t save the AI trade from a market reckoning",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdEVfYXJ5MlBsTkZOUjJKS1RhSkU1SzZ4UFZSYmRtR2VDX280QWo4RWdNSnBUWlQtdEJFQ3hrbEUwc2R0YmNwWnBuVGJNdVMzcXBweWZOLXdkSkh2bWRfQ2VqTmJ5c1Y0d3NfTHBwc2lxSi1nVTRfbE1TWVVvaXJSeFR0anI2ckFfMVcyRE9GcVAyLTZiX05NOUJTZ2xTUkx4bk9Jbm1rVF9zQzBNVExOaFVQeUc?oc=5",
+      "source": "New York Post",
+      "source_tier": 2,
+      "published": "2026-11-29T02:06:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-11-29T04:00:02+00:00"
+    },
+    {
+      "key": "28632bf790bd29a0",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "(MSFT) Equity Market Report (MSFT:CA)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc093ZE1yd2laUUd3Vmx3Sk5CN0hnNjZRWlRDR05GY3hjQjhBNmxjVC1Oek14TWd6aHdnYkJTY0x3S01VR0NPczFFM2NxY3pXc2tNQ0JFa19BM09tdmxpTnFraTFHVWlhRXc1YzF0bzRXdE1mQXNoNUd6cmNlZVpDNjVpUllhYjJsUFVJ?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-11-29T02:02:33+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.96,
+      "detected_at": "2026-11-29T04:00:02+00:00"
+    },
+    {
+      "key": "0f913aecbd5a69c1",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Muse Powers 70% Of Agentic Cyber Week Traffic, Putting Meta Platforms (NASDAQ: META) Commerce Ambitions To The Test",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQM3RqMFRjbkhsT29kQmw3SGtZcE5nek5YVGt6QWsycHFQMHEtVmYxb0hyUlFqQkItQ1N3bnNiZHhpR3lycXVPb0VIeFVfZURjNlZvUzlxeWp0ZXNSei13TGN0ZjdxZWVZcUhPckNJZUtQVGY2WjZjbUtmWmZKano1SE4teVVTbUhvTzFNNUNMSE42VVl2RE90MzhYeVpiaXZQVDJpT0pyZnNaMklUemdmQ3M4OGF2bVZyeDhjamdKTHpheVN2MWFnanp6R1Nvc20yV0gyMGh3VXdISExTdUJXR0x3MWpxVnRWbkp3bmtlWG0?oc=5",
+      "source": "Foreign Policy Journal",
+      "source_tier": 2,
+      "published": "2026-11-29T02:02:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.97,
+      "detected_at": "2026-11-29T04:00:02+00:00"
+    },
     {
       "key": "74fc4641dd24572b",
       "symbol": "NVDA",
