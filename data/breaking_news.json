@@ -1,8 +1,195 @@
 {
-  "updated_at": "2026-11-30T11:57:53+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-11-30T12:26:20+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_NVDA_2026-11-30_pre-market_drop_t1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA (NVDA) drops -2.08% to $147.36 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-11-30T12:26:20+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "shock_AMD_2026-11-30_pre-market_surge_t1",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) gains +2.65% to $435.77 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-11-30T12:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-11-30_pre-market_surge_t1",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) gains +3.35% to $5.87 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-11-30T12:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "shock_CORZ_2026-11-30_pre-market_surge_t1",
+      "symbol": "CORZ",
+      "name": "Core Scientific",
+      "title": "Core Scientific (CORZ) gains +3.22% to $11.73 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CORZ",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-11-30T12:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "shock_LRCX_2026-11-30_pre-market_surge_t1",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research (LRCX) gains +3.27% to $198.99 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/LRCX",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-11-30T12:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "shock_MRVL_2026-11-30_pre-market_surge_t1",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell Technology (MRVL) gains +3.06% to $144.84 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MRVL",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-11-30T12:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "shock_MU_2026-11-30_pre-market_surge_t1",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Technology (MU) gains +4.24% to $674.36 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MU",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-11-30T12:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "shock_VRT_2026-11-30_pre-market_surge_t1",
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "title": "Vertiv Holdings (VRT) gains +3.19% to $184.41 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/VRT",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-11-30T12:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "9c42e34bb7814a94",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia stock struggles amid unresolved probes, rising interest rates despite CEO’s return",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3Vpa0NidE9qTjE5WGdmeDV1b0VFSy1rS1dNQmNsWmVocXhDQ0kydEE1UEFUOE05SkhwVVpDMm9NLUw1RkdRWEd1Z1c1a3NFZzJqY2g1dFFYVjNNdzdqc2FDbGRLeWRFSFlGWll6WERlY1hja0VBNWpYb1BpZ3haeW5QbEhPbkllbngtTS1JZXN0OG1INVVlaVdVLWlKUlpHUkNiUnJB?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-11-30T12:19:18+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.12,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "0eff20f8610d9bd4",
+      "symbol": "HON",
+      "name": "Honeywell",
+      "title": "SEC Form 8-K Material Current Report filed by Honeywell (Filed:  2026-11-30  AccNo:  0000773840-26-000146  Size:  1 MB\n Item 5.02: Departure of Dir)",
+      "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-11-30T12:09:40+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "cf024b5880247ad3",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla, SpaceX Near $3.4 Trillion All-Stock Merger Deal",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHBCUDFQRGNZN21UYWlQYkdxbGFSN0gxYjhaNWhGRUZNajgtV3U5QXhwc21XQ3ZxYjdhRGJwN3o1ZTZGb0xsVUI4X19wRGthVUhHZy1fOGtmQlpTMDM5ZDJJWkhNODd2cHZTcnRfTE4zRER4OGcwYTVrT3hNSTZZNXhYQVBUU2RMcVlYbjRmOA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-11-30T11:58:59+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.46,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
     {
       "key": "shock_AXTI_2026-11-30_pre-market_surge_t2",
       "symbol": "AXTI",
@@ -72,6 +259,23 @@
       "detected_at": "2026-11-30T11:57:53+00:00"
     },
     {
+      "key": "35a14878b4940a8f",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+      "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-11-30T11:54:51+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.52,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
       "key": "80d9ca6888541d11",
       "symbol": "ORCL",
       "name": "Oracle",
@@ -105,6 +309,57 @@
       "age_hours": 0.31,
       "detected_at": "2026-11-30T11:57:53+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "7dd7ffecab0ade0f",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Stock Premarket Today: TSLA Rises As SpaceX Merger Nears, WSJ Says",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOUV3WlYtWW0xd0hpTEl3SHU0dUtnOElMbk5UT2lsUm9EczdyVmZQRTRXRGpvYUR2dWsycFlfMl9FajJJQTExc29IWGJWS01Ea3BCNWsyaW9mZzFUbkJXQ3VCeklTV1pHNGQ3V0NGZV9pOFVMZ1BUdmtLVW50R0lrclJCR3JCNW5zTmw1eFFYY0xCalFJM3d2VExNM0cxS0xidjhMeGlpYTJHZXU1NERB0gG0AUFVX3lxTE5QaFllT0lTaUo0WHd5LXJCc1RRcVh1Ml9EcUVSRFdXWnR5RTdnaDg0ZFNMcWFneW03QkVzRnFXcGR0V0Iwd05TV2tsQWU2enZ6czUtZWV3azY3dVdlc0VONHVZc0RjV3VIbDFBTWdJVVdvMDEwXzZ4d2NxN2ZnYzdvbHhSMHViR1lHMXFyN1A5LTdISmpQeFR6bnVFM1hZYXBGTnBUaTc2elpiZU1oaWYyazE0Rg?oc=5",
+      "source": "Coinpedia",
+      "source_tier": 1,
+      "published": "2026-11-30T11:35:43+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "8e49c3105a539ff5",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXlUdGU5VzlHZkJyQTRSTFJVRGVZNzZrSzY4TzFfS3VOUENjenZ6ZWNOQzdCdEpONVZ3a1hfUGZWNUIxeEpvSm8yU2Y1Nkc1WElObl9DTjFnLTNucWEzU2Zpd20wRzZlcDJLRXEwSGdtaUE3ZTYzODl0dGxPekhTYmNEelVMR3pGN2J0T2EtZVRaLXA4VGktd29tZ1NUZEZpU0swa1EtODlEVFc0R2x6X0o4ZHRmbnBlbmZQRjI4TzhkcDdlSkZnQl83dmdPSHc?oc=5",
+      "source": "Investing.com",
+      "source_tier": 1,
+      "published": "2026-11-30T11:34:21+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.87,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "7f00ce6a5bbe4510",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Rises, SpaceX Wobbles on Merger Talks; CLSA Upgrades TSLA to Buy with $520 Price Target",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3NaLWtSWWtuZklEb05jVXhVZW5rV1UzQjdBUnZqWmJtWU9jUXNjV2JKUU9uV015Uk8zWkpnbnVwNF9fQzVJemxCeXVXR3hYb2pDSXMtTk5tdUZUWE9KYUo5NVBhT2wtS1NPUjVTOWd2VElSbm1oa0lhX05Pd3JpaU5vbUVma2JzeW13a0J0UDA0TGp4SktyMm9DZUpEdGhldS13S3BiVnQzU3lXa3Rubk9SMU1xMS1EelhiNQ?oc=5",
+      "source": "TipRanks",
+      "source_tier": 1,
+      "published": "2026-11-30T11:31:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.92,
+      "detected_at": "2026-11-30T12:26:20+00:00"
     },
     {
       "key": "3553dea116d7640d",
@@ -158,6 +413,23 @@
       "significance": "HIGH"
     },
     {
+      "key": "85b123c4b2bc1fae",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "SpaceX and Tesla edge toward the biggest merger of all time with Elon Musk locked out of the talks",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUDNYNk5zQTQtSVhCcWtKa1hGQzl4MzNFaVdGRHI0Skw1RTFxV09mMEY5WHN4YTJDTjllTkZHMFd0M3dObVhKWkdrd244WUdLbUNNTWE0N01nRW01VC1NaXNLODY1OFdRUkNRcWRqN2RCLVREaUFaTEQ2LUVPamliMkdZN3lQSGJXa1k4bENSakR6RU1UYTJDVXFFMEp3QQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-11-30T11:18:12+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.14,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
       "key": "a6a6a43c8f26d68f",
       "symbol": "AMZN",
       "name": "Amazon",
@@ -173,6 +445,23 @@
       "age_hours": 0.73,
       "detected_at": "2026-11-30T11:57:53+00:00",
       "significance": "NOTABLE"
+    },
+    {
+      "key": "90e09b3ac54f376f",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla And SpaceX Are ‘Speeding Towards A Merger,’ Says CLSA — Analyst Sees 35% Premium For TSLA Holders",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0wyY095V2Zja1UweWl0bzhWeVJFS2pYd2FVT09pYnZtT2JfeElqZ1FzRXNYeFdUOHItaTl3M09vM292U3M2UlhqR3ZrMkNqYldDWmhqVmJLN3UwRGZyVmFTUlpSRFc2V0c1a0NXMUtVQlV3eWVNaURoX1lGbjNTWlk1MlpyLU53Wkk4VlFYWVV1aWgtOTE2aWxtMjdySWxHNmRz?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-11-30T11:13:56+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.21,
+      "detected_at": "2026-11-30T12:26:20+00:00"
     },
     {
       "key": "43951b9488c3d52c",
@@ -278,6 +567,40 @@
       "significance": "HIGH"
     },
     {
+      "key": "07cf39ccde28472b",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom stock Buy rating reiterated by BofA on AI spending outlook",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMDNNMFR5alk1ejhQT0JJTEQ2dkFKdTNKZmhaZ2d0V2tjVGY2WVZSb3JIeVg1U2J3cm10UVhGR2lPRlc1NTVzY3RpUXBZV2NKUzhkdEp6U0VGbnVGVWd5TDhBUnR5am1Ca2gyY1VSU2U4V2Z0UGVTT1psNUxzem5jbHFhRFpfVlpJUzJ6Q3d0UnNCenRwTXB6Y21HaHh6d3VSNlQxRHEzX3AtSWtiUmpaT3ZqODA5RGIzRVBMVm02bzFWR1BhWkE?oc=5",
+      "source": "Investing.com",
+      "source_tier": 1,
+      "published": "2026-11-30T10:58:32+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.46,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
+      "key": "8ef81142eb52f6af",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft Held Preliminary Talks to Acquire Substack",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWGJlZ0hRZWV0TUFhaC1TV2tXTHhBMW5JYnBsSnhTR09qSjdoZXhfdXlZU1VoWERXbVh5NktqeERSVlIzVTdscEZCbk1uYWJJNHZRTVZZSHhhNy1xY2k5TzhSc3lsMnltc0k5bFZfTzRNY1FxT1Bjb3NRTDFlTHdqYmtKRHgtLVF4QWtDT3o3bGdkSkNVRGV6WlFha0VDbFdtWkk4eEo0QWc?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 1,
+      "published": "2026-11-30T10:48:25+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.63,
+      "detected_at": "2026-11-30T12:26:20+00:00"
+    },
+    {
       "key": "fdbdb63fd22261ff",
       "symbol": "GOOGL",
       "name": "Alphabet",
@@ -312,6 +635,23 @@
       "age_hours": 1.3,
       "detected_at": "2026-11-30T11:57:53+00:00",
       "significance": "HIGH"
+    },
+    {
+      "key": "487a2f4a4dc212bb",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta Platforms stock rating reiterated by Citizens on data center growth",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRUtxNkowQWh2U1RhdFM1V2l4QTJOVmZYQldMdlljYWZaU0JocFQyRnJIakFPUXhlNzVNbVRsYUNkemJFR2xWd3hwbWt6YmI0Z24yaDBhck5BSGNkX1ZCbkk2ejRoWlYzZm5wUFFGbWpJMFlnQ3ZnLUt1MmlWWGVRb1BmNExOV3NSYXhvRWc2c2k0d2VjRDVvcnhsTHJwMXZqcHItSHJfXzdvdmlseUE4WXdjLWNsdDVHZXBaR01VNmVueW9Gd3JwOV9OLW8?oc=5",
+      "source": "Investing.com",
+      "source_tier": 1,
+      "published": "2026-11-30T10:36:02+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.84,
+      "detected_at": "2026-11-30T12:26:20+00:00"
     },
     {
       "key": "d6605c6fb02233b3",
