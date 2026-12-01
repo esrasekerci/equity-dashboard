@@ -48,6 +48,7 @@ const FIREBASE_CONFIG = {
 
 const ALLOWED_OVERLAY_KEYS = ["sma20", "sma50", "sma200", "sr", "weekends"];
 const ALLOWED_OVERVIEW_SECTIONS = ["kpis", "watchlist", "news", "signals", "sectors", "movers", "flows", "earnings"];
+const ALLOWED_STOCK_SECTIONS = ["chart", "scenarios", "tearsheet", "wallstreet", "network", "intel"];
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) =>
@@ -64,6 +65,7 @@ const authState = {
   ready: false,
   mode: "login", // "login" | "signup" | "forgot" | "account" | "personalize"
   prevMode: "login",
+  personalizeTab: "overview", // "overview" | "stock"
   busy: false,
   unsubDoc: null,
   docHydrated: false,
@@ -118,6 +120,27 @@ function sanitizeOverviewPrefs(prefs) {
   }
   const newsMode = prefs?.newsMode === "critical" ? "critical" : "latest";
   return { order, hidden, newsMode };
+}
+
+function sanitizeStockPrefs(prefs) {
+  const valid = new Set(ALLOWED_STOCK_SECTIONS);
+  const order = [];
+  for (const raw of Array.isArray(prefs?.order) ? prefs.order : []) {
+    const id = String(raw || "").trim();
+    if (valid.has(id) && !order.includes(id)) order.push(id);
+  }
+  for (const d of ALLOWED_STOCK_SECTIONS) {
+    if (!order.includes(d)) order.push(d);
+  }
+  const hidden = [];
+  for (const raw of Array.isArray(prefs?.hidden) ? prefs.hidden : []) {
+    const id = String(raw || "").trim();
+    if (valid.has(id) && !hidden.includes(id)) hidden.push(id);
+  }
+  if (hidden.length >= ALLOWED_STOCK_SECTIONS.length) {
+    hidden.pop();
+  }
+  return { order, hidden };
 }
 
 function friendlyAuthError(err) {
@@ -241,33 +264,44 @@ function renderAuthModalContent() {
   const mode = authState.mode;
 
   if (mode === "personalize") {
-    const specs = window.EQAppBridge?.getOverviewSpec?.() || ALLOWED_OVERVIEW_SECTIONS.map((id) => ({ id, title: id, sub: "" }));
+    const isStockTab = authState.personalizeTab === "stock";
+    const allowedList = isStockTab ? ALLOWED_STOCK_SECTIONS : ALLOWED_OVERVIEW_SECTIONS;
+    const specs = isStockTab
+      ? (window.EQAppBridge?.getStockSpec?.() || ALLOWED_STOCK_SECTIONS.map((id) => ({ id, title: id, sub: "" })))
+      : (window.EQAppBridge?.getOverviewSpec?.() || ALLOWED_OVERVIEW_SECTIONS.map((id) => ({ id, title: id, sub: "" })));
     const specMap = Object.fromEntries(specs.map((s) => [s.id, s]));
-    const prefs = sanitizeOverviewPrefs(window.EQAppBridge?.getOverviewPrefs?.() || {});
+    const prefs = isStockTab
+      ? sanitizeStockPrefs(window.EQAppBridge?.getStockPrefs?.() || {})
+      : sanitizeOverviewPrefs(window.EQAppBridge?.getOverviewPrefs?.() || {});
     const hiddenSet = new Set(prefs.hidden);
-    const newsMode = prefs.newsMode === "critical" ? "critical" : "latest";
+    const newsMode = !isStockTab && prefs.newsMode === "critical" ? "critical" : "latest";
     const isDefault =
       prefs.hidden.length === 0 &&
-      newsMode === "latest" &&
-      prefs.order.every((id, idx) => id === ALLOWED_OVERVIEW_SECTIONS[idx]);
+      (isStockTab || newsMode === "latest") &&
+      prefs.order.every((id, idx) => id === allowedList[idx]);
 
     body.innerHTML = `
       <div class="auth-sheet-handle" aria-hidden="true"></div>
       <div class="auth-hdr">
         <div>
           <button type="button" class="auth-back-link" id="authPersonalizeBackBtn">← Back</button>
-          <h3 class="auth-title" style="margin-top:4px">Personalize Overview</h3>
+          <h3 class="auth-title" style="margin-top:4px">Personalize Layout</h3>
         </div>
         <button type="button" class="auth-close-btn" id="authModalCloseBtn" aria-label="Close">✕</button>
       </div>
 
-      <p class="auth-sub" style="margin-bottom:11px">Choose what to include on Overview and drag or tap ↑ ↓ to reorder sections.</p>
+      <div class="auth-tabs" role="tablist" style="margin-bottom:11px">
+        <button type="button" class="auth-tab ${!isStockTab ? "active" : ""}" data-pers-tab="overview" role="tab" aria-selected="${!isStockTab}">Overview</button>
+        <button type="button" class="auth-tab ${isStockTab ? "active" : ""}" data-pers-tab="stock" role="tab" aria-selected="${isStockTab}">Stock Page</button>
+      </div>
+
+      <p class="auth-sub" style="margin-bottom:11px">Choose what to include on ${isStockTab ? "Stock pages" : "Overview"} and drag or tap ↑ ↓ to reorder sections.</p>
 
       <div class="ov-pref-list" id="ovPersonalizeList">
         ${prefs.order.map((id, idx) => {
           const sp = specMap[id] || { id, title: id, sub: "" };
           const on = !hiddenSet.has(id);
-          const isNewsRow = id === "news";
+          const isNewsRow = !isStockTab && id === "news";
           const newsSubText = newsMode === "critical" ? "Latest 4 critical headlines" : "Latest 4 headlines";
           return `
             <div class="ov-pref-row ${on ? "" : "is-off"}" data-pref-id="${esc(id)}">
@@ -347,8 +381,8 @@ function renderAuthModalContent() {
 
       <div class="auth-actions-stack">
         <button type="button" class="auth-action-row" id="authOpenPersonalizeBtn">
-          <span>Personalize Overview</span>
-          <span class="muted">Sections &amp; order →</span>
+          <span>Personalize Layout</span>
+          <span class="muted">Overview &amp; Stock →</span>
         </button>
         ${user.email ? `
           <button type="button" class="auth-action-row" id="authSendPwResetLoggedBtn">
@@ -481,8 +515,8 @@ function renderAuthModalContent() {
 
     <div class="auth-actions-stack" style="margin-top:14px">
       <button type="button" class="auth-action-row" id="authGuestPersonalizeBtn">
-        <span>Personalize Overview</span>
-        <span class="muted">Sections &amp; order →</span>
+        <span>Personalize Layout</span>
+        <span class="muted">Overview &amp; Stock →</span>
       </button>
     </div>
 
@@ -726,10 +760,32 @@ function wirePersonalizeHandlers() {
     renderAuthModalContent();
   });
 
+  const isStockTab = authState.personalizeTab === "stock";
+  const allowedList = isStockTab ? ALLOWED_STOCK_SECTIONS : ALLOWED_OVERVIEW_SECTIONS;
+  const readPrefs = () => (isStockTab
+    ? sanitizeStockPrefs(window.EQAppBridge?.getStockPrefs?.() || {})
+    : sanitizeOverviewPrefs(window.EQAppBridge?.getOverviewPrefs?.() || {}));
+  const writePrefs = (next) => {
+    if (isStockTab) window.EQAppBridge?.setStockPrefs?.(next);
+    else window.EQAppBridge?.setOverviewPrefs?.(next);
+  };
+
+  document.querySelectorAll("#authModalBody [data-pers-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      authState.personalizeTab = btn.dataset.persTab === "stock" ? "stock" : "overview";
+      renderAuthModalContent();
+    });
+  });
+
   $("ovPrefResetBtn")?.addEventListener("click", () => {
-    window.EQAppBridge?.setOverviewPrefs?.({ order: [...ALLOWED_OVERVIEW_SECTIONS], hidden: [], newsMode: "latest" });
+    if (isStockTab) {
+      writePrefs({ order: [...ALLOWED_STOCK_SECTIONS], hidden: [] });
+      window.EQAppBridge?.showToast?.("Stock page restored to default");
+    } else {
+      writePrefs({ order: [...ALLOWED_OVERVIEW_SECTIONS], hidden: [], newsMode: "latest" });
+      window.EQAppBridge?.showToast?.("Overview restored to default");
+    }
     renderAuthModalContent();
-    window.EQAppBridge?.showToast?.("Overview restored to default");
   });
 
   const listEl = $("ovPersonalizeList");
@@ -748,18 +804,18 @@ function wirePersonalizeHandlers() {
   listEl.querySelectorAll("[data-pref-toggle]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const id = btn.dataset.prefToggle;
-      const cur = sanitizeOverviewPrefs(window.EQAppBridge?.getOverviewPrefs?.() || {});
+      const cur = readPrefs();
       const hidden = new Set(cur.hidden);
       if (hidden.has(id)) {
         hidden.delete(id);
       } else {
-        if (hidden.size + 1 >= ALLOWED_OVERVIEW_SECTIONS.length) {
-          window.EQAppBridge?.showToast?.("Keep at least one section visible on Overview");
+        if (hidden.size + 1 >= allowedList.length) {
+          window.EQAppBridge?.showToast?.(`Keep at least one section visible on ${isStockTab ? "Stock page" : "Overview"}`);
           return;
         }
         hidden.add(id);
       }
-      window.EQAppBridge?.setOverviewPrefs?.({ ...cur, order: cur.order, hidden: [...hidden] });
+      writePrefs({ ...cur, order: cur.order, hidden: [...hidden] });
       renderAuthModalContent();
     });
   });
@@ -768,14 +824,14 @@ function wirePersonalizeHandlers() {
     btn.addEventListener("click", () => {
       const id = btn.dataset.prefId;
       const delta = Number(btn.dataset.prefMove || 0);
-      const cur = sanitizeOverviewPrefs(window.EQAppBridge?.getOverviewPrefs?.() || {});
+      const cur = readPrefs();
       const idx = cur.order.indexOf(id);
       const target = idx + delta;
       if (idx < 0 || target < 0 || target >= cur.order.length) return;
       const nextOrder = [...cur.order];
       const [moved] = nextOrder.splice(idx, 1);
       nextOrder.splice(target, 0, moved);
-      window.EQAppBridge?.setOverviewPrefs?.({ ...cur, order: nextOrder, hidden: cur.hidden });
+      writePrefs({ ...cur, order: nextOrder, hidden: cur.hidden });
       renderAuthModalContent();
     });
   });
@@ -822,8 +878,8 @@ function wirePersonalizeHandlers() {
       const domOrder = [...listEl.querySelectorAll(".ov-pref-row[data-pref-id]")]
         .map((r) => r.dataset.prefId)
         .filter(Boolean);
-      const cur = sanitizeOverviewPrefs(window.EQAppBridge?.getOverviewPrefs?.() || {});
-      window.EQAppBridge?.setOverviewPrefs?.({ ...cur, order: domOrder, hidden: cur.hidden });
+      const cur = readPrefs();
+      writePrefs({ ...cur, order: domOrder, hidden: cur.hidden });
       renderAuthModalContent();
     };
 
@@ -1008,6 +1064,7 @@ async function hydrateAndSubscribeUserDoc(user, overrideName = "") {
   const localWl = sanitizeWatchlist(window.EQAppBridge?.getWatchlist?.() || []);
   const localOv = sanitizeOverlays(window.EQAppBridge?.getChartOverlays?.() || {});
   const localPref = sanitizeOverviewPrefs(window.EQAppBridge?.getOverviewPrefs?.() || {});
+  const localStockPref = sanitizeStockPrefs(window.EQAppBridge?.getStockPrefs?.() || {});
   const providerId = String(user.providerData?.[0]?.providerId || "password").slice(0, 40);
 
   try {
@@ -1022,6 +1079,7 @@ async function hydrateAndSubscribeUserDoc(user, overrideName = "") {
         watchlist: localWl,
         chartOverlays: localOv,
         overviewPrefs: localPref,
+        stockPrefs: localStockPref,
         createdAt: serverTimestamp(),
         updatedAt: serverTimestamp(),
       });
@@ -1033,15 +1091,17 @@ async function hydrateAndSubscribeUserDoc(user, overrideName = "") {
       const mergedWl = sanitizeWatchlist([...cloudWl, ...localWl]);
       const cloudOv = data.chartOverlays && typeof data.chartOverlays === "object" ? sanitizeOverlays(data.chartOverlays) : localOv;
       const cloudPref = data.overviewPrefs && typeof data.overviewPrefs === "object" ? sanitizeOverviewPrefs(data.overviewPrefs) : localPref;
+      const cloudStockPref = data.stockPrefs && typeof data.stockPrefs === "object" ? sanitizeStockPrefs(data.stockPrefs) : localStockPref;
       authState.docHydrated = true;
       window.EQAppBridge?.applyCloudState?.({
         user: serializeUser(user),
         watchlist: mergedWl,
         chartOverlays: cloudOv,
         overviewPrefs: cloudPref,
+        stockPrefs: cloudStockPref,
       });
-      if (mergedWl.length !== cloudWl.length || !data.overviewPrefs) {
-        await setDoc(userRef, { uid: user.uid, watchlist: mergedWl, overviewPrefs: cloudPref, updatedAt: serverTimestamp() }, { merge: true });
+      if (mergedWl.length !== cloudWl.length || !data.overviewPrefs || !data.stockPrefs) {
+        await setDoc(userRef, { uid: user.uid, watchlist: mergedWl, overviewPrefs: cloudPref, stockPrefs: cloudStockPref, updatedAt: serverTimestamp() }, { merge: true });
       }
     }
   } catch (err) {
@@ -1059,6 +1119,7 @@ async function hydrateAndSubscribeUserDoc(user, overrideName = "") {
         watchlist: Array.isArray(d.watchlist) ? sanitizeWatchlist(d.watchlist) : undefined,
         chartOverlays: d.chartOverlays && typeof d.chartOverlays === "object" ? sanitizeOverlays(d.chartOverlays) : undefined,
         overviewPrefs: d.overviewPrefs && typeof d.overviewPrefs === "object" ? sanitizeOverviewPrefs(d.overviewPrefs) : undefined,
+        stockPrefs: d.stockPrefs && typeof d.stockPrefs === "object" ? sanitizeStockPrefs(d.stockPrefs) : undefined,
       });
       if (!$("authModal")?.classList.contains("hidden") && (authState.mode === "account" || authState.mode === "personalize")) {
         if (document.activeElement?.id !== "authDisplayNameInp" && document.activeElement?.id !== "authDeletePwInp") {
@@ -1076,6 +1137,7 @@ async function hydrateAndSubscribeUserDoc(user, overrideName = "") {
     syncWatchlist(window.EQAppBridge?.getWatchlist?.() || []);
     syncChartOverlays(window.EQAppBridge?.getChartOverlays?.() || {});
     syncOverviewPrefs(window.EQAppBridge?.getOverviewPrefs?.() || {});
+    syncStockPrefs(window.EQAppBridge?.getStockPrefs?.() || {});
   }
 }
 
@@ -1144,12 +1206,31 @@ async function syncOverviewPrefs(prefs) {
   }
 }
 
+async function syncStockPrefs(prefs) {
+  const user = authState.user;
+  if (!user) return;
+  if (!authState.docHydrated) {
+    authState.pendingSync = true;
+    return;
+  }
+  try {
+    await setDoc(
+      doc(db, "users", user.uid),
+      { uid: user.uid, stockPrefs: sanitizeStockPrefs(prefs), updatedAt: serverTimestamp() },
+      { merge: true }
+    );
+  } catch (err) {
+    console.warn("[EQAuth] Stock prefs sync failed:", err?.message || err);
+  }
+}
+
 function openAuthModal(preferredMode) {
   const modal = $("authModal");
   if (!modal) return;
   authState.deleteConfirmOpen = false;
-  if (preferredMode === "personalize") {
+  if (preferredMode === "personalize" || preferredMode === "personalize-stock") {
     authState.prevMode = authState.user ? "account" : "login";
+    authState.personalizeTab = preferredMode === "personalize-stock" ? "stock" : "overview";
     authState.mode = "personalize";
   } else if (authState.user) {
     authState.mode = "account";
@@ -1230,6 +1311,7 @@ window.EQAuth = {
   syncWatchlist,
   syncChartOverlays,
   syncOverviewPrefs,
+  syncStockPrefs,
 };
 
 if (document.readyState === "loading") {

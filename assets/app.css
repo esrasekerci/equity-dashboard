@@ -5693,3 +5693,24 @@ body.chart-fs-open #stockJumpBar {
 .ov-flow-sec-link:hover {
   text-decoration: underline;
 }
+
+/* Modular Stock Page Layout & Customize Chip */
+.stk-modules-root {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  width: 100%;
+}
+.stk-module {
+  min-width: 0;
+  max-width: 100%;
+}
+.stk-module.is-first-stk-module > .section-header:first-child {
+  margin-top: 2px;
+}
+.pro-layout-chip {
+  margin-left: auto;
+  cursor: pointer;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}

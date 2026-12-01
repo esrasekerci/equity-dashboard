@@ -23,7 +23,7 @@
     highlightTimer: null,
     lastHiddenAt: 0,
     overviewPrefs: (() => {
-      const defOrder = ["kpis", "watchlist", "news", "signals", "sectors", "movers", "earnings"];
+      const defOrder = ["kpis", "watchlist", "news", "signals", "sectors", "movers", "flows", "earnings"];
       try {
         const raw = localStorage.getItem("eq_overview_prefs_v1");
         if (raw) {
@@ -50,6 +50,34 @@
         }
       } catch {}
       return { order: [...defOrder], hidden: [], newsMode: "latest" };
+    })(),
+    stockPrefs: (() => {
+      const defOrder = ["chart", "scenarios", "tearsheet", "wallstreet", "network", "intel"];
+      try {
+        const raw = localStorage.getItem("eq_stock_prefs_v1");
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            const valid = new Set(defOrder);
+            const ord = [];
+            for (const id of Array.isArray(parsed.order) ? parsed.order : []) {
+              const s = String(id || "");
+              if (valid.has(s) && !ord.includes(s)) ord.push(s);
+            }
+            for (const d of defOrder) {
+              if (!ord.includes(d)) ord.push(d);
+            }
+            const hid = [];
+            for (const id of Array.isArray(parsed.hidden) ? parsed.hidden : []) {
+              const s = String(id || "");
+              if (valid.has(s) && !hid.includes(s)) hid.push(s);
+            }
+            if (hid.length >= defOrder.length) hid.pop();
+            return { order: ord, hidden: hid };
+          }
+        }
+      } catch {}
+      return { order: [...defOrder], hidden: [] };
     })(),
     authorityAgency: "all",
     networkCenter: "NVDA",
@@ -479,6 +507,78 @@
     renderOverviewNews();
     if (!opts.fromCloud) {
       window.EQAuth?.syncOverviewPrefs?.(clean);
+    }
+    return clean;
+  }
+
+  // ---- STOCK PAGE LAYOUT PERSONALIZATION ----
+  const STOCK_SECTION_SPECS = [
+    { id: "chart", title: "Interactive Chart", sub: "Candlesticks, MAs, S/R & return strip" },
+    { id: "scenarios", title: "20-Day Scenario Matrix", sub: "Bull / Base / Bear probabilities & targets" },
+    { id: "tearsheet", title: "S/R Ladder & Key Metrics", sub: "Support/Resistance, fundamentals & quant risk" },
+    { id: "wallstreet", title: "Wall Street & Earnings", sub: "Price target corridor, ratings & EPS beats" },
+    { id: "network", title: "Ecosystem Network", sub: "Suppliers, customers, partners & 60d beta" },
+    { id: "intel", title: "News, Filings & Peers", sub: "News, institutions, insiders, SEC & peers" },
+  ];
+  const DEFAULT_STOCK_ORDER = STOCK_SECTION_SPECS.map((s) => s.id);
+
+  function sanitizeStockPrefs(raw) {
+    const valid = new Set(DEFAULT_STOCK_ORDER);
+    const order = [];
+    for (const id of Array.isArray(raw?.order) ? raw.order : []) {
+      const k = String(id || "").trim();
+      if (valid.has(k) && !order.includes(k)) order.push(k);
+    }
+    for (const d of DEFAULT_STOCK_ORDER) {
+      if (!order.includes(d)) order.push(d);
+    }
+    const hidden = [];
+    for (const id of Array.isArray(raw?.hidden) ? raw.hidden : []) {
+      const k = String(id || "").trim();
+      if (valid.has(k) && !hidden.includes(k)) hidden.push(k);
+    }
+    if (hidden.length >= DEFAULT_STOCK_ORDER.length) {
+      hidden.pop();
+    }
+    return { order, hidden };
+  }
+
+  function applyStockLayout() {
+    const root = $("stockModulesRoot");
+    if (!root) return;
+    const prefs = sanitizeStockPrefs(state.stockPrefs);
+    state.stockPrefs = prefs;
+    const hiddenSet = new Set(prefs.hidden);
+    const byId = new Map();
+    root.querySelectorAll(".stk-module[data-stk-section]").forEach((el) => {
+      byId.set(el.dataset.stkSection, el);
+    });
+    const chartEl = byId.get("chart");
+    const wasChartHidden = chartEl ? chartEl.classList.contains("hidden") : false;
+    let firstVisibleMarked = false;
+    for (const id of prefs.order) {
+      const el = byId.get(id);
+      if (!el) continue;
+      root.appendChild(el);
+      const isHidden = hiddenSet.has(id);
+      el.classList.toggle("hidden", isHidden);
+      el.classList.toggle("is-first-stk-module", !isHidden && !firstVisibleMarked);
+      if (!isHidden) firstVisibleMarked = true;
+    }
+    if (wasChartHidden && chartEl && !chartEl.classList.contains("hidden") && state.tvRenderBody) {
+      requestAnimationFrame(() => state.tvRenderBody?.());
+    }
+  }
+
+  function setStockPrefs(nextPrefs, opts = {}) {
+    const clean = sanitizeStockPrefs(nextPrefs);
+    state.stockPrefs = clean;
+    try {
+      localStorage.setItem("eq_stock_prefs_v1", JSON.stringify(clean));
+    } catch {}
+    applyStockLayout();
+    if (!opts.fromCloud) {
+      window.EQAuth?.syncStockPrefs?.(clean);
     }
     return clean;
   }
@@ -1629,7 +1729,13 @@
       newsMode: state.overviewPrefs.newsMode === "critical" ? "critical" : "latest",
     }),
     setOverviewPrefs: (prefs, opts = {}) => setOverviewPrefs(prefs, opts),
-    applyCloudState: ({ user, watchlist, chartOverlays, overviewPrefs } = {}) => {
+    getStockSpec: () => STOCK_SECTION_SPECS.map((s) => ({ ...s })),
+    getStockPrefs: () => ({
+      order: [...state.stockPrefs.order],
+      hidden: [...state.stockPrefs.hidden],
+    }),
+    setStockPrefs: (prefs, opts = {}) => setStockPrefs(prefs, opts),
+    applyCloudState: ({ user, watchlist, chartOverlays, overviewPrefs, stockPrefs } = {}) => {
       if (user !== undefined) state.authUser = user;
       if (Array.isArray(watchlist)) {
         state.userWatchlist = watchlist.map((x) => String(x || "").toUpperCase()).filter(Boolean);
@@ -1649,6 +1755,9 @@
       }
       if (overviewPrefs && typeof overviewPrefs === "object") {
         setOverviewPrefs(overviewPrefs, { fromCloud: true });
+      }
+      if (stockPrefs && typeof stockPrefs === "object") {
+        setStockPrefs(stockPrefs, { fromCloud: true });
       }
     },
     openSavedWatchlist: () => {
@@ -4571,7 +4680,14 @@
     const balanceLabel = reportDate
       ? `Latest Financial Filing · ${reportDate}`
       : "SEC Financial Filings";
-    const legalBarHtml = `<div class="pro-legal-bar"><a class="pro-legal-chip" href="${esc(balanceUrl)}" target="_blank" rel="noopener">${esc(balanceLabel)} ↗</a></div>`;
+    const legalBarHtml = `
+      <div class="pro-legal-bar">
+        <a class="pro-legal-chip" href="${esc(balanceUrl)}" target="_blank" rel="noopener">${esc(balanceLabel)} ↗</a>
+        <button type="button" class="pro-legal-chip pro-layout-chip" id="stkPersonalizeBtn" aria-label="Personalize stock page layout">
+          <svg viewBox="0 0 24 24" width="12.5" height="12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+          <span>Layout</span>
+        </button>
+      </div>`;
 
     // Resolve accurate upcoming & last earnings dates for Stock Hero and Key Metrics
     const ehArr = Array.isArray(t.fundamentals?.earnings_history) ? t.fundamentals.earnings_history : [];
@@ -4658,85 +4774,105 @@
         ${renderCompanyProfileHtml(t)}
       </div>
 
-      ${hasSeries ? `
-      <div class="chart-card pro-card" id="stk-chart">
-        <div id="chartBody"></div>
-      </div>` : ""}
+      <div id="stockModulesRoot" class="stk-modules-root">
+        ${hasSeries ? `
+        <div class="stk-module" data-stk-section="chart">
+          <div class="chart-card pro-card" id="stk-chart">
+            <div id="chartBody"></div>
+          </div>
+        </div>` : ""}
 
-      <div class="section-header" id="stk-scenarios">
-        <div>
-          <h2 ${techScenarioTipAttr(judg.score, judg.score_components || judg.components, scByName)}>20-Day Scenario Matrix <span class="tip-badge">?</span></h2>
-          <p class="section-sub">Technical composite ${fmtNum(judg.score, 2)}</p>
-        </div>
-      </div>
-      <div class="prob-bar wide">
-        <div class="prob-bull" style="width:${scByName.bullish || 0}%"></div>
-        <div class="prob-base" style="width:${scByName.base || 0}%"></div>
-        <div class="prob-bear" style="width:${scByName.bearish || 0}%"></div>
-      </div>
-      <div class="scenarios-grid">
-        ${(judg.scenarios || []).map((sc) => `
-          <div class="scenario-card pro-scenario ${esc(sc.name)}">
-            <div class="scenario-head">
-              <strong style="text-transform:capitalize">${esc(sc.name)}</strong>
-              <span class="scenario-prob ${sc.name === "bullish" ? "pos" : sc.name === "bearish" ? "neg" : ""}">${sc.probability_pct}%</span>
+        <div class="stk-module" data-stk-section="scenarios">
+          <div class="section-header" id="stk-scenarios">
+            <div>
+              <h2 ${techScenarioTipAttr(judg.score, judg.score_components || judg.components, scByName)}>20-Day Scenario Matrix <span class="tip-badge">?</span></h2>
+              <p class="section-sub">Technical composite ${fmtNum(judg.score, 2)}</p>
             </div>
-            <div class="scenario-row"><span class="muted">Trigger</span><div>${esc(sc.trigger?.condition || "—")}</div></div>
-            <div class="scenario-row"><span class="muted">Target Zone</span><div><strong>$${fmtNum(sc.target_zone?.low)} – $${fmtNum(sc.target_zone?.high)}</strong></div></div>
-            <div class="scenario-row"><span class="muted">Invalidation</span><div>${esc(sc.invalidation?.condition || "—")}</div></div>
           </div>
-        `).join("")}
-      </div>
+          <div class="prob-bar wide">
+            <div class="prob-bull" style="width:${scByName.bullish || 0}%"></div>
+            <div class="prob-base" style="width:${scByName.base || 0}%"></div>
+            <div class="prob-bear" style="width:${scByName.bearish || 0}%"></div>
+          </div>
+          <div class="scenarios-grid">
+            ${(judg.scenarios || []).map((sc) => `
+              <div class="scenario-card pro-scenario ${esc(sc.name)}">
+                <div class="scenario-head">
+                  <strong style="text-transform:capitalize">${esc(sc.name)}</strong>
+                  <span class="scenario-prob ${sc.name === "bullish" ? "pos" : sc.name === "bearish" ? "neg" : ""}">${sc.probability_pct}%</span>
+                </div>
+                <div class="scenario-row"><span class="muted">Trigger</span><div>${esc(sc.trigger?.condition || "—")}</div></div>
+                <div class="scenario-row"><span class="muted">Target Zone</span><div><strong>$${fmtNum(sc.target_zone?.low)} – $${fmtNum(sc.target_zone?.high)}</strong></div></div>
+                <div class="scenario-row"><span class="muted">Invalidation</span><div>${esc(sc.invalidation?.condition || "—")}</div></div>
+              </div>
+            `).join("")}
+          </div>
+        </div>
 
-      <div class="two-col" id="stk-tearsheet">
-        <div class="panel pro-panel">
-          <h3 ${tipAttr("sr_levels")}>Support &amp; Resistance Ladder <span class="tip-badge">?</span></h3>
-          <div class="level-list">
-            ${resLevels.map(renderLevelRow).join("")}
-            <div class="level-current">Current · $${fmtNum(facts.last_close)}</div>
-            ${supLevels.map(renderLevelRow).join("")}
+        <div class="stk-module" data-stk-section="tearsheet">
+          <div class="two-col" id="stk-tearsheet">
+            <div class="panel pro-panel">
+              <h3 ${tipAttr("sr_levels")}>Support &amp; Resistance Ladder <span class="tip-badge">?</span></h3>
+              <div class="level-list">
+                ${resLevels.map(renderLevelRow).join("")}
+                <div class="level-current">Current · $${fmtNum(facts.last_close)}</div>
+                ${supLevels.map(renderLevelRow).join("")}
+              </div>
+            </div>
+
+            <div class="panel pro-panel">
+              <h3>Key Metrics &amp; Fundamentals</h3>
+              <div class="pro-kv-table">
+                <div class="pro-kv-row" ${tipAttr("sma")}><span class="pro-kv-k">SMA 20 / 50 / 200 <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(ind.sma20, 0)} / ${fmtNum(ind.sma50, 0)} / ${fmtNum(ind.sma200, 0)}</span></div>
+                <div class="pro-kv-row" ${tipAttr("rs_sector")}><span class="pro-kv-k">21d vs ${esc(t.sector_etf || "Sector")} <span class="tip-badge">?</span></span><span class="pro-kv-v ${clsPct(rsSec21)}">${fmtPct(rsSec21, 1)}</span></div>
+                <div class="pro-kv-row" ${tipAttr("pe")}><span class="pro-kv-k">P/E (TTM / Fwd) <span class="tip-badge">?</span></span><span class="pro-kv-v" id="stkKvPe">${fmtNum(val.trailing_pe, 1)} / ${fmtNum(val.forward_pe, 1)}</span></div>
+                <div class="pro-kv-row" ${tipAttr("fcf")}><span class="pro-kv-k">Free Cash Flow (TTM) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtCap(der.free_cash_flow_ttm)}</span></div>
+                <div class="pro-kv-row"><span class="pro-kv-k">Cash / Total Debt</span><span class="pro-kv-v">${fmtCap(der.cash)} / ${fmtCap(der.total_debt)}</span></div>
+                <div class="pro-kv-row" ${tipAttr("target_upside")}><span class="pro-kv-k">Analyst Target Implied <span class="tip-badge">?</span></span><span class="pro-kv-v ${clsPct(der.target_mean_vs_price_pct)}" id="stkTargetImplied" data-target-mean="${der.target_mean ?? ""}">${fmtPct(der.target_mean_vs_price_pct, 1)}</span></div>
+                <div class="pro-kv-row" ${tipAttr("vol_ratio")}><span class="pro-kv-k">Session Dollar Turnover <span class="tip-badge">?</span></span><span class="pro-kv-v" id="stkDollarTurnover">${fmtCap(dollarVol)}</span></div>
+                <div class="pro-kv-row" ${tipAttr("updown_vol")}><span class="pro-kv-k">20d Up/Down Volume <span class="tip-badge">?</span></span><span class="pro-kv-v ${ind.updown_volume_20d != null ? (ind.updown_volume_20d >= 1.2 ? "pos" : ind.updown_volume_20d <= 0.8 ? "neg" : "") : ""}">${fmtNum(ind.updown_volume_20d, 2)}x</span></div>
+                <div class="pro-kv-row" ${tipAttr("short_float")}><span class="pro-kv-k">Short Interest (% Float) <span class="tip-badge">?</span></span><span class="pro-kv-v">${val.short_pct_float != null ? `${fmtNum(val.short_pct_float * 100, 1)}%` : "—"}</span></div>
+                ${risk.realized_vol_20d_pct != null ? `<div class="pro-kv-row" ${tipAttr("gk_vol")}><span class="pro-kv-k">Realized Vol (20d / 60d GK) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(risk.realized_vol_20d_pct, 1)}% / ${fmtNum(risk.realized_vol_60d_pct, 1)}%</span></div>` : ""}
+                ${risk.capm_beta_60d != null ? `<div class="pro-kv-row" ${tipAttr("capm_beta")}><span class="pro-kv-k">CAPM Beta / Alpha (60d) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(risk.capm_beta_60d, 2)}x <span class="${clsPct(risk.jensen_alpha_60d_pct)}">(${fmtPct(risk.jensen_alpha_60d_pct, 1)})</span></span></div>` : ""}
+                ${risk.sharpe_1y != null ? `<div class="pro-kv-row" ${tipAttr("sharpe_sortino")}><span class="pro-kv-k">Sharpe / Sortino (1Y) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(risk.sharpe_1y, 2)} / ${fmtNum(risk.sortino_1y, 2)}</span></div>` : ""}
+                ${risk.max_drawdown_1y_pct != null ? `<div class="pro-kv-row" ${tipAttr("var_cvar")}><span class="pro-kv-k">Max DD (1Y) / 1D CVaR 95% <span class="tip-badge">?</span></span><span class="pro-kv-v neg">${fmtNum(risk.max_drawdown_1y_pct, 1)}% / ${fmtNum(risk.cvar_95_1d_pct, 2)}%</span></div>` : ""}
+                <div class="pro-kv-row"><span class="pro-kv-k">Next Earnings</span><span class="pro-kv-v">${esc(resolvedNextEarn || "—")}${resolvedLastEarn ? ` <span class="muted">(Last: ${esc(resolvedLastEarn)})</span>` : ""}</span></div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="panel pro-panel">
-          <h3>Key Metrics &amp; Fundamentals</h3>
-          <div class="pro-kv-table">
-            <div class="pro-kv-row" ${tipAttr("sma")}><span class="pro-kv-k">SMA 20 / 50 / 200 <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(ind.sma20, 0)} / ${fmtNum(ind.sma50, 0)} / ${fmtNum(ind.sma200, 0)}</span></div>
-            <div class="pro-kv-row" ${tipAttr("rs_sector")}><span class="pro-kv-k">21d vs ${esc(t.sector_etf || "Sector")} <span class="tip-badge">?</span></span><span class="pro-kv-v ${clsPct(rsSec21)}">${fmtPct(rsSec21, 1)}</span></div>
-            <div class="pro-kv-row" ${tipAttr("pe")}><span class="pro-kv-k">P/E (TTM / Fwd) <span class="tip-badge">?</span></span><span class="pro-kv-v" id="stkKvPe">${fmtNum(val.trailing_pe, 1)} / ${fmtNum(val.forward_pe, 1)}</span></div>
-            <div class="pro-kv-row" ${tipAttr("fcf")}><span class="pro-kv-k">Free Cash Flow (TTM) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtCap(der.free_cash_flow_ttm)}</span></div>
-            <div class="pro-kv-row"><span class="pro-kv-k">Cash / Total Debt</span><span class="pro-kv-v">${fmtCap(der.cash)} / ${fmtCap(der.total_debt)}</span></div>
-            <div class="pro-kv-row" ${tipAttr("target_upside")}><span class="pro-kv-k">Analyst Target Implied <span class="tip-badge">?</span></span><span class="pro-kv-v ${clsPct(der.target_mean_vs_price_pct)}" id="stkTargetImplied" data-target-mean="${der.target_mean ?? ""}">${fmtPct(der.target_mean_vs_price_pct, 1)}</span></div>
-            <div class="pro-kv-row" ${tipAttr("vol_ratio")}><span class="pro-kv-k">Session Dollar Turnover <span class="tip-badge">?</span></span><span class="pro-kv-v" id="stkDollarTurnover">${fmtCap(dollarVol)}</span></div>
-            <div class="pro-kv-row" ${tipAttr("updown_vol")}><span class="pro-kv-k">20d Up/Down Volume <span class="tip-badge">?</span></span><span class="pro-kv-v ${ind.updown_volume_20d != null ? (ind.updown_volume_20d >= 1.2 ? "pos" : ind.updown_volume_20d <= 0.8 ? "neg" : "") : ""}">${fmtNum(ind.updown_volume_20d, 2)}x</span></div>
-            <div class="pro-kv-row" ${tipAttr("short_float")}><span class="pro-kv-k">Short Interest (% Float) <span class="tip-badge">?</span></span><span class="pro-kv-v">${val.short_pct_float != null ? `${fmtNum(val.short_pct_float * 100, 1)}%` : "—"}</span></div>
-            ${risk.realized_vol_20d_pct != null ? `<div class="pro-kv-row" ${tipAttr("gk_vol")}><span class="pro-kv-k">Realized Vol (20d / 60d GK) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(risk.realized_vol_20d_pct, 1)}% / ${fmtNum(risk.realized_vol_60d_pct, 1)}%</span></div>` : ""}
-            ${risk.capm_beta_60d != null ? `<div class="pro-kv-row" ${tipAttr("capm_beta")}><span class="pro-kv-k">CAPM Beta / Alpha (60d) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(risk.capm_beta_60d, 2)}x <span class="${clsPct(risk.jensen_alpha_60d_pct)}">(${fmtPct(risk.jensen_alpha_60d_pct, 1)})</span></span></div>` : ""}
-            ${risk.sharpe_1y != null ? `<div class="pro-kv-row" ${tipAttr("sharpe_sortino")}><span class="pro-kv-k">Sharpe / Sortino (1Y) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(risk.sharpe_1y, 2)} / ${fmtNum(risk.sortino_1y, 2)}</span></div>` : ""}
-            ${risk.max_drawdown_1y_pct != null ? `<div class="pro-kv-row" ${tipAttr("var_cvar")}><span class="pro-kv-k">Max DD (1Y) / 1D CVaR 95% <span class="tip-badge">?</span></span><span class="pro-kv-v neg">${fmtNum(risk.max_drawdown_1y_pct, 1)}% / ${fmtNum(risk.cvar_95_1d_pct, 2)}%</span></div>` : ""}
-            <div class="pro-kv-row"><span class="pro-kv-k">Next Earnings</span><span class="pro-kv-v">${esc(resolvedNextEarn || "—")}${resolvedLastEarn ? ` <span class="muted">(Last: ${esc(resolvedLastEarn)})</span>` : ""}</span></div>
+        <div class="stk-module" data-stk-section="wallstreet">
+          ${renderWallStreetAndEarningsHtml(t, resolvedNextEarn)}
+        </div>
+
+        <div class="stk-module" data-stk-section="network">
+          <div id="stk-network">
+            <div id="stockBubbleMount"></div>
           </div>
         </div>
-      </div>
 
-      ${renderWallStreetAndEarningsHtml(t, resolvedNextEarn)}
-
-      <div id="stk-network">
-        <div id="stockBubbleMount"></div>
-      </div>
-
-      <div class="panel pro-panel" id="stk-intel" style="margin-top:16px">
-        <div class="pro-subtabs" id="stockSubTabs">
-          <button type="button" class="pro-subtab ${state.stockTab === "news" ? "active" : ""}" data-stab="news">News <span class="muted" id="stkNewsTabCnt">${getMergedStockNews(t).length}</span></button>
-          <button type="button" class="pro-subtab ${state.stockTab === "institutions" ? "active" : ""}" data-stab="institutions">Institutions <span class="muted">${(t.fundamentals?.holders?.institutional || []).length}</span></button>
-          <button type="button" class="pro-subtab ${state.stockTab === "insiders" ? "active" : ""}" data-stab="insiders">Insiders <span class="muted">${(t.insiders?.items || []).length}</span></button>
-          <button type="button" class="pro-subtab ${state.stockTab === "filings" ? "active" : ""}" data-stab="filings">SEC Filings <span class="muted">${(t.filings || []).length}</span></button>
-          <button type="button" class="pro-subtab ${state.stockTab === "regulatory" ? "active" : ""}" data-stab="regulatory">Regulatory <span class="muted">${(t.regulatory?.items || []).length}</span></button>
-          <button type="button" class="pro-subtab ${state.stockTab === "peers" ? "active" : ""}" data-stab="peers">Peers</button>
+        <div class="stk-module" data-stk-section="intel">
+          <div class="panel pro-panel" id="stk-intel" style="margin-top:16px">
+            <div class="pro-subtabs" id="stockSubTabs">
+              <button type="button" class="pro-subtab ${state.stockTab === "news" ? "active" : ""}" data-stab="news">News <span class="muted" id="stkNewsTabCnt">${getMergedStockNews(t).length}</span></button>
+              <button type="button" class="pro-subtab ${state.stockTab === "institutions" ? "active" : ""}" data-stab="institutions">Institutions <span class="muted">${(t.fundamentals?.holders?.institutional || []).length}</span></button>
+              <button type="button" class="pro-subtab ${state.stockTab === "insiders" ? "active" : ""}" data-stab="insiders">Insiders <span class="muted">${(t.insiders?.items || []).length}</span></button>
+              <button type="button" class="pro-subtab ${state.stockTab === "filings" ? "active" : ""}" data-stab="filings">SEC Filings <span class="muted">${(t.filings || []).length}</span></button>
+              <button type="button" class="pro-subtab ${state.stockTab === "regulatory" ? "active" : ""}" data-stab="regulatory">Regulatory <span class="muted">${(t.regulatory?.items || []).length}</span></button>
+              <button type="button" class="pro-subtab ${state.stockTab === "peers" ? "active" : ""}" data-stab="peers">Peers</button>
+            </div>
+            <div id="stockSubContent"></div>
+          </div>
         </div>
-        <div id="stockSubContent"></div>
       </div>
     `;
+
+    applyStockLayout();
+    $("stkPersonalizeBtn")?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      window.EQAuth?.open?.("personalize-stock");
+    });
 
     wireWatchStarButtons($("stockContent"));
     $("stockContent")?.querySelectorAll("[data-step-sym]").forEach((btn) => {
