@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T02:47:38+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-01T02:55:04+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
       "key": "shock_COIN_2026-12-01_after-hours_surge_t1",
@@ -19,6 +19,57 @@
       ],
       "age_hours": 0.02,
       "detected_at": "2026-12-01T02:47:38+00:00"
+    },
+    {
+      "key": "741d77dbeab4dced",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Form 4 Alphabet Inc Class A: Philipp Schindler (SVP, Chief Business Officer) For: 25 November",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUxSR2swRVF3YzNLUExzRmlvU0VtV0ZUbmNHOGFPNnJHdVJGSE1lSENSUFFzZ3NaMTRnaFRBZTRTVjY2ZDI0Wnk2OHB2b1ExU3Zoemp1U01KSmFsVjVZTVpEWjRPR1o1bk5icTh0QlZVNDBVbGEyZl9XMGhZa0FCOW9LekZaYld2RXMxN3g5dFZRSll0Y01PSy1GeDZFR0J1d3NRNHFxQVJPQmk1Z1ZKR3pGMlRXSVRKZjh4bC04YmE5YzJhMVpJWjVzMncwdHBxZXh1YnBHVks4ZmlnN2UycjRMaw?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-01T02:41:31+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.23,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "2a71b34d5c7a7b3c",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia vs. Anthropic: One AI Stock Is a ‘Sideshow,’ the Other a Winner, Says Jim Cramer",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDQtSl9ULWlZWHJvemtqdXg0aEdlQ3FkMU9Ra1QyOF9HUW9NVGpzSjNzdjBjcnR2ZHRjQlNPMUtkOVl5cUZHSjlQTnZRd3g3RlVqX2FTU1Y2dEppVDA1UzlKcWFRcTl0cERIZVpBbmloSk1uRVRGS0E5djJlVUVySnNxWmdEVTB0R0NPWmtzdVNmVjBtNm9yS21KaFVWZlppeGx2UXd4RV9lai1rNzdIVUpBLTYtd3NvaENv?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-01T02:41:10+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.23,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "7b18b6456c056755",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-01T02:39:40+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.26,
+      "detected_at": "2026-12-01T02:55:04+00:00"
     },
     {
       "key": "3ef5f386819e6946",
@@ -39,6 +90,159 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "92947940a73b08e3",
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "title": "Applied Materials: The Growth Peak Is Priced In - The Sales Peak Isn't Coming Yet",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGpKNkRLdGZTSVBPcFNKdzdDbG01ZUl3cHJvaXAwWURxbXFiTzBpVUVaMlhuSmEwUnVUeFpsTG05NnZOZGlzWDgzUEFnZU9pRmZZYlNwSmFBeTJ3bGxjY1JCVmp1c3NjNE1KMTdIWkpHZWkwRVl2MFAxbnkyNHdmQW1ETk9xeUFQYldLR0JzcUNtZTRlUGlfZGZzX0JXbDBJcGdLNHNMTFllRHFJd2R3dkdpc0NsU19HNHc?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-01T02:23:49+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.52,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "3d40fcd92ae390c4",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Form 4 Alphabet Inc Class A: Ruth Porat (President and CIO) For: 25 November",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVnI4STZuWVlvOGdEMUwzNjhVay1NQ3l4Mk12dzlKRUZhZkNpUTBTS1FFYkhDaGN4MHFRSkRqQnZBNHB2Q0pwa1dWbzVZUU5BVF9kZ3ZtakNWSTZnR0U0MGJCQTdwWXA4MU9Ga2c5SHItaFhSd2NjdFBXY2V6a3JqWEw3aERmb1lqYjFyQThENXdzTEdwaUpFUmtGeE1UOWNicEQyZm9xeGZVdFBEQ20wa3QxcWlIVER5bDZLWWlselI2QnMzZ1cwVm5GOUFoZw?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-01T02:21:31+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.56,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "73b8a7031abaf5e6",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Form 4 Alphabet Inc Class A: Marsida Saraci (VP, Chief Accounting Officer) For: 25 November",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTTlrbzMyZXhjcW1QSEtQLUt6a1BRWDB1RmtOejV4QkdTM2g3NGFBV240bFZ4dVBMLVpZTmhkN29LeEFQYXUxTGJGXzBpM0ppaWF4ZnprVjZhUjI5ZDlxbE1lYVRDdm9PM2tLUnlpX3dpLVZZaXNaU3pyblQ1WXd1RVN6M292SHMtTHd0SUVEaTM2dnVTMm1RNVpkV3drOVhNbnZiQWRYcHFPbUswb3dLWTVrNTd2akNnX1R6cmd2TERud1IxRDl5RnY3S2VJLW9Kc3RhLWZzaWZoZFp1WlpHZg?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-01T02:19:41+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.59,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "6ac07d4a31cdfa7a",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Form 4 Alphabet Inc Class A: Sundar Pichai (Director, CEO) For: 25 November",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVzFPWnNTTUdGUlg5MTlUR2h5b3JranR0RWlSZUNpUXZQUTVGVzZyZVAwSFFqTDdJTlVnRWRnT0g4UmZiWlhabHIwTkdRbWgyZnZtXzcxLVItRGhlQ1pTejhQVk85MlllVy12V2RFM0xhLUZYZWc0OGF5UHNIX0JuaTlDQVVWMDFTOTRvQXF6Zk9qemtFd2ktZjlLNzY3LUpCVGVuRFNISTFtMVBNSzJpN0NwS25zcmNCaE9SeTJtckNNTVkzVV8zemlaMA?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 1,
+      "published": "2026-12-01T02:19:39+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.59,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "7163b172b9a8ca96",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Form 4 Alphabet Inc Class A: Anat Ashkenazi (SVP, Chief Financial Officer) For: 25 November",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeVdLX1RqZkFadkFwQUUzamxDOUwwSE9TejVuRlVraTROZ3dleWJjUUZ5Z094ZnFWTGlrV2JEeXA2Znl6NDU2UlpzdnpwZXlCSHRLZi1GbkQzSHg0bXl2S1NiUTZoQUk5OEVEN3BTSnhXRGFBZjFyeTkwaW1BU3FFMURqY0Q0ZG52bC1JQ3laZ1gzNGp6Q2xzVFp2ZWNSbUxLUzVkVGNhdHQ3OXJ4aHdDN1luc05sdjNSekxFVTlSMUh1SUNVZFZtdVp6MGVUZnNwSW9nNFQ2SVVhNnlSRnIwVw?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-01T02:19:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.6,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "8e14046adb454ea8",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "TSMC: Unlocking Margin Upside As 2nm Scales (NYSE:TSM)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUxPek1qWDlUUzR2Sm50V2pENHFTdUE0bm9RMlNrTGJlWllmaWw3d3IyM1V6VjEzWUh3MkEzMlhUYlFiWE9DMWtIZmthUGc3ejVNTEtvTi1OLXlPRjVLdHM5N1pyempYclhSaDUtSVdQX0Z5dS04SVRuZ3BobUlOcDY4YjNOWGtfVnNQbmxPTEMyUnM?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-01T02:17:24+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 0.63,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "6605ecbed54f81bd",
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "title": "Terawulf (WULF) Is Making Double-Digit Gains Look Easy",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSDlPaE1pZmlLX183dWRtYlI0Smd1YldVRkJ2aS1HMUVkQUVaY255amFtNnlhU2FBT2NSaXdwNHlMVWRqQU00NFBENUdPY1puLWlBM3pIUDdYcUdDSFJ4dld2dEwwSEZFckFwdE12YzVnUUVVT0dWSk5oSEdRSWdjWlJYV3dQNXROempKTzJzOGNTX1VqM0JEM3MwdnlZdEU?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-01T02:16:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.65,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "94c1756cc0f598b7",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia (NVDA) Faces New Governance Concerns Ahead of Jensen Huang’s Congressional Interview Today",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekJ4eHlBLWkycUtoOV9pdmZHSTlPOEtreDFsSF82dDc3UG8zZXRJbzdaRDZBMXd0RE5tV0FKUzREN3ZCd3ExQmdWM1hxS0xWSlBQU2RRX3JkdTdlV2FKbGtLRHAyOHNfVEFVa29BMlVjUlJEb18tTFZuM01PQW1WUHNRQmZ6U2dsTG9SY25MWG45SDNqVUZGdDMxWG1HUkdjMXNGa2lUY185ZmpZX0RxYk1UWGtqWkhS?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-01T02:15:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.67,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "40189d7e8d1b2a2a",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet Inc. Insider Trading Activity",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYkZET2hyWXg5WVVYN1l4azVVT0VhNk5uQjRFYTIwVmJiX0lNYTA5anJBSTByeHNQNk92ZTlrQUpxSU1sUFVJb29VSnFDTzdiVkpSd3RQVjhsVy1uanVZbXZVTnhlYVBrVnJ4U3ZUdEdnQlg5MTN0dW1VdjM1ZnktOHlXaDVNeWhHVjdLcUR3R2RxajN4b25TT2MtaE9yS2N1VEViSEJLZWt0Zw?oc=5",
+      "source": "Stock Titan",
+      "source_tier": 2,
+      "published": "2026-12-01T02:08:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.78,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
       "key": "fecde7cfc6ffc455",
       "symbol": "UBER",
       "name": "Uber Technologies",
@@ -55,6 +259,23 @@
       "age_hours": 0.66,
       "detected_at": "2026-12-01T02:47:38+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "9c596bbc6a36e305",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet (GOOG) CEO Sundar Pichai converted 3,671 stock units and had 3,705 shares withheld for taxes on vesting.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN3VLcUJDNXlTRWEtMkZPVEFzMENZSEUwVDZGQjVpMW5SVmRSRmxxNHBZWUlNWmRUOGlXUG5MQk5SdW9jUFp6eGlmOXdzcE44QkNpSlpGRDBHdmFweHhOZ1o3VkNQQ2l1aU13Nm9PSjhzU2lwcW8xck1ySE5YMHQzbWZJR2hIS3pQVHc1Y1Z2SGJZTFQ2TlZTekdtekc2SUtNQTM4cEo3S1VCZw?oc=5",
+      "source": "Stock Titan",
+      "source_tier": 2,
+      "published": "2026-12-01T02:07:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.8,
+      "detected_at": "2026-12-01T02:55:04+00:00"
     },
     {
       "key": "1d668d042bbffbd3",
@@ -92,6 +313,57 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "04fcd349c199841d",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Morgan Stanley Shifts Its Top Chip Stock From Nvidia to Broadcom as AVGO Stock Tries to Resume Uptrend",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWXBNM0I2b1h3WEh6X1pOY2M3SWZZVndZSTI4UjIyWVpNTFU3LUo1WEVvaVEtcGRPN2RuclFzMXlvaGxGdzdOOGYxenhIYlVXdUxvRzdsOTdFU21QRlVILVA2QV9BRHZqVzlrcGE4QXQ0SElmQlhyQ19jcnV6dXc0eW9rR1g5cFlXSGhYZ3dkbHhITlFnRnVWQ3YyblljX0gwblF3d1RSamx0MldlNFIxc3ROaTEyVEFqbEx3NVJHeTc1dGo3OUpSVWlHSFpmdDBWbVo0bmgzSFY1elRGZnc?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 2,
+      "published": "2026-12-01T01:51:14+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.06,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "e7deb75645cbc5df",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1ZlVXFLb1k2Z1ZFSmY2cFo2bi03S0hxRzdjNzY1MnR4U3ROMGxyOEl2OUVLVVQwc21CM2ZpbTBSNGxkZUJPck5EOFBiTHhlVldQVk1XN2NPZmJPbkYxUnpZV2tEWmZEdlJudnNCU0NRZG11WGl0blBKYmx4bDEtUEg2Z2g4WjZQU2d6dnJfb0FfeFUzUmc?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-01T01:42:00+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.22,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
+      "key": "36ea6f119f969065",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Today’s Market Recap: Three Major US Indexes Close Higher, Anthropic Surges Nearly 16%, Tesla-SpaceX Merger Rumors Heat Up",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZHVPU3BQcng3ZHk0NzBta3dwTTZLU1Z2eG40NkRiMG1UeURNOF9ZU1JMUHRERUhDZnBIUEs2ZTRJNmY5dTZ6YlJrNEdfOTdvbTNTWXJuelVMOWpfcGt5TGFyQS0tRnU5SXpfY1JFVFFDQ3MxTlJoNVU4c3o4c3BoNU9sOXpYajN3NnBuSU1DdjZpUjQ0RnRTeGxxR3cxeTVsbTZPZDU0ZXVIeWc3clExWTBhSWVvYVNlYXhlb1IzeWFDUFY0dnpIeHFEdXFuSXZzcUlNc1lkNHBlcDVLVGZoNXhUR1NtS3Zzenhua2Y5cnlkNjMxOVcxVXY1NVlKb245TkJSZmUzVjhNZFU?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "source_tier": 1,
+      "published": "2026-12-01T01:41:02+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.23,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
       "key": "973599d0f04f394c",
       "symbol": "CRWV",
       "name": "CoreWeave",
@@ -107,6 +379,23 @@
       "age_hours": 1.18,
       "detected_at": "2026-12-01T02:47:38+00:00",
       "significance": "NOTABLE"
+    },
+    {
+      "key": "cf1629327c1898c6",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Jefferies Says Google Leads AI Model Race; Gemini 4 Neon Drives Perplexity User Defections, $400 Price Target",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5Q1FWYmxFSG8zMzloQU16T3BzdjlxemJZQVpjRERDYTRRTm9ZekV3b282aS1aODVCMDdvclNnMGQ5ZHc5OFdpZlR0YlNBbzZaR041ZkY0R3hkb194c3FFclZROUZ5XzY3MUs2LXhuUEowR3JXRHc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-01T01:35:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.33,
+      "detected_at": "2026-12-01T02:55:04+00:00"
     },
     {
       "key": "fcd9edd6d65a1646",
@@ -159,6 +448,23 @@
       "age_hours": 1.63,
       "detected_at": "2026-12-01T02:47:38+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "79676e679bdc345d",
+      "symbol": "PG",
+      "name": "Procter & Gamble",
+      "title": "Form 4 Procter & Gamble: Christine M. McCarthy (Director) For: 8 September",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN3habnJraXhmeUUxSWFBS284VTk2c2dzSTdRdDVPMjU4NWt2NkYxVkUtQTdPRVBwNmZRQm9TSzh0OVk1ZXd6WjhXUmZhVlR0LWVDNzQ4aGdPcDhfVVRCMjVJMDVMMjhtQUpyMkg1bGJvSXFUc0F2Q1VmRnhOa0lfVTZUU3NndmpWWk1LYU1QMWxOQm9nZzRlQXBVTlZLVlduRTQ4QkFaY1lLZFJsdXpud0ZBaWR2QlVNVXJWT1lfOTBSakVwRGxNOQ?oc=5",
+      "source": "Investing.com India",
+      "source_tier": 2,
+      "published": "2026-12-01T00:58:57+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.94,
+      "detected_at": "2026-12-01T02:55:04+00:00"
     },
     {
       "key": "d8259edf2710839d",
@@ -320,6 +626,23 @@
       "significance": "HIGH"
     },
     {
+      "key": "c51bf76182afc24c",
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "title": "SEC Form 8-K Material Current Report filed by BlackRock (Filed:  2026-11-30  AccNo:  0001193125-26-482230  Size:  183 KB\n Item 7.01: Regulation FD)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2049595/000119312526482230/0001193125-26-482230-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-11-30T22:06:23+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-01T02:55:04+00:00"
+    },
+    {
       "key": "a1ea8a9f87d5525e",
       "symbol": "GOOGL",
       "name": "Alphabet",
@@ -335,6 +658,23 @@
       "age_hours": 4.92,
       "detected_at": "2026-12-01T02:47:38+00:00",
       "significance": "HIGH"
+    },
+    {
+      "key": "d4cf5afa2ea5dd87",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "SEC Form 8-K Material Current Report filed by Coinbase Global (Filed:  2026-11-30  AccNo:  0001679788-26-000125  Size:  158 KB\n Item 5.02: Departure of D)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-11-30T21:46:33+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-01T02:55:04+00:00"
     },
     {
       "key": "3344f592f46ab5ad",
