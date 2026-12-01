@@ -5714,3 +5714,210 @@ body.chart-fs-open #stockJumpBar {
   font-family: inherit;
   -webkit-tap-highlight-color: transparent;
 }
+
+/* Market Session Pill on Overview Market Pulse */
+.kpi-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.kpi-sess-pill {
+  font-size: 9.5px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 1.5px 6px;
+  border-radius: 999px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  white-space: nowrap;
+}
+.kpi-sess-pill.is-open {
+  color: var(--green);
+  border-color: rgba(14, 203, 129, 0.32);
+  background: rgba(14, 203, 129, 0.1);
+}
+.kpi-sess-pill.is-ext {
+  color: var(--accent);
+  border-color: rgba(240, 185, 11, 0.32);
+  background: rgba(240, 185, 11, 0.1);
+}
+
+/* Dual Day's Range & 52W Range Bars in Stock Hero */
+.range-dual-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px 16px;
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid var(--border);
+}
+.range-dual-grid.is-dual {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.range-dual-grid .range-box {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+.range-fill.day-fill {
+  background: linear-gradient(90deg, rgba(246, 70, 93, 0.65), rgba(59, 130, 246, 0.7), rgba(14, 203, 129, 0.7));
+}
+@media (max-width: 680px) {
+  .range-dual-grid.is-dual {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+}
+
+/* Price Alert Bell Pill & Native Sheet */
+.stk-alert-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+}
+.stk-alert-pill.is-on {
+  color: var(--accent);
+  border-color: rgba(240, 185, 11, 0.45);
+  background: rgba(240, 185, 11, 0.1);
+}
+.pa-presets-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 11px;
+}
+.pa-preset-chip {
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.pa-preset-chip:active,
+.pa-preset-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.pa-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.pa-dir-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 10px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+}
+.pa-dir-btn {
+  height: 32px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.pa-dir-btn.active {
+  background: var(--bg-card-2);
+  color: var(--accent);
+}
+.pa-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+}
+.pa-input-row .auth-input {
+  flex: 1;
+  min-width: 0;
+}
+.pa-add-btn {
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 0 15px;
+  border-radius: 10px;
+  color: #050608;
+}
+.pa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.pa-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.pa-row.is-triggered {
+  border-color: rgba(240, 185, 11, 0.4);
+  background: rgba(240, 185, 11, 0.06);
+}
+.pa-row-l {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pa-del-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--muted);
+  font-size: 12px;
+  cursor: pointer;
+}
+.pa-del-btn:hover {
+  color: var(--red);
+  border-color: rgba(246, 70, 93, 0.45);
+}
+
+/* 6-Metric Peer Valuation & Momentum Matrix */
+.peer-metrics-cols.is-six {
+  grid-template-columns: repeat(6, minmax(48px, auto));
+}
+@media (max-width: 640px) {
+  .peer-metrics-cols.is-six {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px 6px;
+    text-align: left;
+    padding-top: 7px;
+    border-top: 1px solid var(--border);
+  }
+}

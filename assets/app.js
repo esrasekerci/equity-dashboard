@@ -130,6 +130,18 @@
       } catch {}
       return [];
     })(),
+    priceAlerts: (() => {
+      try {
+        const raw = localStorage.getItem("eq_price_alerts_v1");
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            return parsed.filter((a) => a && a.symbol && Number(a.target) > 0 && (a.dir === "above" || a.dir === "below")).slice(0, 50);
+          }
+        }
+      } catch {}
+      return [];
+    })(),
     authUser: null,
     tvChart: null,
     tvCandles: null,
@@ -625,8 +637,6 @@
     const items = [...rawItems].sort(
       (a, b) => parseNewsTimestampMs(b.published) - parseNewsTimestampMs(a.published)
     );
-    $("authoritiesCount").textContent = String(items.length);
-    if ($("moreAuthoritiesCount")) $("moreAuthoritiesCount").textContent = String(items.length);
 
     const bar = $("authorityAgencyBar");
     const el = $("authoritiesList");
@@ -645,7 +655,7 @@
     if (!agencies.includes(state.authorityAgency)) state.authorityAgency = "all";
 
     bar.innerHTML = agencies.map((ag) => {
-      const label = ag === "all" ? `All (${items.length})` : `${ag} (${counts[ag]})`;
+      const label = ag === "all" ? "All" : ag;
       return `<button class="chip ${state.authorityAgency === ag ? "active" : ""}" data-ag="${esc(ag)}">${esc(label)}</button>`;
     }).join("");
     bar.querySelectorAll("button").forEach((b) => {
@@ -669,6 +679,168 @@
   function closeInfoModal() {
     state.openSectorModalKey = null;
     $("infoModal")?.classList.add("hidden");
+  }
+
+  // ---- REAL-TIME PRICE ALERTS (TradingView / Yahoo Finance / Webull Target Watch) ----
+  function savePriceAlerts() {
+    try {
+      localStorage.setItem("eq_price_alerts_v1", JSON.stringify(state.priceAlerts));
+    } catch {}
+  }
+
+  function getActiveAlertsForSymbol(sym) {
+    const s = String(sym || "").toUpperCase();
+    return (state.priceAlerts || []).filter((a) => a.symbol === s && !a.triggeredAt);
+  }
+
+  function refreshStockAlertButton(sym) {
+    const btn = $("stkAlertBtn");
+    if (!btn || state.activeTicker !== sym) return;
+    const cnt = getActiveAlertsForSymbol(sym).length;
+    btn.classList.toggle("is-on", cnt > 0);
+    const sp = btn.querySelector("span");
+    if (sp) sp.textContent = cnt > 0 ? String(cnt) : "Alert";
+  }
+
+  function evaluatePriceAlerts(bySymLive) {
+    if (!state.priceAlerts?.length || !bySymLive) return;
+    let mutated = false;
+    for (const al of state.priceAlerts) {
+      if (al.triggeredAt) continue;
+      const row = bySymLive[al.symbol];
+      if (!row) continue;
+      const liveP = Number(row.ext_price && row.ext_price > 0 ? row.ext_price : row.close);
+      if (!Number.isFinite(liveP) || liveP <= 0) continue;
+      const hit = (al.dir === "above" && liveP >= al.target) || (al.dir === "below" && liveP <= al.target);
+      if (hit) {
+        al.triggeredAt = new Date().toISOString();
+        al.triggeredPrice = liveP;
+        mutated = true;
+        const msg = `Price Alert: ${al.symbol} crossed ${al.dir} $${fmtNum(al.target)} (now $${fmtNum(liveP)})`;
+        showAppToast(msg);
+        if (typeof Notification !== "undefined" && Notification.permission === "granted") {
+          try { new Notification(`${al.symbol} Price Alert`, { body: msg }); } catch {}
+        }
+        refreshStockAlertButton(al.symbol);
+      }
+    }
+    if (mutated) savePriceAlerts();
+  }
+
+  function openPriceAlertModal(sym) {
+    const s = String(sym || "").toUpperCase();
+    const modal = $("infoModal");
+    const box = $("infoModalBody");
+    if (!modal || !box || !s) return;
+    state.openSectorModalKey = null;
+
+    const liveRow = (state.summary?.tickers || []).find((x) => x.symbol === s) || {};
+    const cached = state.tickerCache[`${state.date}:${s}`] || {};
+    const curP = Number(liveRow.close || cached?.technical?.facts?.last_close || 0);
+    const s1P = Number(liveRow.s1?.price || cached?.technical?.computed?.levels?.support?.[0]?.price || 0);
+    const r1P = Number(liveRow.r1?.price || cached?.technical?.computed?.levels?.resistance?.[0]?.price || 0);
+
+    const renderBody = () => {
+      const symAlerts = (state.priceAlerts || []).filter((a) => a.symbol === s);
+      const presets = [];
+      if (r1P > curP && curP > 0) presets.push({ label: `R1 $${fmtNum(r1P)}`, dir: "above", target: Number(r1P.toFixed(2)) });
+      if (s1P > 0 && s1P < curP) presets.push({ label: `S1 $${fmtNum(s1P)}`, dir: "below", target: Number(s1P.toFixed(2)) });
+      if (curP > 0) {
+        presets.push({ label: `+5% ($${fmtNum(curP * 1.05)})`, dir: "above", target: Number((curP * 1.05).toFixed(2)) });
+        presets.push({ label: `-5% ($${fmtNum(curP * 0.95)})`, dir: "below", target: Number((curP * 0.95).toFixed(2)) });
+      }
+      box.innerHTML = `
+        <div class="modal-card-hdr">
+          <div>
+            <div class="modal-eyebrow">Real-Time Target Watch</div>
+            <h2 style="font-size:18px;margin:0">${esc(s)} Price Alerts</h2>
+            <div class="muted" style="margin-top:2px">Current: <strong>$${fmtNum(curP)}</strong> · Evaluated live every 5s</div>
+          </div>
+          <button type="button" class="modal-close-inline" id="closeInfoModalBtn" aria-label="Close">✕</button>
+        </div>
+
+        ${presets.length ? `
+          <div class="pa-presets-row">
+            ${presets.map((p, idx) => `<button type="button" class="pa-preset-chip" data-pa-preset="${idx}">${esc(p.label)}</button>`).join("")}
+          </div>
+        ` : ""}
+
+        <form id="priceAlertForm" class="pa-form">
+          <div class="pa-dir-group" role="group" aria-label="Alert direction">
+            <button type="button" class="pa-dir-btn active" data-pa-dir="above">Above ↑</button>
+            <button type="button" class="pa-dir-btn" data-pa-dir="below">Below ↓</button>
+          </div>
+          <div class="pa-input-row">
+            <input type="number" step="0.01" min="0.01" id="paTargetInput" class="auth-input" placeholder="Target price ($)" value="${curP > 0 ? (curP * 1.03).toFixed(2) : ""}" required />
+            <button type="submit" class="btn-primary-accent pa-add-btn">Set Alert</button>
+          </div>
+        </form>
+
+        <div class="pa-list">
+          ${symAlerts.length ? symAlerts.map((a) => `
+            <div class="pa-row ${a.triggeredAt ? "is-triggered" : ""}">
+              <div class="pa-row-l">
+                <span class="tag ${a.dir === "above" ? "bull" : "bear"}">${a.dir === "above" ? "Above ↑" : "Below ↓"}</span>
+                <strong>$${fmtNum(a.target)}</strong>
+                ${a.triggeredAt ? `<span class="tag amber">Triggered</span>` : `<span class="muted">${curP > 0 ? fmtPct(((a.target - curP) / curP) * 100, 1) : ""}</span>`}
+              </div>
+              <button type="button" class="pa-del-btn" data-pa-del="${esc(a.id)}" aria-label="Delete alert">✕</button>
+            </div>
+          `).join("") : `<div class="muted" style="padding:10px 2px;font-size:12.5px">No alerts set for ${esc(s)} yet.</div>`}
+        </div>
+      `;
+
+      let selDir = "above";
+      box.querySelector("#closeInfoModalBtn").onclick = closeInfoModal;
+      box.querySelectorAll("[data-pa-dir]").forEach((b) => {
+        b.onclick = () => {
+          selDir = b.dataset.paDir;
+          box.querySelectorAll("[data-pa-dir]").forEach((x) => x.classList.toggle("active", x === b));
+        };
+      });
+      const addAlert = (dir, target) => {
+        const tVal = Number(Number(target).toFixed(2));
+        if (!Number.isFinite(tVal) || tVal <= 0) return;
+        if (typeof Notification !== "undefined" && Notification.permission === "default") {
+          Notification.requestPermission().catch(() => {});
+        }
+        state.priceAlerts.unshift({
+          id: `pa_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+          symbol: s,
+          dir,
+          target: tVal,
+          createdAt: new Date().toISOString(),
+          triggeredAt: null,
+        });
+        state.priceAlerts = state.priceAlerts.slice(0, 50);
+        savePriceAlerts();
+        refreshStockAlertButton(s);
+        showAppToast(`Alert set: ${s} ${dir} $${fmtNum(tVal)}`);
+        renderBody();
+      };
+      box.querySelectorAll("[data-pa-preset]").forEach((btn) => {
+        btn.onclick = () => {
+          const p = presets[Number(btn.dataset.paPreset)];
+          if (p) addAlert(p.dir, p.target);
+        };
+      });
+      box.querySelector("#priceAlertForm")?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const valNum = Number($("paTargetInput")?.value);
+        if (valNum > 0) addAlert(selDir, valNum);
+      });
+      box.querySelectorAll("[data-pa-del]").forEach((btn) => {
+        btn.onclick = () => {
+          state.priceAlerts = state.priceAlerts.filter((a) => a.id !== btn.dataset.paDel);
+          savePriceAlerts();
+          refreshStockAlertButton(s);
+          renderBody();
+        };
+      });
+    };
+
+    renderBody();
+    modal.classList.remove("hidden");
   }
 
   function openSectorModal(sector) {
@@ -1076,8 +1248,18 @@
     const fomcDays = mp.fomc && mp.fomc.days_to_decision != null ? `${mp.fomc.days_to_decision}d` : "—";
     const fomcNext = mp.fomc && mp.fomc.next_meeting ? mp.fomc.next_meeting[1] : "";
 
+    const sessRaw = usMarketSessionLabel();
+    const sessNice = sessRaw === "MARKET OPEN" ? "Open" : sessRaw === "PRE-MARKET" ? "Pre-Mkt" : sessRaw === "AFTER-HOURS" ? "After-Hrs" : "Closed";
+    const sessCls = sessRaw === "MARKET OPEN" ? "is-open" : (sessRaw === "PRE-MARKET" || sessRaw === "AFTER-HOURS") ? "is-ext" : "";
+
     const kpis = [
-      { label: "SPY (1D)", val: fmtPct(hm.spy_ret_1d), cls: clsPct(hm.spy_ret_1d), sub: `21D: ${fmtPct(hm.spy_ret_21d)}` },
+      {
+        label: "SPY (1D)",
+        val: fmtPct(hm.spy_ret_1d),
+        cls: clsPct(hm.spy_ret_1d),
+        sub: `21D: ${fmtPct(hm.spy_ret_21d)}`,
+        badge: `<span class="kpi-sess-pill ${sessCls}" id="ovMarketSessionPill">${esc(sessNice)}</span>`,
+      },
       {
         label: "Breadth",
         tip: "breadth",
@@ -1093,7 +1275,10 @@
     ];
     $("kpiStrip").innerHTML = kpis.map((k) => `
       <div class="kpi-card">
-        <div class="kpi-label" ${k.tip ? tipAttr(k.tip) : ""}>${esc(k.label)}${k.tip ? '<span class="tip-badge">?</span>' : ""}</div>
+        <div class="kpi-label-row">
+          <div class="kpi-label" ${k.tip ? tipAttr(k.tip) : ""}>${esc(k.label)}${k.tip ? '<span class="tip-badge">?</span>' : ""}</div>
+          ${k.badge || ""}
+        </div>
         <div class="kpi-val ${k.cls}">${esc(k.val)}</div>
         <div class="kpi-sub">${esc(k.sub)}</div>
         ${k.extra || ""}
@@ -4612,18 +4797,39 @@
     const hasSeries = Array.isArray(tech.series) && tech.series.length > 5;
     state.chartTab = "interactive";
 
-    // 52W range bar
+    // Dual Day's Range & 52W Range Visual Bars (Apple Stocks / Yahoo Finance standard)
+    const lastSerBar = Array.isArray(tech.series) && tech.series.length ? tech.series[tech.series.length - 1] : null;
+    const liveRowForRange = (state.summary?.tickers || []).find((x) => x.symbol === t.symbol) || {};
+    const dayLow = Number(liveRowForRange.low || lastSerBar?.l || 0);
+    const dayHigh = Number(liveRowForRange.high || lastSerBar?.h || 0);
+    const hasDayRange = dayLow > 0 && dayHigh > dayLow && facts.last_close != null;
+    const has52wRange = val.fifty_two_week_low != null && val.fifty_two_week_high != null && facts.last_close != null && val.fifty_two_week_high > val.fifty_two_week_low;
     let rangeHtml = "";
-    if (val.fifty_two_week_low != null && val.fifty_two_week_high != null && facts.last_close != null && val.fifty_two_week_high > val.fifty_two_week_low) {
-      const pct = Math.max(0, Math.min(100, ((facts.last_close - val.fifty_two_week_low) / (val.fifty_two_week_high - val.fifty_two_week_low)) * 100));
+    if (hasDayRange || has52wRange) {
+      const dayPct = hasDayRange ? Math.max(0, Math.min(100, ((facts.last_close - dayLow) / (dayHigh - dayLow)) * 100)) : 0;
+      const w52Pct = has52wRange ? Math.max(0, Math.min(100, ((facts.last_close - val.fifty_two_week_low) / (val.fifty_two_week_high - val.fifty_two_week_low)) * 100)) : 0;
       rangeHtml = `
-        <div class="range-box" id="stkRangeBox" data-low="${val.fifty_two_week_low}" data-high="${val.fifty_two_week_high}">
-          <div class="range-labels">
-            <span>52W Low $${fmtNum(val.fifty_two_week_low)}</span>
-            <span id="stkRangePct">${pct.toFixed(0)}% of 52W range</span>
-            <span>52W High $${fmtNum(val.fifty_two_week_high)}</span>
-          </div>
-          <div class="range-track"><div class="range-fill"></div><div class="range-dot" id="stkRangeDot" style="left:${pct}%"></div></div>
+        <div class="range-dual-grid ${hasDayRange && has52wRange ? "is-dual" : ""}">
+          ${hasDayRange ? `
+            <div class="range-box" id="stkDayRangeBox" data-low="${dayLow}" data-high="${dayHigh}">
+              <div class="range-labels">
+                <span>Day Low $${fmtNum(dayLow)}</span>
+                <span id="stkDayRangePct">Day Range</span>
+                <span>Day High $${fmtNum(dayHigh)}</span>
+              </div>
+              <div class="range-track"><div class="range-fill day-fill"></div><div class="range-dot" id="stkDayRangeDot" style="left:${dayPct}%"></div></div>
+            </div>
+          ` : ""}
+          ${has52wRange ? `
+            <div class="range-box" id="stkRangeBox" data-low="${val.fifty_two_week_low}" data-high="${val.fifty_two_week_high}">
+              <div class="range-labels">
+                <span>52W Low $${fmtNum(val.fifty_two_week_low)}</span>
+                <span id="stkRangePct">${w52Pct.toFixed(0)}% of 52W</span>
+                <span>52W High $${fmtNum(val.fifty_two_week_high)}</span>
+              </div>
+              <div class="range-track"><div class="range-fill"></div><div class="range-dot" id="stkRangeDot" style="left:${w52Pct}%"></div></div>
+            </div>
+          ` : ""}
         </div>
       `;
     }
@@ -4731,6 +4937,10 @@
               <h1 class="stock-title">${esc(t.symbol)}</h1>
               <span class="pro-company-name">${esc(t.name)}</span>
               <button type="button" class="watch-star-btn watch-hero-btn ${isUserStarred(t.symbol) ? "is-on" : ""}" data-watch-sym="${esc(t.symbol)}" aria-label="Toggle ${esc(t.symbol)} in Watchlist">${isUserStarred(t.symbol) ? "★" : "☆"} <span>Watchlist</span></button>
+              <button type="button" class="stk-alert-pill ${getActiveAlertsForSymbol(t.symbol).length ? "is-on" : ""}" id="stkAlertBtn" aria-label="Set price alert for ${esc(t.symbol)}" title="Price alerts">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                <span>${getActiveAlertsForSymbol(t.symbol).length ? `${getActiveAlertsForSymbol(t.symbol).length}` : "Alert"}</span>
+              </button>
             </div>
           </div>
           <div class="stock-price-box" id="stockPriceBox">
@@ -4872,6 +5082,10 @@
     $("stkPersonalizeBtn")?.addEventListener("click", (e) => {
       e.stopPropagation();
       window.EQAuth?.open?.("personalize-stock");
+    });
+    $("stkAlertBtn")?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openPriceAlertModal(t.symbol);
     });
 
     wireWatchStarButtons($("stockContent"));
@@ -5099,6 +5313,8 @@
               const pClose = lr.close != null ? `$${fmtNum(lr.close)}` : (p.isSelf && facts.last_close ? `$${fmtNum(facts.last_close)}` : "—");
               const mcapTxt = lr.market_cap ? fmtCap(lr.market_cap) : (p.isSelf && val.market_cap ? fmtCap(val.market_cap) : "");
               const pName = lr.name || (p.isSelf ? t.name : "");
+              const fwdPe = lr.forward_pe != null ? `${fmtNum(lr.forward_pe, 1)}x` : (p.isSelf && val.forward_pe != null ? `${fmtNum(val.forward_pe, 1)}x` : "—");
+              const rsiVal = lr.rsi14 != null ? Number(lr.rsi14) : (p.isSelf && ind.rsi14 != null ? Number(ind.rsi14) : null);
               return `
                 <div class="peer-card-row ${p.isSelf ? "is-self" : ""}" data-sym="${esc(p.symbol)}">
                   <div class="peer-row-main">
@@ -5109,7 +5325,7 @@
                     </div>
                     <div class="peer-name-sub muted">${esc(pName)}</div>
                   </div>
-                  <div class="peer-metrics-cols">
+                  <div class="peer-metrics-cols is-six">
                     <div class="peer-m-cell">
                       <span class="peer-m-k">Price</span>
                       <strong class="peer-m-v">${pClose}</strong>
@@ -5125,6 +5341,14 @@
                     <div class="peer-m-cell">
                       <span class="peer-m-k">3M</span>
                       <strong class="peer-m-v ${clsPct(p.ret_63d)}">${fmtPct(p.ret_63d, 1)}</strong>
+                    </div>
+                    <div class="peer-m-cell">
+                      <span class="peer-m-k">Fwd P/E</span>
+                      <strong class="peer-m-v">${fwdPe}</strong>
+                    </div>
+                    <div class="peer-m-cell">
+                      <span class="peer-m-k">RSI-14</span>
+                      <strong class="peer-m-v ${rsiVal != null ? (rsiVal < 30 ? "neg" : rsiVal > 70 ? "pos" : "") : ""}">${rsiVal != null ? fmtNum(rsiVal, 0) : "—"}</strong>
                     </div>
                   </div>
                 </div>
@@ -6740,6 +6964,39 @@
       }
     }
 
+    // Native Pull-to-Refresh on iOS & Android PWAs (when at top of main views)
+    {
+      let ptrStartY = 0;
+      let ptrStartX = 0;
+      let ptrActive = false;
+      let ptrReady = false;
+      document.addEventListener("touchstart", (e) => {
+        if (state.view === "stock" || state.chartFullscreen || e.touches.length !== 1) return;
+        if (window.scrollY > 2) return;
+        if (e.target.closest("#tvChart, .bubble-stage, .auth-modal, .modal, .more-sheet, .search-overlay")) return;
+        ptrStartY = e.touches[0].clientY;
+        ptrStartX = e.touches[0].clientX;
+        ptrActive = true;
+        ptrReady = false;
+      }, { passive: true });
+      document.addEventListener("touchmove", (e) => {
+        if (!ptrActive || e.touches.length !== 1) return;
+        const dy = e.touches[0].clientY - ptrStartY;
+        const dx = Math.abs(e.touches[0].clientX - ptrStartX);
+        if (dx > dy || dy < 0) { ptrActive = false; return; }
+        if (dy > 78) ptrReady = true;
+      }, { passive: true });
+      document.addEventListener("touchend", () => {
+        if (ptrActive && ptrReady) {
+          showAppToast("Refreshing live quotes & news…");
+          loadBreaking().catch(() => {});
+          checkForNewerReport(true).catch(() => {});
+        }
+        ptrActive = false;
+        ptrReady = false;
+      }, { passive: true });
+    }
+
     // Slide-down-to-close on Stock Detail View (pull down from top of page or drag handle)
     const stockViewEl = $("view-stock");
     const stockDragZone = $("stockDragZone");
@@ -7472,6 +7729,7 @@
 
     // Keep Network nodes/links and Smart Money flow items 100% synchronized with live ticker prices
     const bySymLive = Object.fromEntries(tList.map((r) => [r.symbol, r]));
+    evaluatePriceAlerts(bySymLive);
     for (const n of state.summary.network?.nodes || []) {
       const lr = bySymLive[n.symbol];
       if (lr) { n.close = lr.close; n.change_1d_pct = lr.change_1d_pct; }
@@ -7687,13 +7945,22 @@
         if ($("stkKvPe") && cVal) {
           $("stkKvPe").textContent = `${fmtNum(cVal.trailing_pe, 1)} / ${fmtNum(cVal.forward_pe, 1)}`;
         }
+        const dBox = $("stkDayRangeBox");
+        if (dBox && r.close > 0) {
+          const dLo = Math.min(Number(dBox.dataset.low || r.close), Number(r.low || r.close), r.close);
+          const dHi = Math.max(Number(dBox.dataset.high || r.close), Number(r.high || r.close), r.close);
+          if (dHi > dLo) {
+            const dPct = Math.max(0, Math.min(100, ((r.close - dLo) / (dHi - dLo)) * 100));
+            if ($("stkDayRangeDot")) $("stkDayRangeDot").style.left = `${dPct}%`;
+          }
+        }
         const rBox = $("stkRangeBox");
         if (rBox) {
           const lo = Number(rBox.dataset.low);
           const hi = Number(rBox.dataset.high);
           if (hi > lo && r.close > 0) {
             const pct = Math.max(0, Math.min(100, ((r.close - lo) / (hi - lo)) * 100));
-            if ($("stkRangePct")) $("stkRangePct").textContent = `${pct.toFixed(0)}% of 52W range`;
+            if ($("stkRangePct")) $("stkRangePct").textContent = `${pct.toFixed(0)}% of 52W`;
             if ($("stkRangeDot")) $("stkRangeDot").style.left = `${pct}%`;
           }
         }
