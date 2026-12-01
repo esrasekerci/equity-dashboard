@@ -1,8 +1,44 @@
 {
-  "updated_at": "2026-12-01T21:41:00+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-01T22:07:33+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_MRVL_2026-12-01_after-hours_drop_t1",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell Technology (MRVL) drops -4.50% to $146.75 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/MRVL",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-01T22:07:33+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T22:07:33+00:00"
+    },
+    {
+      "key": "3fab1d6f10f8f8da",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "AMD’s AI Growth Could Outrun Wall Street’s Forecasts",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-01T21:46:00+00:00",
+      "importance": 100.0,
+      "categories": [
+        "earnings_guidance",
+        "analyst",
+        "data_centers_ai"
+      ],
+      "age_hours": 0.36,
+      "detected_at": "2026-12-01T22:07:33+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "df0d71593677cd1f",
       "symbol": "MACRO",
@@ -285,108 +321,6 @@
       "detected_at": "2026-12-01T20:22:59+00:00"
     },
     {
-      "key": "shock_VRT_2026-12-01_reg_surge_t3",
-      "symbol": "VRT",
-      "name": "Vertiv Holdings",
-      "title": "Vertiv Holdings (VRT) gains +8.41% to $203.52",
-      "url": "https://finance.yahoo.com/quote/VRT",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_ADI_2026-12-01_reg_surge_t2",
-      "symbol": "ADI",
-      "name": "Analog Devices",
-      "title": "Analog Devices (ADI) gains +5.32% to $369.55",
-      "url": "https://finance.yahoo.com/quote/ADI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_ANET_2026-12-01_reg_surge_t2",
-      "symbol": "ANET",
-      "name": "Arista Networks",
-      "title": "Arista Networks (ANET) gains +7.87% to $196.46",
-      "url": "https://finance.yahoo.com/quote/ANET",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_ARM_2026-12-01_reg_surge_t2",
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "title": "Arm Holdings (ARM) gains +5.46% to $180.68",
-      "url": "https://finance.yahoo.com/quote/ARM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_AXTI_2026-12-01_reg_surge_t2",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) gains +6.64% to $40.48",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_CEG_2026-12-01_reg_surge_t2",
-      "symbol": "CEG",
-      "name": "Constellation Energy",
-      "title": "Constellation Energy (CEG) gains +5.47% to $252.80",
-      "url": "https://finance.yahoo.com/quote/CEG",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
       "key": "dbdea43b46f7bef8",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -402,41 +336,6 @@
       "age_hours": 1.83,
       "detected_at": "2026-12-01T21:41:00+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "a3e25a6396a515d2",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring",
-      "url": "https://www.barrons.com/articles/coreweave-nebius-stocks-soaring-nvidia-2f053a2e?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-01T19:24:00+00:00",
-      "importance": 81.5,
-      "categories": [
-        "market_move",
-        "management"
-      ],
-      "age_hours": 2.28,
-      "detected_at": "2026-12-01T21:41:00+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "aa1d4f36e101aeba",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Stock ‘Perps’ Are Simple to Use. They Pose New Risks to Traders.",
-      "url": "https://www.barrons.com/articles/stocks-perpetual-futures-cftc-69ac8c1f?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-01T19:18:00+00:00",
-      "importance": 50.7,
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 2.38,
-      "detected_at": "2026-12-01T21:41:00+00:00",
-      "significance": "NOTABLE"
     },
     {
       "key": "5ce7e8f8c0e83dc7",
@@ -561,24 +460,6 @@
       "significance": "HIGH"
     },
     {
-      "key": "2d25ad0ce62a36d2",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla’s next big move could be higher. Here’s what the charts say",
-      "url": "https://www.cnbc.com/2026/12/01/ka.html",
-      "source": "CNBC Investing",
-      "source_tier": 1,
-      "published": "2026-12-01T17:25:11+00:00",
-      "importance": 86.0,
-      "categories": [
-        "contract_partnership",
-        "market_move"
-      ],
-      "age_hours": 4.26,
-      "detected_at": "2026-12-01T21:41:00+00:00",
-      "significance": "CRITICAL"
-    },
-    {
       "key": "5ef09e0716486812",
       "symbol": "MRVL",
       "name": "Marvell Technology",
@@ -593,24 +474,6 @@
         "data_centers_ai"
       ],
       "age_hours": 4.49,
-      "detected_at": "2026-12-01T21:41:00+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "1bcf08eed32f3029",
-      "symbol": "BLK",
-      "name": "BlackRock",
-      "title": "Why BlackRock Is Bullish on U.S. Stocks Again—Just 7 Weeks After It Downgraded Them",
-      "url": "https://www.barrons.com/articles/blackrock-us-stocks-upgrade-2027-outlook-e0149084?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-01T16:48:00+00:00",
-      "importance": 89.2,
-      "categories": [
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 4.88,
       "detected_at": "2026-12-01T21:41:00+00:00",
       "significance": "CRITICAL"
     },
@@ -1024,22 +887,6 @@
       ],
       "age_hours": 1.94,
       "detected_at": "2026-12-01T02:55:04+00:00"
-    },
-    {
-      "key": "120ae722b176311d",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "title": "8-K filed 2026-12-01 - Item 2.02: Results of operations (earnings release)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm",
-      "source": "SEC EDGAR 8-K",
-      "source_tier": 1,
-      "published": "2026-12-01T00:00:00+00:00",
-      "importance": 90.0,
-      "categories": [
-        "sec_8k"
-      ],
-      "age_hours": 21.68,
-      "detected_at": "2026-12-01T21:41:00+00:00"
     }
   ]
 }
