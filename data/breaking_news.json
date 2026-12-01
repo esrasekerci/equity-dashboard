@@ -1,24 +1,211 @@
 {
-  "updated_at": "2026-12-01T02:55:04+00:00",
+  "updated_at": "2026-12-01T20:22:59+00:00",
   "min_importance": 42,
   "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_COIN_2026-12-01_after-hours_surge_t1",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Coinbase Global (COIN) gains +2.86% to $106.88 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/COIN",
-      "source": "Live Market Tape (After-Hours)",
+      "key": "shock_AMD_2026-12-01_reg_surge_t3",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) gains +8.72% to $465.09",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-01T02:47:38+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-01T02:47:38+00:00"
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_APLD_2026-12-01_reg_surge_t3",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) gains +9.91% to $15.26",
+      "url": "https://finance.yahoo.com/quote/APLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-12-01_reg_surge_t3",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) gains +9.57% to $6.93",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_DDOG_2026-12-01_reg_surge_t3",
+      "symbol": "DDOG",
+      "name": "Datadog",
+      "title": "Datadog (DDOG) gains +8.26% to $184.98",
+      "url": "https://finance.yahoo.com/quote/DDOG",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_NBIS_2026-12-01_reg_surge_t3",
+      "symbol": "NBIS",
+      "name": "Nebius Group",
+      "title": "Nebius Group (NBIS) gains +9.47% to $104.36",
+      "url": "https://finance.yahoo.com/quote/NBIS",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_PLTR_2026-12-01_reg_surge_t3",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Palantir Technologies (PLTR) gains +8.18% to $182.17",
+      "url": "https://finance.yahoo.com/quote/PLTR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_VRT_2026-12-01_reg_surge_t3",
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "title": "Vertiv Holdings (VRT) gains +8.41% to $203.52",
+      "url": "https://finance.yahoo.com/quote/VRT",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_ADI_2026-12-01_reg_surge_t2",
+      "symbol": "ADI",
+      "name": "Analog Devices",
+      "title": "Analog Devices (ADI) gains +5.32% to $369.55",
+      "url": "https://finance.yahoo.com/quote/ADI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_ANET_2026-12-01_reg_surge_t2",
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "title": "Arista Networks (ANET) gains +7.87% to $196.46",
+      "url": "https://finance.yahoo.com/quote/ANET",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_ARM_2026-12-01_reg_surge_t2",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) gains +5.46% to $180.68",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-01_reg_surge_t2",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) gains +6.64% to $40.48",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
+    },
+    {
+      "key": "shock_CEG_2026-12-01_reg_surge_t2",
+      "symbol": "CEG",
+      "name": "Constellation Energy",
+      "title": "Constellation Energy (CEG) gains +5.47% to $252.80",
+      "url": "https://finance.yahoo.com/quote/CEG",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-01T20:22:59+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-01T20:22:59+00:00"
     },
     {
       "key": "741d77dbeab4dced",
@@ -70,24 +257,6 @@
       ],
       "age_hours": 0.26,
       "detected_at": "2026-12-01T02:55:04+00:00"
-    },
-    {
-      "key": "3ef5f386819e6946",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Digital (CIFR) Just Got Two Reasons to Soar",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-cifr-just-got-022855587.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-01T02:28:55+00:00",
-      "importance": 85.3,
-      "categories": [
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 0.31,
-      "detected_at": "2026-12-01T02:47:38+00:00",
-      "significance": "CRITICAL"
     },
     {
       "key": "92947940a73b08e3",
@@ -398,23 +567,6 @@
       "detected_at": "2026-12-01T02:55:04+00:00"
     },
     {
-      "key": "fcd9edd6d65a1646",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Jim Cramer Says Anthropic, Not Nvidia, Is ‘the Key to this Market’: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-anthropic-not-013136279.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-01T01:31:36+00:00",
-      "importance": 62.4,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 1.27,
-      "detected_at": "2026-12-01T02:47:38+00:00",
-      "significance": "HIGH"
-    },
-    {
       "key": "00d0eb12fdbc615b",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -432,24 +584,6 @@
       "significance": "NOTABLE"
     },
     {
-      "key": "d37b43a74ff7c5b3",
-      "symbol": "PLTR",
-      "name": "Palantir Technologies",
-      "title": "Why Palantir Stock Just Caught 2 More Bullish Calls",
-      "url": "https://www.barrons.com/articles/palantir-stock-bullish-calls-6b04db9f?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-01T01:10:00+00:00",
-      "importance": 94.1,
-      "categories": [
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 1.63,
-      "detected_at": "2026-12-01T02:47:38+00:00",
-      "significance": "CRITICAL"
-    },
-    {
       "key": "79676e679bdc345d",
       "symbol": "PG",
       "name": "Procter & Gamble",
@@ -465,23 +599,6 @@
       ],
       "age_hours": 1.94,
       "detected_at": "2026-12-01T02:55:04+00:00"
-    },
-    {
-      "key": "d8259edf2710839d",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-      "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-01T00:48:51+00:00",
-      "importance": 61.7,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 1.98,
-      "detected_at": "2026-12-01T02:47:38+00:00",
-      "significance": "HIGH"
     },
     {
       "key": "3ab649075df8c37a",
@@ -643,23 +760,6 @@
       "detected_at": "2026-12-01T02:55:04+00:00"
     },
     {
-      "key": "a1ea8a9f87d5525e",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-jensen-huang-testimony/?src=A00220&yptr=yahoo",
-      "source": "Investor's Business Daily",
-      "source_tier": 2,
-      "published": "2026-11-30T21:52:38+00:00",
-      "importance": 58.7,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 4.92,
-      "detected_at": "2026-12-01T02:47:38+00:00",
-      "significance": "HIGH"
-    },
-    {
       "key": "d4cf5afa2ea5dd87",
       "symbol": "COIN",
       "name": "Coinbase Global",
@@ -730,24 +830,6 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "fd9065180c0bff8a",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-11-30T21:16:20+00:00",
-      "importance": 67.1,
-      "categories": [
-        "market_move",
-        "management"
-      ],
-      "age_hours": 5.52,
-      "detected_at": "2026-12-01T02:47:38+00:00",
-      "significance": "HIGH"
-    },
-    {
       "key": "c99dc45603527e2a",
       "symbol": "APP",
       "name": "AppLovin",
@@ -799,91 +881,6 @@
       "age_hours": 5.98,
       "detected_at": "2026-12-01T02:47:38+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_AXTI_2026-11-30_reg_surge_t3",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) gains +8.85% to $39.59",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-11-30T14:42:43+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-11-30T14:42:43+00:00"
-    },
-    {
-      "key": "shock_CIFR_2026-11-30_reg_surge_t3",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) gains +8.89% to $6.19",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-11-30T14:42:43+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-11-30T14:42:43+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-11-30_reg_surge_t3",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) gains +10.73% to $15.07",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-11-30T14:42:43+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-11-30T14:42:43+00:00"
-    },
-    {
-      "key": "shock_APLD_2026-11-30_reg_surge_t2",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) gains +5.31% to $13.68",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-11-30T14:42:43+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-11-30T14:42:43+00:00"
-    },
-    {
-      "key": "shock_CRWV_2026-11-30_reg_surge_t2",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) gains +6.59% to $47.06",
-      "url": "https://finance.yahoo.com/quote/CRWV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-11-30T14:42:43+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-11-30T14:42:43+00:00"
     },
     {
       "key": "9c42e34bb7814a94",
