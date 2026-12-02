@@ -4612,17 +4612,18 @@
     return bestPeriodic || best8k || fallback;
   }
 
+  const MAJOR_WS_FIRM_RE = /\b(jp\s*morgan|jpmorgan|goldman\s*sachs|morgan\s*stanley|bank\s*of\s*america|b\s*of\s*a|bofa|citigroup|citi\b|ubs\b|barclays|wells\s*fargo|deutsche\s*bank|hsbc|bnp\s*paribas|exane|societe\s*generale|jefferies|rbc\s*capital|evercore|bernstein|td\s*cowen|cowen|bmo\s*capital|scotiabank|nomura|mizuho|macquarie|stifel|raymond\s*james|piper\s*sandler|oppenheimer|truist|baird|guggenheim|wolfe\s*research|keybanc|wedbush|cantor\s*fitzgerald|lazard|rothschild|morningstar|s&p\s*global|moody'?s|fitch)\b/i;
+
   function renderWallStreetAndEarningsHtml(t, resolvedNextEarn, formalLinks = {}) {
     const an = t?.fundamentals?.analyst || {};
-    const ratings = Array.isArray(t?.fundamentals?.rating_changes) ? t.fundamentals.rating_changes : [];
+    const allRatings = Array.isArray(t?.fundamentals?.rating_changes) ? t.fundamentals.rating_changes : [];
+    const ratings = allRatings.filter((rc) => rc?.firm && MAJOR_WS_FIRM_RE.test(String(rc.firm)));
     const eh = Array.isArray(t?.fundamentals?.earnings_history) ? t.fundamentals.earnings_history : [];
     const cal = t?.fundamentals?.calendar || {};
     const der = t?.fundamentals?.derived || {};
     const curPrice = Number(t?.technical?.facts?.last_close || an.current_price || 0);
     const filingsArr = Array.isArray(t?.filings) ? t.filings : [];
     const symEnc = encodeURIComponent(t?.symbol || "");
-    const analysisUrl = formalLinks.analysisUrl || `https://finance.yahoo.com/quote/${symEnc}/analysis/`;
-    const financialsUrl = formalLinks.financialsUrl || `https://finance.yahoo.com/quote/${symEnc}/financials/`;
     const secBrowseUrl = formalLinks.secBrowseUrl || `https://www.sec.gov/edgar/search/#/q=${symEnc}`;
     const balanceUrl = formalLinks.balanceUrl || secBrowseUrl;
 
@@ -4700,7 +4701,7 @@
     const recentCallsHtml = ratings.length
       ? `
         <div class="ws-calls-list">
-          <div class="ws-sub-hdr">Recent Wall Street Firm Actions</div>
+          <div class="ws-sub-hdr">Recent Institutional Firm Actions</div>
           ${ratings.slice(0, 4).map((rc) => {
             const act = String(rc.action || "").toLowerCase();
             const actBadge = act === "up"
@@ -4712,16 +4713,16 @@
                   : `<span class="tag">Maintained</span>`;
             const ratingFlow = rc.from && rc.from !== rc.to ? `${rc.from} → ${rc.to}` : (rc.to || "");
             return `
-              <a class="ws-call-row" href="${esc(analysisUrl)}" target="_blank" rel="noopener">
+              <div class="ws-call-row">
                 <div class="ws-call-l">
-                  <strong class="ws-call-firm">${esc(rc.firm || "Analyst")}</strong>
+                  <strong class="ws-call-firm">${esc(rc.firm || "Institution")}</strong>
                   <span class="muted ws-call-date">${esc(rc.date || "")}</span>
                 </div>
                 <div class="ws-call-r">
                   ${ratingFlow ? `<span class="ws-call-grade">${esc(ratingFlow)}</span>` : ""}
                   ${actBadge}
                 </div>
-              </a>
+              </div>
             `;
           }).join("")}
         </div>
@@ -4786,7 +4787,7 @@
         ${(der.free_cash_flow_q != null || der.free_cash_flow_ttm != null || cal.ex_dividend) ? `
           <div class="earn-fin-foot">
             ${der.free_cash_flow_q != null ? `<a class="ws-formal-link" href="${esc(balanceUrl)}" target="_blank" rel="noopener">Qtr FCF: <strong>${fmtCap(der.free_cash_flow_q)}</strong> ↗</a>` : ""}
-            ${der.free_cash_flow_ttm != null ? `<a class="ws-formal-link" href="${esc(financialsUrl)}" target="_blank" rel="noopener">TTM FCF: <strong>${fmtCap(der.free_cash_flow_ttm)}</strong> ↗</a>` : ""}
+            ${der.free_cash_flow_ttm != null ? `<a class="ws-formal-link" href="${esc(balanceUrl)}" target="_blank" rel="noopener">TTM FCF: <strong>${fmtCap(der.free_cash_flow_ttm)}</strong> ↗</a>` : ""}
             ${cal.ex_dividend ? `<a class="ws-formal-link" href="${esc(secBrowseUrl)}" target="_blank" rel="noopener">Ex-Div: <strong>${esc(cal.ex_dividend)}</strong> ↗</a>` : ""}
           </div>
         ` : ""}
@@ -4798,7 +4799,6 @@
         <div class="panel pro-panel ws-panel">
           <div class="ws-panel-hdr">
             <h3>Wall Street Consensus &amp; Price Targets</h3>
-            <a class="ws-hdr-link" href="${esc(analysisUrl)}" target="_blank" rel="noopener">Analyst Data ↗</a>
           </div>
           ${targetGaugeHtml}
           ${recentCallsHtml}
@@ -4932,9 +4932,6 @@
     const reportDate = latestReport?.published
       ? String(latestReport.published).slice(0, 10)
       : (liveSummaryRow.last_earnings_date || "");
-    const symEncStock = encodeURIComponent(t.symbol || "");
-    const analysisUrl = `https://finance.yahoo.com/quote/${symEncStock}/analysis/`;
-    const financialsUrl = `https://finance.yahoo.com/quote/${symEncStock}/financials/`;
     const balanceUrl = periodicFiling?.url
       ? secHtmlUrl(periodicFiling.url)
       : (item202Filing?.url
@@ -5095,7 +5092,7 @@
                 <div class="pro-kv-row" ${tipAttr("pe")}><span class="pro-kv-k">P/E (TTM / Fwd) <span class="tip-badge">?</span></span><span class="pro-kv-v" id="stkKvPe">${fmtNum(val.trailing_pe, 1)} / ${fmtNum(val.forward_pe, 1)}</span></div>
                 <div class="pro-kv-row" ${tipAttr("fcf")}><span class="pro-kv-k">Free Cash Flow (TTM) <span class="tip-badge">?</span></span><a class="pro-kv-v pro-kv-link" href="${esc(balanceUrl)}" target="_blank" rel="noopener">${fmtCap(der.free_cash_flow_ttm)} ↗</a></div>
                 <div class="pro-kv-row"><span class="pro-kv-k">Cash / Total Debt</span><a class="pro-kv-v pro-kv-link" href="${esc(balanceUrl)}" target="_blank" rel="noopener">${fmtCap(der.cash)} / ${fmtCap(der.total_debt)} ↗</a></div>
-                <div class="pro-kv-row" ${tipAttr("target_upside")}><span class="pro-kv-k">Analyst Target Implied <span class="tip-badge">?</span></span><a class="pro-kv-v pro-kv-link ${clsPct(der.target_mean_vs_price_pct)}" id="stkTargetImplied" data-target-mean="${der.target_mean ?? ""}" href="${esc(analysisUrl)}" target="_blank" rel="noopener">${fmtPct(der.target_mean_vs_price_pct, 1)} ↗</a></div>
+                <div class="pro-kv-row" ${tipAttr("target_upside")}><span class="pro-kv-k">Analyst Target Implied <span class="tip-badge">?</span></span><span class="pro-kv-v ${clsPct(der.target_mean_vs_price_pct)}" id="stkTargetImplied" data-target-mean="${der.target_mean ?? ""}">${fmtPct(der.target_mean_vs_price_pct, 1)}</span></div>
                 <div class="pro-kv-row" ${tipAttr("vol_ratio")}><span class="pro-kv-k">Session Dollar Turnover <span class="tip-badge">?</span></span><span class="pro-kv-v" id="stkDollarTurnover">${fmtCap(dollarVol)}</span></div>
                 <div class="pro-kv-row" ${tipAttr("updown_vol")}><span class="pro-kv-k">20d Up/Down Volume <span class="tip-badge">?</span></span><span class="pro-kv-v ${ind.updown_volume_20d != null ? (ind.updown_volume_20d >= 1.2 ? "pos" : ind.updown_volume_20d <= 0.8 ? "neg" : "") : ""}">${fmtNum(ind.updown_volume_20d, 2)}x</span></div>
                 <div class="pro-kv-row" ${tipAttr("short_float")}><span class="pro-kv-k">Short Interest (% Float) <span class="tip-badge">?</span></span><span class="pro-kv-v">${val.short_pct_float != null ? `${fmtNum(val.short_pct_float * 100, 1)}%` : "—"}</span></div>
@@ -5110,7 +5107,7 @@
         </div>
 
         <div class="stk-module" data-stk-section="wallstreet">
-          ${renderWallStreetAndEarningsHtml(t, resolvedNextEarn, { secBrowseUrl, balanceUrl, analysisUrl, financialsUrl })}
+          ${renderWallStreetAndEarningsHtml(t, resolvedNextEarn, { secBrowseUrl, balanceUrl })}
         </div>
 
         <div class="stk-module" data-stk-section="network">
@@ -8046,9 +8043,16 @@
         if (state.stockTab === "peers" && state.refreshActiveStockNews) {
           state.refreshActiveStockNews();
         }
-        if ($("stkTargetImplied") && r.target_upside_pct != null) {
-          $("stkTargetImplied").className = `pro-kv-v ${clsPct(r.target_upside_pct)}`;
-          $("stkTargetImplied").textContent = fmtPct(r.target_upside_pct, 1);
+        const targetImpEl = $("stkTargetImplied");
+        if (targetImpEl) {
+          const tMeanAttr = Number(targetImpEl.dataset.targetMean || 0);
+          const liveImp = (tMeanAttr > 0 && r.close > 0)
+            ? (((tMeanAttr - r.close) / r.close) * 100)
+            : r.target_upside_pct;
+          if (liveImp != null && Number.isFinite(Number(liveImp))) {
+            targetImpEl.className = `pro-kv-v ${clsPct(liveImp)}`;
+            targetImpEl.textContent = fmtPct(liveImp, 1);
+          }
         }
         if ($("stkHorizon1dVal") && r.change_1d_pct != null) {
           $("stkHorizon1dVal").className = `perf-h-val ${clsPct(r.change_1d_pct)}`;
