@@ -227,7 +227,7 @@
     sr_levels:
       "Support (S1–S3) & Resistance (R1–R3)|Support (S) is a price floor with historical demand; Resistance (R) is an overhead ceiling with historical supply. Percentages show live distance from current price.",
     sr_strength:
-      "Level Strength (0–100)|Confluence score based on historical pivot touches, 180-day volume-at-price density, recency, and multi-timeframe alignment.",
+      "Level Strength (0–100)|Confluence score based on historical pivot touches, 252-trading-day (1-year) volume-at-price density, exponential recency decay, and daily/weekly alignment.",
     scenarios:
       "20-Day Scenarios (Bull / Base / Bear %)|Rule-based 20-trading-day probability split combining trend (30%), momentum (30%), relative strength (25%), and chart patterns (15%). Not investment advice.",
     tech_score:
@@ -251,7 +251,11 @@
     fcf:
       "Free Cash Flow (TTM)|Trailing 12-month operating cash flow minus capital expenditures across plants, infrastructure, and equipment.",
     target_upside:
-      "Analyst Target Implied|Live percentage spread between the consensus Wall Street analyst target price and current market price.",
+      "Analyst Target Implied|Live percentage spread ((Avg Target − Live Price) ÷ Live Price × 100) from LSEG/Refinitiv I/B/E/S sell-side consensus, updated live on every quote tick.",
+    ws_consensus:
+      "Wall Street Consensus & Institutional Actions|Sell-side 12-month price targets & 1–5 rating scale from LSEG/Refinitiv I/B/E/S. Implied upside updates live with price. Firm actions are filtered to Tier-1 global banks & major institutional research desks (JP Morgan, Goldman Sachs, Morgan Stanley, BofA, Citi, UBS, Barclays, etc.). See Formulas tab for the full bank list.",
+    earnings_track:
+      "Earnings Track Record & Consensus|Reported EPS vs consensus estimate (Surprise % = (Actual − Est) ÷ |Est| × 100). Each quarter links directly to its matched SEC 10-Q/10-K/8-K filing on sec.gov.",
     form4:
       "SEC Form 4 (Insider Trades)|Mandatory SEC filing within 2 business days when a corporate officer, director, or 10% owner buys or sells shares.",
     whale_13d:
@@ -259,9 +263,9 @@
     gk_vol:
       "Garman-Klass Realized Volatility (20d / 60d)|OHLC range-based annualized volatility estimator (Garman & Klass, 1980) — 7.4x more statistically efficient than close-to-close standard deviation.",
     capm_beta:
-      "CAPM Market Beta & Jensen's Alpha (60d)|OLS regression of daily log-returns against SPY over 60 sessions. Beta measures systematic sensitivity; Alpha is annualized risk-adjusted excess return.",
+      "CAPM Market Beta & Jensen's Alpha (60d)|OLS regression of simple daily returns against SPY over 60 sessions (Rf = 4.2% T-Bill). Beta measures systematic sensitivity; Alpha is annualized risk-adjusted excess return.",
     sharpe_sortino:
-      "Sharpe & Sortino Ratio (1Y)|Annualized excess return divided by total volatility (Sharpe) or downside semi-deviation only (Sortino).",
+      "Sharpe & Sortino Ratio (1Y)|Annualized excess return (Rf = 4.2%) divided by total volatility (Sharpe) or Sortino & van der Meer (1991) full-sample Target Downside Deviation (Sortino).",
     var_cvar:
       "Max Drawdown (1Y) & 1D CVaR (95%)|Peak-to-trough 1-year drawdown and 95% Expected Shortfall (average 1-day loss across the worst 5% of sessions).",
   };
@@ -4003,12 +4007,18 @@
       }).catch(() => {});
     }
     const sc = r.scenarios || { bullish: 0, base: 0, bearish: 0 };
+    const rAn = cachedBundle?.fundamentals?.analyst || {};
+    const rTMean = Number(rAn.target_mean || 0);
+    const rNAn = Number(rAn.n_analysts || 0);
+    const rImpPct = (rTMean > 0 && r.close > 0)
+      ? (((rTMean - r.close) / r.close) * 100)
+      : (r.target_upside_pct != null ? Number(r.target_upside_pct) : null);
 
     box.innerHTML = `
       <div class="section-header screener-head">
         <div>
-          <h2>How Every Score &amp; Indicator Is Calculated</h2>
-          <p class="section-sub">Clean step-by-step mathematical guide · Touch <strong class="touch-name-link" data-open-stock="${esc(r.symbol)}">${esc(r.symbol)} · ${esc(r.name)} ↗</strong> to open its stock analysis</p>
+          <h2>Quantitative Formulas &amp; Data Sources</h2>
+          <p class="section-sub">Transparent math, institutional filters &amp; live data cadence · Touch <strong class="touch-name-link" data-open-stock="${esc(r.symbol)}">${esc(r.symbol)} · ${esc(r.name)} ↗</strong> to inspect live</p>
         </div>
         <div class="screener-controls">
           <div class="control-group">
@@ -4297,6 +4307,122 @@
                 ${rRisk?.max_drawdown_1y_pct != null ? `<div class="f-step-calc">Live for ${esc(r.symbol)}: <strong>1Y Max DD = ${fmtNum(rRisk.max_drawdown_1y_pct, 1)}%</strong> · <strong>1D 95% CVaR = ${fmtNum(rRisk.cvar_95_1d_pct, 2)}%</strong></div>` : ""}
               </div>
               <div class="f-step-pts">${rRisk?.cvar_95_1d_pct != null ? `${fmtNum(rRisk.cvar_95_1d_pct, 2)}%` : "95% Tail"}</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODEL 6: WALL STREET CONSENSUS & INSTITUTIONAL FIRM ACTIONS -->
+        <div class="formula-card">
+          <div class="formula-card-hdr">
+            <div>
+              <span class="formula-badge">Model 6 · Sell-Side Consensus &amp; Institutional Research</span>
+              <h3>Wall Street Consensus, Price Targets &amp; Recent Institutional Firm Actions</h3>
+            </div>
+            ${rImpPct != null ? `
+            <div class="formula-live-pill">
+              ${rTMean > 0 ? `Avg Target: <strong>$${fmtNum(rTMean, 2)}</strong> · ` : ""}
+              Implied: <strong class="${clsPct(rImpPct)}">${fmtPct(rImpPct, 1)}</strong>${rNAn > 0 ? ` · ${rNAn} Analysts` : ""}
+            </div>` : ""}
+          </div>
+
+          <p class="formula-plain">
+            Aggregates institutional sell-side analyst estimates from the <strong>LSEG / Refinitiv I/B/E/S</strong> consensus database and filters individual firm rating actions strictly to recognized global investment banks and major institutional research desks.
+          </p>
+
+          <div class="formula-summary-eq">
+            <span>Implied Upside %</span> = <span>(Avg 12M Target − Live Price) ÷ Live Price × 100</span>
+          </div>
+
+          <div class="formula-steps">
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">1. Sell-Side Consensus Rating (1.0 – 5.0 Scale) &amp; Price Target Corridor</div>
+                <div class="f-step-rule">Standard Wall Street scale across all covering analysts: <code>1.0 = Strong Buy · 2.0 = Buy · 3.0 = Hold · 4.0 = Underperform · 5.0 = Sell</code>. Corridor plots <code>Low</code>, <code>Avg Target</code>, and <code>High</code> 12-month targets normalized from <code>min(Low, Price) × 0.96</code> to <code>max(High, Price) × 1.04</code>.</div>
+                ${rTMean > 0 ? `<div class="f-step-calc">Live for ${esc(r.symbol)}: <strong>Low $${fmtNum(rAn.target_low, 0)} · Avg $${fmtNum(rTMean, 2)} · High $${fmtNum(rAn.target_high, 0)}</strong> (${rNAn || "—"} covering analysts)</div>` : ""}
+              </div>
+              <div class="f-step-pts">LSEG I/B/E/S</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">2. Live Implied Upside / Downside Recalculation</div>
+                <div class="f-step-rule"><code>Implied % = (Avg Target − Live Price) ÷ Live Price × 100</code> — recalculated automatically on every live quote tick (every 5 seconds in-app &amp; 5-minute live-wire pulse) so both the headline % and corridor dot always reflect current market price.</div>
+                ${rImpPct != null ? `<div class="f-step-calc">Live for ${esc(r.symbol)}: <strong class="${clsPct(rImpPct)}">${fmtPct(rImpPct, 1)}</strong> vs current price <strong>$${fmtNum(r.close, 2)}</strong></div>` : ""}
+              </div>
+              <div class="f-step-pts">${rImpPct != null ? fmtPct(rImpPct, 1) : "Real-Time"}</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">3. Recent Institutional Firm Actions (Tier-1 Bank &amp; Desk Filter)</div>
+                <div class="f-step-rule">Small/obscure boutiques are excluded. Only formal rating actions (Upgrade, Downgrade, Initiated, Maintained) from recognized global banks &amp; institutional desks are shown: <strong>JP Morgan, Goldman Sachs, Morgan Stanley, Bank of America (BofA), Citigroup, UBS, Barclays, Wells Fargo, Deutsche Bank, HSBC, BNP Paribas / Exane, Societe Generale, RBC Capital, BMO Capital, Scotiabank, Nomura, Mizuho, Macquarie, Jefferies, Evercore ISI, Bernstein, TD Cowen, Stifel, Raymond James, Piper Sandler, Oppenheimer, Truist, Baird, Guggenheim, Wolfe Research, KeyBanc, Wedbush, Cantor Fitzgerald, Lazard, Rothschild, Morningstar, S&amp;P Global, Moody's &amp; Fitch</strong>.</div>
+              </div>
+              <div class="f-step-pts">Tier-1 Only</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">4. Quarterly Earnings Surprise &amp; Direct SEC Filing Matching</div>
+                <div class="f-step-rule"><code>EPS Surprise % = (Reported EPS − Consensus Est) ÷ |Consensus Est| × 100</code>. Each reported quarter is automatically matched by filing date to its official <strong>SEC 10-Q / 10-K / 20-F / 40-F</strong> or <strong>Item 2.02 8-K</strong> release on <code>sec.gov</code>.</div>
+              </div>
+              <div class="f-step-pts">SEC EDGAR</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODEL 7: VERIFIED DATA SOURCES & LIVE UPDATE CADENCE -->
+        <div class="formula-card">
+          <div class="formula-card-hdr">
+            <div>
+              <span class="formula-badge">Data Transparency · Sources &amp; Refresh Cadence</span>
+              <h3>Verified Data Sources Across the Platform</h3>
+            </div>
+            <div class="formula-live-pill">100% Official &amp; Institutional Feeds</div>
+          </div>
+
+          <p class="formula-plain">
+            Every quote, filing, regulatory notice, and quantitative metric in Equity Intelligence is sourced from verifiable market and government feeds:
+          </p>
+
+          <div class="formula-steps">
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">Live Equities, Sector ETFs, Benchmarks &amp; Macro (SPY, QQQ, VIX, US 10Y, Gold/Silver/Copper)</div>
+                <div class="f-step-rule">Real-time exchange quote stream covering Regular, Pre-Market, and After-Hours sessions. Drives live price pills, Day's/52W ranges, P/E adjustment, Target Implied %, and real-time price alerts.</div>
+              </div>
+              <div class="f-step-pts">5s / 5m Live</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">SEC EDGAR Filings, Form 4 Insiders &amp; 13D/13G Institutional Whales</div>
+                <div class="f-step-rule">Direct official feeds from <strong>U.S. SEC EDGAR</strong> (<code>sec.gov</code>): 10-Q/10-K financial statements, Item 2.02 Earnings 8-K, Form 4 officer/director transactions, and Schedule 13D/13G (&gt;5% ownership) filings.</div>
+              </div>
+              <div class="f-step-pts">5m Live-Wire</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">Official Legal &amp; Regulatory Authorities + Macro Policy</div>
+                <div class="f-step-rule">Direct government &amp; central-bank feeds: <strong>Federal Reserve (FOMC)</strong>, <strong>US Treasury / FRED</strong>, <strong>White House / Federal Register</strong>, <strong>DOJ, FTC, FDA, Commerce/BIS, Treasury/OFAC, FERC, NRC, NHTSA, CFTC, EU Commission &amp; UK CMA</strong>.</div>
+              </div>
+              <div class="f-step-pts">5m Live-Wire</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">Audited Financials, Short Interest &amp; Sell-Side Consensus</div>
+                <div class="f-step-rule"><strong>SEC XBRL</strong> financial statements (Revenue, Net Income, Free Cash Flow, Cash/Debt), exchange short interest (% float), and <strong>LSEG / Refinitiv I/B/E/S</strong> analyst consensus &amp; Tier-1 firm rating actions.</div>
+              </div>
+              <div class="f-step-pts">Daily + Live Adj.</div>
+            </div>
+
+            <div class="f-step">
+              <div class="f-step-main">
+                <div class="f-step-title">Market News Wire &amp; Supply-Chain Value Network</div>
+                <div class="f-step-rule">Multi-wire institutional &amp; regulatory news scored for ticker relevance and catalyst severity (<code>Critical</code> vs <code>Latest</code>) every 5 minutes; curated supplier/customer/competitor graph paired with 60-day rolling return correlation (r) and sensitivity beta (β).</div>
+              </div>
+              <div class="f-step-pts">5m / Daily</div>
             </div>
           </div>
         </div>
@@ -4798,14 +4924,15 @@
       <div class="two-col" id="stk-wallstreet" style="margin-top:14px">
         <div class="panel pro-panel ws-panel">
           <div class="ws-panel-hdr">
-            <h3>Wall Street Consensus &amp; Price Targets</h3>
+            <h3 ${tipAttr("ws_consensus")}>Wall Street Consensus &amp; Price Targets <span class="tip-badge">?</span></h3>
+            <button type="button" class="ws-hdr-link ws-method-btn" data-open-formulas="${esc(t.symbol)}">Methodology →</button>
           </div>
           ${targetGaugeHtml}
           ${recentCallsHtml}
         </div>
         <div class="panel pro-panel ws-panel">
           <div class="ws-panel-hdr">
-            <h3>Earnings Track Record &amp; Consensus</h3>
+            <h3 ${tipAttr("earnings_track")}>Earnings Track Record &amp; Consensus <span class="tip-badge">?</span></h3>
             <a class="ws-hdr-link" href="${esc(secBrowseUrl)}" target="_blank" rel="noopener">SEC Filings ↗</a>
           </div>
           ${earnTrackHtml}
@@ -5147,6 +5274,15 @@
       btn.onclick = (e) => {
         e.stopPropagation();
         openStock(btn.dataset.stepSym);
+      };
+    });
+    $("stockContent")?.querySelectorAll("[data-open-formulas]").forEach((btn) => {
+      btn.onclick = (e) => {
+        e.stopPropagation();
+        state.formulaTicker = btn.dataset.openFormulas || t.symbol;
+        setView("formulas");
+        renderFormulasView(state.formulaTicker);
+        window.scrollTo({ top: 0, behavior: "smooth" });
       };
     });
     const aboutBox = $("stkAboutBox");
