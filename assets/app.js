@@ -1396,9 +1396,11 @@
         const extraCls = idx >= EARN_SHOW ? " earn-extra-row hidden" : "";
         return `
           <a class="level-row earn-row${extraCls}" href="${esc(officialUrl)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">
-            <div class="earn-row-left">
-              <strong>${esc(item.symbol)}</strong>
-              <span class="muted earn-row-name">${esc(item.name)}</span>
+            <div class="earn-row-main">
+              <div class="earn-row-left">
+                <strong>${esc(item.symbol)}</strong>
+                <span class="muted earn-row-name">${esc(item.name)}</span>
+              </div>
               <span class="earn-row-src">${esc(srcLabel)} ↗</span>
             </div>
             <div class="earn-row-right">
@@ -1430,7 +1432,7 @@
         panel.dataset.expanded = String(nextExpanded);
         panel.querySelectorAll(".earn-extra-row").forEach((r) => {
           r.classList.toggle("hidden", !nextExpanded);
-          r.style.display = nextExpanded ? "flex" : "none";
+          r.style.display = nextExpanded ? "" : "none";
         });
       };
     }
@@ -4574,13 +4576,55 @@
     `;
   }
 
-  function renderWallStreetAndEarningsHtml(t, resolvedNextEarn) {
+  function matchQuarterSecFiling(qDate, filingsArr, secBrowseUrl) {
+    const fallback = { url: secBrowseUrl, label: "SEC" };
+    if (!qDate || !Array.isArray(filingsArr) || !filingsArr.length) return fallback;
+    const qMs = Date.parse(String(qDate).slice(0, 10));
+    if (!Number.isFinite(qMs)) return fallback;
+    const DAY = 86400000;
+    let bestPeriodic = null;
+    let bestPeriodicDiff = Infinity;
+    let best8k = null;
+    let best8kDiff = Infinity;
+    for (const f of filingsArr) {
+      if (!f?.url || !f?.published) continue;
+      const fMs = Date.parse(String(f.published).slice(0, 10));
+      if (!Number.isFinite(fMs)) continue;
+      const diffDays = (fMs - qMs) / DAY;
+      const formRaw = String(f.extra?.form || f.form || "").toUpperCase();
+      if (/^(10-Q|10-K|20-F|40-F)\b/.test(formRaw) && diffDays >= -5 && diffDays <= 50) {
+        const absD = Math.abs(diffDays);
+        if (absD < bestPeriodicDiff) {
+          bestPeriodicDiff = absD;
+          bestPeriodic = { url: secHtmlUrl(f.url), label: `SEC ${formRaw.split(/\s+/)[0]}` };
+        }
+      } else if (formRaw === "8-K" && diffDays >= -5 && diffDays <= 14) {
+        const items = String(f.extra?.items || "").split(",").map((s) => s.trim());
+        if (items.includes("2.02")) {
+          const absD = Math.abs(diffDays);
+          if (absD < best8kDiff) {
+            best8kDiff = absD;
+            best8k = { url: secFilingIndexUrl(f.url), label: "SEC 8-K" };
+          }
+        }
+      }
+    }
+    return bestPeriodic || best8k || fallback;
+  }
+
+  function renderWallStreetAndEarningsHtml(t, resolvedNextEarn, formalLinks = {}) {
     const an = t?.fundamentals?.analyst || {};
     const ratings = Array.isArray(t?.fundamentals?.rating_changes) ? t.fundamentals.rating_changes : [];
     const eh = Array.isArray(t?.fundamentals?.earnings_history) ? t.fundamentals.earnings_history : [];
     const cal = t?.fundamentals?.calendar || {};
     const der = t?.fundamentals?.derived || {};
     const curPrice = Number(t?.technical?.facts?.last_close || an.current_price || 0);
+    const filingsArr = Array.isArray(t?.filings) ? t.filings : [];
+    const symEnc = encodeURIComponent(t?.symbol || "");
+    const analysisUrl = formalLinks.analysisUrl || `https://finance.yahoo.com/quote/${symEnc}/analysis/`;
+    const financialsUrl = formalLinks.financialsUrl || `https://finance.yahoo.com/quote/${symEnc}/financials/`;
+    const secBrowseUrl = formalLinks.secBrowseUrl || `https://www.sec.gov/edgar/search/#/q=${symEnc}`;
+    const balanceUrl = formalLinks.balanceUrl || secBrowseUrl;
 
     // 1. Wall Street Consensus & Price Target Corridor
     const tLow = Number(an.target_low || 0);
@@ -4623,20 +4667,22 @@
           <div class="ws-rating-block">
             <span class="tag ${recInfo.cls} ws-rec-pill">${esc(recInfo.label)}</span>
             ${nAnalysts > 0 ? `<span class="ws-analyst-cnt">${nAnalysts} Analysts</span>` : ""}
-            ${recMean != null ? `<span class="muted">· Score ${fmtNum(recMean, 2)}/5</span>` : ""}
+            ${recMean != null ? `<span class="muted ws-score-lbl">· ${fmtNum(recMean, 2)}/5</span>` : ""}
           </div>
           <div class="ws-target-headline">
             <span class="muted">Avg Target</span>
-            <strong>$${fmtNum(tMean, 2)}</strong>
-            ${impliedPct != null ? `<span class="price-pill ${clsPct(impliedPct)}" id="stkWallStUpside" data-ws-mean="${tMean}" style="font-size:11.5px;padding:2px 7px">${fmtPct(impliedPct, 1)}</span>` : ""}
+            <span class="ws-target-val-wrap">
+              <strong>$${fmtNum(tMean, 2)}</strong>
+              ${impliedPct != null ? `<span class="price-pill ${clsPct(impliedPct)}" id="stkWallStUpside" data-ws-mean="${tMean}" style="font-size:11.5px;padding:2px 7px">${fmtPct(impliedPct, 1)}</span>` : ""}
+            </span>
           </div>
         </div>
 
         <div class="ws-corridor-box" id="stkWsCorridor" data-min="${minBound}" data-max="${maxBound}" data-mean="${tMean}">
           <div class="ws-corridor-labels">
-            <span>Low <strong>$${fmtNum(tLow, 0)}</strong></span>
-            <span>Current <strong id="stkWsCurLbl">$${fmtNum(curPrice, 2)}</strong></span>
-            <span>High <strong>$${fmtNum(tHigh, 0)}</strong></span>
+            <span class="ws-cl-item"><span class="ws-cl-k">Low</span> <strong>$${fmtNum(tLow, 0)}</strong></span>
+            <span class="ws-cl-item ws-cl-mid"><span class="ws-cl-k">Current</span> <strong id="stkWsCurLbl">$${fmtNum(curPrice, 2)}</strong></span>
+            <span class="ws-cl-item ws-cl-end"><span class="ws-cl-k">High</span> <strong>$${fmtNum(tHigh, 0)}</strong></span>
           </div>
           <div class="ws-corridor-track">
             <div class="ws-corridor-band" style="left:${lowPos.toFixed(1)}%;width:${Math.max(2, highPos - lowPos).toFixed(1)}%"></div>
@@ -4644,7 +4690,7 @@
             <div class="ws-marker-cur" id="stkWsCurDot" style="left:${curPos.toFixed(1)}%" title="Current Price $${fmtNum(curPrice, 2)}"></div>
           </div>
           <div class="ws-corridor-legend">
-            <span><i class="ws-leg-dot cur"></i>Current Price</span>
+            <span><i class="ws-leg-dot cur"></i>Current</span>
             <span><i class="ws-leg-dot mean"></i>Avg Target ($${fmtNum(tMean, 0)})</span>
           </div>
         </div>
@@ -4666,16 +4712,16 @@
                   : `<span class="tag">Maintained</span>`;
             const ratingFlow = rc.from && rc.from !== rc.to ? `${rc.from} → ${rc.to}` : (rc.to || "");
             return `
-              <div class="ws-call-row">
+              <a class="ws-call-row" href="${esc(analysisUrl)}" target="_blank" rel="noopener">
                 <div class="ws-call-l">
-                  <strong>${esc(rc.firm || "Analyst")}</strong>
-                  <span class="muted">${esc(rc.date || "")}</span>
+                  <strong class="ws-call-firm">${esc(rc.firm || "Analyst")}</strong>
+                  <span class="muted ws-call-date">${esc(rc.date || "")}</span>
                 </div>
                 <div class="ws-call-r">
                   ${ratingFlow ? `<span class="ws-call-grade">${esc(ratingFlow)}</span>` : ""}
                   ${actBadge}
                 </div>
-              </div>
+              </a>
             `;
           }).join("")}
         </div>
@@ -4695,10 +4741,10 @@
     const earnTrackHtml = (reportedQuarters.length || nextEpsEst != null)
       ? `
         <div class="earn-track-top">
-          <div>
+          <div style="min-width:0">
             <span class="muted">Next Quarter Consensus</span>
             <div class="earn-next-line">
-              <strong>${esc(resolvedNextEarn || upcomingQ?.date || "Upcoming")}</strong>
+              <a class="ws-formal-inline" href="${esc(secBrowseUrl)}" target="_blank" rel="noopener"><strong>${esc(resolvedNextEarn || upcomingQ?.date || "Upcoming")}</strong></a>
               ${nextEpsEst != null ? `<span class="tag amber">Est EPS $${fmtNum(nextEpsEst, 2)}</span>` : ""}
               ${nextRevEst != null && nextRevEst > 0 ? `<span class="tag">Est Rev ${fmtCap(nextRevEst)}</span>` : ""}
             </div>
@@ -4716,8 +4762,9 @@
                 : (est != null && Math.abs(est) > 1e-6 ? (((act - est) / Math.abs(est)) * 100) : null);
               const isBeat = surp != null ? surp >= 0 : (est != null ? act >= est : true);
               const surpTxt = surp != null ? `${surp >= 0 ? "Beat" : "Miss"} ${fmtPct(surp, 1)}` : (isBeat ? "Beat" : "Miss");
+              const filingLink = matchQuarterSecFiling(q.date, filingsArr, secBrowseUrl);
               return `
-                <div class="earn-q-row">
+                <a class="earn-q-row" href="${esc(filingLink.url)}" target="_blank" rel="noopener">
                   <div class="earn-q-date">
                     <strong>${esc(q.date || "Quarter")}</strong>
                   </div>
@@ -4729,7 +4776,8 @@
                   <div class="earn-q-badge">
                     <span class="tag ${isBeat ? "bull" : "bear"}">${esc(surpTxt)}</span>
                   </div>
-                </div>
+                  <span class="earn-q-src">${esc(filingLink.label)} ↗</span>
+                </a>
               `;
             }).join("")}
           </div>
@@ -4737,9 +4785,9 @@
 
         ${(der.free_cash_flow_q != null || der.free_cash_flow_ttm != null || cal.ex_dividend) ? `
           <div class="earn-fin-foot">
-            ${der.free_cash_flow_q != null ? `<span>Latest Qtr FCF: <strong>${fmtCap(der.free_cash_flow_q)}</strong></span>` : ""}
-            ${der.free_cash_flow_ttm != null ? `<span>TTM FCF: <strong>${fmtCap(der.free_cash_flow_ttm)}</strong></span>` : ""}
-            ${cal.ex_dividend ? `<span>Ex-Div: <strong>${esc(cal.ex_dividend)}</strong></span>` : ""}
+            ${der.free_cash_flow_q != null ? `<a class="ws-formal-link" href="${esc(balanceUrl)}" target="_blank" rel="noopener">Qtr FCF: <strong>${fmtCap(der.free_cash_flow_q)}</strong> ↗</a>` : ""}
+            ${der.free_cash_flow_ttm != null ? `<a class="ws-formal-link" href="${esc(financialsUrl)}" target="_blank" rel="noopener">TTM FCF: <strong>${fmtCap(der.free_cash_flow_ttm)}</strong> ↗</a>` : ""}
+            ${cal.ex_dividend ? `<a class="ws-formal-link" href="${esc(secBrowseUrl)}" target="_blank" rel="noopener">Ex-Div: <strong>${esc(cal.ex_dividend)}</strong> ↗</a>` : ""}
           </div>
         ` : ""}
       `
@@ -4747,13 +4795,19 @@
 
     return `
       <div class="two-col" id="stk-wallstreet" style="margin-top:14px">
-        <div class="panel pro-panel">
-          <h3>Wall Street Consensus &amp; Price Targets</h3>
+        <div class="panel pro-panel ws-panel">
+          <div class="ws-panel-hdr">
+            <h3>Wall Street Consensus &amp; Price Targets</h3>
+            <a class="ws-hdr-link" href="${esc(analysisUrl)}" target="_blank" rel="noopener">Analyst Data ↗</a>
+          </div>
           ${targetGaugeHtml}
           ${recentCallsHtml}
         </div>
-        <div class="panel pro-panel">
-          <h3>Earnings Track Record &amp; Consensus</h3>
+        <div class="panel pro-panel ws-panel">
+          <div class="ws-panel-hdr">
+            <h3>Earnings Track Record &amp; Consensus</h3>
+            <a class="ws-hdr-link" href="${esc(secBrowseUrl)}" target="_blank" rel="noopener">SEC Filings ↗</a>
+          </div>
           ${earnTrackHtml}
         </div>
       </div>
@@ -4878,6 +4932,9 @@
     const reportDate = latestReport?.published
       ? String(latestReport.published).slice(0, 10)
       : (liveSummaryRow.last_earnings_date || "");
+    const symEncStock = encodeURIComponent(t.symbol || "");
+    const analysisUrl = `https://finance.yahoo.com/quote/${symEncStock}/analysis/`;
+    const financialsUrl = `https://finance.yahoo.com/quote/${symEncStock}/financials/`;
     const balanceUrl = periodicFiling?.url
       ? secHtmlUrl(periodicFiling.url)
       : (item202Filing?.url
@@ -5036,9 +5093,9 @@
                 <div class="pro-kv-row" ${tipAttr("sma")}><span class="pro-kv-k">SMA 20 / 50 / 200 <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(ind.sma20, 0)} / ${fmtNum(ind.sma50, 0)} / ${fmtNum(ind.sma200, 0)}</span></div>
                 <div class="pro-kv-row" ${tipAttr("rs_sector")}><span class="pro-kv-k">21d vs ${esc(t.sector_etf || "Sector")} <span class="tip-badge">?</span></span><span class="pro-kv-v ${clsPct(rsSec21)}">${fmtPct(rsSec21, 1)}</span></div>
                 <div class="pro-kv-row" ${tipAttr("pe")}><span class="pro-kv-k">P/E (TTM / Fwd) <span class="tip-badge">?</span></span><span class="pro-kv-v" id="stkKvPe">${fmtNum(val.trailing_pe, 1)} / ${fmtNum(val.forward_pe, 1)}</span></div>
-                <div class="pro-kv-row" ${tipAttr("fcf")}><span class="pro-kv-k">Free Cash Flow (TTM) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtCap(der.free_cash_flow_ttm)}</span></div>
-                <div class="pro-kv-row"><span class="pro-kv-k">Cash / Total Debt</span><span class="pro-kv-v">${fmtCap(der.cash)} / ${fmtCap(der.total_debt)}</span></div>
-                <div class="pro-kv-row" ${tipAttr("target_upside")}><span class="pro-kv-k">Analyst Target Implied <span class="tip-badge">?</span></span><span class="pro-kv-v ${clsPct(der.target_mean_vs_price_pct)}" id="stkTargetImplied" data-target-mean="${der.target_mean ?? ""}">${fmtPct(der.target_mean_vs_price_pct, 1)}</span></div>
+                <div class="pro-kv-row" ${tipAttr("fcf")}><span class="pro-kv-k">Free Cash Flow (TTM) <span class="tip-badge">?</span></span><a class="pro-kv-v pro-kv-link" href="${esc(balanceUrl)}" target="_blank" rel="noopener">${fmtCap(der.free_cash_flow_ttm)} ↗</a></div>
+                <div class="pro-kv-row"><span class="pro-kv-k">Cash / Total Debt</span><a class="pro-kv-v pro-kv-link" href="${esc(balanceUrl)}" target="_blank" rel="noopener">${fmtCap(der.cash)} / ${fmtCap(der.total_debt)} ↗</a></div>
+                <div class="pro-kv-row" ${tipAttr("target_upside")}><span class="pro-kv-k">Analyst Target Implied <span class="tip-badge">?</span></span><a class="pro-kv-v pro-kv-link ${clsPct(der.target_mean_vs_price_pct)}" id="stkTargetImplied" data-target-mean="${der.target_mean ?? ""}" href="${esc(analysisUrl)}" target="_blank" rel="noopener">${fmtPct(der.target_mean_vs_price_pct, 1)} ↗</a></div>
                 <div class="pro-kv-row" ${tipAttr("vol_ratio")}><span class="pro-kv-k">Session Dollar Turnover <span class="tip-badge">?</span></span><span class="pro-kv-v" id="stkDollarTurnover">${fmtCap(dollarVol)}</span></div>
                 <div class="pro-kv-row" ${tipAttr("updown_vol")}><span class="pro-kv-k">20d Up/Down Volume <span class="tip-badge">?</span></span><span class="pro-kv-v ${ind.updown_volume_20d != null ? (ind.updown_volume_20d >= 1.2 ? "pos" : ind.updown_volume_20d <= 0.8 ? "neg" : "") : ""}">${fmtNum(ind.updown_volume_20d, 2)}x</span></div>
                 <div class="pro-kv-row" ${tipAttr("short_float")}><span class="pro-kv-k">Short Interest (% Float) <span class="tip-badge">?</span></span><span class="pro-kv-v">${val.short_pct_float != null ? `${fmtNum(val.short_pct_float * 100, 1)}%` : "—"}</span></div>
@@ -5046,14 +5103,14 @@
                 ${risk.capm_beta_60d != null ? `<div class="pro-kv-row" ${tipAttr("capm_beta")}><span class="pro-kv-k">CAPM Beta / Alpha (60d) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(risk.capm_beta_60d, 2)}x <span class="${clsPct(risk.jensen_alpha_60d_pct)}">(${fmtPct(risk.jensen_alpha_60d_pct, 1)})</span></span></div>` : ""}
                 ${risk.sharpe_1y != null ? `<div class="pro-kv-row" ${tipAttr("sharpe_sortino")}><span class="pro-kv-k">Sharpe / Sortino (1Y) <span class="tip-badge">?</span></span><span class="pro-kv-v">${fmtNum(risk.sharpe_1y, 2)} / ${fmtNum(risk.sortino_1y, 2)}</span></div>` : ""}
                 ${risk.max_drawdown_1y_pct != null ? `<div class="pro-kv-row" ${tipAttr("var_cvar")}><span class="pro-kv-k">Max DD (1Y) / 1D CVaR 95% <span class="tip-badge">?</span></span><span class="pro-kv-v neg">${fmtNum(risk.max_drawdown_1y_pct, 1)}% / ${fmtNum(risk.cvar_95_1d_pct, 2)}%</span></div>` : ""}
-                <div class="pro-kv-row"><span class="pro-kv-k">Next Earnings</span><span class="pro-kv-v">${esc(resolvedNextEarn || "—")}${resolvedLastEarn ? ` <span class="muted">(Last: ${esc(resolvedLastEarn)})</span>` : ""}</span></div>
+                <div class="pro-kv-row"><span class="pro-kv-k">Next Earnings</span><a class="pro-kv-v pro-kv-link" href="${esc(secBrowseUrl)}" target="_blank" rel="noopener">${esc(resolvedNextEarn || "—")}${resolvedLastEarn ? ` <span class="muted">(Last: ${esc(resolvedLastEarn)})</span>` : ""} ↗</a></div>
               </div>
             </div>
           </div>
         </div>
 
         <div class="stk-module" data-stk-section="wallstreet">
-          ${renderWallStreetAndEarningsHtml(t, resolvedNextEarn)}
+          ${renderWallStreetAndEarningsHtml(t, resolvedNextEarn, { secBrowseUrl, balanceUrl, analysisUrl, financialsUrl })}
         </div>
 
         <div class="stk-module" data-stk-section="network">
