@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-01T22:07:33+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-02T16:18:19+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_AXTI_2026-12-02_reg_drop_t2",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -7.09% to $37.19",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-02T16:18:19+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "shock_SLV_2026-12-02_reg_surge_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) gains +2.24% to $39.90",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-02T16:18:19+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "shock_GOOGL_2026-12-02_reg_drop_t1",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet (GOOGL) drops -2.21% to $293.34",
+      "url": "https://finance.yahoo.com/quote/GOOGL",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-02T16:18:19+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "shock_LLY_2026-12-02_reg_surge_t1",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly (LLY) gains +2.93% to $1417.24",
+      "url": "https://finance.yahoo.com/quote/LLY",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-02T16:18:19+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "shock_NVDA_2026-12-02_reg_drop_t1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA (NVDA) drops -2.79% to $152.05",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-02T16:18:19+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "a6cbe29eb7c6c5a7",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell: A Hypergrowth Stock, But The Lumentum Merger Is Testing My Conviction (MRVL)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd08zMlhzRWRjbGZiN2lxVVgweHZZMjBUcTFMMFFnZWhNZldRSkJIU1JMUmh5SHYteFBRdmNwenM1SEVINE9QZkVtNjZrVTFwSmc0X3VQbFBDd3p2dUIyeUhZV3FkNmVQc2pkQzZBbkhUa1N1dERGaVFjd2RsYzFGT1NFTUJJaHFYbXRucklnUjBkT2RIVnFMSHIweEg2dlduYjV6TW5LRnFaX0tFeUxhM0djcHBTRXlO?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 1,
+      "published": "2026-12-02T16:11:50+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.11,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "ca903512e0a908fb",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
+      "url": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-02T16:11:25+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.12,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "a115eafbdc0a0d34",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "US Open: S&P 500 outperforms Nasdaq as tech momentum weakens 🚩 Marvell loses 4% despite solid earnings",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTHc3UTVlenBGNmdqcnNxdzhaZFdyUnhSUUlrUEQydHlDWG9RRE1JU3I4dnpBNlBtWEZrRDYxLUZFNjNMRENxZEU0NlFpMlZYdmhkUXBfOFB3R0NMT1E0MUhCaFBVYkwwb2dtS0p1NlFNeGdBOUItOXkza0pXTlhhdzBfb0dOYlpyMTVCMmt5SGRXdzV4Ym1WaUVVeUVja1pkanM1amJrZHpEekZFM2ppNHlweVRSZFExcWpMd1Zia1hyYjJ5Y0RYTVlVLUY5R1lJOUNkRVdteWhlTGZ1OEFSTmsxU3JHR2hzd244?oc=5",
+      "source": "XTB.com",
+      "source_tier": 1,
+      "published": "2026-12-02T15:46:45+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.53,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "35e2309f688cd3b0",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Terafab May Provide Rationale for Tesla-SpaceX Merger as Equipment Delays Test 2028 Chip Mass Production Plan",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcEJtTTZEV2ZKdFNOZ3JZMUFOb0FyaUU0QUdLSGg0MUF4aVhkbENQSFBwd2FscmIzcWZ2T1JEelNUQ0pEazMwNnlMLVB6cDNFdVZxY2hFWUtaQ2tvcllycThoT01NUWhxQzE5V3dyZmprMDJTRzRMeGprSWZBSjZ5SHBLUUw4eWJXWG8xOUZFa00zaUM5cG9LMVBTUjZLSERiQU91MHAzZV8xRU9YYnlvVmdISkZUVml4LXVjaXZQenpqNUl6LUhmclh5YkVDNkxNUEM2dHJ2SW1EWHZJMV9hV0k3TkpjaGJTNWctbGxGbUpsdUk4UXBpcjNZTVZ3VnM?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "source_tier": 1,
+      "published": "2026-12-02T15:30:53+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.79,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "1fe87c7926364a88",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "US EQUITY OPEN: Tech lags with NVDA in focus and MRVL guidance underwhelms",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOel9NblJJSU8zUmZtX3d1R1hiMEZOUkFReWxWeDUxSEJCMkJaODRGTkJ4alNCdnFtVEQyWXFTZ01iNFlheHJTWmhTN2JTbU1ERXNERllZMnI0cUhPcXpxRnI1cjFfLTVxNGZCcHAxbEFZVnRER29rcFk3ejFCaEpabG8yZ2pheldNT1dVQ3ZCQ2ZPMHJtX2l6UHhfQVdBeHEwM1NnNDkzR0gxUkg1dkE?oc=5",
+      "source": "Newsquawk",
+      "source_tier": 1,
+      "published": "2026-12-02T15:27:47+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "949f6f325ac8c937",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) Says Outlook and Teams Outage Will Cost It $500 Million",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWE5VdlNqajN4UWQxXzdWcTY0SG5uQUFTZVFYZ2kxd2ZtWXZsYTBfeThfakNxV2ZTa1lnakl0T3BqdHh1eHc2SHpuR1gzSHFVaTZfYlVjVjgzdE1rc0FmN205cm1Zc2YzcWhGTFM3QXM0dEFYeTRCUkJFLWg1WV9pajJkOTREcERXMnhCTjhhRzdYbEd1bHdzaWVmODRGODkw?oc=5",
+      "source": "TipRanks",
+      "source_tier": 1,
+      "published": "2026-12-02T15:23:19+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.92,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "edc378365190c074",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Bank of America resets Broadcom price target ahead of earnings",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZW5ZSlZJYkNTelM0MWphamNIMGRqYWhuY1BJQndIenNSRW5ZWmFDQlV2OXBJSlBxNUdfLU1NNjdsSVgwY3VNTkppTEJtcm9JRXBrV0xnS0RTOXVweUJ1ZTlnZTh2cXZQUDdtcnB1SHFkZHhoRG82TkRJRVhqSXFOQm9jcHk3ZkFHX0xZeDlTb2tSaVJ0MUlHTjFROF9BX1hudEVmbF9n?oc=5",
+      "source": "TheStreet",
+      "source_tier": 1,
+      "published": "2026-12-02T15:12:42+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.09,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "e7cd4fd32045ec99",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom options signal 7% move ahead of Dec. 9 earnings",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN21mUkVRd3NUZ1V4ZkNFMHdRSVRMb2Z3Z2NhSHJZUzNBT1FyWVk5Z1VDc3JOeDdyNHVaWS1tRTRTSTFKbW91dkNUMC10M19yQ08wRkI4REgyazdteF9MTnVtdDR3cFZJOWFkRGJ1VV9wSGZxaTd4TFVtT0hGTkxMVl94RTctVnNlNmd1c2picWxnNXQxMXItTzdkMVJOTXpCVDU4NFhuaklrZTVtanIzN0hqRFdRU3M?oc=5",
+      "source": "Investing.com",
+      "source_tier": 1,
+      "published": "2026-12-02T15:11:15+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.12,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "556a08a292b9c752",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TWHNxOUpBNmtFeWoxT3haYTMzYlFfSEp4RGpFT3VjZXlhbkxUV2g5cm43XzU4aXlyZWJHeWlIR1A0UExsVDhsTUItV0RZc2VINXZZVUFVZlY5dTJhWXFVMWlQWlJZLXF4eDV6aXB4YXRaUWJvYXdKM2lR?oc=5",
+      "source": "Barron's",
+      "source_tier": 1,
+      "published": "2026-12-02T15:09:00+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.16,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "6eee844501272c40",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron’s Bumper Memory Demand Lifts the Stock. How Long the CEO Sees the Boom Lasting.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92djdrWlRjRWFReng5bEo3T3JvU3Jrb25LdTA5YVJLNnFHSGhQYmVGWG4wOHVZVUxkalN1c3hwVFpVQlJuQ3ZueDFoOGJXZkFpZ0xPMFpWM2hyT1NKbEU1WUFLMXltZVNZcGhkZ0hNYk81N0V4Yy1SUE5hT0dXdEk?oc=5",
+      "source": "Barron's",
+      "source_tier": 1,
+      "published": "2026-12-02T15:05:00+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.22,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "b8a4e62efa9a2877",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) meeting puts SpaceX merger negotiator Denholm to a vote",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemQyTXJaRFZSMVBUNzFGNXZOcThFOExGVmJPa2ZlS09QVDJ2QVVadHZ3T2lwMEZHXzl5NV9xdXJZaE1XWEZnODVIal91cVdJTnpDMnhxWFhSNUtyMGk2UVlQMFBTYW0wQmh3cWVZbXpmYXY2YlYybnFrcUEweWNvbVpNX05DQng5eVdLdS1MQm5fMk9OMC14NGR6NA?oc=5",
+      "source": "Electrek",
+      "source_tier": 1,
+      "published": "2026-12-02T14:59:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.32,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "570c63fbc73cf696",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPM: SEC Form FWP filed by JP Morgan Chase & Co.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa3VhTDRfUnhNQVF6bVdTc2Jfbk03cnJvZHk0ejIzLWR1WTByeVhiQjdMM3JpQkF5Sk1Wdi1aZDhFZ215dFVzT2pxVERGYXh0eG1aNng1akczbWprX1ZUajBSNE1FMkluTmt6aU5HMHhVZ3VZMEFkcmtHTnlHMjEwZUVQSVlIVmt4NXNz?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 1,
+      "published": "2026-12-02T14:46:45+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 1.53,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "8900c99419e37975",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "MRVL Q3 Earnings Beat on Data Center Strength, Outlook Raised",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejRmaVVhRGlBcEJORFAwWmtSb3hNaGZqQUMtZVU3YkJTYUF6dWJTcFpWZ0FLTE5oSkdPdC1IN2VueVNqaHVPS2JMbjJBb25KU1RHQ0E4Z3Z3OGloRllOQ0ltWjVuX3RjYnJUMjRaZXgwd1VTOVNudU5nTmFQeUVBcERjMGpacnROcDl3YUJCTjVlVG5DMUE?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-02T14:31:00+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.79,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "b154cdbf9d442048",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "SpaceX-Tesla Merger May Be Easier Than Expected, Expert Says - Tesla (NASDAQ:TSLA)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjhJcl9EWmpaVjQxWldYa2VNTVVWdnk2OW5Dd2lGckhIWWstYk1IMDdsLWpVRkl1WDB6MENaQlRuYzZYNnhGSDdOd3hyQ3QzUm9ZSTJxb1FpaThfd1VXZFJaUHZmcVo0ZHFKOS05cnlTMngyVTdIMUdrR0hjd0czNVY0aWgtdC1pM3BldXhjeGl0dFNBY3h1cXpsYnZfNDVTYUF6ZkFBRUJSQQ?oc=5",
+      "source": "Benzinga",
+      "source_tier": 1,
+      "published": "2026-12-02T14:21:26+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.95,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
+    {
+      "key": "f17337b40936ce7a",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOV9MSGFjNjJOdExjU2FHQjlVdUROdlp3ZTJZVHAwMnVGbU00WTJiMUxMbFljaGk5dFFMNTMxUFdWVEp4SklHVmRGZF92UEZUZ1Bza1hPb2NPY3lTSG12NG8tZ0lwWjB2UzFVMTUwUmpTOE5pN3ltdnR2RkpWaUMyR2JSbWU5aldiTnJCb0pRU3pSeGFoelpKMkpoUmtZZw?oc=5",
+      "source": "Barron's",
+      "source_tier": 1,
+      "published": "2026-12-02T14:20:00+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.97,
+      "detected_at": "2026-12-02T16:18:19+00:00"
+    },
     {
       "key": "shock_MRVL_2026-12-01_after-hours_drop_t1",
       "symbol": "MRVL",
@@ -224,91 +564,6 @@
       "name": "Advanced Micro Devices",
       "title": "Advanced Micro Devices (AMD) gains +8.72% to $465.09",
       "url": "https://finance.yahoo.com/quote/AMD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_APLD_2026-12-01_reg_surge_t3",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) gains +9.91% to $15.26",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_CIFR_2026-12-01_reg_surge_t3",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) gains +9.57% to $6.93",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_DDOG_2026-12-01_reg_surge_t3",
-      "symbol": "DDOG",
-      "name": "Datadog",
-      "title": "Datadog (DDOG) gains +8.26% to $184.98",
-      "url": "https://finance.yahoo.com/quote/DDOG",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_NBIS_2026-12-01_reg_surge_t3",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group (NBIS) gains +9.47% to $104.36",
-      "url": "https://finance.yahoo.com/quote/NBIS",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-01T20:22:59+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-01T20:22:59+00:00"
-    },
-    {
-      "key": "shock_PLTR_2026-12-01_reg_surge_t3",
-      "symbol": "PLTR",
-      "name": "Palantir Technologies",
-      "title": "Palantir Technologies (PLTR) gains +8.18% to $182.17",
-      "url": "https://finance.yahoo.com/quote/PLTR",
       "source": "Live Market Tape",
       "source_tier": 1,
       "published": "2026-12-01T20:22:59+00:00",
