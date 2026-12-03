@@ -5091,12 +5091,6 @@
     const balanceLabel = reportDate
       ? `Latest Financial Filing · ${reportDate}`
       : "SEC Financial Filings";
-    const legalBarHtml = `
-      <div class="pro-legal-bar">
-        <a class="pro-legal-chip" href="${esc(balanceUrl)}" target="_blank" rel="noopener">${esc(balanceLabel)} ↗</a>
-        ${resolvedNextEarn ? `<span class="pro-legal-meta">Next Earnings · ${esc(resolvedNextEarn)}</span>` : ""}
-      </div>`;
-
     // Resolve accurate upcoming & last earnings dates for Stock Hero and Key Metrics
     const ehArr = Array.isArray(t.fundamentals?.earnings_history) ? t.fundamentals.earnings_history : [];
     const todayIsoFallback = new Date().toISOString().slice(0, 10);
@@ -5106,6 +5100,12 @@
     ].sort();
     const resolvedNextEarn = liveSummaryRow.next_earnings_date || futureFromBundle[0] || null;
     const resolvedLastEarn = liveSummaryRow.last_earnings_date || ehArr.find((e) => e?.date && e.date <= todayIsoFallback && e.eps_actual != null)?.date || null;
+
+    const legalBarHtml = `
+      <div class="pro-legal-bar">
+        <a class="pro-legal-chip" href="${esc(balanceUrl)}" target="_blank" rel="noopener">${esc(balanceLabel)} ↗</a>
+        ${resolvedNextEarn ? `<span class="pro-legal-meta">Next Earnings · ${esc(resolvedNextEarn)}</span>` : ""}
+      </div>`;
 
     // Prev / Next Stock Stepper (cycles Watchlist if stock is starred & Watchlist >= 2, else cycles active Screener list)
     const navPool = (isUserStarred(t.symbol) && state.userWatchlist.length >= 2)
