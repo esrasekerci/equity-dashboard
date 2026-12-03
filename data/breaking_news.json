@@ -1,8 +1,60 @@
 {
-  "updated_at": "2026-12-02T17:40:47+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-03T03:20:40+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_CRM_2026-12-03_after-hours_drop_t3",
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "title": "Salesforce (CRM) drops -10.70% to $171.79 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/CRM",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-03T03:20:40+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T03:20:40+00:00"
+    },
+    {
+      "key": "shock_SNOW_2026-12-03_after-hours_surge_t2",
+      "symbol": "SNOW",
+      "name": "Snowflake",
+      "title": "Snowflake (SNOW) gains +7.32% to $320.60 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/SNOW",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-03T03:20:40+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T03:20:40+00:00"
+    },
+    {
+      "key": "d8c4945335c3bb49",
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "title": "We’re cutting our Salesforce price target after good, but not perfect guidance",
+      "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
+      "source": "CNBC Earnings",
+      "source_tier": 1,
+      "published": "2026-12-03T03:16:56+00:00",
+      "importance": 100.0,
+      "categories": [
+        "earnings_guidance",
+        "analyst"
+      ],
+      "age_hours": 0.06,
+      "detected_at": "2026-12-03T03:20:40+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "shock_SLV_2026-12-02_reg_surge_t2",
       "symbol": "SLV",
@@ -393,40 +445,6 @@
       "detected_at": "2026-12-02T16:18:19+00:00"
     },
     {
-      "key": "shock_SLV_2026-12-02_reg_surge_t1",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) gains +2.24% to $39.90",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T16:18:19+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T16:18:19+00:00"
-    },
-    {
-      "key": "shock_GOOGL_2026-12-02_reg_drop_t1",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Alphabet (GOOGL) drops -2.21% to $293.34",
-      "url": "https://finance.yahoo.com/quote/GOOGL",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T16:18:19+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T16:18:19+00:00"
-    },
-    {
       "key": "a6cbe29eb7c6c5a7",
       "symbol": "MRVL",
       "name": "Marvell Technology",
@@ -495,23 +513,6 @@
       ],
       "age_hours": 0.53,
       "detected_at": "2026-12-02T16:18:19+00:00"
-    },
-    {
-      "key": "de863e60db318cb7",
-      "symbol": "INTC",
-      "name": "Intel",
-      "title": "USA Inc. could become Nvidia's next big shareholder",
-      "url": "https://www.axios.com/2026/12/02/nvidia-jensen-huang-trump-intel#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI",
-      "source": "Axios",
-      "source_tier": 1,
-      "published": "2026-12-02T15:40:59+00:00",
-      "importance": 44.6,
-      "categories": [
-        "ownership"
-      ],
-      "age_hours": 2.0,
-      "detected_at": "2026-12-02T17:40:47+00:00",
-      "significance": "NOTABLE"
     },
     {
       "key": "35e2309f688cd3b0",
