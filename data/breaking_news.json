@@ -1,41 +1,330 @@
 {
-  "updated_at": "2026-12-03T03:20:40+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-03T18:19:18+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_CRM_2026-12-03_after-hours_drop_t3",
-      "symbol": "CRM",
-      "name": "Salesforce",
-      "title": "Salesforce (CRM) drops -10.70% to $171.79 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/CRM",
-      "source": "Live Market Tape (After-Hours)",
+      "key": "shock_COIN_2026-12-03_reg_drop_t3",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) drops -10.74% to $96.49",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-03T03:20:40+00:00",
+      "published": "2026-12-03T18:19:18+00:00",
       "importance": 95.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-03T03:20:40+00:00"
+      "detected_at": "2026-12-03T18:19:18+00:00"
     },
     {
-      "key": "shock_SNOW_2026-12-03_after-hours_surge_t2",
-      "symbol": "SNOW",
-      "name": "Snowflake",
-      "title": "Snowflake (SNOW) gains +7.32% to $320.60 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/SNOW",
-      "source": "Live Market Tape (After-Hours)",
+      "key": "shock_CRWD_2026-12-03_reg_surge_t3",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "title": "CrowdStrike (CRWD) gains +14.99% to $275.12",
+      "url": "https://finance.yahoo.com/quote/CRWD",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-03T03:20:40+00:00",
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_NBIS_2026-12-03_reg_surge_t3",
+      "symbol": "NBIS",
+      "name": "Nebius Group",
+      "title": "Nebius Group (NBIS) gains +11.71% to $114.31",
+      "url": "https://finance.yahoo.com/quote/NBIS",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_PANW_2026-12-03_reg_surge_t3",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "title": "Palo Alto Networks (PANW) gains +15.99% to $469.26",
+      "url": "https://finance.yahoo.com/quote/PANW",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_SLV_2026-12-03_reg_surge_t2",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) gains +3.40% to $41.62",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_AMD_2026-12-03_reg_surge_t2",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) gains +5.83% to $484.45",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-03T03:20:40+00:00"
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-03_reg_surge_t2",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) gains +7.52% to $41.37",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_CRM_2026-12-03_reg_drop_t2",
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "title": "Salesforce (CRM) drops -7.01% to $178.88",
+      "url": "https://finance.yahoo.com/quote/CRM",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_CRWV_2026-12-03_reg_surge_t2",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) gains +6.54% to $55.52",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_DELL_2026-12-03_reg_surge_t2",
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "title": "Dell Technologies (DELL) gains +6.32% to $379.72",
+      "url": "https://finance.yahoo.com/quote/DELL",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_LRCX_2026-12-03_reg_surge_t2",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research (LRCX) gains +5.24% to $209.54",
+      "url": "https://finance.yahoo.com/quote/LRCX",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "shock_MU_2026-12-03_reg_surge_t2",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Technology (MU) gains +5.78% to $761.08",
+      "url": "https://finance.yahoo.com/quote/MU",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-03T18:19:18+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "49c17d654d4465a4",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-03T17:56:21+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.38,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "711cd7c6a8a4e0eb",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "The Week Ahead: Fed Meeting, Broadcom Earnings",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNTBYdGgxUkxOeGlyMU9iczMzX3VoTXNwYXlIVmFSRU5mX05aWFIyX2Z5Vml6VXU2UjUtSWtTU3JMYy1YNUYtcjlaWTdOUzd1YV9hZVVGZGtIVDZ6UWNOT3RJeF92VDVpVUV1Q3cwTlh0ZFN5aEV4Vm5tal81Y0RTVS1TVzNQbHdxNEp4THFnRHJtcWxHY055T09aOXJhdlZzOGZzZ0ln?oc=5",
+      "source": "Schaeffer's Investment Research",
+      "source_tier": 1,
+      "published": "2026-12-03T17:55:08+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.4,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "9788ad3afe882b95",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Annual Meeting 2026: What to Expect on a SpaceX Merger and TSLA Stock",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94V0ZrT0dVTG5abFJWLWhJZ2R0YWo1S3RJR1BVcFl1RTdPemxxSk1rV0s5Y2dBV0F1YUhsOTQ3LTJjOWJvck1nUEJUd0ZKMG1HNFN4Qmw4T0JuejBoeFY3RWpjVk1CcXpKdU9wM2hiTjlGU09ndnhoZGtuaGg3NE0?oc=5",
+      "source": "Barron's",
+      "source_tier": 1,
+      "published": "2026-12-03T17:52:00+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.46,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "4d0f87a2f364f692",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla and SpaceX Race to Strike Merger Deal Before Christmas",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckY4b0w2dGhDR2NjUXV4aDd5WDFxX2tpRlJ5NzlVSzdHall0cTliMTE4ZjRFcFpqV3ZUR0ZtT1ZZM0ZYLVhHeU94bEtWdUthQjFsd1BUR2xMSWxtc1VmWVN0STBYQXhyR1ZnR3dQNGJnRFdoUlp4ei0xRG13cXhOcnZjbS04WEFSUFJWQVZsYVFsaFdKYTdFSEdfOEQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-03T17:34:00+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.76,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "d3e6896b319e6f98",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla, SpaceX Race to Finalize Merger Terms Before Christmas",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc2R2VVlyaC1wWDNST2dRV2x0emdOYVlxZzRjSXRwTS1TckExMXNFb3lBSzUwMXVXM1dtb20tQ0tmZlBXN3FVNVN5ZVRNVXdYOVBGQWlmaTk4WTY0SWIySVVaVjdOYmRYdTNPSEEyc1JFeW55aWdBWmZYS3VzNk5TUFpnN2FtbDNXc05NQkh0SjhBVkVWNFV1aExoU1hNeGZoX1dadTRiWXJ3REg5ZHlRSXNn?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 1,
+      "published": "2026-12-03T16:46:23+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.55,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "59142aee02c7b51c",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+      "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-03T16:44:25+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.58,
+      "detected_at": "2026-12-03T18:19:18+00:00"
+    },
+    {
+      "key": "8b4a15b5691a4062",
+      "symbol": "KLAC",
+      "name": "KLA Corporation",
+      "title": "KLAC climbs nearly 7% after quarterly results top forecasts and new facility opens",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQktmTEVrQmVIOFpiWURCV2syMVBXalRMVWxKUWRJVFZNZ2dzWTViSUhiNFQ5REJ6Wk5qekpHY3hXNmxfblRheVhRSXpSeGpHUnJ3aXBJTW9idXVvWlQyT2tJSkpaRi1UTzV1eXVGLWJRVEt2bndmLXJmQXdkMkZSd3I3N2ViZlZMUlZJSDJVWnQ5X3JNeHc?oc=5",
+      "source": "Traders Union",
+      "source_tier": 1,
+      "published": "2026-12-03T16:23:41+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.93,
+      "detected_at": "2026-12-03T18:19:18+00:00"
     },
     {
       "key": "d8c4945335c3bb49",
@@ -54,142 +343,6 @@
       "age_hours": 0.06,
       "detected_at": "2026-12-03T03:20:40+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_SLV_2026-12-02_reg_surge_t2",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) gains +2.70% to $40.08",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T17:40:47+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T17:40:47+00:00"
-    },
-    {
-      "key": "shock_APLD_2026-12-02_reg_surge_t1",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) gains +3.01% to $15.75",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T17:40:47+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T17:40:47+00:00"
-    },
-    {
-      "key": "shock_CEG_2026-12-02_reg_surge_t1",
-      "symbol": "CEG",
-      "name": "Constellation Energy",
-      "title": "Constellation Energy (CEG) gains +3.45% to $262.19",
-      "url": "https://finance.yahoo.com/quote/CEG",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T17:40:47+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T17:40:47+00:00"
-    },
-    {
-      "key": "shock_CIFR_2026-12-02_reg_surge_t1",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) gains +3.93% to $7.14",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T17:40:47+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T17:40:47+00:00"
-    },
-    {
-      "key": "shock_CRWV_2026-12-02_reg_surge_t1",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) gains +3.63% to $52.88",
-      "url": "https://finance.yahoo.com/quote/CRWV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T17:40:47+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T17:40:47+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-12-02_reg_surge_t1",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) gains +4.44% to $16.48",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T17:40:47+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T17:40:47+00:00"
-    },
-    {
-      "key": "shock_VST_2026-12-02_reg_surge_t1",
-      "symbol": "VST",
-      "name": "Vistra",
-      "title": "Vistra (VST) gains +3.01% to $134.96",
-      "url": "https://finance.yahoo.com/quote/VST",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T17:40:47+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T17:40:47+00:00"
-    },
-    {
-      "key": "shock_WULF_2026-12-02_reg_surge_t1",
-      "symbol": "WULF",
-      "name": "TeraWulf",
-      "title": "TeraWulf (WULF) gains +4.90% to $13.38",
-      "url": "https://finance.yahoo.com/quote/WULF",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T17:40:47+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T17:40:47+00:00"
     },
     {
       "key": "99dd230774a79b30",
@@ -317,24 +470,6 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "c9988ef0f26bee17",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "title": "Astera Labs Slides as Marvell Says UALink Switches Are Over",
-      "url": "https://finance.yahoo.com/technology/ai/articles/astera-labs-slides-marvell-says-170326595.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-02T17:03:26+00:00",
-      "importance": 80.5,
-      "categories": [
-        "contract_partnership",
-        "market_move"
-      ],
-      "age_hours": 0.62,
-      "detected_at": "2026-12-02T17:40:47+00:00",
-      "significance": "CRITICAL"
-    },
-    {
       "key": "bdba576b17458182",
       "symbol": "IREN",
       "name": "IREN Limited",
@@ -426,23 +561,6 @@
       "age_hours": 1.14,
       "detected_at": "2026-12-02T17:40:47+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_AXTI_2026-12-02_reg_drop_t2",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) drops -7.09% to $37.19",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-02T16:18:19+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-02T16:18:19+00:00"
     },
     {
       "key": "a6cbe29eb7c6c5a7",
