@@ -570,6 +570,7 @@
       byId.set(el.dataset.stkSection, el);
     });
     const chartEl = byId.get("chart");
+    const snapEl = $("stkSnapshotCard");
     const wasChartHidden = chartEl ? chartEl.classList.contains("hidden") : false;
     let firstVisibleMarked = false;
     for (const id of prefs.order) {
@@ -580,6 +581,13 @@
       el.classList.toggle("hidden", isHidden);
       el.classList.toggle("is-first-stk-module", !isHidden && !firstVisibleMarked);
       if (!isHidden) firstVisibleMarked = true;
+    }
+    if (snapEl) {
+      if (chartEl && !chartEl.classList.contains("hidden")) {
+        chartEl.insertAdjacentElement("afterend", snapEl);
+      } else {
+        root.prepend(snapEl);
+      }
     }
     if (wasChartHidden && chartEl && !chartEl.classList.contains("hidden") && state.tvRenderBody) {
       requestAnimationFrame(() => state.tvRenderBody?.());
@@ -702,8 +710,17 @@
     if (!btn || state.activeTicker !== sym) return;
     const cnt = getActiveAlertsForSymbol(sym).length;
     btn.classList.toggle("is-on", cnt > 0);
-    const sp = btn.querySelector("span");
-    if (sp) sp.textContent = cnt > 0 ? String(cnt) : "Alert";
+    let badge = btn.querySelector(".stk-icon-badge");
+    if (cnt > 0) {
+      if (!badge) {
+        badge = document.createElement("span");
+        badge.className = "stk-icon-badge";
+        btn.appendChild(badge);
+      }
+      badge.textContent = String(cnt);
+    } else if (badge) {
+      badge.remove();
+    }
   }
 
   function evaluatePriceAlerts(bySymLive) {
@@ -4452,10 +4469,17 @@
       regUsd = regClose - prev;
     }
     const hasExt = facts?.ext_price != null && Number(facts.ext_price) > 0 && facts?.ext_label;
-    const isRegOpen = Boolean(facts?.is_reg_open) || (!hasExt && usMarketSessionLabel() === "MARKET OPEN");
+    const sessNow = usMarketSessionLabel();
+    const isRegOpen = sessNow === "MARKET OPEN";
     const regSessTag = isRegOpen
       ? `<span class="quote-sess-tag live"><span class="sess-dot"></span>Market Open</span>`
-      : `<span class="quote-sess-tag">At Close</span>`;
+      : hasExt
+        ? `<span class="quote-sess-tag">At Close</span>`
+        : sessNow === "PRE-MARKET"
+          ? `<span class="quote-sess-tag pm"><span class="sess-dot"></span>Pre-Market</span>`
+          : sessNow === "AFTER-HOURS"
+            ? `<span class="quote-sess-tag ah"><span class="sess-dot"></span>After-Hours</span>`
+            : `<span class="quote-sess-tag">Market Closed</span>`;
     const regUsdHtml = regUsd != null ? `${fmtSignedDelta(regUsd)} ` : "";
 
     let extBlockHtml = "";
@@ -5070,10 +5094,7 @@
     const legalBarHtml = `
       <div class="pro-legal-bar">
         <a class="pro-legal-chip" href="${esc(balanceUrl)}" target="_blank" rel="noopener">${esc(balanceLabel)} ↗</a>
-        <button type="button" class="pro-legal-chip pro-layout-chip" id="stkPersonalizeBtn" aria-label="Personalize stock page layout">
-          <svg viewBox="0 0 24 24" width="12.5" height="12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
-          <span>Layout</span>
-        </button>
+        ${resolvedNextEarn ? `<span class="pro-legal-meta">Next Earnings · ${esc(resolvedNextEarn)}</span>` : ""}
       </div>`;
 
     // Resolve accurate upcoming & last earnings dates for Stock Hero and Key Metrics
@@ -5102,6 +5123,7 @@
       `
       : "";
 
+    const activeAlertCount = getActiveAlertsForSymbol(t.symbol).length;
     $("stockContent").innerHTML = `
       <div class="stock-hero pro-hero">
         <div class="hero-top">
@@ -5110,7 +5132,6 @@
               <div class="pro-hero-kicker">
                 <span class="pro-sector-link sector-link" data-sector="${esc(t.sector)}">${esc(fmtSector(t.sector))}</span>
                 ${t.sector_etf ? `<span class="muted">· ${esc(t.sector_etf)}</span>` : ""}
-                ${resolvedNextEarn ? `<span class="muted hero-earn-meta">· Earnings ${esc(resolvedNextEarn)}</span>` : ""}
               </div>
               ${stepperHtml}
             </div>
@@ -5120,10 +5141,13 @@
                 <span class="pro-company-name">${esc(t.name)}</span>
               </div>
               <div class="pro-title-actions">
-                <button type="button" class="watch-star-btn watch-hero-btn ${isUserStarred(t.symbol) ? "is-on" : ""}" data-watch-sym="${esc(t.symbol)}" aria-label="Toggle ${esc(t.symbol)} in Watchlist">${isUserStarred(t.symbol) ? "★" : "☆"} <span>Watchlist</span></button>
-                <button type="button" class="stk-alert-pill ${getActiveAlertsForSymbol(t.symbol).length ? "is-on" : ""}" id="stkAlertBtn" aria-label="Set price alert for ${esc(t.symbol)}" title="Price alerts">
-                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-                  <span>${getActiveAlertsForSymbol(t.symbol).length ? `${getActiveAlertsForSymbol(t.symbol).length}` : "Alert"}</span>
+                <button type="button" class="watch-star-btn stk-hero-icon-btn ${isUserStarred(t.symbol) ? "is-on" : ""}" data-watch-sym="${esc(t.symbol)}" aria-label="Toggle ${esc(t.symbol)} in Watchlist" title="${isUserStarred(t.symbol) ? "Remove from Watchlist" : "Add to Watchlist"}">${isUserStarred(t.symbol) ? "★" : "☆"}</button>
+                <button type="button" class="stk-hero-icon-btn stk-alert-icon-btn ${activeAlertCount ? "is-on" : ""}" id="stkAlertBtn" aria-label="Set price alert for ${esc(t.symbol)}" title="Price alerts">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                  ${activeAlertCount ? `<span class="stk-icon-badge">${activeAlertCount}</span>` : ""}
+                </button>
+                <button type="button" class="stk-hero-icon-btn" id="stkPersonalizeBtn" aria-label="Personalize stock page layout" title="Customize page layout">
+                  <svg viewBox="0 0 24 24" width="14.5" height="14.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
                 </button>
               </div>
             </div>
@@ -5132,41 +5156,6 @@
             ${renderDualStockQuoteHtml(facts)}
           </div>
         </div>
-
-        <div class="pro-stat-strip">
-          <div class="pro-stat">
-            <span class="pro-stat-k">Mkt Cap</span>
-            <span class="pro-stat-v" id="stkStatMcap">${fmtCap(val.market_cap)}</span>
-          </div>
-          <div class="pro-stat" ${tipAttr("rsi14")}>
-            <span class="pro-stat-k">RSI 14 <span class="tip-badge">?</span></span>
-            <span class="pro-stat-v ${ind.rsi14 < 30 ? "neg" : ind.rsi14 > 70 ? "pos" : ""}">${fmtNum(ind.rsi14, 1)}</span>
-          </div>
-          <div class="pro-stat" ${tipAttr("vol_ratio")}>
-            <span class="pro-stat-k">Rel Vol <span class="tip-badge">?</span></span>
-            <span class="pro-stat-v" id="stkStatRvol">${fmtNum(ind.vol_ratio_vs_20d, 2)}x</span>
-          </div>
-          <div class="pro-stat" ${tipAttr("rs_spy")}>
-            <span class="pro-stat-k">vs SPY <span class="tip-badge">?</span></span>
-            <span class="pro-stat-v ${clsPct(rsSpy21)}">${fmtPct(rsSpy21, 1)}</span>
-          </div>
-          <div class="pro-stat" ${tipAttr("updown_vol")}>
-            <span class="pro-stat-k">20d U/D <span class="tip-badge">?</span></span>
-            <span class="pro-stat-v ${ind.updown_volume_20d != null ? (ind.updown_volume_20d >= 1.2 ? "pos" : ind.updown_volume_20d <= 0.8 ? "neg" : "") : ""}">${fmtNum(ind.updown_volume_20d, 2)}x</span>
-          </div>
-          <div class="pro-stat" id="stkStatScoreWrap" ${notableScoreTipAttr(t)}>
-            <span class="pro-stat-k">Score <span class="tip-badge">?</span></span>
-            <span class="pro-stat-v" id="stkStatScore">${fmtNum(t.notable?.score, 0)}<span class="muted">/100</span></span>
-          </div>
-        </div>
-
-        ${activeSignals.length ? `
-        <div class="hero-tags" style="margin-top:10px">
-          ${activeSignals.map((s) => `<span class="tag ${s.cls}">${esc(s.text)}</span>`).join("")}
-        </div>` : ""}
-        ${legalBarHtml}
-        ${rangeHtml}
-        ${renderCompanyProfileHtml(t)}
       </div>
 
       <div id="stockModulesRoot" class="stk-modules-root">
@@ -5176,6 +5165,42 @@
             <div id="chartBody"></div>
           </div>
         </div>` : ""}
+
+        <div class="stk-snapshot-card" id="stkSnapshotCard">
+          <div class="pro-stat-strip">
+            <div class="pro-stat">
+              <span class="pro-stat-k">Mkt Cap</span>
+              <span class="pro-stat-v" id="stkStatMcap">${fmtCap(val.market_cap)}</span>
+            </div>
+            <div class="pro-stat" ${tipAttr("rsi14")}>
+              <span class="pro-stat-k">RSI 14 <span class="tip-badge">?</span></span>
+              <span class="pro-stat-v ${ind.rsi14 < 30 ? "neg" : ind.rsi14 > 70 ? "pos" : ""}">${fmtNum(ind.rsi14, 1)}</span>
+            </div>
+            <div class="pro-stat" ${tipAttr("vol_ratio")}>
+              <span class="pro-stat-k">Rel Vol <span class="tip-badge">?</span></span>
+              <span class="pro-stat-v" id="stkStatRvol">${fmtNum(ind.vol_ratio_vs_20d, 2)}x</span>
+            </div>
+            <div class="pro-stat" ${tipAttr("rs_spy")}>
+              <span class="pro-stat-k">vs SPY <span class="tip-badge">?</span></span>
+              <span class="pro-stat-v ${clsPct(rsSpy21)}">${fmtPct(rsSpy21, 1)}</span>
+            </div>
+            <div class="pro-stat" ${tipAttr("updown_vol")}>
+              <span class="pro-stat-k">20d U/D <span class="tip-badge">?</span></span>
+              <span class="pro-stat-v ${ind.updown_volume_20d != null ? (ind.updown_volume_20d >= 1.2 ? "pos" : ind.updown_volume_20d <= 0.8 ? "neg" : "") : ""}">${fmtNum(ind.updown_volume_20d, 2)}x</span>
+            </div>
+            <div class="pro-stat" id="stkStatScoreWrap" ${notableScoreTipAttr(t)}>
+              <span class="pro-stat-k">Score <span class="tip-badge">?</span></span>
+              <span class="pro-stat-v" id="stkStatScore">${fmtNum(t.notable?.score, 0)}<span class="muted">/100</span></span>
+            </div>
+          </div>
+          ${activeSignals.length ? `
+          <div class="hero-tags stk-signal-tags">
+            ${activeSignals.map((s) => `<span class="tag ${s.cls}">${esc(s.text)}</span>`).join("")}
+          </div>` : ""}
+          ${rangeHtml}
+          ${legalBarHtml}
+          ${renderCompanyProfileHtml(t)}
+        </div>
 
         <div class="stk-module" data-stk-section="scenarios">
           <div class="section-header" id="stk-scenarios">
@@ -7672,26 +7697,47 @@
     return null;
   }
 
+  const US_MARKET_HOLIDAYS = new Set([
+    // 2025
+    "2025-01-01", "2025-01-20", "2025-02-17", "2025-04-18", "2025-05-26",
+    "2025-06-19", "2025-07-04", "2025-09-01", "2025-11-27", "2025-12-25",
+    // 2026
+    "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25",
+    "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
+    // 2027
+    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31",
+    "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24",
+    // 2028
+    "2028-01-01", "2028-01-17", "2028-02-21", "2028-04-14", "2028-05-29",
+    "2028-06-19", "2028-07-04", "2028-09-04", "2028-11-23", "2028-12-25",
+  ]);
+
   function usMarketSessionLabel() {
     try {
+      const now = new Date();
       const parts = new Intl.DateTimeFormat("en-US", {
         timeZone: "America/New_York",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
         weekday: "short",
         hour: "numeric",
         minute: "numeric",
         hour12: false,
-      }).formatToParts(new Date());
+      }).formatToParts(now);
       const map = Object.fromEntries(parts.map((p) => [p.type, p.value]));
-      if (map.weekday === "Sat" || map.weekday === "Sun") return "OFF-MARKET";
+      if (map.weekday === "Sat" || map.weekday === "Sun") return "MARKET CLOSED";
+      const etIso = `${map.year}-${map.month}-${map.day}`;
+      if (US_MARKET_HOLIDAYS.has(etIso)) return "MARKET CLOSED";
       const h = Number(map.hour || 0) % 24;
       const m = Number(map.minute || 0);
       const mins = h * 60 + m;
       if (mins >= 240 && mins < 570) return "PRE-MARKET";
       if (mins >= 570 && mins < 960) return "MARKET OPEN";
       if (mins >= 960 && mins < 1200) return "AFTER-HOURS";
-      return "OVERNIGHT";
+      return "MARKET CLOSED";
     } catch {
-      return "LIVE";
+      return "MARKET CLOSED";
     }
   }
 
@@ -8509,7 +8555,7 @@
             const regLow = lV && lV > 0 ? lV : regClose;
             const vol = Math.max(0, Math.round(parseCleanNum(item?.volume) || 0));
             const mktStatus = String(item?.curmktstatus || "").toUpperCase();
-            const isRegOpen = mktStatus === "REG_MKT";
+            const isRegOpen = usMarketSessionLabel() === "MARKET OPEN";
             const ltStr = String(item?.last_time || "");
             const regBarIso = ltStr.length >= 10 && ltStr[4] === "-" ? ltStr.slice(0, 10) : null;
 

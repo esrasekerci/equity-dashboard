@@ -1217,6 +1217,90 @@ body::before {
   flex-shrink: 0;
   flex-wrap: nowrap;
 }
+.stk-hero-icon-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.12s ease, border-color 0.14s ease, color 0.14s ease, background 0.14s ease;
+}
+.stk-hero-icon-btn:active {
+  transform: scale(0.92);
+}
+@media (hover: hover) {
+  .stk-hero-icon-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+}
+.stk-hero-icon-btn.is-on {
+  color: var(--accent);
+  border-color: rgba(240, 185, 11, 0.48);
+  background: rgba(240, 185, 11, 0.12);
+}
+.stk-icon-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #050608;
+  font-size: 9.5px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+.stk-snapshot-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-top: 12px;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.stk-snapshot-card .pro-stat-strip {
+  margin-top: 0;
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+}
+.stk-signal-tags {
+  margin-top: 10px;
+  gap: 6px;
+}
+.stk-signal-tags .tag {
+  font-size: 11.2px;
+  line-height: 1.35;
+  padding: 5px 10px;
+  border-radius: 9px;
+}
+.pro-legal-meta {
+  font-size: 11.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
 .stock-title { font-size: 24px; font-weight: 800; margin: 0; letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .stock-company { font-size: 14px; color: var(--muted); margin-top: 2px; }
 .stock-price-box { text-align: right; }
@@ -1983,19 +2067,21 @@ body::before {
   .two-col { grid-template-columns: minmax(0, 1fr); }
   .kv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-  .hero-top { flex-direction: column; align-items: stretch; gap: 10px; }
+  .pro-hero { padding: 13px 14px; border-radius: 15px; margin-bottom: 10px; }
+  .hero-top { flex-direction: column; align-items: stretch; gap: 8px; }
   .hero-main-col { flex: none; width: 100%; }
-  .pro-hero-kicker-row { align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 6px; }
-  .pro-hero-kicker { margin-bottom: 0; font-size: 11px; gap: 5px; }
-  .pro-title-row { justify-content: space-between; align-items: center; gap: 8px; }
-  .pro-title-id { flex: 1 1 auto; min-width: 0; }
-  .pro-company-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; font-size: 13.5px; }
-  .pro-title-actions { gap: 6px; }
-  .pro-title-actions .watch-hero-btn,
-  .pro-title-actions .stk-alert-pill { height: 29px; padding: 0 10px; font-size: 11.5px; }
-  .stock-price-box { text-align: left; margin-top: 2px; width: 100%; padding-top: 8px; border-top: 1px solid var(--border); }
-  .stock-title { font-size: 22px; }
-  .stock-price { font-size: 25px; }
+  .pro-hero-kicker-row { align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 4px; }
+  .pro-hero-kicker { margin-bottom: 0; font-size: 10.8px; gap: 5px; }
+  .pro-title-row { justify-content: space-between; align-items: center; gap: 8px; flex-wrap: nowrap; }
+  .pro-title-id { flex: 1 1 0%; min-width: 0; flex-wrap: nowrap; overflow: hidden; }
+  .pro-company-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; font-size: 13.5px; }
+  .pro-title-actions { gap: 6px; flex-shrink: 0; }
+  .stk-hero-icon-btn { width: 33px; height: 33px; border-radius: 10px; }
+  .stock-price-box { text-align: left; margin-top: 0; width: 100%; padding-top: 7px; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+  .stock-title { font-size: 23px; flex-shrink: 0; }
+  .stock-price { font-size: 27px; }
+  .chart-card.pro-card { padding: 11px 12px; border-radius: 15px; }
+  .stk-snapshot-card { padding: 13px 13px; border-radius: 15px; margin-top: 10px; }
   .pro-about-top { gap: 8px; }
   .pro-about-meta { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 }
