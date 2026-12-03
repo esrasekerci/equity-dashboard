@@ -5105,23 +5105,27 @@
     $("stockContent").innerHTML = `
       <div class="stock-hero pro-hero">
         <div class="hero-top">
-          <div style="min-width:0;flex:1">
+          <div class="hero-main-col">
             <div class="pro-hero-kicker-row">
               <div class="pro-hero-kicker">
                 <span class="pro-sector-link sector-link" data-sector="${esc(t.sector)}">${esc(fmtSector(t.sector))}</span>
                 ${t.sector_etf ? `<span class="muted">· ${esc(t.sector_etf)}</span>` : ""}
-                ${resolvedNextEarn ? `<span class="muted">· Next Earnings ${esc(resolvedNextEarn)}</span>` : ""}
+                ${resolvedNextEarn ? `<span class="muted hero-earn-meta">· Earnings ${esc(resolvedNextEarn)}</span>` : ""}
               </div>
               ${stepperHtml}
             </div>
             <div class="pro-title-row">
-              <h1 class="stock-title">${esc(t.symbol)}</h1>
-              <span class="pro-company-name">${esc(t.name)}</span>
-              <button type="button" class="watch-star-btn watch-hero-btn ${isUserStarred(t.symbol) ? "is-on" : ""}" data-watch-sym="${esc(t.symbol)}" aria-label="Toggle ${esc(t.symbol)} in Watchlist">${isUserStarred(t.symbol) ? "★" : "☆"} <span>Watchlist</span></button>
-              <button type="button" class="stk-alert-pill ${getActiveAlertsForSymbol(t.symbol).length ? "is-on" : ""}" id="stkAlertBtn" aria-label="Set price alert for ${esc(t.symbol)}" title="Price alerts">
-                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-                <span>${getActiveAlertsForSymbol(t.symbol).length ? `${getActiveAlertsForSymbol(t.symbol).length}` : "Alert"}</span>
-              </button>
+              <div class="pro-title-id">
+                <h1 class="stock-title">${esc(t.symbol)}</h1>
+                <span class="pro-company-name">${esc(t.name)}</span>
+              </div>
+              <div class="pro-title-actions">
+                <button type="button" class="watch-star-btn watch-hero-btn ${isUserStarred(t.symbol) ? "is-on" : ""}" data-watch-sym="${esc(t.symbol)}" aria-label="Toggle ${esc(t.symbol)} in Watchlist">${isUserStarred(t.symbol) ? "★" : "☆"} <span>Watchlist</span></button>
+                <button type="button" class="stk-alert-pill ${getActiveAlertsForSymbol(t.symbol).length ? "is-on" : ""}" id="stkAlertBtn" aria-label="Set price alert for ${esc(t.symbol)}" title="Price alerts">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                  <span>${getActiveAlertsForSymbol(t.symbol).length ? `${getActiveAlertsForSymbol(t.symbol).length}` : "Alert"}</span>
+                </button>
+              </div>
             </div>
           </div>
           <div class="stock-price-box" id="stockPriceBox">
