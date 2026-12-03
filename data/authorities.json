@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:20:40+00:00",
+  "updated_at": "2026-12-03T19:47:22+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -69,19 +69,6 @@
     {
       "agency": "Treasury / OFAC",
       "title": "Notice of OFAC Sanctions Action",
-      "url": "https://www.federalregister.gov/documents/2026/11/23/2026-23785/notice-of-ofac-sanctions-action",
-      "published": "2026-11-23T00:00:00+00:00",
-      "source": "Treasury / OFAC",
-      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the name of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject t",
-      "categories": [
-        "OFAC Sanctions",
-        "energy"
-      ],
-      "sector": "energy"
-    },
-    {
-      "agency": "Treasury / OFAC",
-      "title": "Notice of OFAC Sanctions Action",
       "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23908/notice-of-ofac-sanctions-action",
       "published": "2026-11-24T00:00:00+00:00",
       "source": "Treasury / OFAC",
@@ -133,9 +120,9 @@
     },
     {
       "agency": "White House",
-      "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
-      "published": "2026-12-02T00:00:00+00:00",
+      "title": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade",
+      "published": "2026-12-03T00:00:00+00:00",
       "source": "White House",
       "summary": "",
       "categories": [
@@ -146,9 +133,9 @@
     },
     {
       "agency": "White House",
-      "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
-      "published": "2026-12-02T00:00:00+00:00",
+      "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
+      "published": "2026-12-03T00:00:00+00:00",
       "source": "White House",
       "summary": "",
       "categories": [
@@ -158,17 +145,30 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "DOJ",
-      "title": "Salem Man Pleads Guilty in Firebombing Attack on Tesla Dealership",
-      "url": "https://www.justice.gov/opa/pr/salem-man-pleads-guilty-firebombing-attack-tesla-dealership",
-      "published": "2026-12-02T12:00:00+00:00",
-      "source": "DOJ Official",
-      "summary": "A Salem man pleaded guilty today to an arson charge for carrying out a pre-dawn firebombing attack on a Tesla sales and service center in Salem, Oregon, last year using multiple Molotov cocktails, damaging seven vehicles, and causing at least $500,000 in losses.",
+      "agency": "FTC",
+      "title": "FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+      "published": "2026-11-25T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "The Federal Trade Commission has finalized an order resolving antitrust concerns related to a stock purchase agreement between two of the largest firearm manufacturers, Beretta Holding S.A. and Sturm, Ruger & Co. Inc., by prohibiting anticompetitive entanglements between the two companies. View Press Release",
       "categories": [
-        "DOJ Declaration",
-        "antitrust_legal"
+        "FTC Declaration",
+        "antitrust_tech"
       ],
-      "sector": "antitrust_legal"
+      "sector": "antitrust_tech"
+    },
+    {
+      "agency": "FTC",
+      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "Lawsuit would prevent top players in uniform rental and laundry services market from combining, resulting in higher prices, poorer service The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, rais",
+      "categories": [
+        "FTC Declaration",
+        "antitrust_tech"
+      ],
+      "sector": "antitrust_tech"
     },
     {
       "agency": "NHTSA",
@@ -223,19 +223,6 @@
       "sector": "power_utilities"
     },
     {
-      "agency": "Commerce / BIS",
-      "title": "Addressing Remote Access to Advanced Semiconductors",
-      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
-      "published": "2026-11-19T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, Industry and Security Bureau)",
-      "summary": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remot",
-      "categories": [
-        "Export controls",
-        "Rule"
-      ],
-      "sector": "macro_policy"
-    },
-    {
       "agency": "Federal Communications Commission",
       "title": "Auction of Flexible-Use Licenses in the Upper C-Band for Next-Generation Wireless Services; Notice and Filing Requirements, Minimum Opening Bids, Upfront Payments, and Other Procedures for Auction 115; Bidding Scheduled To Begin April 27, 2027",
       "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24013/auction-of-flexible-use-licenses-in-the-upper-c-band-for-next-generation-wireless-services-notice",
@@ -275,25 +262,64 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Environmental Protection Agency",
-      "title": "Air Plan Approval; Oklahoma; Regional Haze Plan for the First Implementation Revision; Revision to State Implementation Plan and Requirements",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24426/air-plan-approval-oklahoma-regional-haze-plan-for-the-first-implementation-revision-revision-to",
-      "published": "2026-12-02T00:00:00+00:00",
-      "source": "Federal Register (Environmental Protection Agency)",
-      "summary": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is approving the State implementation plan (SIP) revision submitted by the State of Oklahoma on March 12, 2026, (Oklahoma's 2026 SIP submission) for the regional haze program's first implementation (planning) period. Oklahoma's 2026 SIP submission revises previously approved source-specific requiremen",
+      "agency": "Trade Representative, Office of United States",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "Federal Register (Trade Representative, Office of United States)",
+      "summary": "The United States Trade Representative (Trade Representative) has determined that Taiwan's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represen",
       "categories": [
-        "Tariffs & trade",
-        "Rule"
+        "Export controls",
+        "Notice"
       ],
       "sector": "macro_policy"
     },
     {
-      "agency": "US ITC",
-      "title": "Wooden Fence Components From China; Determinations",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24415/wooden-fence-components-from-china-determinations",
-      "published": "2026-12-02T00:00:00+00:00",
-      "source": "Federal Register (International Trade Commission)",
-      "summary": "",
+      "agency": "Trade Representative, Office of United States",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "Federal Register (Trade Representative, Office of United States)",
+      "summary": "The United States Trade Representative (Trade Representative) has determined that Korea's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represent",
+      "categories": [
+        "Export controls",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Trade Representative, Office of United States",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "Federal Register (Trade Representative, Office of United States)",
+      "summary": "The United States Trade Representative (Trade Representative) has determined that India's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represent",
+      "categories": [
+        "Export controls",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Trade Representative, Office of United States",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "Federal Register (Trade Representative, Office of United States)",
+      "summary": "The United States Trade Representative (Trade Representative) has determined that China's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represent",
+      "categories": [
+        "Export controls",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Trade Representative, Office of United States",
+      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "Federal Register (Trade Representative, Office of United States)",
+      "summary": "The United States Trade Representative (Trade Representative) has determined that Cambodia's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Repres",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -302,24 +328,11 @@
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Certain Steel Wheels From the People's Republic of China: Preliminary Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24377/certain-steel-wheels-from-the-peoples-republic-of-china-preliminary-affirmative-determination-of",
-      "published": "2026-12-02T00:00:00+00:00",
+      "title": "Certain Lined Paper Products From India: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24557/certain-lined-paper-products-from-india-preliminary-results-and-rescission-in-part-of-countervailing",
+      "published": "2026-12-03T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that imports of certain steel wheels (steel wheels), completed in Thailand using hot-rolled steel (HRS) produced in the People's Republic of China (China), are circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on steel wheels from China. Interested parties are invited to comment on this preliminary deter",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Certain Stainless Steel Plate in Coils From Taiwan: Final Results of Antidumping Duty Administrative Review; 2024-2025",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24376/certain-stainless-steel-plate-in-coils-from-taiwan-final-results-of-antidumping-duty-administrative",
-      "published": "2026-12-02T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) determines that Yuan Long Stainless Steel Corporation (Yuan Long) sold certain stainless steel plate in coils (SSPC) from Taiwan at less than normal value (NV) during the period of review (POR) May 1, 2024, through April 30, 2025.",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Super Impex, a producer and exporter of certain lined paper products (lined paper) from India. The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to one company. Interested parties are invit",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -328,40 +341,40 @@
     },
     {
       "agency": "DOJ",
-      "title": "Richard G. Kantwill, D.D.S.; Decision and Order",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24431/richard-g-kantwill-dds-decision-and-order",
-      "published": "2026-12-02T00:00:00+00:00",
-      "source": "Federal Register (Justice Department, Drug Enforcement Administration)",
-      "summary": "",
-      "categories": [
-        "Sanctions",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "DOJ",
-      "title": "Krista J. Blackstone, P.A.; Decision and Order",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24430/krista-j-blackstone-pa-decision-and-order",
-      "published": "2026-12-02T00:00:00+00:00",
-      "source": "Federal Register (Justice Department, Drug Enforcement Administration)",
-      "summary": "",
-      "categories": [
-        "Sanctions",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Merit Systems Protection Board",
-      "title": "Revising Requirements for Attorney Fee Awards",
-      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24397/revising-requirements-for-attorney-fee-awards",
-      "published": "2026-12-02T00:00:00+00:00",
-      "source": "Federal Register (Merit Systems Protection Board)",
-      "summary": "The Merit Systems Protection Board (MSPB or \"Board\") is proposing amendments to its regulations governing attorney fee awards. The purposes of the proposed rule are to: define by regulation, for the first time, the circumstances in which a fee award is \"warranted in the interest of justice\" under 5 U.S.C. 7701(g)(1); and revise the evidence a movant must submit to support a fee petition in all att",
+      "title": "Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "Federal Register (Justice Department)",
+      "summary": "The Department of Justice (\"Department\") proposes to amend regulations setting forth national standards for adult prisons and jails, lockups, community confinement facilities, and juvenile facilities that were issued by the Department in 2012 pursuant to the Prison Rape Elimination Act of 2003. The proposed rule would amend the national standards to eliminate gender ideology; ensure the safety, pr",
       "categories": [
         "Sanctions",
         "Proposed Rule"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Treasury / OFAC",
+      "title": "Notice of OFAC Sanctions Action",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24511/notice-of-ofac-sanctions-action",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "Federal Register (Treasury Department, Foreign Assets Control Office)",
+      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the name of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject to U.S. jurisdiction of these persons are",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Certain Steel Grating From the People's Republic of China: Continuation of Antidumping Duty Order",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24454/certain-steel-grating-from-the-peoples-republic-of-china-continuation-of-antidumping-duty-order",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revocation of the antidumping duty (AD) order on certain steel grating (steel grating) from the People's Republic of China (China) would likely lead to the continuation or recurrence of dumping, and material injury to an industry in the United States, Commerce is p",
+      "categories": [
+        "Sanctions",
+        "Notice"
       ],
       "sector": "macro_policy"
     }
