@@ -1,160 +1,245 @@
 {
-  "updated_at": "2026-12-04T10:24:19+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-04T18:27:15+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_AXTI_2026-12-04_pre-market_drop_t2",
+      "key": "shock_AMD_2026-12-04_reg_drop_t3",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) drops -8.27% to $449.85",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T18:27:15+00:00"
+    },
+    {
+      "key": "shock_APLD_2026-12-04_reg_drop_t3",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) drops -9.46% to $14.64",
+      "url": "https://finance.yahoo.com/quote/APLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T18:27:15+00:00"
+    },
+    {
+      "key": "shock_ARM_2026-12-04_reg_drop_t3",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) drops -8.72% to $163.98",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T18:27:15+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-04_reg_drop_t3",
       "symbol": "AXTI",
       "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) drops -6.50% to $38.68 (Pre-Market)",
+      "title": "AXT Inc (AXTI) drops -9.26% to $37.54",
       "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-04T10:24:19+00:00",
-      "importance": 85.0,
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-04T10:24:19+00:00"
+      "detected_at": "2026-12-04T18:27:15+00:00"
     },
     {
-      "key": "shock_PAAS_2026-12-04_pre-market_drop_t2",
-      "symbol": "PAAS",
-      "name": "Pan American Silver",
-      "title": "Pan American Silver (PAAS) drops -5.54% to $33.60 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/PAAS",
-      "source": "Live Market Tape (Pre-Market)",
+      "key": "shock_CRWV_2026-12-04_reg_drop_t3",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) drops -11.84% to $48.16",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-04T10:24:19+00:00",
-      "importance": 85.0,
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-04T10:24:19+00:00"
+      "detected_at": "2026-12-04T18:27:15+00:00"
     },
     {
-      "key": "shock_QQQ_2026-12-04_pre-market_drop_t1",
-      "symbol": "QQQ",
-      "name": "QQQ",
-      "title": "QQQ (QQQ) drops -1.77% to $660.27 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/QQQ",
-      "source": "Live Market Tape (Pre-Market)",
+      "key": "shock_IREN_2026-12-04_reg_drop_t3",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) drops -10.31% to $14.62",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-04T10:24:19+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-04T10:24:19+00:00"
+      "detected_at": "2026-12-04T18:27:15+00:00"
     },
     {
-      "key": "shock_AVGO_2026-12-04_pre-market_drop_t1",
+      "key": "shock_NBIS_2026-12-04_reg_drop_t3",
+      "symbol": "NBIS",
+      "name": "Nebius Group",
+      "title": "Nebius Group (NBIS) drops -11.07% to $102.14",
+      "url": "https://finance.yahoo.com/quote/NBIS",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T18:27:15+00:00"
+    },
+    {
+      "key": "shock_OKLO_2026-12-04_reg_drop_t3",
+      "symbol": "OKLO",
+      "name": "Oklo",
+      "title": "Oklo (OKLO) drops -8.93% to $20.69",
+      "url": "https://finance.yahoo.com/quote/OKLO",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T18:27:15+00:00"
+    },
+    {
+      "key": "shock_ORCL_2026-12-04_reg_drop_t3",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "title": "Oracle (ORCL) drops -9.71% to $97.23",
+      "url": "https://finance.yahoo.com/quote/ORCL",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T18:27:15+00:00"
+    },
+    {
+      "key": "shock_WULF_2026-12-04_reg_drop_t3",
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "title": "TeraWulf (WULF) drops -13.33% to $11.18",
+      "url": "https://finance.yahoo.com/quote/WULF",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T18:27:15+00:00"
+    },
+    {
+      "key": "shock_AVGO_2026-12-04_reg_drop_t3",
       "symbol": "AVGO",
       "name": "Broadcom",
-      "title": "Broadcom (AVGO) drops -3.87% to $330.75 (Pre-Market)",
+      "title": "Broadcom (AVGO) drops -7.76% to $317.37",
       "url": "https://finance.yahoo.com/quote/AVGO",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-04T10:24:19+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 94.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-04T10:24:19+00:00"
+      "detected_at": "2026-12-04T18:27:15+00:00"
     },
     {
-      "key": "shock_NVDA_2026-12-04_pre-market_drop_t1",
+      "key": "shock_NVDA_2026-12-04_reg_drop_t3",
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "title": "NVIDIA (NVDA) drops -3.61% to $145.13 (Pre-Market)",
+      "title": "NVIDIA (NVDA) drops -7.56% to $139.19",
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-04T10:24:19+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
+      "published": "2026-12-04T18:27:15+00:00",
+      "importance": 94.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-04T10:24:19+00:00"
+      "detected_at": "2026-12-04T18:27:15+00:00"
     },
     {
-      "key": "shock_TSM_2026-12-04_pre-market_drop_t1",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "Taiwan Semiconductor (TSM) drops -3.81% to $361.71 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/TSM",
-      "source": "Live Market Tape (Pre-Market)",
+      "key": "cbae74b4aee2e82f",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "title": "SEC Form 8-K Material Current Report filed by Bank of America (Filed:  2026-12-04  AccNo:  0001888524-26-022407  Size:  16 KB\n Item 6.04: Failure to Make)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1687031/000188852426022407/0001888524-26-022407-index.htm",
+      "source": "SEC EDGAR 8-K",
       "source_tier": 1,
-      "published": "2026-12-04T10:24:19+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
+      "published": "2026-12-04T14:54:40+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
       "categories": [
-        "market_move"
+        "sec_8k"
       ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T10:24:19+00:00"
+      "age_hours": 0.05,
+      "detected_at": "2026-12-04T18:27:15+00:00"
     },
     {
-      "key": "shock_ADI_2026-12-04_pre-market_drop_t1",
-      "symbol": "ADI",
-      "name": "Analog Devices",
-      "title": "Analog Devices (ADI) drops -3.59% to $352.76 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ADI",
-      "source": "Live Market Tape (Pre-Market)",
+      "key": "d0e208cc292957d8",
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "title": "SEC Form 8-K Material Current Report filed by Johnson & Johnson (Filed:  2026-12-04  AccNo:  0001171843-26-007902  Size:  224 KB\n Item 7.01: Regulation FD)",
+      "url": "https://www.sec.gov/Archives/edgar/data/788329/000117184326007902/0001171843-26-007902-index.htm",
+      "source": "SEC EDGAR 8-K",
       "source_tier": 1,
-      "published": "2026-12-04T10:24:19+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-04T13:39:07+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
       "categories": [
-        "market_move"
+        "sec_8k"
       ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T10:24:19+00:00"
-    },
-    {
-      "key": "shock_AEM_2026-12-04_pre-market_drop_t1",
-      "symbol": "AEM",
-      "name": "Agnico Eagle Mines",
-      "title": "Agnico Eagle Mines (AEM) drops -3.26% to $172.96 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AEM",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-04T10:24:19+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T10:24:19+00:00"
-    },
-    {
-      "key": "e3e08651791bc59a",
-      "symbol": "PANW",
-      "name": "Palo Alto Networks",
-      "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-      "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-04T10:12:42+00:00",
-      "importance": 63.6,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.19,
-      "detected_at": "2026-12-04T10:24:19+00:00",
-      "significance": "HIGH"
+      "age_hours": 0.05,
+      "detected_at": "2026-12-04T18:27:15+00:00"
     },
     {
       "key": "485d6c14315ad9e6",
@@ -209,24 +294,6 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "a8a5d925b45d94bd",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.",
-      "url": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops.-it%E2%80%99s-more.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-04T09:50:00+00:00",
-      "importance": 73.0,
-      "categories": [
-        "market_move",
-        "management"
-      ],
-      "age_hours": 0.57,
-      "detected_at": "2026-12-04T10:24:19+00:00",
-      "significance": "HIGH"
-    },
-    {
       "key": "50e5074128add8aa",
       "symbol": "WMT",
       "name": "Walmart",
@@ -243,40 +310,6 @@
       "age_hours": 0.61,
       "detected_at": "2026-12-04T10:24:19+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_AXTI_2026-12-04_pre-market_drop_t3",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) drops -8.07% to $38.03 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-04T09:46:38+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T09:46:38+00:00"
-    },
-    {
-      "key": "shock_GLD_2026-12-04_pre-market_drop_t2",
-      "symbol": "GLD",
-      "name": "SPDR Gold Shares",
-      "title": "SPDR Gold Shares (GLD) drops -2.74% to $333.43 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/GLD",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-04T09:46:38+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T09:46:38+00:00"
     },
     {
       "key": "c22626cdccdd2870",
