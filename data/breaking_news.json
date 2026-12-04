@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-03T19:47:22+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-04T05:00:54+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "90d27526de0e4393",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWxCQ3NKdm5iQ0ZwbG1wXzdwTHgycUJYNG1KcWZ6WHVVdjlJRTJxUHUyYW1UMVRSM3FBUDYtcTlSbEVudWluVG1zMjg4bUhuV0dTaU5fR1BDYzVES0FjZFNFY1dRNHZDUWJnblJZYnI5d0V3WkpERllJRlpjWXJncldBdW5pd0Nzby00MGR2d0JOa0MxSEMwQXhwOS1QR2wwTHRsWS1uT0hHSjdpYTlySGg5MA?oc=5",
+      "source": "Bloomberg.com",
+      "source_tier": 1,
+      "published": "2026-12-04T02:18:00+00:00",
+      "importance": 100.0,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 2.72,
+      "detected_at": "2026-12-04T05:00:54+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "shock_GLD_2026-12-03_reg_surge_t2",
       "symbol": "GLD",
@@ -211,24 +229,6 @@
       "age_hours": 0.66,
       "detected_at": "2026-12-03T19:47:22+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "f3e3a8775caee03e",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday",
-      "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/trump-set-to-attend-chip-plant-groundbreaking-friday-cn8S5bGwXcgF4y7u41Jt?siteid=yhoof2&yptr=yahoo",
-      "source": "The Wall Street Journal",
-      "source_tier": 1,
-      "published": "2026-12-03T18:55:51+00:00",
-      "importance": 69.4,
-      "categories": [
-        "supply_chain_producers",
-        "contract_partnership"
-      ],
-      "age_hours": 0.86,
-      "detected_at": "2026-12-03T19:47:22+00:00",
-      "significance": "HIGH"
     },
     {
       "key": "172da2b8aed4277c",
@@ -666,23 +666,6 @@
       "significance": "HIGH"
     },
     {
-      "key": "249ba77da7d26df1",
-      "symbol": "KO",
-      "name": "Coca-Cola",
-      "title": "Hershey’s $2.8 Billion Bet on Built Expands Its Functional Snacking Push",
-      "url": "https://www.wsj.com/cmo-today/hersheys-2-8-billion-bet-on-built-expands-its-functional-snacking-push-0b2f80f6?siteid=yhoof2&yptr=yahoo",
-      "source": "The Wall Street Journal",
-      "source_tier": 1,
-      "published": "2026-12-03T14:25:00+00:00",
-      "importance": 64.3,
-      "categories": [
-        "earnings_guidance"
-      ],
-      "age_hours": 5.37,
-      "detected_at": "2026-12-03T19:47:22+00:00",
-      "significance": "HIGH"
-    },
-    {
       "key": "b036f9255f16e33b",
       "symbol": "GS",
       "name": "Goldman Sachs",
@@ -736,22 +719,6 @@
       "age_hours": 0.06,
       "detected_at": "2026-12-03T03:20:40+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "40ccc85ffa19a5a0",
-      "symbol": "AXP",
-      "name": "American Express",
-      "title": "8-K filed 2026-12-03 - Item 5.02: Officer/director departure, appointment or compensation; Item 7.01: Regulation FD disclosure",
-      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/axp-20261202.htm",
-      "source": "SEC EDGAR 8-K",
-      "source_tier": 1,
-      "published": "2026-12-03T00:00:00+00:00",
-      "importance": 90.0,
-      "categories": [
-        "sec_8k"
-      ],
-      "age_hours": 19.79,
-      "detected_at": "2026-12-03T19:47:22+00:00"
     },
     {
       "key": "99dd230774a79b30",
