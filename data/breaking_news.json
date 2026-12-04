@@ -1,8 +1,212 @@
 {
-  "updated_at": "2026-12-04T05:00:54+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-04T09:46:38+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_AXTI_2026-12-04_pre-market_drop_t3",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -8.07% to $38.03 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_GLD_2026-12-04_pre-market_drop_t2",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "SPDR Gold Shares (GLD) drops -2.74% to $333.43 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/GLD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_SLV_2026-12-04_pre-market_drop_t2",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) drops -5.92% to $39.07 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_AMAT_2026-12-04_pre-market_drop_t2",
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "title": "Applied Materials (AMAT) drops -5.24% to $326.04 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AMAT",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_AMD_2026-12-04_pre-market_drop_t2",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) drops -6.20% to $460.00 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_APLD_2026-12-04_pre-market_drop_t2",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) drops -5.81% to $15.23 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/APLD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_ARM_2026-12-04_pre-market_drop_t2",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) drops -6.97% to $167.11 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-12-04_pre-market_drop_t2",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) drops -6.09% to $6.94 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_CRWV_2026-12-04_pre-market_drop_t2",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) drops -7.20% to $50.69 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_DELL_2026-12-04_pre-market_drop_t2",
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "title": "Dell Technologies (DELL) drops -5.19% to $356.65 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/DELL",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_GEV_2026-12-04_pre-market_drop_t2",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "title": "GE Vernova (GEV) drops -5.75% to $793.00 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/GEV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
+    {
+      "key": "shock_INTC_2026-12-04_pre-market_drop_t2",
+      "symbol": "INTC",
+      "name": "Intel",
+      "title": "Intel (INTC) drops -5.72% to $59.45 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/INTC",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-04T09:46:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-04T09:46:38+00:00"
+    },
     {
       "key": "90d27526de0e4393",
       "symbol": "AI / DATA CENTERS",
@@ -20,142 +224,6 @@
       "age_hours": 2.72,
       "detected_at": "2026-12-04T05:00:54+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_GLD_2026-12-03_reg_surge_t2",
-      "symbol": "GLD",
-      "name": "SPDR Gold Shares",
-      "title": "SPDR Gold Shares (GLD) gains +2.73% to $344.57",
-      "url": "https://finance.yahoo.com/quote/GLD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T19:47:22+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T19:47:22+00:00"
-    },
-    {
-      "key": "shock_APP_2026-12-03_reg_drop_t2",
-      "symbol": "APP",
-      "name": "AppLovin",
-      "title": "AppLovin (APP) drops -5.16% to $400.59",
-      "url": "https://finance.yahoo.com/quote/APP",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T19:47:22+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T19:47:22+00:00"
-    },
-    {
-      "key": "shock_META_2026-12-03_reg_drop_t1",
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "title": "Meta Platforms (META) drops -2.67% to $629.06",
-      "url": "https://finance.yahoo.com/quote/META",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T19:47:22+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T19:47:22+00:00"
-    },
-    {
-      "key": "shock_AEM_2026-12-03_reg_surge_t1",
-      "symbol": "AEM",
-      "name": "Agnico Eagle Mines",
-      "title": "Agnico Eagle Mines (AEM) gains +3.17% to $179.92",
-      "url": "https://finance.yahoo.com/quote/AEM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T19:47:22+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T19:47:22+00:00"
-    },
-    {
-      "key": "shock_AMAT_2026-12-03_reg_surge_t1",
-      "symbol": "AMAT",
-      "name": "Applied Materials",
-      "title": "Applied Materials (AMAT) gains +3.22% to $341.91",
-      "url": "https://finance.yahoo.com/quote/AMAT",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T19:47:22+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T19:47:22+00:00"
-    },
-    {
-      "key": "shock_ASML_2026-12-03_reg_surge_t1",
-      "symbol": "ASML",
-      "name": "ASML Holding",
-      "title": "ASML Holding (ASML) gains +3.68% to $1359.67",
-      "url": "https://finance.yahoo.com/quote/ASML",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T19:47:22+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T19:47:22+00:00"
-    },
-    {
-      "key": "shock_CIFR_2026-12-03_reg_surge_t1",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) gains +3.69% to $7.30",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T19:47:22+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T19:47:22+00:00"
-    },
-    {
-      "key": "shock_DDOG_2026-12-03_reg_surge_t1",
-      "symbol": "DDOG",
-      "name": "Datadog",
-      "title": "Datadog (DDOG) gains +3.44% to $194.46",
-      "url": "https://finance.yahoo.com/quote/DDOG",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T19:47:22+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T19:47:22+00:00"
     },
     {
       "key": "98e1a936dd76c6bc",
@@ -265,74 +333,6 @@
       "age_hours": 1.42,
       "detected_at": "2026-12-03T19:47:22+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "shock_COIN_2026-12-03_reg_drop_t3",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Coinbase Global (COIN) drops -10.74% to $96.49",
-      "url": "https://finance.yahoo.com/quote/COIN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T18:19:18+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T18:19:18+00:00"
-    },
-    {
-      "key": "shock_CRWD_2026-12-03_reg_surge_t3",
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "title": "CrowdStrike (CRWD) gains +14.99% to $275.12",
-      "url": "https://finance.yahoo.com/quote/CRWD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T18:19:18+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T18:19:18+00:00"
-    },
-    {
-      "key": "shock_NBIS_2026-12-03_reg_surge_t3",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group (NBIS) gains +11.71% to $114.31",
-      "url": "https://finance.yahoo.com/quote/NBIS",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T18:19:18+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T18:19:18+00:00"
-    },
-    {
-      "key": "shock_PANW_2026-12-03_reg_surge_t3",
-      "symbol": "PANW",
-      "name": "Palo Alto Networks",
-      "title": "Palo Alto Networks (PANW) gains +15.99% to $469.26",
-      "url": "https://finance.yahoo.com/quote/PANW",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-03T18:19:18+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-03T18:19:18+00:00"
     },
     {
       "key": "96062bd139c946eb",
