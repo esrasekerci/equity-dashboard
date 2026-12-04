@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:00:54+00:00",
+  "updated_at": "2026-12-04T10:24:19+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -52,19 +52,6 @@
         "markets_enforcement"
       ],
       "sector": "markets_enforcement"
-    },
-    {
-      "agency": "Treasury / OFAC",
-      "title": "Notice of OFAC Sanctions Action",
-      "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23908/notice-of-ofac-sanctions-action",
-      "published": "2026-11-24T00:00:00+00:00",
-      "source": "Treasury / OFAC",
-      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject ",
-      "categories": [
-        "OFAC Sanctions",
-        "energy"
-      ],
-      "sector": "energy"
     },
     {
       "agency": "Commerce / BIS",
@@ -132,6 +119,58 @@
       "sector": "macro_policy"
     },
     {
+      "agency": "Treasury / OFAC",
+      "title": "Notice of OFAC Sanctions Action",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24511/notice-of-ofac-sanctions-action",
+      "published": "2026-12-03T00:00:00+00:00",
+      "source": "Treasury / OFAC",
+      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the name of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject t",
+      "categories": [
+        "OFAC Sanctions",
+        "energy"
+      ],
+      "sector": "energy"
+    },
+    {
+      "agency": "Commerce / BIS",
+      "title": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "Commerce / BIS",
+      "summary": "",
+      "categories": [
+        "BIS Export Controls",
+        "semiconductors"
+      ],
+      "sector": "semiconductors"
+    },
+    {
+      "agency": "FTC",
+      "title": "FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+      "published": "2026-11-25T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "The Federal Trade Commission has finalized an order resolving antitrust concerns related to a stock purchase agreement between two of the largest firearm manufacturers, Beretta Holding S.A. and Sturm, Ruger & Co. Inc., by prohibiting anticompetitive entanglements between the two companies. View Press Release",
+      "categories": [
+        "FTC Declaration",
+        "antitrust_tech"
+      ],
+      "sector": "antitrust_tech"
+    },
+    {
+      "agency": "FTC",
+      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "Lawsuit would prevent top players in uniform rental and laundry services market from combining, resulting in higher prices, poorer service The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, rais",
+      "categories": [
+        "FTC Declaration",
+        "antitrust_tech"
+      ],
+      "sector": "antitrust_tech"
+    },
+    {
       "agency": "DOJ",
       "title": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
       "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
@@ -195,6 +234,32 @@
         "power_utilities"
       ],
       "sector": "power_utilities"
+    },
+    {
+      "agency": "NRC",
+      "title": "AP1000 Design Certification Renewal; Withdrawal",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "NRC",
+      "summary": "The U.S. Nuclear Regulatory Commission (NRC) is withdrawing a direct final rule that would have revised its regulations to renew the AP1000 design certification and incorporate Revision 20 of the AP1000 design control document. The NRC is taking this action because it has received a significant adverse comment in response to the companion proposed rule that ",
+      "categories": [
+        "NRC Nuclear",
+        "clean_energy"
+      ],
+      "sector": "clean_energy"
+    },
+    {
+      "agency": "NRC",
+      "title": "Exemptions From Materials Licensing",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24612/exemptions-from-materials-licensing",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "NRC",
+      "summary": "The U.S. Nuclear Regulatory Commission (NRC) is withdrawing a portion of the direct final rule that was published in the Federal Register on October 5, 2026, that would have revised certain exempt quantities of byproduct material in NRC's regulations and is confirming the effective date for that portion of the rule concerning exemptions for Department of Ene",
+      "categories": [
+        "NRC Nuclear",
+        "clean_energy"
+      ],
+      "sector": "clean_energy"
     },
     {
       "agency": "Federal Communications Commission",
@@ -288,12 +353,12 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Trade Representative, Office of United States",
-      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-      "published": "2026-12-03T00:00:00+00:00",
-      "source": "Federal Register (Trade Representative, Office of United States)",
-      "summary": "The United States Trade Representative (Trade Representative) has determined that Cambodia's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Repres",
+      "agency": "Commerce / ITA",
+      "title": "Certain Paper Plates from the People's Republic of China: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2026",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24668/certain-paper-plates-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that the exporters subject to this review made sales of subject merchandise at less than normal value during the period of review (POR), June 7, 2024, through February 28, 2026. In addition, we are rescinding the review with respect to 216 companies. Interested parties are invited to comment on these preliminary results of review.",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -302,11 +367,11 @@
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Certain Lined Paper Products From India: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24557/certain-lined-paper-products-from-india-preliminary-results-and-rescission-in-part-of-countervailing",
-      "published": "2026-12-03T00:00:00+00:00",
+      "title": "Circular Welded Carbon-Quality Steel Pipe From United Arab Emirates: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24667/circular-welded-carbon-quality-steel-pipe-from-united-arab-emirates-preliminary-results-of",
+      "published": "2026-12-04T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Super Impex, a producer and exporter of certain lined paper products (lined paper) from India. The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to one company. Interested parties are invit",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), December 1, 2024, through November 30, 2025. Interested parties are invited to comment on these preliminary results of review.",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -314,12 +379,64 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "DOJ",
-      "title": "Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape",
-      "published": "2026-12-03T00:00:00+00:00",
-      "source": "Federal Register (Justice Department)",
-      "summary": "The Department of Justice (\"Department\") proposes to amend regulations setting forth national standards for adult prisons and jails, lockups, community confinement facilities, and juvenile facilities that were issued by the Department in 2012 pursuant to the Prison Rape Elimination Act of 2003. The proposed rule would amend the national standards to eliminate gender ideology; ensure the safety, pr",
+      "agency": "Commerce / ITA",
+      "title": "Heavy Walled Rectangular Welded Carbon Steel Pipes and Tubes From the Republic of Korea: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24666/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-the-republic-of-korea-preliminary",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily finds that subject merchandise was not sold at less than normal value during the period of review (POR) September 1, 2024, through August 31, 2025. Interested parties are invited to comment on these preliminary results of review.",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Stainless Steel Flanges From India: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24665/stainless-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-antidumping-duty",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers and/or exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), October 1, 2024, through September 30, 2025. In addition, we are rescinding this review with respect to Cetus Engineering Private Limited (Cetus) and Jai Auto Pvt. Ltd. (Jai Aut",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From China: Final Results of the Expedited Third Sunset Review of the Countervailing Duty Order",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24673/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-china-final-results-of-the",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) finds that revocation of the countervailing duty (CVD) order on seamless carbon and alloy steel standard, line and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of countervailable subsidies at the levels indicated in the \"Final Results of Sunset Review\" section of this notic",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From the People's Republic of China: Final Results of the Expedited Third Sunset Review of the Antidumping Duty Order",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24663/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-the-peoples-republic-of-china",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) finds that revocation of the antidumping duty (AD) order on seamless carbon and alloy steel standard, line, and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of dumping, at the levels indicated in the \"Final Results of Sunset Review\" section of this notice.",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Treasury Department, Financial Crimes Enforcement Network",
+      "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "Federal Register (Treasury Department, Financial Crimes Enforcement Network)",
+      "summary": "FinCEN is issuing a notice of proposed rulemaking (NPRM), pursuant to section 311 of the USA PATRIOT Act, that finds the United Arab Emirates-based branches of United Bank Limited (collectively, United Bank Limited UAE) to be a financial institution operating outside the United States of primary money laundering concern. On the basis of that finding, the NPRM proposes imposing a special measure to",
       "categories": [
         "Sanctions",
         "Proposed Rule"
@@ -328,27 +445,14 @@
     },
     {
       "agency": "Treasury / OFAC",
-      "title": "Notice of OFAC Sanctions Action",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24511/notice-of-ofac-sanctions-action",
-      "published": "2026-12-03T00:00:00+00:00",
+      "title": "Publication of a Cuba-Related Determination",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24611/publication-of-a-cuba-related-determination",
+      "published": "2026-12-04T00:00:00+00:00",
       "source": "Federal Register (Treasury Department, Foreign Assets Control Office)",
-      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the name of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject to U.S. jurisdiction of these persons are",
+      "summary": "The Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing a sector determination pursuant to a May 1, 2026 Executive Order. The determination was previously issued on OFAC's website.",
       "categories": [
         "Sanctions",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Certain Steel Grating From the People's Republic of China: Continuation of Antidumping Duty Order",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24454/certain-steel-grating-from-the-peoples-republic-of-china-continuation-of-antidumping-duty-order",
-      "published": "2026-12-03T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revocation of the antidumping duty (AD) order on certain steel grating (steel grating) from the People's Republic of China (China) would likely lead to the continuation or recurrence of dumping, and material injury to an industry in the United States, Commerce is p",
-      "categories": [
-        "Sanctions",
-        "Notice"
+        "Rule"
       ],
       "sector": "macro_policy"
     }
