@@ -1,211 +1,211 @@
 {
-  "updated_at": "2026-12-05T12:47:52+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-05T17:57:18+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_CIFR_2026-12-05_pre-market_drop_t2",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) drops -5.95% to $6.95 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CIFR",
+      "key": "shock_LRCX_2026-12-05_pre-market_drop_t2",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research (LRCX) drops -6.88% to $196.42 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/LRCX",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:47:52+00:00",
+      "published": "2026-12-05T17:57:18+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:47:52+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_COIN_2026-12-05_pre-market_drop_t2",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Coinbase Global (COIN) drops -6.27% to $91.27 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/COIN",
+      "key": "shock_MRVL_2026-12-05_pre-market_drop_t2",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell Technology (MRVL) drops -5.96% to $151.82 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MRVL",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:47:52+00:00",
+      "published": "2026-12-05T17:57:18+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:47:52+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_CORZ_2026-12-05_pre-market_drop_t2",
-      "symbol": "CORZ",
-      "name": "Core Scientific",
-      "title": "Core Scientific (CORZ) drops -7.75% to $11.66 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CORZ",
+      "key": "shock_NXPI_2026-12-05_pre-market_drop_t2",
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "title": "NXP Semiconductors (NXPI) drops -6.37% to $268.55 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/NXPI",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:47:52+00:00",
+      "published": "2026-12-05T17:57:18+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:47:52+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_DELL_2026-12-05_pre-market_drop_t2",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "Dell Technologies (DELL) drops -5.60% to $355.12 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/DELL",
+      "key": "shock_VRT_2026-12-05_pre-market_drop_t2",
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "title": "Vertiv Holdings (VRT) drops -6.79% to $191.59 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:47:52+00:00",
+      "published": "2026-12-05T17:57:18+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:47:52+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_GEV_2026-12-05_pre-market_drop_t2",
-      "symbol": "GEV",
-      "name": "GE Vernova",
-      "title": "GE Vernova (GEV) drops -6.69% to $785.12 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/GEV",
+      "key": "shock_TSM_2026-12-05_pre-market_drop_t2",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Semiconductor (TSM) drops -4.70% to $358.36 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:47:52+00:00",
-      "importance": 85.0,
+      "published": "2026-12-05T17:57:18+00:00",
+      "importance": 84.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:47:52+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_INTC_2026-12-05_pre-market_drop_t2",
-      "symbol": "INTC",
-      "name": "Intel",
-      "title": "Intel (INTC) drops -7.29% to $58.46 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/INTC",
+      "key": "shock_LLY_2026-12-05_pre-market_surge_t1",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly (LLY) gains +2.38% to $1424.12 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/LLY",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:47:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-05T17:57:18+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:47:52+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_KLAC_2026-12-05_pre-market_drop_t2",
-      "symbol": "KLAC",
-      "name": "KLA Corporation",
-      "title": "KLA Corporation (KLAC) drops -5.63% to $145.60 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/KLAC",
+      "key": "shock_MSFT_2026-12-05_pre-market_drop_t1",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) drops -3.61% to $450.23 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MSFT",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:47:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-05T17:57:18+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:47:52+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_SMCI_2026-12-05_pre-market_drop_t2",
-      "symbol": "SMCI",
-      "name": "Super Micro Computer",
-      "title": "Super Micro Computer (SMCI) drops -5.59% to $24.48 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SMCI",
+      "key": "shock_TSLA_2026-12-05_pre-market_drop_t1",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) drops -3.31% to $410.70 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/TSLA",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:47:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-05T17:57:18+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:47:52+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_APLD_2026-12-05_pre-market_drop_t3",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) drops -10.70% to $14.44 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/APLD",
+      "key": "shock_ADI_2026-12-05_pre-market_drop_t1",
+      "symbol": "ADI",
+      "name": "Analog Devices",
+      "title": "Analog Devices (ADI) drops -4.61% to $349.04 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ADI",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:20:42+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-05T17:57:18+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:20:42+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_NBIS_2026-12-05_pre-market_drop_t3",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group (NBIS) drops -11.54% to $101.60 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/NBIS",
+      "key": "shock_APP_2026-12-05_pre-market_drop_t1",
+      "symbol": "APP",
+      "name": "AppLovin",
+      "title": "AppLovin (APP) drops -3.32% to $387.54 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/APP",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:20:42+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-05T17:57:18+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:20:42+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_ORCL_2026-12-05_pre-market_drop_t3",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "Oracle (ORCL) drops -22.64% to $83.31 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ORCL",
+      "key": "shock_ASML_2026-12-05_pre-market_drop_t1",
+      "symbol": "ASML",
+      "name": "ASML Holding",
+      "title": "ASML Holding (ASML) drops -3.28% to $1323.30 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ASML",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:20:42+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-05T17:57:18+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:20:42+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
-      "key": "shock_WULF_2026-12-05_pre-market_drop_t3",
-      "symbol": "WULF",
-      "name": "TeraWulf",
-      "title": "TeraWulf (WULF) drops -14.88% to $10.98 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/WULF",
+      "key": "shock_CCJ_2026-12-05_pre-market_drop_t1",
+      "symbol": "CCJ",
+      "name": "Cameco",
+      "title": "Cameco (CCJ) drops -2.97% to $66.05 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CCJ",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-05T12:20:42+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-05T17:57:18+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-05T12:20:42+00:00"
+      "detected_at": "2026-12-05T17:57:18+00:00"
     },
     {
       "key": "35e325450a618dd9",
