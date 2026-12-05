@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-04T19:50:04+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-05T01:14:27+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_NVDA_2026-12-05_after-hours_drop_t1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA (NVDA) drops -3.74% to $133.62 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-12-05_after-hours_drop_t1",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) drops -3.86% to $6.73 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "shock_COIN_2026-12-05_after-hours_drop_t1",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) drops -3.08% to $88.51 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "shock_CORZ_2026-12-05_after-hours_drop_t1",
+      "symbol": "CORZ",
+      "name": "Core Scientific",
+      "title": "Core Scientific (CORZ) drops -2.64% to $11.40 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/CORZ",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "shock_CRWV_2026-12-05_after-hours_drop_t1",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) drops -3.09% to $46.46 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "shock_DELL_2026-12-05_after-hours_drop_t1",
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "title": "Dell Technologies (DELL) drops -3.93% to $341.20 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/DELL",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "shock_IREN_2026-12-05_after-hours_drop_t1",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) drops -2.90% to $14.06 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "shock_MRVL_2026-12-05_after-hours_drop_t1",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell Technology (MRVL) drops -3.14% to $147.14 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/MRVL",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "shock_NBIS_2026-12-05_after-hours_drop_t1",
+      "symbol": "NBIS",
+      "name": "Nebius Group",
+      "title": "Nebius Group (NBIS) drops -2.87% to $98.73 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/NBIS",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "shock_SMCI_2026-12-05_after-hours_drop_t1",
+      "symbol": "SMCI",
+      "name": "Super Micro Computer",
+      "title": "Super Micro Computer (SMCI) drops -2.98% to $23.80 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/SMCI",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:27+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "2be5b76e6695784d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Jensen Huang testimony live updates: Nvidia CEO's House transcript released",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-05T01:14:19+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.0,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "ad00d7d74bec73cf",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Says No Issues In Older Earnings Reports, Yet ‘Material Weaknesses’ Hold Up Q3 Filing",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR2lBRUJfSVE3VzVMWnRxMGpRVzliRWdMVEtBdGFjMlhuMWkwVFBfZGUzcXNDWnNzZ1lxX2g4SDVlMU9VMk1qY1RmTlFaWllIUjVqYkpxbkxwdmhMZVRvanIzZXNCbHRyTUEyNnJkaVY5Q2FjaDRfTUhTbm5xbHJMT3NYQW54SzNDUWhYOFhKZDdsbFdYMy1DM2tkdnpFNlpZcWE1TWkyVWN3SEhTY2JrcmtaN1BOZEZ5T0wyVk5TMUJ4SC1aRUE4T0MwTGh2VnpGQV93OVhKakVvX2trQWh0UXBjRzc?oc=5",
+      "source": "TradingView",
+      "source_tier": 1,
+      "published": "2026-12-05T00:37:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.62,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "c21877bc04116572",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet Stock Upgrade by Jefferies and Morgan Stanley but GOOG Fails at $300 Resistance",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDNnbm45WGVKNFlmWnowaW5wWTdJdnBneG1Nb3BqZk9oMVZOZy1iQ2tCNkxQZ09iXzVnVXNGckhEaFdPR0NnSEwwRUNNZ0dHekpRTzFhbzY2M21uXzJUM2haN2xYaEI1YURZdVJfYjBhV0luOHZiLU1EWXpjc3ZhZUs4dy05Smo0NTRrdmZxTTFlX0JES1YwOXk2MlBrWkV2UFkyRWpTRGJoTkxTRmU2bW04eFl6MURYT1kxdld6SkJ2UTE0WGVGcHp3?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 2,
+      "published": "2026-12-05T00:27:53+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.78,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "8a506bfe50826209",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "2 Key Takeaways From Nvidia CEO Jensen Huang's Latest All-Hands Meeting",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOXzNmZmF3V2U0ZDZsbDBWdVpSLVZiWjl4LVNZd0VCRlRGc0JVbzkxUXlMWDJ6MzFIbnp2b2pmVThkT0RYX0lmWC0xbDhOZHFmRVJvaGdncjE2Y21VUG5CWF9COFdYODBsN2EyTzdsamxxVmRQekQxM0JFTVZUV2RaZFpEWEhkX2h4SjZjMkFreG9LS282cVE?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-05T00:20:00+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.91,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "de7e679eb9a7591b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-05T00:09:30+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.08,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "ab15197d19bdbe99",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "UBS doubles down on Berkshire Hathaway after Buffett’s death",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOXVKMUxrTk9DaWU5ZTJ5UTJrOXlfN3hkMUJNNDRhWHpwVlFrWTNkc1E1dU9KQzhBNDZhYm5VWVdMVTd5Q2tpa3hUWTN0SmdEd0RRSVhwOEVjQXlJbXJkdUlHek0xR1FMbXQ0eDR1Q0IzQ216VWZCTmNHOUhUVExkZGl4Qnhvalg2bGEzLWRycGx2RTRkOHVMMS1Qdw?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-05T00:03:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.19,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "eab9037040a7fcea",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Misses 10-Q Deadline, Discloses Material Weaknesses in Financial Controls",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pSjNQSVhITDZhX01RQXN0ZHNzR2RrWDhnTkpqc0xncHhiYkgyUjNxVkplazNKV1lfS2x5SWotUWExSGdGUXpqN3ktdDhQOW5GUGxuMTM4MElGWVdGbTczaTVmYWd5RWtkNG0tS3Q1ZUhmYWpUN1E?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 1,
+      "published": "2026-12-04T23:25:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.82,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "1e0c65fb057f40c9",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-04T22:51:45+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.38,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "8dd43d1a6292acb8",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "SEC Form 8-K Material Current Report filed by Amazon (Filed:  2026-12-04  AccNo:  0001104659-26-134848  Size:  1 MB\n Item 8.01: Other Events\n It)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/0001104659-26-134848-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-04T22:05:07+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
+    {
+      "key": "df27e083c118d915",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-04T22:03:36+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 3.18,
+      "detected_at": "2026-12-05T01:14:27+00:00"
+    },
     {
       "key": "shock_AMD_2026-12-04_reg_drop_t2",
       "symbol": "AMD",
@@ -38,108 +378,6 @@
       "detected_at": "2026-12-04T19:50:04+00:00"
     },
     {
-      "key": "shock_VRT_2026-12-04_reg_drop_t2",
-      "symbol": "VRT",
-      "name": "Vertiv Holdings",
-      "title": "Vertiv Holdings (VRT) drops -7.11% to $190.93",
-      "url": "https://finance.yahoo.com/quote/VRT",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-04T19:50:04+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T19:50:04+00:00"
-    },
-    {
-      "key": "shock_TSM_2026-12-04_reg_drop_t2",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "Taiwan Semiconductor (TSM) drops -4.31% to $359.83",
-      "url": "https://finance.yahoo.com/quote/TSM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-04T19:50:04+00:00",
-      "importance": 84.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T19:50:04+00:00"
-    },
-    {
-      "key": "shock_SPY_2026-12-04_reg_drop_t1",
-      "symbol": "SPY",
-      "name": "SPY",
-      "title": "SPY (SPY) drops -1.41% to $728.77",
-      "url": "https://finance.yahoo.com/quote/SPY",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-04T19:50:04+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T19:50:04+00:00"
-    },
-    {
-      "key": "shock_MSFT_2026-12-04_reg_drop_t1",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Microsoft (MSFT) drops -3.65% to $450.08",
-      "url": "https://finance.yahoo.com/quote/MSFT",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-04T19:50:04+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T19:50:04+00:00"
-    },
-    {
-      "key": "shock_TSLA_2026-12-04_reg_drop_t1",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla (TSLA) drops -3.24% to $410.99",
-      "url": "https://finance.yahoo.com/quote/TSLA",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-04T19:50:04+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T19:50:04+00:00"
-    },
-    {
-      "key": "shock_ANET_2026-12-04_reg_drop_t1",
-      "symbol": "ANET",
-      "name": "Arista Networks",
-      "title": "Arista Networks (ANET) drops -3.34% to $194.44",
-      "url": "https://finance.yahoo.com/quote/ANET",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-04T19:50:04+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T19:50:04+00:00"
-    },
-    {
       "key": "3390cc1547280fcf",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -153,58 +391,6 @@
         "analyst"
       ],
       "age_hours": 0.15,
-      "detected_at": "2026-12-04T19:50:04+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "be74a4c3774c47d2",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-04T19:36:23+00:00",
-      "importance": 62.2,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.23,
-      "detected_at": "2026-12-04T19:50:04+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "7dedd9b202c7bb0a",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-      "source": "CNBC Investing",
-      "source_tier": 1,
-      "published": "2026-12-04T19:28:52+00:00",
-      "importance": 62.1,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.35,
-      "detected_at": "2026-12-04T19:50:04+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "763b18992d38654b",
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "title": "Meta Stocks Rise 2.11% as Barclays Backs $880 Target on AI Revenue",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stocks-rise-2-11-190925842.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-04T19:09:25+00:00",
-      "importance": 84.8,
-      "categories": [
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 0.68,
       "detected_at": "2026-12-04T19:50:04+00:00",
       "significance": "CRITICAL"
     },
@@ -277,23 +463,6 @@
       "age_hours": 0.87,
       "detected_at": "2026-12-04T19:50:04+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_AMD_2026-12-04_reg_drop_t3",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "title": "Advanced Micro Devices (AMD) drops -8.27% to $449.85",
-      "url": "https://finance.yahoo.com/quote/AMD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-04T18:27:15+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-04T18:27:15+00:00"
     },
     {
       "key": "c96698ddefefd63c",
