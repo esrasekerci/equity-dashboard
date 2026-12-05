@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:33:44+00:00",
+  "updated_at": "2026-12-05T12:20:42+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -54,19 +54,6 @@
       "sector": "markets_enforcement"
     },
     {
-      "agency": "Commerce / BIS",
-      "title": "Additions to the Entity List",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
-      "published": "2026-11-25T00:00:00+00:00",
-      "source": "Commerce / BIS",
-      "summary": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 7 entities to the Entity List, under the destinations of Malaysia, Singapore, and Thailand. These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United Sta",
-      "categories": [
-        "BIS Export Controls",
-        "semiconductors"
-      ],
-      "sector": "semiconductors"
-    },
-    {
       "agency": "Treasury / OFAC",
       "title": "Notice of OFAC Sanctions Action",
       "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23961/notice-of-ofac-sanctions-action",
@@ -78,19 +65,6 @@
         "energy"
       ],
       "sector": "energy"
-    },
-    {
-      "agency": "Commerce / BIS",
-      "title": "Notice of Final Determination: Case No. ICTS-2025-006, RETN US LLC",
-      "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24367/notice-of-final-determination-case-no-icts-2025-006-retn-us-llc",
-      "published": "2026-12-01T00:00:00+00:00",
-      "source": "Commerce / BIS",
-      "summary": "Pursuant to Executive Order (E.O.) 13873 (Securing the Information and Communications Technology and Services Supply Chain) and the Securing the Information and Communications Technology and Services Supply Chain Rule, the U.S. Department of Commerce's Office of Information and Communications Technology and Services (OICTS), within the Bureau of Industry and",
-      "categories": [
-        "BIS Export Controls",
-        "semiconductors"
-      ],
-      "sector": "semiconductors"
     },
     {
       "agency": "White House",
@@ -138,6 +112,32 @@
       "published": "2026-12-04T00:00:00+00:00",
       "source": "Commerce / BIS",
       "summary": "",
+      "categories": [
+        "BIS Export Controls",
+        "semiconductors"
+      ],
+      "sector": "semiconductors"
+    },
+    {
+      "agency": "Commerce / BIS",
+      "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "Commerce / BIS",
+      "summary": "",
+      "categories": [
+        "BIS Export Controls",
+        "semiconductors"
+      ],
+      "sector": "semiconductors"
+    },
+    {
+      "agency": "Commerce / BIS",
+      "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "Commerce / BIS",
+      "summary": "This notice issues clarifications to modify certain existing heading numbers and article descriptions and creates new heading numbers in subchapter III of chapter 99 of the Harmonized Tariff Schedule of the United States (HTSUS) that will be used to implement Proclamation 11052 of August 6, 2026, \"Adjusting Imports of Polysilicon and Its Derivatives Into the",
       "categories": [
         "BIS Export Controls",
         "semiconductors"
@@ -341,58 +341,6 @@
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Certain Paper Plates from the People's Republic of China: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2026",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24668/certain-paper-plates-from-the-peoples-republic-of-china-preliminary-results-and-rescission-in-part",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that the exporters subject to this review made sales of subject merchandise at less than normal value during the period of review (POR), June 7, 2024, through February 28, 2026. In addition, we are rescinding the review with respect to 216 companies. Interested parties are invited to comment on these preliminary results of review.",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Circular Welded Carbon-Quality Steel Pipe From United Arab Emirates: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24667/circular-welded-carbon-quality-steel-pipe-from-united-arab-emirates-preliminary-results-of",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), December 1, 2024, through November 30, 2025. Interested parties are invited to comment on these preliminary results of review.",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Heavy Walled Rectangular Welded Carbon Steel Pipes and Tubes From the Republic of Korea: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24666/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-the-republic-of-korea-preliminary",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily finds that subject merchandise was not sold at less than normal value during the period of review (POR) September 1, 2024, through August 31, 2025. Interested parties are invited to comment on these preliminary results of review.",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Stainless Steel Flanges From India: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24665/stainless-steel-flanges-from-india-preliminary-results-and-rescission-in-part-of-antidumping-duty",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers and/or exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), October 1, 2024, through September 30, 2025. In addition, we are rescinding this review with respect to Cetus Engineering Private Limited (Cetus) and Jai Auto Pvt. Ltd. (Jai Aut",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
       "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From China: Final Results of the Expedited Third Sunset Review of the Countervailing Duty Order",
       "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24673/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-china-final-results-of-the",
       "published": "2026-12-04T00:00:00+00:00",
@@ -440,6 +388,58 @@
       "categories": [
         "Sanctions",
         "Rule"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Homeland Security Department, U.S. Customs and Border Protection",
+      "title": "Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24804/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "Federal Register (Homeland Security Department, U.S. Customs and Border Protection)",
+      "summary": "This document amends U.S. Customs and Border Protection (CBP) regulations by revising the list of user fee airports. This document amends CBP's regulations to reflect the designation of user fee status for the Waterbury-Oxford Airport in Oxford, Connecticut, and the termination of user fee status for the Greater Binghamton Airport in Johnson City, New York, and Ithaca Tompkins Regional Airport in ",
+      "categories": [
+        "Tariffs & trade",
+        "Rule"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "US ITC",
+      "title": "Truck Bed Covers From China; Determination",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24773/truck-bed-covers-from-china-determination",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "Federal Register (International Trade Commission)",
+      "summary": "",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "FERC",
+      "title": "Combined Notice of Filings #1",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24729/combined-notice-of-filings-1",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "Federal Register (Energy Department, Federal Energy Regulatory Commission)",
+      "summary": "",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "SEC",
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "Federal Register (Securities and Exchange Commission)",
+      "summary": "",
+      "categories": [
+        "Antitrust",
+        "Notice"
       ],
       "sector": "macro_policy"
     }
