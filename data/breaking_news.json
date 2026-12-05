@@ -1,8 +1,297 @@
 {
-  "updated_at": "2026-12-05T20:47:27+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-05T23:54:05+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "4a6fcf869f8025c9",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXlhcEFSaEZDNi1MOXJTWXlOMWIyWHV0cUM3Z1NJZ3pQc1VrUnVtN1d3SXk2SGpoVjBtY0JFaFh6aUk4aUdSM21iS3VNcmw4U0dJdFA2QjJNYWJJNC1DTXlpWmlPZXF1ZnZuY1lpR0ZqX2ZKSmU2VmxSZmhHNXhpdVJZeExwNWNlaTBhY2VkRUtTbXNjRGdoU1RHVE0?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-05T23:40:01+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.23,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "513bd14ac8b075d3",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Bank of America delivers a clear 2027 message on Amazon stock",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeV9kUm1CUlJvQjNiMnpNN3pPYmdUekFNMkNxRGY0eElzcFVZMHhlUENtWVoyYWNJYXJRWkdOSkNpaThrU3ltSnFqeEpmQWpWSkVseGc3SHVnVEJFWlFiR3djYXFnNURtN3N0WVlnX053XzhLZ1ZNc1pEdnI5Q0lwMDU2UmxZaHlvN01peA?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-05T23:37:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.28,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "7e868d752ab8a0ce",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "KOSPI Faces Rebound Test After 5% Plunge... Nvidia Hearing, FOMC Are Key Variables",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzRTZtclBfeHV6blUxMW5seFNxOG00Ym9rRzk0bGRSSXZEVmp2cTFBd0k4d2s1MUZqNWFJWDB0c0FBWHVPazA0WWJqNVdySUg3NG1xVlVMX2RzNTI1MEYzc3JURWdpMVRIZ2NZbjU3SVMybjIzZlE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 1,
+      "published": "2026-12-05T23:35:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "policy_geopolitics"
+      ],
+      "age_hours": 0.32,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "fb603c258adf99b1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0RCMjdqX015R2NmVHdBcFNBaVBpOW9LZGVEaGI3WDVhTS1EV2tTU0ZfaHpIYWI3WkhzeUozX01DUEZMb2NLbjRGdVBaanN4amQzRTBoV0VPbjRTeVFQZjM5M043Sy1fTXViUHBRMWhTZVJYMi1JMFlWT2xKM1BaMTRmRkJxMEtvNGd4Y1dqaDRNNThidmZYMmIyOEFUaUpjVDBDMEVrYw?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-05T23:15:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.65,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "f0821631e4bcb7a8",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Google’s Antigravity Hits 5M Weekly Users, Resets Limits",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQU0wMTFTZk9GakNSUWFCWGswdmplZmo4NU9KT2VMSmxic0s1aHRhYWo5cDZ3VTkzdEg4ay1CV19VU3U5V0Y2N3FTa0tfTDRnSDAzMkp6MThoTmQ2Z0h6dTk1U1l6VllWV1Z6XzYyQWg1VjFjLWUzdzdsVFJyQk94TDBJSGtLNV9BZWc?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-05T23:13:27+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.68,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "c21e1989f2410e09",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHNsMjV4RG16Q1NIc1ItRjVNSGdqMUp3aFhFVk9QV2UwZWZFNjNBdUpLR2IyQjVuZXVPMUtBejd4TXhYZ2tidkNiWFJKMlpRSE9MaGNLanR2Rkh6aS15NDQ2dXRxVXpYaS1URUVWX2dTQzFVVXM2enZnUHpXeWU2cTZBM2Znc2pDbG9vWk9XOA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-05T23:11:37+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.71,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "204bb996d762cfff",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "title": "Bank of America Stock And 2 Other Undervalued Stocks",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUQtcWRuWUtKMktsUmI4Qk5udEpRVi0wcWRXUzNDc0RQTGJQVktPd1Y4WFYxRGlXalBTUVNFUE5hbjRPMmQ4VUlaVldCOUFSY2EtZHpFeHRpWGNMajVCaFEyYTM4NzdoT2Y0SjVtRXBLRGd4WWlGT2pQeWhUTmprcko3UUhMNTA5anI2d0xXNG5XcnJXSEE?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-05T23:10:56+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.72,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "05e4f7f8f6ce6b2f",
+      "symbol": "INTC",
+      "name": "Intel",
+      "title": "ROSEN, GLOBAL INVESTOR COUNSEL, Encourages Intel",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOU2xCblBKeHpOb082VTRWSmtpSTlhQ01GU2dBb2lsM3FWSi1mOU9NaUlrOUpLR1R2eVJLOFJSemdrN1p2bjdscC1iZ2xwUkQyVnBiWmZlWW50ckNDQXZ6TjlfTWxreEtIMEVYSjZJZUotakdCTFh3S1RkM2czM1BfYkdCdl9TN1V5ZlZVWmphXzhib1g1SWNWMXdnSF9XY2VWVTZyZjdnQmQxa3Y3MWg3WHhSdGtYd3BSTEtNbU15VkFpRHFzZDI1bFRPYXpKQ0JJUXozTjR4Tkt4U1hsX3JRWjBFOElueUNTaDZXYXBIenBDdEtNVkhwWXVJcEJoZEI5VUFfak9EQnBxTlFhMlV2WnJRSzRXeGpSZ3VOVlllanpFUWFNMTlKc00yQXhsNVR0Y05hQy1QajhkSUpSWlIybUdVV0VXMVRBZnc?oc=5",
+      "source": "GlobeNewswire",
+      "source_tier": 2,
+      "published": "2026-12-05T22:50:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.07,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "6ff514f578ab73d6",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "TSLA Dec 2026 310.000 put (TSLA261204P00310000) stock price, news, quote and history",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fNlozSVFtQ291Vmc2RHJIbVZLNDduMEtZZmc0a2lrZnJhamNRdWVSeW83b3lKc1FFNUVpUlNWTmtKb1ZnVFc3NVlodEZScHo2RDJjcVZIMlZ4eGFFV3VlUE5EYTZkQQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2026-12-05T22:48:11+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.1,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "26ae0fd32e4baff9",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Guided $21.7B AI Chip Sales; It Reports Wednesday",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzc0TGtPemtZNEtoc0ZVbURSelgydFE1cU5wbzVEUHh2NDhtTnhEMzFudk1mZG9kdjZnME1qaUx6N3ByQ1VvREhIVU1tcnF3b05jeUN1MEhOUzJ3NWFiSXNYYjI4VHFHb1JUQWhiY0h0bUEzWTZ2bE1XTWhGSkt0eUR1aVFDMHlJV3IwZg?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-05T22:39:12+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.25,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "5ce531228222ec2e",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "AI Rally Faces Test Ahead of Fed's Final Rate Decision as Broadcom Earnings, CPI Loom as Make-or-Break Moments",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4OTE0MXAweU9wOU1UR0JFcXg1c3JZVnJKRXVrNWE4cTMzazVMTWhDelI0UHZuVUFBLUYzM2pTWlNha0tQcHM4dEVfSVloWEdIdHd4RHhXYWdpVU1LbUpkWTljMjNpWWdiWDcyZlVjSVAwaE5Uamc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 1,
+      "published": "2026-12-05T22:35:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.32,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "78404bdd43e57c64",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "AI Week Ahead: Fed, Broadcom, Adobe and Nvidia’s 10-Q on Wed",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSnNlek5sVjlUOVZnMENCbnhLakhhRHRWN0Y1MzRXTldKTHpwSFV4OVpkU200NXRCZzBCaEpYMVNhZzJ0ZXlKaV82SUlfQnk5OE9QbE5NRUV0VjlLQTJQMkRXUGxnTjFfekVTSjBHajNLb21iMl9qUUYyXzItZi1jTEVEOHhSTlpj?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-05T22:33:10+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.35,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "df6b40f473719845",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Maybe We'd Like to See These Guys Broken Up': Elizabeth Warren Takes Aim at Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVEN3S2tjRVlQMmdEeHRjUDF1a21scHA2cTRQbkFCT05NVWF4WEhRNDBnLVIzRG0zajVRTkFCQ2RIZEZhMV9rQWRnX3NqWXYtbkpSS1RpSE9vaUtONldMN0w2X2IzQWZEMGJQdDVJU3ZNYnY3akJkeHZvSUphckNfOWlSWFp4Mm1wQjBkdGJFMA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-05T22:30:05+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.4,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "ca4ac1a0e10881f0",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) Stock Still Looks Expensive Despite Its 68% Run",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUXdkVF9mcFo3T2FZNjZQZ05nZmIwN3NCVDV1NDVmdFJIOXQzU3pJZ1d2cmlZOWVBdkRMZzJuTjYwM3d3YVNURUJyRXRHXy1mOFIwNTBPWkRoVENRNTFBdkh0dVgya2FubnI5cEdQazhTYjI2Q1pKdGp1MDNQNERFcFF4VlBYbXlXRDZua0pFdkZ2TERvaTBYUg?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-05T22:07:44+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.77,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "8e593bec2c197602",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (NASDAQ: MSFT) AI Billing Data Points To A Consumption-Model Shift That Could Unlock Massive Long-Term Returns",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRTE1VVd3SHQyOS0yb1ZtQjluNEwyamRGRmtlakpVamtHdTBYY3pVS2xUQ3FJVHAzanZkeXhGMjFPWnNaZEJCc29rZnUwaFpWZ2VaUU5DNVJjWkE1ZVM3eEhFZ1ZEbk92alRCNzA1cUxnTXdfUnlfdW1mdVk1NWgyZ3JnYlBaSk40VENuODBnbXNGTjNKN3FqR2hjRXRnUWx4MnI4amZndDNmYjdoWHg5Y1FoeHhXT3kzYTVBUUVOS1JJZXZoVXNJYkktRTE5THV1d0ZsYmNpbkdXUDEzNVNyT0tTMU9KcFhtNG9jZ1pZa1dyaTRTaUtJMTBn?oc=5",
+      "source": "Foreign Policy Journal",
+      "source_tier": 2,
+      "published": "2026-12-05T22:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.82,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "6e0ec5432bb7c072",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Better AI Stock: Anthropic vs. Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2txVkExZmJWZktHSlFTQUF5Q1FOa2w4V3RDYi1SMjhBYzVDQ2xycThRRktjdU9LRmlQRjdWTXhkWWo5M1lqUDFpdG1sSmtRckRIVThzQU1UZ2wwbENXd042dmtyMmtfR3FodS1GNmk1aExCclZWd1BYeTRuRXltbE0xazJOVW9MYmlxanY4VUlDaFJhUEc2U2xONDVMal9uRXlUTzJXUVRTcVNiSXFZSjU4WVdNeEd2aWNn?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-05T21:59:29+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.91,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
+    {
+      "key": "379cf4a89559633d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-05T21:18:36+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.59,
+      "detected_at": "2026-12-05T23:54:05+00:00"
+    },
     {
       "key": "shock_SNPS_2026-12-05_pre-market_drop_t1",
       "symbol": "SNPS",
