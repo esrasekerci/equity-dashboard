@@ -1,8 +1,178 @@
 {
-  "updated_at": "2026-12-06T12:49:34+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-06T14:21:35+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_VST_2026-12-06_pre-market_drop_t1",
+      "symbol": "VST",
+      "name": "Vistra",
+      "title": "Vistra (VST) drops -3.53% to $129.00 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/VST",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-06T14:21:35+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
+      "key": "fb6a5352ddc1bf8e",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "This Week in TSLA: Elon Musk's Cybercab Bets, Chip Trouble and a European Sales Rebound",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdnVhU2w2WjJEMEtucmFuT2dUUFMyajNTRzN3VUtFMzRybUFfM1Rja2lOcW1aT2FBNmFPY2h3TmFmdG9XOTZiMlZ2MGFCLWJlUjg2YlI4d0QtY3o4anc3dEpBeG1vZTY0NjZKNGdOdFhFMXczdXlCdVFKSHk3SzNFeGdmeGtVMWVnQ3hIbUYwUzJqVF9NRWVOSjU0cFcxOXNGbkh6Sk1MNWdyOW1JaFk0SkI0Y2NWeEVReEs3V0RleExEZF9mRzNJYWxOa0xGOXJ2UXZ3?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-06T14:10:55+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.18,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
+      "key": "8cce54a97dd7bbd0",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdmF5cDJMRlRfc0pzNzJ0Szh0UXpsb1k1SmxTN2lmRENYcmxHdGt4ekkyd0tpQ3NncUVmT3pSbmhKUlhiQVdZS3ZrVVBteFN0djZmUHZoQ1FoelZNdW91S1lzY2FfRUZ5TW10THpxLU9DMzk3ZXR0OHpiblprUFBlc3ZBbXZ3WTlDelotOTJqNGl2a05sNjRjNw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-06T13:50:01+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.53,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
+      "key": "800edcbe6df4cf13",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Tests AI Trade, SailPoint Priced For Biggest Swing - Broadcom (NASDAQ:AVGO)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWXVlTzVXeHdjaURWdk1lMFJrY2EzT09PRmROdlFnVFBGbFpkUFFybVNITmRYTUlpdUdWMWVsdEF3NDlSemlIa3hUNGhIaGEtY3A3d2dVbnJkaXZxMllidVI1ZFZicTlOR2x6bUxwLTJJbUY2SlpVTm9Gc2JTaVJJTF9fN2lESFVfaHdtcXFrSkZWdnpoRlNoSnpyZC1TcnBoU1YyZ0xhZEphZUVROXY0aDVON2JEY3oyX0h2OUxmZ0c4ZHM?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-06T13:30:06+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.86,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
+      "key": "3f7dc38d64d1ed53",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Billionaire Jensen Huang speaks out about his successor after Nvidia's market capitalization fluctuations.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTy0tWGFWaWh2RWUxSUdvajNMQmFkNzc3bURlOGhINWFwT1JJX2RyY0pWeU5XbTNpWDlaUGNCZG56UDlxV2RmdmdQNVRqV2FBR0tGbElrXzV4dHVic2lEMzZVY0pONnpMdXBDQ3h6MzF0YXJWSlF6QzlUMWlIRm5hcGY5a2JQQWViLUdRNlY4WHhoT0VyYmhJc3dDR2txRU9WNzdqY1FCbV9GUQ?oc=5",
+      "source": "Vietnam.vn",
+      "source_tier": 2,
+      "published": "2026-12-06T13:23:54+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.96,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
+      "key": "b10633864039d218",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple’s First Folding iPhone Is an “Insane, Imperfect Device,” Says NYT’s Kevin Roose. That’s Upside for Apple’s 4% Growth Forecast",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3I0TU9DQS1Ja3pqa1BRMHpiOW9CS1VJWWdqYkItbGF3SWpWSElXUE1xWVNCVVhvNHJwNWs1cDBNZV9UNUZyVzlCVzVPSEZPTlFhQ052ZUYwejhkVF9DektiMEtxTFdJTWFTb1ZYM1k2MzNod2dLM3JWUjYta0VxbFZ4MDh1NGFJVk52S29fLVpVWFV0ejN2YTJoR2tyVzg?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-06T13:20:27+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.02,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
+      "key": "9eb0348745273cbe",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy’",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdzNrZ3ExYi1BOEFqNWJZZnlGdkQ4bzVVZFpzN3RvOWIyNWZSbFNyb2l6VGJrUXRzVGJKRElDWlVtUHlGTi1DWmVTT0hWQ0QtTHJNdHpmczd6anc0ZzQwTzh4dzNhVXVSSmZGTGtPSTlpc2ItNGdmUUh4eTJYeFRYLTU1bW1VZTNkVzBTUTJBZ0pFN2phWXAwN0pGRQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-06T13:19:52+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.03,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
+      "key": "6c9ba1eb8b224a80",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Goldman Sachs Backs Nvidia's Business but Warns Its Stock May Lag AI Peers",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pejVHXzRDT2ZnRzBWMWhvY0kzY2xmT0h4WUQzbFJYY2lZamU3M3NRaHRmd0RXWTdrUkloUWVMZVpGaDlBSGFsN1RHRmRteFV0UTV6NEZGOWZyNFZLSll2OGk3ckxtRjRPYVFpT3hBMHNMX3IwbXc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-06T13:05:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.28,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
+      "key": "2b4d0457698616d7",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Here's When Betting Markets Expect a SpaceX-Tesla Merger to Happen",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZlRXMnNZOVl0aUhoSEIwdkotNlhmR3E3MXdOUmtsQzlQOHNGLWxybkFxWkZCbmdoZUlma2t4ZEtSSnI3WkVnT2RvZUxOVjh0cGlpTzJxT0otR1NOYV9zT1h2cXJUQmd4MW5VeHV6SVdwZWRjcGNRYkhDTWhiVE9uZkFWemphVGo4cjhncWp6MFgydkp6aXBEVC01WE9Ud0Q2aEE?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-06T13:00:02+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.36,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
+      "key": "a73431214e7af6bd",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ2wzd3ZPNk56NmFwSHpCQ2VFaDN3cmRaa2E3YURmYmJ0Z2xYN016dTdWQ1BUa2lLZ0UtUGViTnBydFNyU2FsNUd0cmd4bTNGQ2J6R1FpSk1GcWctV2dnVmZpdzlBOWRYNmozZ0FyZEU0R0lIN0FBN2ZQNjFNaWdwMFFlcFh5RkdUSkpkYkdTdWcwdnZNR3JaZzhkaDJnQ0czdGJpMmFrZWVvUlJBaXNRMTZsSTc0dXJfUkQ0R2w1ZzQwLUt4ZUMyWlNscGF2UQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-06T13:00:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.36,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
     {
       "key": "shock_MU_2026-12-06_pre-market_drop_t1",
       "symbol": "MU",
@@ -140,6 +310,23 @@
       "detected_at": "2026-12-06T12:49:34+00:00"
     },
     {
+      "key": "3b2c8dddf01a17a4",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Goldman Sachs sends a strong signal to Nvidia stock investors",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObWlLeEx1cjJLS0o1YkxNbXlqQ2dtT1FVWno3eUZxLXZHeGZ3RXhNSGVjVDN6M1hHZ193VEFzRGpDQnlxRkRiaThEZzUwRmIzVnBTYUNHQzhkSEhQVWN0Zk94dWlBSTEwd2s3Q0hFcHdvS00xYm9Hc3hNQWlEUlBTcXp4eG5GdEVyWTFXT25KTGtPZWpTZjFoWmNSZjRBUG04Smc3Vk1iVQ?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-06T12:37:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.74,
+      "detected_at": "2026-12-06T14:21:35+00:00"
+    },
+    {
       "key": "shock_TSLA_2026-12-06_pre-market_drop_t1",
       "symbol": "TSLA",
       "name": "Tesla",
@@ -179,23 +366,6 @@
       "name": "AppLovin",
       "title": "AppLovin (APP) drops -3.32% to $387.54 (Pre-Market)",
       "url": "https://finance.yahoo.com/quote/APP",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-06T12:18:40+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-06T12:18:40+00:00"
-    },
-    {
-      "key": "shock_ASML_2026-12-06_pre-market_drop_t1",
-      "symbol": "ASML",
-      "name": "ASML Holding",
-      "title": "ASML Holding (ASML) drops -3.28% to $1323.30 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ASML",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
       "published": "2026-12-06T12:18:40+00:00",
