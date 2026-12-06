@@ -1,8 +1,246 @@
 {
-  "updated_at": "2026-12-06T20:47:22+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-06T21:59:36+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "0d3aa74f9d636273",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Waymo Eyes US$140 Billion Valuation as Robotaxi Competition With Tesla Intensifies",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVGFhZ29FMXVjRWJmalFVZWdSb0l3LXVMaFlpRk1ER3dpQnBwNlBuUUlKdDBxNlJtRUxQX1B1VU1mbkhXZG1TWkpFM1ltcFQ4dEQxRjNhTFU2RTFMYmU3Y2F2VjVQWG14NlpRRFgxVER1SEJyWVVjcjVoSTM?oc=5",
+      "source": "Stocks Down Under",
+      "source_tier": 2,
+      "published": "2026-12-06T21:50:25+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.15,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "1c82b195e5da985d",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "title": "Bank of America Sees Upside in These Stocks Despite the Recent US Market Slump",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMS16ZmFoTnU5SUZrTGU3UEw1VXpaREJOTjY4TTUxOFRzczBZLUNBNzAwSE43VFZVdDF0UHQteWNwd0s5ZmJIWUlrclhza1lvVUJFNmczNXlpbUdaZjFQME9WRWlnZWhFTzNWazdnUmJyUWxfRGhPUGNsUEpoNWQwQzJ3ZE1pQUZlMFN3d2hsTXN2azJuOVVzcFROUnRfdVRXYXNuWDNyZGdPcVpCT2szZ2p1Vlc4eGlKQU93T0pPZDJLSVhHa2FVX0RxMFpFU0M4?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-06T21:50:05+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.16,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "c1ebde7b5792a4ee",
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "title": "SA Asks: Is Salesforce a buy, sell or hold right now? (CRM:NYSE)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE1WMGQtWXFMdFBpZmhXSXhPSTFuWjVXVDZoSXpTRkxRelQ5aXhoMDREUWJ2RE5fa2ZjV1Jxay00b08zNkVTZm9TU21vSG5fc0FwRm12NjNHOTlMR0JhNDU2XzZyTkFSd0N6MmEtNEhhcmlZdmJGWkV1ckd2dHU0cWE1ZkRGZm1VNE1kUDh4d0Nxdw?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-06T21:49:28+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.17,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "f34ae3419289e3a9",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom, Anthropic and Adobe Lead Stocks to Watch December 7-11",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXIwSW04bmlzSi1meER0dkdnUk05d0dWYlVrUXRuSHVVeGlKMnVlVkJJX3B3MHd4bkdzMVVlb09ralM0MFFDU2VVZTEwa3JkXzNFQzEyR2E1RW1iSTBWbUxxeldUNXcwRFNGQVVlN0RuVnVNdkNSTjZsVEJKdzlzRjZHejFJTDdIcG9zU1NRZ3ZCVkJLNkZRNGdyYmJpWG8?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-06T21:40:17+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.32,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "88f5f971cb41cf66",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom's $115B AI promise faces its biggest test yet",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUQyZ1REU0ZSdVVWbFQwWThjaE10RHNPLXZoNzhjUVQ2U3kzZFpmTXFFUHNHM01DNnAxU3JFOUVHcXcxVHdCWUZiOWtSTUo0Sm5IUWY3bElnTHA1NVEwdVFTeTA4a2JUd01YRkhuRXAtNFc4dEdiV1V1M0tlMkxDb0FqekxRa2F2cVl2R1hBOTdWNldveTE4VV90MA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-06T21:33:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.44,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "c76186185a4decf4",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Investors Should Be Preparing For More Bad News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDU1TGJXNERpbU5IVUZOR1NiS0NIZHUxY2VZci1QNjdiWWEwNmg2NHNUYVNOUVZTWkVxQVZicGVHVXJJamhSSGV0OUhSMWJUdWtjY0g5QmVod3drdFVCX0l6cDd5WjdRSVdfbHdlUUZ3VkNua2xzeXJWZzhzV2RPT1dLbGFGaDROVmZpODF4eWVyNXh2VnRSVmdXSEgxSkdaVU13NFFGTDZJeDUxc3lF?oc=5",
+      "source": "Forbes",
+      "source_tier": 2,
+      "published": "2026-12-06T21:30:03+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.49,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "53f4047b25ff4b37",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "The Week Ahead – The Bounce and the Chop Came on Schedule. Now the Fed, Broadcom and CPI Get Their Say",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaF94MlJzZW10TUE2WlV3R3RkNEtsODRSQnp0ZG5mTG5yZERlcDV3ZVlPWWhYbXpLTnZWM3Z4Y3BzbW1ZNFJSOURmeUJYN29qbnRuSEFMN0gyUGlMN3Q4OXhnX2pzNE1WUkswNVFlbzlMOEN2RnFIMno1TUhDVzJseXNOVHlTZ1ZOMEptWUtnZ0pXSjQwR3I0UXZFREppcW1TajRPTHRReDk0RnJ6ZVJaRDNwcnhRcF9vd0pqUkRMNmhVUzVLVkdlVXprMS1rMW0wSFYxMnkyVnhVd2Myb0FTMWh3?oc=5",
+      "source": "RealMoney Pro",
+      "source_tier": 2,
+      "published": "2026-12-06T21:22:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.63,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "4b892c73a27d1070",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron (NASDAQ:MU) Stock in Focus as $35 Billion Buyback Window Opens After AI Sell-Off",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JSU5TcEVSbzk3RUFKNXd1VE1BWklacVpScGw1RzAxektWdk9sTkFuN0RLc1hwS3JNeEMxdEM1MzBLc1g3MjFnNjBZa2gxTzFxdDZFWFdvdmxpdHpXcGNNNHRxNmtIV0hlUWlTZFRWcFhGZ0FVb1pjMw?oc=5",
+      "source": "Stocks Down Under",
+      "source_tier": 2,
+      "published": "2026-12-06T21:19:46+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.66,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "95fc9dab2bf081f2",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Jim Cramer says investors are overthinking Nvidia and Mag 7 stocks",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZjgyRzlGWUNUcTN2Ty1id3VPVlpQdVljOEFQbkFzMEdVR0JqSlhEX2pMY1l3WFliT1FyeU1DM2FmdHJFYmJrRXlvZ2hVWV9WRm1ETm5YaDlHSEZKR2YyWmZkR1JLVXoxamQzY1pRcDhDYW5ubnBWNFJMcU90YndvVHR1ZUxjUlhHbDdkdXJpTzI1aGo1NVc4?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-06T21:17:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.71,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "0f9bc5a74df0a5ae",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire Hathaway (BRK.B) Enters Its Post Buffett Leadership Era",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdm05bGJHRUVobkoxdDV5dUZIOE15RkNfVk5uR2x0M1RmWXZGYTNMUXFHcnpuYVpDVXM2ZDBpS0VJb3I3OWFlWEkzZUt2bmd6UXVMUjJSdUVfemI3NFduY3RUcS1NODdIRlFCVHlnb1NfTENJTlk1d0RUYWNET0x3VHJzZktrQXRPNlpzdmdCTUlqbHRyNkZjVkktLU0?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-06T21:09:24+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "33953ec7ba00521a",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Stock Futures, 23-Hour Trading, the Fed, Nvidia’s Huang, and Much More",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2026-12-06T21:04:00+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.93,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "ae25c6c74dac4a99",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Form 4 Amazon.com Inc For: 6 December",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2hPZ2gzUTNQOU84cHR3T0x2NWNEY1JuZkZHc2tNV2ItZkJZM2Z0TXRtc0Q5WExKYkktSnRMNUxlVlZtb0NWSnNveVdtY01iT2prRmpBbTBuREpFRFJnVm41VnRqLVp1dGM2aWd5eExkM25FVUJPQnhvNTduOXl6TFh5MXM3UmxadzFmU0JZM3FNUmxsSWtFak5pTHE?oc=5",
+      "source": "Investing.com UK",
+      "source_tier": 2,
+      "published": "2026-12-06T21:02:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.96,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "f9e6170165130fc3",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom, Micron Paid $1B Each for Anthropic; Worth $1.52B",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPREZPQllnSVNzZnVwYnJ2eWVISnRZM1lMS0NhX1JacS1Fb1RQNTE3QnJlLWFoWDE0WWYtMHRvV09DaHYtWW41TklzZU8zWXlmNXpCZlluMkxvQzYzaEdqOXhjWXBrWDRXek1fWEhDakFqNmRvSGxhdGJjRVh1YlRKQm5CTkhJekQxM1E?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-06T20:59:39+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.0,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
+      "key": "1684e70a490742ea",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "title": "Bank of America Corporation (BML-PG) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTWG1fd2JSUDNERVFvWXNfX0pMZW4weTBBM2ZxZFhWeDdvUmpJTnJZZ1Z3STNLUk1zRU05SGtaRkdMY0lyMTlnUkl0VDl4cXd6d1FuVA?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-06T20:40:49+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.31,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
     {
       "key": "caa2927b84de2501",
       "symbol": "NVDA",
@@ -21,6 +259,23 @@
       "significance": "HIGH"
     },
     {
+      "key": "3a8b041468b52a25",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Paid $70M for 3dfx Assets; in NVDA Stock, $30.2B Now",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHBDUXJIcVNCTFpLalhQb2JMVnZDa1dzVzB5WHhIemdfOTVvdzlka0NOOHJIcW9jQUVrQ1pTc2lFdGJVODdEbkNYdi0tcjNweURkQURjQVpMR29oWE56TGdNRWM4WkJSRDNyOWYyakVBMU0yZXY5SzN4WUZSTGJNXzFEclVpeHZrdDZN?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-06T20:27:31+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.53,
+      "detected_at": "2026-12-06T21:59:36+00:00"
+    },
+    {
       "key": "066ab1fdb3ed1865",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -36,6 +291,23 @@
       "age_hours": 0.53,
       "detected_at": "2026-12-06T20:47:22+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "cb80e3d2554ac344",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft Paid $1B for Anthropic Shares; Worth $1.52B Now",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLWd0bHhmSmtEbUhLQmhablRheW0zSEtEVkJ4VEljcU55OXV4b2YyYnhKSUR0MGV3ZUhpb2dBaXI5dEF0Y0c3aWNhSzU5WXRrQ01sSmZUN0hwVTdjeFA4ZG9sMDFnNmM1bEpOZHJRN3Q1bVNSb3VMRkpmMkxFS2l1MlJQSHh0bklUZ3c?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-06T20:13:27+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.77,
+      "detected_at": "2026-12-06T21:59:36+00:00"
     },
     {
       "key": "7ea37f4cdddc218b",
