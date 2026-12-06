@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-06T12:18:40+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-06T12:49:34+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_MU_2026-12-06_pre-market_drop_t1",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Technology (MU) drops -4.46% to $727.13 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MU",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-06T12:49:34+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-06T12:49:34+00:00"
+    },
+    {
+      "key": "shock_NEM_2026-12-06_pre-market_surge_t1",
+      "symbol": "NEM",
+      "name": "Newmont Corporation",
+      "title": "Newmont Corporation (NEM) gains +3.19% to $114.38 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/NEM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-06T12:49:34+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-06T12:49:34+00:00"
+    },
+    {
+      "key": "shock_NFLX_2026-12-06_pre-market_drop_t1",
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "title": "Netflix (NFLX) drops -3.09% to $57.93 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/NFLX",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-06T12:49:34+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-06T12:49:34+00:00"
+    },
+    {
+      "key": "shock_NOW_2026-12-06_pre-market_drop_t1",
+      "symbol": "NOW",
+      "name": "ServiceNow",
+      "title": "ServiceNow (NOW) drops -3.81% to $84.41 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/NOW",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-06T12:49:34+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-06T12:49:34+00:00"
+    },
+    {
+      "key": "shock_QCOM_2026-12-06_pre-market_drop_t1",
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "title": "Qualcomm (QCOM) drops -4.21% to $161.92 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/QCOM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-06T12:49:34+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-06T12:49:34+00:00"
+    },
+    {
+      "key": "shock_SNOW_2026-12-06_pre-market_surge_t1",
+      "symbol": "SNOW",
+      "name": "Snowflake",
+      "title": "Snowflake (SNOW) gains +3.36% to $293.14 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SNOW",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-06T12:49:34+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-06T12:49:34+00:00"
+    },
+    {
+      "key": "shock_SNPS_2026-12-06_pre-market_drop_t1",
+      "symbol": "SNPS",
+      "name": "Synopsys",
+      "title": "Synopsys (SNPS) drops -4.59% to $406.38 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SNPS",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-06T12:49:34+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-06T12:49:34+00:00"
+    },
+    {
+      "key": "shock_TXN_2026-12-06_pre-market_drop_t1",
+      "symbol": "TXN",
+      "name": "Texas Instruments",
+      "title": "Texas Instruments (TXN) drops -4.21% to $282.24 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/TXN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-06T12:49:34+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-06T12:49:34+00:00"
+    },
     {
       "key": "shock_TSLA_2026-12-06_pre-market_drop_t1",
       "symbol": "TSLA",
@@ -61,74 +197,6 @@
       "title": "ASML Holding (ASML) drops -3.28% to $1323.30 (Pre-Market)",
       "url": "https://finance.yahoo.com/quote/ASML",
       "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-06T12:18:40+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-06T12:18:40+00:00"
-    },
-    {
-      "key": "shock_CCJ_2026-12-06_pre-market_drop_t1",
-      "symbol": "CCJ",
-      "name": "Cameco",
-      "title": "Cameco (CCJ) drops -2.97% to $66.05 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CCJ",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-06T12:18:40+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-06T12:18:40+00:00"
-    },
-    {
-      "key": "shock_ETN_2026-12-06_pre-market_drop_t1",
-      "symbol": "ETN",
-      "name": "Eaton Corporation",
-      "title": "Eaton Corporation (ETN) drops -3.70% to $342.83 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ETN",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-06T12:18:40+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-06T12:18:40+00:00"
-    },
-    {
-      "key": "shock_GS_2026-12-06_pre-market_drop_t1",
-      "symbol": "GS",
-      "name": "Goldman Sachs",
-      "title": "Goldman Sachs (GS) drops -2.74% to $819.45 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/GS",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-06T12:18:40+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-06T12:18:40+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-12-06_after-hours_drop_t1",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) drops -2.90% to $14.06 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape (After-Hours)",
       "source_tier": 1,
       "published": "2026-12-06T12:18:40+00:00",
       "importance": 64.0,
@@ -483,6 +551,24 @@
       "significance": "HIGH"
     },
     {
+      "key": "e27a3280799bb172",
+      "symbol": "FED / MACRO",
+      "name": "FED / MACRO",
+      "title": "Week Ahead: FOMC, BoC, RBA, RBNZ, SNB and BCB Rate Decisions; U.S. and China Inflation Reports; U.S. Federal Funding Deadline; ADB Outlook; IEA Montly Report",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPaFloQlZBZlh6VGpENm1lN081U1lUZlVZT2VWVlVIZmtjZDFXZ3Y2NlZ0cXVhWmM2cDRUYlpwdEtmUm1TZ0dlNXhZc1Nmel8tNUlNekJVcUVndURFRnlWVHRwbHk0SG9qQ3FhUzlHRGptQ1U4YU1tNC1JUW9NWWNEajhCeGRaZW1mazhXcE5NdDFscFJmNy1QZmw3RjFZdlF3UXlfdUhDdklydWdPcmtsOUUweVIxcVd1SVgzSlJ3eWpUcEtxRENKX2dnQko5TmlMd2tNS1dTcEN1a01jLTFtTmhXcEtPM2tnMXpwQzNRQWEzb2NEc0pNWU9qcXluRXhQSmNfYUhLa2t2a1p4V2Jj?oc=5",
+      "source": "www.christophe-barraud.com",
+      "source_tier": 3,
+      "published": "2026-12-06T09:10:40+00:00",
+      "importance": 100.0,
+      "categories": [
+        "earnings_guidance",
+        "policy_geopolitics"
+      ],
+      "age_hours": 3.65,
+      "detected_at": "2026-12-06T12:49:34+00:00",
+      "significance": "CRITICAL"
+    },
+    {
       "key": "3b095825a8debf10",
       "symbol": "CRWD",
       "name": "CrowdStrike",
@@ -568,74 +654,6 @@
       "age_hours": 5.78,
       "detected_at": "2026-12-06T12:18:40+00:00",
       "significance": "NOTABLE"
-    },
-    {
-      "key": "shock_AVGO_2026-12-06_pre-market_drop_t3",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Broadcom (AVGO) drops -22.90% to $265.30 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AVGO",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-06T05:06:57+00:00",
-      "importance": 94.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-06T05:06:57+00:00"
-    },
-    {
-      "key": "shock_QQQ_2026-12-06_pre-market_drop_t2",
-      "symbol": "QQQ",
-      "name": "QQQ",
-      "title": "QQQ (QQQ) drops -2.63% to $654.46 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/QQQ",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-06T05:06:57+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-06T05:06:57+00:00"
-    },
-    {
-      "key": "shock_AMAT_2026-12-06_pre-market_drop_t2",
-      "symbol": "AMAT",
-      "name": "Applied Materials",
-      "title": "Applied Materials (AMAT) drops -6.52% to $321.65 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AMAT",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-06T05:06:57+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-06T05:06:57+00:00"
-    },
-    {
-      "key": "shock_CEG_2026-12-06_pre-market_drop_t2",
-      "symbol": "CEG",
-      "name": "Constellation Energy",
-      "title": "Constellation Energy (CEG) drops -5.84% to $248.10 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CEG",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-06T05:06:57+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-06T05:06:57+00:00"
     },
     {
       "key": "7180815829e6c730",
@@ -1014,23 +1032,6 @@
         "general"
       ],
       "age_hours": 0.72,
-      "detected_at": "2026-12-05T23:54:05+00:00"
-    },
-    {
-      "key": "05e4f7f8f6ce6b2f",
-      "symbol": "INTC",
-      "name": "Intel",
-      "title": "ROSEN, GLOBAL INVESTOR COUNSEL, Encourages Intel",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOU2xCblBKeHpOb082VTRWSmtpSTlhQ01GU2dBb2lsM3FWSi1mOU9NaUlrOUpLR1R2eVJLOFJSemdrN1p2bjdscC1iZ2xwUkQyVnBiWmZlWW50ckNDQXZ6TjlfTWxreEtIMEVYSjZJZUotakdCTFh3S1RkM2czM1BfYkdCdl9TN1V5ZlZVWmphXzhib1g1SWNWMXdnSF9XY2VWVTZyZjdnQmQxa3Y3MWg3WHhSdGtYd3BSTEtNbU15VkFpRHFzZDI1bFRPYXpKQ0JJUXozTjR4Tkt4U1hsX3JRWjBFOElueUNTaDZXYXBIenBDdEtNVkhwWXVJcEJoZEI5VUFfak9EQnBxTlFhMlV2WnJRSzRXeGpSZ3VOVlllanpFUWFNMTlKc00yQXhsNVR0Y05hQy1QajhkSUpSWlIybUdVV0VXMVRBZnc?oc=5",
-      "source": "GlobeNewswire",
-      "source_tier": 2,
-      "published": "2026-12-05T22:50:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.07,
       "detected_at": "2026-12-05T23:54:05+00:00"
     }
   ]
