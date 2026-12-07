@@ -1,8 +1,76 @@
 {
-  "updated_at": "2026-12-07T02:44:15+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-07T03:16:02+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "ade6c1ecb07a4598",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Nasdaq, NYSE Shift To 23-Hour Trading In Wall Street’s Biggest Overhaul Since 1985: SpaceX, Tesla Shares",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHFVWno1dUVHUnk5aTdiUDR4eHRwWDZ2dUhfZTFRTVVDZEg5czd0RzEzVVJnZ0Uxa0NKUkVaUFNZYkZCUUJ5Y1Y3VmwtZ091cFdDNXQyYV9PXzZqM1FUSFpPYXZUQXh3cXkxaWFmT0I4UTBOM1AydjZGUURWQUN1cHRHNnY?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-07T02:53:52+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.37,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
+    {
+      "key": "e0f3f871b1150dd5",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Aurora Innovation, Inc. Price, AURC Price, Live Charts, and Marketcap - Coinbase Australia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVDB0TjdKS205dTdBRGJxMjdwODZvbHVzc1FZNE9BMndtaURUX0lnSWd5ZWExbnJvU2tEbEF4TDM5QTBhQ1F4NHBqWmZubVJVUUd6N3pkVjVpOXp1cVlkdk9sT1VzSE5yLVpBZXBTRXNmRTJfcXFCdmtaeU5WUU9PUER6Yk1hNDJoUHl6ZDQybE9TaWhLakFlZmM3MWcwNW41YUQ5VW9Mcm42QQ?oc=5",
+      "source": "Coinbase",
+      "source_tier": 2,
+      "published": "2026-12-07T02:53:05+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.38,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
+    {
+      "key": "88ada5b8e213dc2c",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Infinex Price, INX Price, Live Charts, and Marketcap - Coinbase Australia",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZG02b2RMNkFLSkJCRTBSYzFSNlhrYmxFTDZsNmZQMlBqazRBN2dNdEdmNTBXb1FNOUNLcGpXYVo4ZnpXaEhNRjFETVFPcEJRZTFTOWtVa2MyNDJqbEZhaThaSmJ0RmF2N092QUp4dV81S2NQQmNQZ29VXzQ4UUttcG51ODZzdFhZdFJOdlpQbTdzblZFaWc?oc=5",
+      "source": "Coinbase",
+      "source_tier": 2,
+      "published": "2026-12-07T02:53:05+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.38,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
+    {
+      "key": "da61ca59e8a94234",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia's weekend price jumped 3.8% in an hour, then fell below Friday's close",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSmVkUmo3czRPNGh4RW1RVy01RXJyTmd6WnA2WTZ3Q0pGSkhzd2N1R2pZT0xVMkVURTJBMjk2M0t0R3BOS3BabVZDOUN6eTNvNU5XQVdxLVpZbUFoRTNFWWUtQnZXbGpMemRaUzg3WEV3ekoyd3NnLTVIUExEWmZiLUI4RWxVRnUtTElDcVZJMVljZ0YxZndpRlVzR3c5QXN2Q1c4d2ZEUHhzNE1sVHRPYnBZLWVBLURzNlVxVnlIX1M2bEJtVUtvZXdmeFdEcmdUOE8tbUhZSWpuMHVCRVE?oc=5",
+      "source": "FinancialContent",
+      "source_tier": 2,
+      "published": "2026-12-07T02:47:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.48,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
     {
       "key": "shock_NVDA_2026-12-07_after-hours_drop_t1",
       "symbol": "NVDA",
@@ -53,6 +121,23 @@
       ],
       "age_hours": 0.02,
       "detected_at": "2026-12-07T02:44:15+00:00"
+    },
+    {
+      "key": "8eebe320f168110e",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan shares slide as Nvidia shipment review deepens AI concerns (EWT:NYSEARCA)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnRjWnduMEFyTHRwODBwUDNqd0lLeDNlQ3FJaVV2cktHTmQ4ZkdFRkxKZnhwWThfUmkzeVUwTjB6bHhZb1ZpUktxd01KQWVBZTJFQ3ZXb1M3cW9kLVdrdE9KV0kxU0V4RzhmUGpyUmhKR3RxbmswRkhCMGJXTG5xYVVzNEVMUmlGczJHcFAtTlpySmpjdkJBY0s3ZURNSjVuUFRhTVNn?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-07T02:25:49+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-12-07T03:16:02+00:00"
     },
     {
       "key": "134159e7ed078566",
@@ -110,6 +195,74 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "b0a0186c029f6839",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUw0OEJMMXVMM2txS3RVWkpFRHdPZHNxNFBxY0htZ1BVWjdiTnVOa1d5bjRKdXQ4bmc1MU9MMkJLQXBaaDNpWnQxYXB6NDJBOFZ2SVFDZlpBdEZOcTlHeG11ZExCWnh2MWhNdzhtZndhMWRYMVptZ0tESGd3cFlmSXhmd1VBcXdSeEtDOXBoMnQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-07T02:01:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.25,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
+    {
+      "key": "a6f4acc395cf9e73",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "John Kennedy Isn't Letting Howard Lutnick Off the Hook Over Nvidia's China Chip Controversy: 'Some Explaining To Do'",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOENOMkp2Rmg0U2ZlOXpMRzVWT0Vjc3V6YWtyZEFVQ1RFU3ktOHNwci05SjZaN05tNEprWUZUTk5pcnpzT196VWQya2RmemJSVnBCNW5rdm4waVpINWJzbFBXdjdvMmpKcVlleFhPVTYwdTBJb01oTjRYdFh0M2t1N0h5YTROdURmUmFUaEN4SlA?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-07T02:00:40+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.26,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
+    {
+      "key": "bf6f591429e96b44",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "What to Watch for Nvidia Stock After Latest DOJ Update and Delayed 10-Q Deadline",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeElwZEtQTE0tbXJJU0EwSHBhYW44bDZENUExNTRNbTlmY3NEUkJKaVd2OTNfTTYxVXBCQzhENWZEcVdtb2RTUnBua1JCLWRpVzRrZXlpVXN3dXFsVlg5ekY4WW16MG05S25aSENTSkFjdkRRMTIyV09oNXJiMkxSVTVJSXBaY0QwNEcwU0NDeXQ4TDRDbldLYjdGNEp5VlBpdG5PM0NiTQ?oc=5",
+      "source": "TipRanks",
+      "source_tier": 1,
+      "published": "2026-12-07T01:52:54+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 1.39,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
+    {
+      "key": "5810ef6176e4b54b",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Waymo IPO: Everything You Need to Know About Waymo",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTAwbFdsVE9fY0M5VGVtczBYMkRxeUlxRUlVMGhPMFRzR0tKTU1KYkU4RjZyT0RNQUJremUya0F1emRxYkNBMDJhenR4S3pKNWlmWjhmeGdOeG16VEd5UHBRWFR0MnRYSXZsY09jbDY1NkgyUFlSN2l0cEw1c0tGbUFxT2UyM3p1UE1XRWZCMzdvSlJZQTRTWA?oc=5",
+      "source": "FOREX.com",
+      "source_tier": 2,
+      "published": "2026-12-07T01:51:47+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.4,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
+    {
       "key": "599026e59e6a6e6d",
       "symbol": "FED / MACRO",
       "name": "FED / MACRO",
@@ -125,6 +278,57 @@
       "age_hours": 0.9,
       "detected_at": "2026-12-07T02:44:15+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "7a48e05ae61f4ded",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Form 4 Palantir Technologies Inc For: 6 December By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjh1Tlg0SWNmbmpjTmlPQWZBcE03Q3h1c2NMNlRJTnEyNC1MejFYM2NnZWVabUF1VDgzQUVNTmxzRXowUEJOM0xZWGJVV1lLUFJHVE43MTJrRGFiQzhlYmRORUh5UTJnMDZxZEZySVFFSUpSOE1OMThDNVhxUkNRaXVoc1pBX3FQUVhvazQtRl9Da2JudkRBNnFJd2JXYktid29mSWk0VEx1VHNW?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-07T01:34:31+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.69,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
+    {
+      "key": "746acfbddf360f9b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "‘A Generational Opportunity,’ Says Top Investor as Nvidia Stock Searches for a Bottom",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWxQSHhWMHF1WWZoQmtzY1dQLTFkdVJBOHMwR0duc0YwYjdsQVVhdUpESWk2QmZ4TjBzZDhOT0g2dU9LNGlUZU5XX3JSaDZWNnpVS3ppVTEyeHdzM1BnVlgwMFNIbWxlYi1zalUwdHNudWlUSFE1NE5pZEYwNHdiYzB1TmNLdzd5VFdyOWhCZEFhekFneGFNMHlWLUZpQXpfWXN5RFhYeUdSRWJLb3gyNzJRNElMRWFEdGM4cw?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-07T01:19:55+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.94,
+      "detected_at": "2026-12-07T03:16:02+00:00"
+    },
+    {
+      "key": "cc148ebc9b88d3fb",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Futures Fall With Nvidia In Focus. All-Night Trading Begins.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2026-12-07T01:18:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.97,
+      "detected_at": "2026-12-07T03:16:02+00:00"
     },
     {
       "key": "a8e0b8138cb70120",
