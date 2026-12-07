@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-07T13:56:21+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-07T14:27:01+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_SHOP_2026-12-07_pre-market_surge_t2",
+      "symbol": "SHOP",
+      "name": "Shopify",
+      "title": "Shopify (SHOP) gains +5.74% to $149.80 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SHOP",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-07T14:27:01+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-07T14:27:01+00:00"
+    },
+    {
+      "key": "shock_WULF_2026-12-07_pre-market_drop_t2",
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "title": "TeraWulf (WULF) drops -5.17% to $10.46 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/WULF",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-07T14:27:01+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-07T14:27:01+00:00"
+    },
+    {
+      "key": "shock_META_2026-12-07_pre-market_surge_t1",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta Platforms (META) gains +2.29% to $640.01 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/META",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-07T14:27:01+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-07T14:27:01+00:00"
+    },
+    {
+      "key": "shock_ARM_2026-12-07_pre-market_drop_t1",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) drops -4.15% to $154.69 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-07T14:27:01+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-07T14:27:01+00:00"
+    },
+    {
+      "key": "shock_CAT_2026-12-07_pre-market_drop_t1",
+      "symbol": "CAT",
+      "name": "Caterpillar",
+      "title": "Caterpillar (CAT) drops -3.37% to $566.65 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CAT",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-07T14:27:01+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-07T14:27:01+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-12-07_pre-market_drop_t1",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) drops -3.57% to $6.75 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-07T14:27:01+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-07T14:27:01+00:00"
+    },
+    {
+      "key": "shock_CRWV_2026-12-07_pre-market_drop_t1",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) drops -3.00% to $46.50 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-07T14:27:01+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-07T14:27:01+00:00"
+    },
+    {
+      "key": "shock_ETN_2026-12-07_pre-market_drop_t1",
+      "symbol": "ETN",
+      "name": "Eaton Corporation",
+      "title": "Eaton Corporation (ETN) drops -2.86% to $332.99 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ETN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-07T14:27:01+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-07T14:27:01+00:00"
+    },
     {
       "key": "shock_SLV_2026-12-07_pre-market_drop_t2",
       "symbol": "SLV",
@@ -70,144 +206,6 @@
       ],
       "age_hours": 0.02,
       "detected_at": "2026-12-07T13:56:21+00:00"
-    },
-    {
-      "key": "shock_TSM_2026-12-07_pre-market_drop_t1",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "Taiwan Semiconductor (TSM) drops -3.74% to $345.00 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/TSM",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T13:56:21+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T13:56:21+00:00"
-    },
-    {
-      "key": "shock_AMAT_2026-12-07_pre-market_drop_t1",
-      "symbol": "AMAT",
-      "name": "Applied Materials",
-      "title": "Applied Materials (AMAT) drops -3.29% to $311.01 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AMAT",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T13:56:21+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T13:56:21+00:00"
-    },
-    {
-      "key": "shock_ANET_2026-12-07_pre-market_drop_t1",
-      "symbol": "ANET",
-      "name": "Arista Networks",
-      "title": "Arista Networks (ANET) drops -3.75% to $188.70 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ANET",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T13:56:21+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T13:56:21+00:00"
-    },
-    {
-      "key": "shock_APLD_2026-12-07_pre-market_drop_t1",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) drops -4.18% to $13.88 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T13:56:21+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T13:56:21+00:00"
-    },
-    {
-      "key": "9602512812ad8aca",
-      "symbol": "BAC",
-      "name": "Bank of America",
-      "title": "'Grand Theft Auto VI' unlikely to derail Roblox recovery, Bank of America says",
-      "url": "https://www.cnbc.com/2026/12/07/grand-theft-auto-vi-unlikely-to-derail-roblox-recovery-bank-of-america-says-.html",
-      "source": "CNBC Investing",
-      "source_tier": 1,
-      "published": "2026-12-07T13:49:05+00:00",
-      "importance": 96.6,
-      "categories": [
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 0.12,
-      "detected_at": "2026-12-07T13:56:21+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "e0d5f7d89de5a3d3",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger",
-      "url": "https://www.investors.com/news/tesla-spacex-merger-elon-musk-ai-wall-street/?src=A00220&yptr=yahoo",
-      "source": "Investor's Business Daily",
-      "source_tier": 2,
-      "published": "2026-12-07T13:48:20+00:00",
-      "importance": 85.6,
-      "categories": [
-        "m_and_a",
-        "market_move"
-      ],
-      "age_hours": 0.13,
-      "detected_at": "2026-12-07T13:56:21+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_TSLA_2026-12-07_pre-market_drop_t3",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla (TSLA) drops -8.54% to $375.59 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/TSLA",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T13:44:43+00:00",
-      "importance": 94.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T13:44:43+00:00"
-    },
-    {
-      "key": "shock_AMD_2026-12-07_pre-market_drop_t2",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "title": "Advanced Micro Devices (AMD) drops -6.08% to $423.70 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AMD",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T13:44:43+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T13:44:43+00:00"
     },
     {
       "key": "1f9250410f32c1e2",
@@ -345,6 +343,24 @@
       ],
       "age_hours": 0.44,
       "detected_at": "2026-12-07T13:44:43+00:00"
+    },
+    {
+      "key": "73b0d2e9187a6c1f",
+      "symbol": "COST",
+      "name": "Costco Wholesale",
+      "title": "Seeking Clues to Costco (COST) Q1 Earnings? A Peek Into Wall Street Projections for Key Metrics",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/seeking-clues-costco-cost-q1-131504358.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-07T13:15:04+00:00",
+      "importance": 100.0,
+      "categories": [
+        "earnings_guidance",
+        "analyst"
+      ],
+      "age_hours": 1.2,
+      "detected_at": "2026-12-07T14:27:01+00:00",
+      "significance": "CRITICAL"
     },
     {
       "key": "0eaa9af95fe30e37",
