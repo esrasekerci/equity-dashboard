@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-08T03:41:41+00:00",
+  "updated_at": "2026-12-08T15:06:25+00:00",
   "items": [
-    {
-      "agency": "SEC",
-      "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-      "published": "2026-12-02T18:15:00+00:00",
-      "source": "SEC Official",
-      "summary": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of 1940. The Commission’s guidance reminds investment advisers that they…",
-      "categories": [
-        "SEC Declaration",
-        "markets_enforcement"
-      ],
-      "sector": "markets_enforcement"
-    },
     {
       "agency": "SEC",
       "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
@@ -67,6 +54,19 @@
       "sector": "markets_enforcement"
     },
     {
+      "agency": "SEC",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "published": "2026-12-08T12:10:05+00:00",
+      "source": "SEC Official",
+      "summary": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+      "categories": [
+        "SEC Declaration",
+        "markets_enforcement"
+      ],
+      "sector": "markets_enforcement"
+    },
+    {
       "agency": "Treasury / OFAC",
       "title": "Notice of OFAC Sanctions Action",
       "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23961/notice-of-ofac-sanctions-action",
@@ -93,19 +93,6 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "White House",
-      "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
-      "published": "2026-12-03T00:00:00+00:00",
-      "source": "White House",
-      "summary": "",
-      "categories": [
-        "White House Orders",
-        "macro_policy"
-      ],
-      "sector": "macro_policy"
-    },
-    {
       "agency": "Treasury / OFAC",
       "title": "Notice of OFAC Sanctions Action",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24511/notice-of-ofac-sanctions-action",
@@ -119,17 +106,17 @@
       "sector": "energy"
     },
     {
-      "agency": "Commerce / BIS",
-      "title": "Order Renewing Temporary Denial of Export Privileges; Siberian Airlines d/b/a S7 Airlines, 633104, Russia, Novosibirskaya obl., g. Ob. prospekt Mozzherina, d. 10 ofis 201",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24588/order-renewing-temporary-denial-of-export-privileges-siberian-airlines-dba-s7-airlines-633104-russia",
+      "agency": "Treasury / OFAC",
+      "title": "Publication of a Cuba-Related Determination",
+      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24611/publication-of-a-cuba-related-determination",
       "published": "2026-12-04T00:00:00+00:00",
-      "source": "Commerce / BIS",
-      "summary": "",
+      "source": "Treasury / OFAC",
+      "summary": "The Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing a sector determination pursuant to a May 1, 2026 Executive Order. The determination was previously issued on OFAC's website.",
       "categories": [
-        "BIS Export Controls",
-        "semiconductors"
+        "OFAC Sanctions",
+        "energy"
       ],
-      "sector": "semiconductors"
+      "sector": "energy"
     },
     {
       "agency": "Commerce / BIS",
@@ -158,30 +145,43 @@
       "sector": "semiconductors"
     },
     {
-      "agency": "FTC",
-      "title": "FTC Finalizes Order Resolving Antitrust Concerns Stemming from Beretta, Ruger Stock Purchase Deal",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
-      "published": "2026-11-25T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "The Federal Trade Commission has finalized an order resolving antitrust concerns related to a stock purchase agreement between two of the largest firearm manufacturers, Beretta Holding S.A. and Sturm, Ruger & Co. Inc., by prohibiting anticompetitive entanglements between the two companies. View Press Release",
+      "agency": "White House",
+      "title": "Granting Pardon to Joe Louis",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source": "White House",
+      "summary": "",
       "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
+        "White House Orders",
+        "macro_policy"
       ],
-      "sector": "antitrust_tech"
+      "sector": "macro_policy"
     },
     {
-      "agency": "FTC",
-      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
-      "published": "2026-12-03T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "Lawsuit would prevent top players in uniform rental and laundry services market from combining, resulting in higher prices, poorer service The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, rais",
+      "agency": "White House",
+      "title": "Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source": "White House",
+      "summary": "",
       "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
+        "White House Orders",
+        "macro_policy"
       ],
-      "sector": "antitrust_tech"
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "DOJ",
+      "title": "Former Amazon Employee Pleads Guilty to Defrauding Company Out of $24 Million via Fake Marketing Invoices for Shell Companies",
+      "url": "https://www.justice.gov/usao-cdca/pr/former-amazon-employee-pleads-guilty-defrauding-company-out-24-million-fake-marketing",
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "DOJ Official",
+      "summary": "A former Amazon.com Inc. employee pleaded guilty today to embezzling approximately $24 million from the Seattle-based company by creating bogus marketing invoices for shell companies he controlled, falsely claiming the companies promoted Amazon films, then spent his ill-gotten funds on living expenses, gambling, and options trading.",
+      "categories": [
+        "DOJ Declaration",
+        "antitrust_legal"
+      ],
+      "sector": "antitrust_legal"
     },
     {
       "agency": "DOJ",
@@ -190,32 +190,6 @@
       "published": "2026-12-07T12:00:00+00:00",
       "source": "DOJ Official",
       "summary": "A federal grand jury in the District of Columbia returned a superseding indictment against Alfonso “Poncho” Fernandez Magallon and Alejandro “Aliquin” Valencia Ochoa, both of Los Reyes, Michoacán, Mexico, and high-ranking members of the United Cartels. Mexican authorities previously arrested Fernandez Magallon and he is currently in Mexican custody.",
-      "categories": [
-        "DOJ Declaration",
-        "antitrust_legal"
-      ],
-      "sector": "antitrust_legal"
-    },
-    {
-      "agency": "DOJ",
-      "title": "Two High Ranking Members Of The United Cartels Charged With Drug Trafficking And Firearms Offenses As Part Of Homeland Security Task Force (HSTF) Initative",
-      "url": "https://www.justice.gov/usao-edtn/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses",
-      "published": "2026-12-07T12:00:00+00:00",
-      "source": "DOJ Official",
-      "summary": "",
-      "categories": [
-        "DOJ Declaration",
-        "antitrust_legal"
-      ],
-      "sector": "antitrust_legal"
-    },
-    {
-      "agency": "DOJ",
-      "title": "Russian National Extradited to the United States To Face Charges Related to $50 Million Wire and Securities Fraud Scheme",
-      "url": "https://www.justice.gov/usao-nj/pr/russian-national-extradited-united-states-face-charges-related-50-million-wire-and",
-      "published": "2026-12-07T12:00:00+00:00",
-      "source": "DOJ Official",
-      "summary": "A Russian citizen was extradited from Serbia to face charges for his involvement in a $50 million wire and securities fraud scheme.",
       "categories": [
         "DOJ Declaration",
         "antitrust_legal"
@@ -314,19 +288,6 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "National Credit Union Administration",
-      "title": "Thresholds Increase for the Major Assets Prohibition of the Depository Institution Management Interlocks Act Rule",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23994/thresholds-increase-for-the-major-assets-prohibition-of-the-depository-institution-management",
-      "published": "2026-11-25T00:00:00+00:00",
-      "source": "Federal Register (National Credit Union Administration)",
-      "summary": "The NCUA Board (Board) is issuing a final rule increasing two thresholds in its regulation implementing management official interlocks for purposes of the Depository Institution Management Interlocks Act (DIMIA). DIMIA authorizes NCUA to adjust the major assets prohibition thresholds through regulation to respond to inflation or market changes. This final rule increases both major assets prohibiti",
-      "categories": [
-        "Antitrust",
-        "Rule"
-      ],
-      "sector": "macro_policy"
-    },
-    {
       "agency": "Commodity Futures Trading Commission",
       "title": "Data Reporting Requirements for Certain Event Contracts",
       "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
@@ -379,12 +340,25 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Trade Representative, Office of United States",
-      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-      "published": "2026-12-03T00:00:00+00:00",
-      "source": "Federal Register (Trade Representative, Office of United States)",
-      "summary": "The United States Trade Representative (Trade Representative) has determined that China's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represent",
+      "agency": "SEC",
+      "title": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "Federal Register (Securities and Exchange Commission)",
+      "summary": "",
+      "categories": [
+        "Antitrust",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / BIS",
+      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24863/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, Industry and Security Bureau)",
+      "summary": "This notice announces the procedures for companies that manufacture Polysilicon and Polysilicon Derivatives to apply for company-specific agreements with the Department of Commerce (Commerce) to onshore manufacturing of such products in the United States. Companies with approved onshoring agreements are eligible for zero percent duty rate for imports of their Polysilicon Products.",
       "categories": [
         "Export controls",
         "Notice"
@@ -393,24 +367,50 @@
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From China: Final Results of the Expedited Third Sunset Review of the Countervailing Duty Order",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24673/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-china-final-results-of-the",
-      "published": "2026-12-04T00:00:00+00:00",
+      "title": "Certain Lined Paper Products From India: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24878/certain-lined-paper-products-from-india-preliminary-results-and-rescission-in-part-of-antidumping",
+      "published": "2026-12-08T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) finds that revocation of the countervailing duty (CVD) order on seamless carbon and alloy steel standard, line and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of countervailable subsidies at the levels indicated in the \"Final Results of Sunset Review\" section of this notic",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Navneet Education Ltd. (Navneet) and Super Impex did not make sales of subject merchandise at less than normal value (NV) during the period of review (POR), September 1, 2024, through August 31, 2025. In addition, we are rescinding the review with respect to four companies. Interested parties are invited to comment on these p",
       "categories": [
-        "Sanctions",
+        "Tariffs & trade",
         "Notice"
       ],
       "sector": "macro_policy"
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From the People's Republic of China: Final Results of the Expedited Third Sunset Review of the Antidumping Duty Order",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24663/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-the-peoples-republic-of-china",
-      "published": "2026-12-04T00:00:00+00:00",
+      "title": "Fresh Mushrooms From Canada: Final Affirmative Countervailing Duty Determination",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24875/fresh-mushrooms-from-canada-final-affirmative-countervailing-duty-determination",
+      "published": "2026-12-08T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) finds that revocation of the antidumping duty (AD) order on seamless carbon and alloy steel standard, line, and pressure pipe (seamless pipe) from the People's Republic of China (China) would be likely to lead to continuation or recurrence of dumping, at the levels indicated in the \"Final Results of Sunset Review\" section of this notice.",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that countervailable subsidies are being provided to producers and exporters of fresh mushrooms from Canada. The period of investigation is January 1, 2024, through December 31, 2024.",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Fresh Mushrooms From Canada: Final Affirmative Determination of Sales at Less Than Fair Value",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24874/fresh-mushrooms-from-canada-final-affirmative-determination-of-sales-at-less-than-fair-value",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that fresh mushrooms from Canada are being, or are likely to be, sold in the United States at less than fair value (LTFV). The period of investigation is July 1, 2024, through June 30, 2025.",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Personnel Management Office",
+      "title": "Acknowledgment and Certification of Federal Employee Nondisclosure Obligations",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24894/acknowledgment-and-certification-of-federal-employee-nondisclosure-obligations",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source": "Federal Register (Personnel Management Office)",
+      "summary": "The Office of Personnel Management (OPM) is finalizing an Optional Form (referred to interchangeably as the \"Form\" or \"Certification\") that Federal agencies may use to have new and existing employees acknowledge and certify their nondisclosure obligations. The Form expressly preserves employees' First Amendment rights and their right to make disclosures authorized by law, including whistleblower d",
       "categories": [
         "Sanctions",
         "Notice"
@@ -418,41 +418,15 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Treasury Department, Financial Crimes Enforcement Network",
-      "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source": "Federal Register (Treasury Department, Financial Crimes Enforcement Network)",
-      "summary": "FinCEN is issuing a notice of proposed rulemaking (NPRM), pursuant to section 311 of the USA PATRIOT Act, that finds the United Arab Emirates-based branches of United Bank Limited (collectively, United Bank Limited UAE) to be a financial institution operating outside the United States of primary money laundering concern. On the basis of that finding, the NPRM proposes imposing a special measure to",
+      "agency": "Commodity Futures Trading Commission",
+      "title": "Regulation Customer Protection & Identification",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24896/regulation-customer-protection-and-identification",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source": "Federal Register (Commodity Futures Trading Commission)",
+      "summary": "The Commodity Futures Trading Commission (\"CFTC\" or \"Commission\") is proposing three related sets of rules (the \"Proposal\"). First, the Commission is proposing new requirements for derivatives clearing organizations (\"DCOs\") that accept as clearing members market participants that are not futures commission merchants (\"FCMs\") and clear trades directly for those market participants on a non-interme",
       "categories": [
-        "Sanctions",
+        "Antitrust",
         "Proposed Rule"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Treasury / OFAC",
-      "title": "Publication of a Cuba-Related Determination",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24611/publication-of-a-cuba-related-determination",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source": "Federal Register (Treasury Department, Foreign Assets Control Office)",
-      "summary": "The Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing a sector determination pursuant to a May 1, 2026 Executive Order. The determination was previously issued on OFAC's website.",
-      "categories": [
-        "Sanctions",
-        "Rule"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Homeland Security Department, U.S. Customs and Border Protection",
-      "title": "Technical Amendment to List of User Fee Airports: Adding Waterbury-Oxford Airport and Removing Two Airports",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24804/technical-amendment-to-list-of-user-fee-airports-adding-waterbury-oxford-airport-and-removing-two",
-      "published": "2026-12-07T00:00:00+00:00",
-      "source": "Federal Register (Homeland Security Department, U.S. Customs and Border Protection)",
-      "summary": "This document amends U.S. Customs and Border Protection (CBP) regulations by revising the list of user fee airports. This document amends CBP's regulations to reflect the designation of user fee status for the Waterbury-Oxford Airport in Oxford, Connecticut, and the termination of user fee status for the Greater Binghamton Airport in Johnson City, New York, and Ithaca Tompkins Regional Airport in ",
-      "categories": [
-        "Tariffs & trade",
-        "Rule"
       ],
       "sector": "macro_policy"
     }

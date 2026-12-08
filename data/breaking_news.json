@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-08T14:32:44+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-08T15:06:25+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_DDOG_2026-12-08_reg_surge_t3",
+      "symbol": "DDOG",
+      "name": "Datadog",
+      "title": "Datadog (DDOG) gains +10.79% to $193.49",
+      "url": "https://finance.yahoo.com/quote/DDOG",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T15:06:25+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T15:06:25+00:00"
+    },
+    {
+      "key": "shock_SNOW_2026-12-08_reg_surge_t2",
+      "symbol": "SNOW",
+      "name": "Snowflake",
+      "title": "Snowflake (SNOW) gains +6.10% to $299.76",
+      "url": "https://finance.yahoo.com/quote/SNOW",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T15:06:25+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T15:06:25+00:00"
+    },
+    {
+      "key": "shock_MSFT_2026-12-08_reg_surge_t1",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) gains +2.47% to $469.89",
+      "url": "https://finance.yahoo.com/quote/MSFT",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T15:06:25+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T15:06:25+00:00"
+    },
+    {
+      "key": "shock_TSLA_2026-12-08_reg_drop_t1",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) drops -2.94% to $357.31",
+      "url": "https://finance.yahoo.com/quote/TSLA",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T15:06:25+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T15:06:25+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-12-08_reg_drop_t1",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) drops -4.65% to $6.48",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T15:06:25+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T15:06:25+00:00"
+    },
+    {
+      "key": "shock_CRWD_2026-12-08_reg_surge_t1",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "title": "CrowdStrike (CRWD) gains +4.90% to $257.50",
+      "url": "https://finance.yahoo.com/quote/CRWD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T15:06:25+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T15:06:25+00:00"
+    },
+    {
+      "key": "shock_NOW_2026-12-08_reg_surge_t1",
+      "symbol": "NOW",
+      "name": "ServiceNow",
+      "title": "ServiceNow (NOW) gains +3.52% to $86.43",
+      "url": "https://finance.yahoo.com/quote/NOW",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T15:06:25+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T15:06:25+00:00"
+    },
+    {
+      "key": "shock_PLTR_2026-12-08_reg_surge_t1",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Palantir Technologies (PLTR) gains +3.73% to $184.19",
+      "url": "https://finance.yahoo.com/quote/PLTR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T15:06:25+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T15:06:25+00:00"
+    },
     {
       "key": "shock_TSLA_2026-12-08_reg_drop_t2",
       "symbol": "TSLA",
@@ -26,23 +162,6 @@
       "name": "AppLovin",
       "title": "AppLovin (APP) gains +3.77% to $403.71",
       "url": "https://finance.yahoo.com/quote/APP",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T14:32:44+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T14:32:44+00:00"
-    },
-    {
-      "key": "shock_INTU_2026-12-08_reg_surge_t1",
-      "symbol": "INTU",
-      "name": "Intuit",
-      "title": "Intuit (INTU) gains +3.02% to $282.04",
-      "url": "https://finance.yahoo.com/quote/INTU",
       "source": "Live Market Tape",
       "source_tier": 1,
       "published": "2026-12-08T14:32:44+00:00",
@@ -327,6 +446,22 @@
       "detected_at": "2026-12-08T14:32:44+00:00"
     },
     {
+      "key": "bcf55b80d6bef008",
+      "symbol": "SEC",
+      "name": "SEC",
+      "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "source": "SEC Official",
+      "source_tier": 1,
+      "published": "2026-12-08T12:10:05+00:00",
+      "importance": 88.0,
+      "categories": [
+        "official_authority"
+      ],
+      "age_hours": 2.94,
+      "detected_at": "2026-12-08T15:06:25+00:00"
+    },
+    {
       "key": "596f6a1927ee7441",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -342,57 +477,6 @@
       ],
       "age_hours": 2.55,
       "detected_at": "2026-12-08T14:32:44+00:00"
-    },
-    {
-      "key": "shock_NVDA_2026-12-08_pre-market_surge_t1",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "NVIDIA (NVDA) gains +2.10% to $133.62 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/NVDA",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-08T03:41:41+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T03:41:41+00:00"
-    },
-    {
-      "key": "shock_MRVL_2026-12-08_pre-market_surge_t1",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "title": "Marvell Technology (MRVL) gains +2.62% to $150.55 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/MRVL",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-08T03:41:41+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T03:41:41+00:00"
-    },
-    {
-      "key": "shock_NBIS_2026-12-08_pre-market_surge_t1",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group (NBIS) gains +2.81% to $96.34 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/NBIS",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-08T03:41:41+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T03:41:41+00:00"
     },
     {
       "key": "ca7717ec6b0d300e",
@@ -464,74 +548,6 @@
       "age_hours": 0.38,
       "detected_at": "2026-12-08T03:41:41+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_SLV_2026-12-08_pre-market_surge_t1",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) gains +1.25% to $41.40 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-08T03:14:05+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T03:14:05+00:00"
-    },
-    {
-      "key": "shock_AXTI_2026-12-08_pre-market_surge_t1",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) gains +4.09% to $35.10 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-08T03:14:05+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T03:14:05+00:00"
-    },
-    {
-      "key": "shock_CRWV_2026-12-08_pre-market_surge_t1",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) gains +2.92% to $46.55 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CRWV",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-08T03:14:05+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T03:14:05+00:00"
-    },
-    {
-      "key": "e388727f4b14e556",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-      "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-08T03:11:58+00:00",
-      "importance": 63.3,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.5,
-      "detected_at": "2026-12-08T03:41:41+00:00",
-      "significance": "HIGH"
     },
     {
       "key": "1208b1c88869ecd6",
@@ -1011,281 +1027,6 @@
       "age_hours": 4.23,
       "detected_at": "2026-12-08T03:41:41+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "0a24c1c49d73bd8c",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Publicly listed company trims Bitcoin exposure to repay Coinbase",
-      "url": "https://www.thestreet.com/crypto/markets/publicly-listed-company-trims-bitcoin-exposure-to-repay-coinbase?.tsrc=rss",
-      "source": "thestreet.com",
-      "source_tier": 2,
-      "published": "2026-12-07T22:50:00+00:00",
-      "importance": 50.7,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 4.86,
-      "detected_at": "2026-12-08T03:41:41+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "9be6e8bf039ceb9f",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "Larry Ellison lost about $10B as Oracle stock plunged 9.4% — the same day a $2B investor suit against him went public",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/larry-ellison-lost-10b-oracle-223000658.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-07T22:30:00+00:00",
-      "importance": 74.6,
-      "categories": [
-        "data_centers_ai",
-        "market_move"
-      ],
-      "age_hours": 5.19,
-      "detected_at": "2026-12-08T03:41:41+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "d2dd07410947d647",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Claude Swapped Microsoft for Zeta Global (ZETA) and It Worked",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/claude-swapped-microsoft-zeta-global-222629590.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-07T22:26:29+00:00",
-      "importance": 66.5,
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 5.25,
-      "detected_at": "2026-12-08T03:41:41+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "0c90c50fa574fc73",
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "title": "Meta Fights Bid To Revive Suit Over Ads For Pump-And-Dump Scams",
-      "url": "https://www.mediapost.com/publications/article/419940/meta-fights-bid-to-revive-suit-over-ads-for-pump-a.html",
-      "source": "MediaPost",
-      "source_tier": 3,
-      "published": "2026-12-07T22:12:51+00:00",
-      "importance": 40.1,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 5.48,
-      "detected_at": "2026-12-08T03:41:41+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "0afde73541b1bcff",
-      "symbol": "PLTR",
-      "name": "Palantir Technologies",
-      "title": "Ukraine’s MDP seeks $1bn funding round with Palantir as potential lead investor",
-      "url": "https://www.intellinews.com/ukraines-mdp-seeks-1bn-funding-round-with-palantir-as-potential-lead-investor/",
-      "source": "IntelliNews",
-      "source_tier": 3,
-      "published": "2026-12-07T21:46:16+00:00",
-      "importance": 40.4,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 5.92,
-      "detected_at": "2026-12-08T03:41:41+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "6912fef51f40f701",
-      "symbol": "NEM",
-      "name": "Newmont Corporation",
-      "title": "Mining stocks outlook and top pick: Newmont leads on valuation",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/mining-stocks-outlook-top-pick-214509067.html",
-      "source": "Investing.com",
-      "source_tier": 2,
-      "published": "2026-12-07T21:45:09+00:00",
-      "importance": 93.6,
-      "categories": [
-        "earnings_guidance",
-        "analyst"
-      ],
-      "age_hours": 5.94,
-      "detected_at": "2026-12-08T03:41:41+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "f5e1f8b46354cba8",
-      "symbol": "UBER",
-      "name": "Uber Technologies",
-      "title": "More Fashion and Lifestyle Brands Are Coming to Uber Eats",
-      "url": "https://wwd.com/sourcing-journal/industry-news/leap-uber-eats-partnership-von-dutch-bombas-1239483800/?.tsrc=rss",
-      "source": "wwd.com",
-      "source_tier": 3,
-      "published": "2026-12-07T21:43:17+00:00",
-      "importance": 51.8,
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 5.97,
-      "detected_at": "2026-12-08T03:41:41+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "shock_SHOP_2026-12-07_pre-market_surge_t2",
-      "symbol": "SHOP",
-      "name": "Shopify",
-      "title": "Shopify (SHOP) gains +5.74% to $149.80 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SHOP",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T14:27:01+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T14:27:01+00:00"
-    },
-    {
-      "key": "1f9250410f32c1e2",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027",
-      "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-advances-financing-strategy-fund-133900203.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-07T13:39:00+00:00",
-      "importance": 67.9,
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 0.29,
-      "detected_at": "2026-12-07T13:56:21+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "aaa85bae5ac9a178",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Winners and losers of the failed Tesla-SpaceX merger",
-      "url": "https://finance.yahoo.com/technology/article/winners-and-losers-of-the-failed-tesla-spacex-merger-133447771.html",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-07T13:34:47+00:00",
-      "importance": 89.6,
-      "categories": [
-        "m_and_a",
-        "analyst"
-      ],
-      "age_hours": 0.36,
-      "detected_at": "2026-12-07T13:56:21+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "fc1865b0e02843be",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-07T13:28:23+00:00",
-      "importance": 72.0,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 0.47,
-      "detected_at": "2026-12-07T13:56:21+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "e8882cba47b32e76",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Nasdaq Futures Slump as Tesla Stock Falls After Calling Off SpaceX Merger Talks; Nvidia Continues to Decline",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYjRkYnk4dnEwTkJicUtNbEFRbWFKSWtfZGNZeUFXX05FT24wZTBkb1RpNkoxVzF0UWdUM1YwOC13X3RMX1FESDNQdkhOdkFYVVhiVWU3SXprMC1tTTl3LXlaLVVmTkdtN2dWTV9HQ3RjdXVEZDJZaDZlNFo0eUtYa0o5MWpENWRlNTJ0MVZMc1JCZnZ2VTZtNVJxR29SWURaS1locXJhdDZjZldfNm04Um9mYjdqbG1sLXAyelB2MVhRbWNOeDV3M1dUdGppZlp6Z3Q0?oc=5",
-      "source": "TipRanks",
-      "source_tier": 1,
-      "published": "2026-12-07T13:22:25+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 0.37,
-      "detected_at": "2026-12-07T13:44:43+00:00"
-    },
-    {
-      "key": "0cb017126d0a2d71",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla stock tumbles 9% as SpaceX merger talks end over valuation disputes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT09iLU1fckRGdFVfTjVoTGsxaFBPTXlQSy1jQXljSW5xZF84bDhtTldFV2xrc0p6aWRNcnl4N3p3MUlENF94RnZIcXNIY21iWWVqTlRGWEhoNnJJblNvV1RyY1M3VlFTTmU4Vm43eldkdjNPS0xSN2YwdTJCSDdMaW9jdU9Gc3lka3RLaERCWnotYXZDX3pXOGlOdlBrVTEzOW5VSFlBN0d1TGMxNFNtNTlKZFlmRlhiRFFDbURn?oc=5",
-      "source": "Invezz",
-      "source_tier": 1,
-      "published": "2026-12-07T13:22:02+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 0.38,
-      "detected_at": "2026-12-07T13:44:43+00:00"
-    },
-    {
-      "key": "67d3ce2e218d69bf",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Oppenheimer reiterates Tesla stock Perform rating after TSLA-SPCX merger talks end",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPamY4Z2FXOUt5QkFrYS1uc3JzS0drNXh3ZTBHdUlnNnZOMDFQeDdFZngwSHFKQzNBUFQxUVhFR0RUNzQxN1VQaHV5Yk4yaDNTYVRWLWZ0N3F6Y1hhVHZxbVV5WHVacE5HZDhpcFU5SGV0SjNLMW1vV2VEa18zZnA2T2RVMjJZdnBNNUJlYjRiTmZyaTFGQnJWZVpIem84QXcwT09qUHotVE9uX3JtQXJoZjNvc2lRZFpPLWRteG9ibjZjLWQ4SGNWRy1hNW01c3NzUFNmcGx3MDVjdw?oc=5",
-      "source": "Investing.com India",
-      "source_tier": 1,
-      "published": "2026-12-07T13:20:52+00:00",
-      "importance": 79.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 0.4,
-      "detected_at": "2026-12-07T13:44:43+00:00"
-    },
-    {
-      "key": "293fef9672f043c5",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla Stock Price Falls 10% as SpaceX Merger Deal Is Cancelled",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY0s0dlZPaVY1WGhBd2pZZnpNRVU3eGVESnVIRVVEb2UwdFl4UV8ycjk5VTJlN1FFS3QwSExkWDZ2RWNmWDc2bU5oODVYQVF4Z01vV0pleDE1RkRNQ1E2ZUs1V09KOGlKU0VvX0ZyR2VRejVMblp1QTFmd2oxMzJXbnBkMl9uUmF5dFZqVXdjSEFfV1Q4cmdpSUpZd2xubTJjY3VV0gGoAUFVX3lxTFBZRXlvMWRSVExFWU5WMGQ2SFhWVmpuZC1neEYwSjBrS0ZFM0ZkTGZzVXR5cGFPekV3aHZvNVg2eFFOa0xrMDdLRlhES2h1bFkyODROWXZiZi1vV0pDVnktQWxMY3VZRFRGbnMwZEpPY1lxbGU2SHNBTVF4QVY2Zk02bVZ1WHU5Sm5PU2dtVzNFN1ZEejVmT0lhQThyNE1ndzZtVEJ0aFZRYg?oc=5",
-      "source": "Coinpedia",
-      "source_tier": 1,
-      "published": "2026-12-07T13:20:43+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 0.4,
-      "detected_at": "2026-12-07T13:44:43+00:00"
-    },
-    {
-      "key": "1d62a1f10a265a7a",
-      "symbol": "QCOM",
-      "name": "Qualcomm",
-      "title": "Qualcomm stock expands XR reach with Ganzin acquisition",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWG1CWWk5Z2pEUkdhSmkwNzBsSTNKX0J6Z3NCaXZOd2tHdUNXM0F2MHRSd19TQjRrSnBPcVp3WXozZEJIWWVEMVhkTFcwY1ExMWtmQlp6UU9UZG1iTnItU2ZRSlFaRjhhVUt4RjVTRE1sSnZLT1Rhem5Mc0RoYVRzcjZNdHMydmk2Q0xySmpKM0dpc1FOOUdMdEF6am5IcVhCUjF5Skc5UWtSWU91RTZ0cW9zRzZJZ0V3b1E?oc=5",
-      "source": "AD HOC NEWS",
-      "source_tier": 1,
-      "published": "2026-12-07T13:18:12+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 0.44,
-      "detected_at": "2026-12-07T13:44:43+00:00"
     }
   ]
 }
