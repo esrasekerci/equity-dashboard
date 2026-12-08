@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-07T14:27:01+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-08T03:14:05+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_SLV_2026-12-08_pre-market_surge_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) gains +1.25% to $41.40 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-08T03:14:05+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-08_pre-market_surge_t1",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) gains +4.09% to $35.10 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-08T03:14:05+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "shock_CRWV_2026-12-08_pre-market_surge_t1",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) gains +2.92% to $46.55 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-08T03:14:05+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "cc7affee97220bad",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia races to meet earnings report deadline as directors mull further delay, Semafor reports",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnROTkEtVk1WMjQtRTZqQ2tWcDhrbmlBbHlBaVppd3hCWEx1dzVxZnN2R1BWMGlYXzAwODdQSzF0dXh4NnZTSTRjZ1FicktOUTJzLU9faUdwb0V6WFl2a3dUbWJtS1c5N3B0eWkxZU1mS2J2MkZ6a0xYWXU0akN3X05OWDBHS19CWVM4UWswcEdRUHJXQzFaUmNPNGhZZE5ITnJoR1VjZDFCX05aMmFET252VzZXNDVkUk5LeFdDc2h1UQ?oc=5",
+      "source": "Reuters",
+      "source_tier": 1,
+      "published": "2026-12-08T02:37:51+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.6,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "6e4a45037b1353b7",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Google Paid $1.19B for YouTube; in GOOGL Stock, $28.5B Now",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdkpzNXRwVnRHdWZIZ0l1N0xiaUlXbG1QeVFkdG5OUFpBQjRULVdPUWItbGtuVzYyWU92YjFnRmg1SURMVkdtYzVfZnk0UlBxZFdMdHpwOGJTbjZFWUtvS0RDYTYzbWk5UG5IeG1vd0I4Mmc1clZkNi1QdWxvRGxscGo4TElEYnFmQVE?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-08T02:36:29+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.63,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "d85c144447afb1c7",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdlp5UVpTb3E2ZXlWcWhES0djZWJ2TjRaaTY4dE9BTTZ5NS1wS19wSGxqRHl6bThSZzdTZjRwNE42NW1qak00UlRRZF9EdzNNU3ZHcEtHRlNzZndfWFBQYVlkTTlmeUlwYzl4T2xKRHZKOVB1VEpNd1ROV2hQMHZTSTlHR0pGYkpSelg0aXQ0eDlUQTRpRFVaOGJORlBsam5Rd2l0ZzRXZV9SMVlaNGVoVnFYUF8xUE5YTFNQUTdNMEMzbkFPWHlfVHRVVnd4NEttWG8ydDktZWtNSlJTQzJNeFNWbXFvcW1kWHNZbjYtcFBmUGFrNVVN?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-08T02:33:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.68,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "a14d253e268891f0",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "TSLA Stock Outlook: Uptrend Holds Despite Tesla-SpaceX Merger Collapse as Investors Refocus on Robotaxi",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeVNyTWp6M2ZwcGZQaUpFZnVzeUFHYzZUYTR3WjlpWjk3UHFoQm1mdVNYaEJHZWlvQUU2bThFV09QejRPdlB2cXJ1QXZyRjExeHJjRWJmTHZJb0ZWOHdkOHdSUUlsSnRDQ3dVczRqenBpdWc5T2wwNkpsMHg0d0FjNHpMWE9WZ2o3QzBpRHFFcXptQ3dNOWUxZXlSZ3lyRUE1eUdQYW15TlFwTVdwbmNiVGNoeFREYXFtVmVIZUkxZndkNG1kalFXamV6WWxZV3IyVlcwdXQtbjA1YUtheUE?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 1,
+      "published": "2026-12-08T02:22:11+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.87,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "f38f59004e041190",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "TSLA Stock ‘Definitely Moving Lower’ Without SpaceX Deal, Analyst Warns — CFO Plans Share Sale, Retail Sees More Long-Term Trouble",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcHJGSTI1aWpMVkpPd1JXQlJKSWxNQ1Z5Y0hrY0lwSU9ueFZmT2lvdFRmem9HaWgtcHJ5TUpXX1ZuU0NZQUFESGg1UnpvdjQzd1NneU9hc3ZONGxNbDdad2dsMl9mSjBjNHhfMXRpeklPcnkxNW1wYTVYa0FnYmtiTjluUFR2N1BucVlTY0h2aEdUS1ZNQUhqdGd2XzYtYzZn?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-08T02:18:00+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.93,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "bd63f8e355059b1f",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-08T02:17:56+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.94,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "f3703f502589f42b",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LcXlKTjAzTzlaaFZ3bWNvcWVGeGRNbUVhWGNuVlhNUEZic1BfNHFzQk5UUkJDaHpHQmt4R2FsbzBCUnFNa3NkRVRqeW5PLThVT3B0XzJELUhrUV9oRjFhaVU2UXpQMGktU2c?oc=5",
+      "source": "BeInCrypto",
+      "source_tier": 2,
+      "published": "2026-12-08T01:55:43+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.31,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "944bd5bb9bc4cb81",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Bitget UEX Daily Report｜Tesla and SpaceX term...",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xNWFXZ1FZcGpXeE5FYTVKY2VVbF9sR0tOVjhGdkhDODFTWWllaVFLWnZyZDF2V1ZwTXRhOVF3LUFNSGU3N1U4QTY4eVlQUlgxb2hUZTlpUnhQbTg?oc=5",
+      "source": "链捕手ChainCatcher",
+      "source_tier": 2,
+      "published": "2026-12-08T01:54:40+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.32,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "eeefcac3a1ca643b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Richard Blumenthal Presses Jensen Huang on Nvidia's Ballroom Donation - NVIDIA (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZlF6eHdpN3BCcDVWbm50Rkw2SWxmMGtVNWtyWWNwNDJjWGgyVW1jZC0xZE03UndRZ2RPdUMyQXpNR0toNjFUM24tNTgyLTJFdUl6SnBiQl85VW0teTVkbW9EWHJTcHpwOVA3SGhPd0NsSlBHN2tMMUVYeDZrWVJSdHhZSnd0SGhQNUJnUDg5SkZqOGZmbEtyTUpXeU1PczV5Rnd0bDAzM1oxazFkcGkzckc0M1pxVGV2Z1RHc0s0OHBOandITjRJY1hNUXJUcHBL?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-08T01:41:47+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.54,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "ba8f5f350951a03c",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon (AMZN): Trading Scenario & Company Context",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zQzlMYUEyd0lhS1hRdlZFSVVZaXZGUGdiODJ6Q3B5bkFvVk1kVDZoeWN0NFdOM2dDSW9nbHFNMFF3Rm9CdGJpMVc5MGlFQTE5eWJFQ1ZuZ2pYMklmY1g4THdNMzlfeTBwN1pVOFEwanc?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-08T01:36:49+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.62,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "c2be4586912c9287",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire Hathaway Inc. (BRK-A) Stock Forecasts",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzYwM0V6OWpRc0xZQ3hvdmJfc3VDeFhScmliVmhHX3NPQVdfVThoYmFhUmYyUnVoNnhCTk5SNTBYc09uWWd6RU9NTmRkN3AzWU85ZWNUTTF3V2lXRW1nbm9wa3B2VlVNWWdaWkNmN19ZWkN0b0MzRHdGTkFBNWw4NllWWXpaWi16am5JcHFSbHM?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-08T01:29:31+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.74,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "08295df955b01097",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Morgan Stanley Cut Its Nvidia Price Target Again - If NVDA Is in Your Retirement Portfolio, Pay Attention",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYaEJONlB2VjZDdlQ0LVRfNFo3aUJ4VlJMRTZaMzNYMzZULWoxc3lqZnpOa0Uwb1NUSlhJSTRCT1ZIRXZSS0pvSHBvTTItUHh1VlhiWVJkcU9HTEhqQS1PYmFaa2VSX2wwRFd0MmRR?oc=5",
+      "source": "FinanceBuzz",
+      "source_tier": 2,
+      "published": "2026-12-08T01:26:45+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.79,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "45ce7edb18b4f2e7",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "S&P 500 futures hold flat after two straight losses as Nvidia slides",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtVG93cmZkM0hpVzNEUmVBa1doMXJYNVZYSXJ4M3FkMTdtTGY0d25GWWF0ekdDNGFDWWY4aHdPWFFHanRKQ09pazBfUGlGMTZ3RlYtT3Q1Z21mRGlSVXlxZmRTeFZUUHVtWHBRYlhxLVo3Z19yN2c?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-08T01:23:53+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.84,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "317fc3ea8d83a84a",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Prediction: A $5,000 Investment in Nvidia Stock Today Will Be Worth This Much by 2030, According to a Wall Street Analyst",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVpkbURSLTh1dTlLMVVRc3RtN0VDUnBsZXpFUW40Um1WMWkxQUNRUFNxTTVBWXVwM3pIZG94NEQ5M3NnRkV5ZHVKaUUwblNuR2NabHJvZnNfczhRc2JNeGMxWTJYNUEtU2FJclNmZ1JHdzZsWU4tLWV0amR4OEdiLXJldlNZemlIckNTRTB6dWlIRVJOUC1RQXFWcFRTMUZV?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-08T01:20:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "5b20d62295e4cd32",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Warren Buffett Sold All of Berkshire's Airline Stocks in 2020. Berkshire Now Owns About $5.4 Billion of Delta Air Lines.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjVKN29VVG1Ndm5NNUpwZ1ZodmdBNVlEMWdBMG01bnJxelZRckJiVzkwYXUtUTNTZTNlMl9fRk1OTklCV2lXaWFYWU9Ga1YxakJDeEQzU2JiMV83akpJWF9tTjR1VTduUGp5QzE1Ull4THJ1M29kVHVLNHUxekY0QXRHSEpOWDM2MGpaRUdFTUE4V3cyMnotNnd6ZllQNFM5RVltWjFB?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-08T01:20:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "3b650acc925b80d4",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "TSLA Dec 2026 415.000 call (TSLA261209C00415000) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40VDZ0UmVlYkhZNVVYZlBmREN5Vm42R0pNQVp2V25DbGxGVkxKTjluM241aWk5bDk2dlBMelUtRzViRFpFamRmcm5EMHR1UkJtTUJmbmE5aE9yV0xkZnI3WFZiX3lLQQ?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-08T01:18:19+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.93,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
+    {
+      "key": "473680b1c4d47afc",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+      "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-07T23:36:15+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 3.63,
+      "detected_at": "2026-12-08T03:14:05+00:00"
+    },
     {
       "key": "shock_SHOP_2026-12-07_pre-market_surge_t2",
       "symbol": "SHOP",
@@ -150,57 +490,6 @@
       "published": "2026-12-07T13:56:21+00:00",
       "importance": 88.0,
       "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T13:56:21+00:00"
-    },
-    {
-      "key": "shock_MRVL_2026-12-07_pre-market_drop_t2",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "title": "Marvell Technology (MRVL) drops -5.08% to $144.19 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/MRVL",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T13:56:21+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T13:56:21+00:00"
-    },
-    {
-      "key": "shock_VRT_2026-12-07_pre-market_drop_t2",
-      "symbol": "VRT",
-      "name": "Vertiv Holdings",
-      "title": "Vertiv Holdings (VRT) drops -5.29% to $181.40 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/VRT",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T13:56:21+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T13:56:21+00:00"
-    },
-    {
-      "key": "shock_AVGO_2026-12-07_pre-market_drop_t1",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Broadcom (AVGO) drops -2.97% to $307.75 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AVGO",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T13:56:21+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
