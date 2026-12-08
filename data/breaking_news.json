@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-08T03:41:41+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-08T14:32:44+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_TSLA_2026-12-08_reg_drop_t2",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) drops -4.28% to $352.38",
+      "url": "https://finance.yahoo.com/quote/TSLA",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T14:32:44+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "shock_APP_2026-12-08_reg_surge_t1",
+      "symbol": "APP",
+      "name": "AppLovin",
+      "title": "AppLovin (APP) gains +3.77% to $403.71",
+      "url": "https://finance.yahoo.com/quote/APP",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T14:32:44+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "shock_INTU_2026-12-08_reg_surge_t1",
+      "symbol": "INTU",
+      "name": "Intuit",
+      "title": "Intuit (INTU) gains +3.02% to $282.04",
+      "url": "https://finance.yahoo.com/quote/INTU",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-08T14:32:44+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "130a4fefcad43544",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly Raises Dividend 15% As Profits Soar",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ITGJTVmdraGhDZElhazFYUlhEU1hZM0VXalQ3OTd0X3pWUjFWbVp2RGk0aUpoTFN3VlNUSDR0Q2NWNGc3Wktxb1R5UWJVdk1DaU9vRnQtWFdpNDVpQ0l4RDlaTENnb0ttT0gzcVV5X1JKZVNBbE1hengzUjVKZGM?oc=5",
+      "source": "MENAFN.com",
+      "source_tier": 2,
+      "published": "2026-12-08T14:02:19+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.51,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "4b0b4a76cbd18484",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia price target lowered to $175 from $220 at Argus",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRFFUTFNZanB0Sk95YU96SE52dXMtb2pvaF9lNlplYmN0Z3ZKSkNCTjVPbVRreWYwNXJLMmxtaTFzOG9ueU5yRG92RzZDQVA0MExmOWpZZExWY0RLWWpRVl9vbDZIa0V0VXdJcWdVZFZLZkkzNTlOdmcyaDloZm14aXhvbEI0Q2Z0OFVSWVM5YTBJM0pncDlDMlR4cVZ1UTZLSmpKSA?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-08T13:40:45+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.87,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "ed238c5f48d296e6",
+      "symbol": "ABBV",
+      "name": "AbbVie",
+      "title": "Halozyme stock price target held at $130 by H.C. Wainwright on AbbVie deal",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN3VkQURTZnlPcTZWOUJLNGE3eDI2aXVrY2JUUVBjLTZ3VWM0WlhfMnZveEh1eDJhbEtsM0FKSEhobWFkU1dxQk5QM3lyeGhVX2VxektCTkdCcmFGdm9mVjhDcGIwZG9ZTFVpWkFiMVZjQTcwUUQ0UlFTUF82U0hCMFI5WVlDYVlHb2dLOHZqQk1jbWtNa3ZvYUMxNzBjWFEtVTBkc3N6T0xEMDlfRlFwVUkxYWY3a0ZNZ3pEVktacXlVVnp0UXVOcHBKbw?oc=5",
+      "source": "Investing.com",
+      "source_tier": 1,
+      "published": "2026-12-08T13:21:17+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.19,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "da438bbd81f7b535",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "title": "Uber Trades at 16 Times Forward Earnings as Robotaxi Costs Loom",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1McDY2Nmo2ZDh6RElCdThjanJyVHMtTXNpOTNWaU01eFJ6XzZ4aXNvQWdOYnh6dURaWi1vcTVhR1Q4LXd0dE1nNmYybUFhYUp2TXEwNUVNYWZGcldfOGtvbnlSak95czFEREZROTB3Ykc?oc=5",
+      "source": "Limapagi",
+      "source_tier": 1,
+      "published": "2026-12-08T13:20:26+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.21,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "d84fa0664a6aad3b",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "title": "Uber Trades at 16 Times Forward Earnings Amid Robotaxi Risks",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HUmpqWF9hVmVQSmhlNGtvVUpoaVh6c0RmRlNENzJZUEJVYXNKNW1hMS1rdVJISDVMUXZleE9lVXhDNmlVMGhYOUhWY0R1Y0ZPc05aQk5heThjTGsxbWxONUM4M0dPa0JrUmNYdEsxS0ZCOHF2WGNJ?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "source_tier": 1,
+      "published": "2026-12-08T13:16:42+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.27,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "d1b73b0aeee8034e",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla-SpaceX Merger Is Dead — Cathie Wood's ARKK Just Dodged a Musk Risk Trap",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnVpSmhfRHJrTDRsWlBBWEw4NVVqQzZ3QzlTclJpWkpDWVl2RGRrU25YRHRXSkZTNzVaQ3pnUlFsQW9CWHdaaGRJT2NqRlNLNkp0TDFlUmJOcTJwUk5nbUJBbDROdFFYbVpPVUlJTXJIZXNoalVURFFna29pam5rNlhOdURkbTN6Qks2cG5aNklSeFR3ZUJjTE93eWVnMjM5Snd4eA?oc=5",
+      "source": "Benzinga",
+      "source_tier": 1,
+      "published": "2026-12-08T13:14:42+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.3,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "54bfbfa696554ab8",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Stock Can Surge Nearly 36% Without SpaceX Merger, Dan Ives Says — Bets on Physical AI and Optimus",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ25FMko4UVNMaks2SFl0YWk5VTNWYllkRjk5SzhYOE94QTg3ZWhfXzdRZTB4bVBzWFVqRTlxTjE2Qk9mb1Z1a3Y3eGhqNGo3ZjhtcER2MmdEU09VdUZZVlRQQVlHTVlNY0h0S01ETUo0YWFGWHVRajlGUDg2c1JMWTJtMkNib0Vza1U3V2NLZUhXMnNtRlBkMTRtdGUzSWVQN0xZZTlfYXBhUExPS0h3SFNob1BqcUV5R3ZWdV9CRTNTc0ZXMHExUTk2eXYwMmRpQXpEMWhYaUhFak4wMEstcWdNRXdVMndVcnp4aQ?oc=5",
+      "source": "Benzinga",
+      "source_tier": 1,
+      "published": "2026-12-08T13:09:58+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.38,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "387d7efed39d8356",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla-SpaceX Merger Talks Collapse – Dan Ives Still Expects a Deal at Some Point",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnd4RmROSnVzQ2RBeDljNkJVazF3LWJ6UkVxNnVza3k1eXNPZE1heWg3NnQ5eHBxbWlMaDlJUDI3UkpmYUU5cVBHVU1rLWRyb0F4SFBBN3dWSUFkZjVzeS14S3VYeEtjdFhFWlBuMlNndlZmaFE0dXZYVUk5RWZsUE1hOHM2eTluUWFqQmM1cG83cDh3bWY4ZVRSaWN6QXF5U1FBZGd3eUc1dkU?oc=5",
+      "source": "TipRanks",
+      "source_tier": 1,
+      "published": "2026-12-08T13:08:20+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.41,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "ff316e7a85cdc07d",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "title": "Stifel initiated coverage on Uber with a new price target",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWF9memVKbi1MRzJqckp5aFNzajNrdXBnQVZYbWFYZ3JIcUh5OHozTGRiODVMbzc0MndjLVA3T0pUWlNpQnUwdmVfbGQxQXQtcHhJX1g1TC1Md2xXSUxyNEF1NGtISjlXemZBSEsxdFRDMk5kMEtrT21kQU9BSllqY1dSMU5SdGZtclVLa1g3OWVLMEZQMEswX1dpT1g?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-08T13:00:09+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.54,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "a8a68ed380f65822",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Stock Crashes 10.4% as SpaceX Merger Talks Collapse",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQTFzeG9WX25fSVY0SVRvQVdrOWx1UjZ2VHQ4WUwyVG5WRTFfOWNlSmhYWkFxQXVMdzdnTG1YbE9ZQ2JZUWo5blB3ai1OaGNwa1lMWnFycHpNOG91WU0xckRzRlZmOEFuQVJ2ZWRaOU9SOC1FYUR6YTViR2tLS2xVbkswLW5ERm1KOGRKSFF5Q1pDN204OWxJ?oc=5",
+      "source": "CoinCodex",
+      "source_tier": 1,
+      "published": "2026-12-08T13:00:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.55,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "94d91e8747a30250",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "JPMorgan Research Report: Tesla's Unsupervised Mileage Surpasses 11.1 Million Miles as Dallas Fleet Doubles to Overtake…",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQVVMYWVwMk01dXVkMUU3Y0RWT3ZYZXg1ZVJfcnRPWThNQWluUDlSNWpUSVJQOWRHalBIZzZDMXRtS3pieklFbG56bUZ5bXdDSE9aZWdSZEkycUpfcTJjeGd5SnhtVURxSkxabkpPbVo5LUoyVmFVMzhpRmRMYjBpaUphdWxxWWV0OFZvcjhRMA?oc=5",
+      "source": "深潮TechFlow",
+      "source_tier": 2,
+      "published": "2026-12-08T12:58:55+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.56,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "25c0853a827df540",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Stifel initiated coverage on Meta Platforms with a new price target",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdGhQS0Z5UlRtWEdoT2pIQUxJMjB5SmhLNUtzYXpTTm5ESXlvRndLRmd1dWQ2N0t4dGptb2Nmdk5CUWdmU2ltcVJ6VnlQd3kwb0xKeDM0STFRNFc0cXZMSlI1d2VaTThxX3UteFVNU25OQmFCTUk0QmpDd2JmNnB6VTZXN0hrSWZPLVlLSGFYTmtEYTFqbHFoaWFxVUdQclNpWnVTLUNR?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-08T12:54:41+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.63,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "fefb21b3141d5310",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Barclays Remains a Buy on Tesla (TSLA)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0tTenJURmo3OHhHb3FUSHJpRjE4TkpGSnlXSk5XUlFDaDh3N0lZME9fZ0dubXVjaE9WekZpZGkwNHhYalU2M1M3V0gzSm03b1ZoMG1aVGdPUi1QR3EtSi05eVhYWktiNVk5WXdLdXF2cHpxRzI3UWotRUNuemc5M3pfYmRoengxYk9DQTFuNkF5Rjg0RWxkbVBMVE9DMzhRVkVBYmRya2M5NW1aVXl6TmZLUkdjbjN6cGVxVFZjd2Y?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-08T12:45:15+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.79,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "a3638ebf7da4a97a",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla downgraded by BNP Paribas Exane with a new price target",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS19qUmttYzlqTk9PY2FETm5ZTE5NZnptSXR1b2ZBaTBITHJuaU9lbDNIV3VYckhLRERTOWk0b21KRXM3eW1sYllrLWFQYXR0dVFuLXRibUx4ZldwMVYwWmxwU3k5bE1iOTIxM05YX2tETkZ3VGh3ZmNRSDh0U0t4UEJ2VlY3N2RHeVRoVkpDZEtjd0w0Q2Z1Qk1GMzNqZw?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-08T12:44:41+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.8,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "ad07fcd63a619872",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "TD Cowen Adjusts Eli Lilly Price Target to $1,700 From $1,250",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekNiMkk4empYVEZfSTY2c3BNQWd3aV9NNEhxZnlvanMtUjZrZloza2tub3RtUE1TZ0xDVkdxWGNhVEhpX3ZpMk1VT3Q0cXl3bFZiVGExcFJ3WE1Ud1N3b1U1dk41alBWSnl5ZFZPdEpJbEJndDFKZHgzUmtzUmRWUENPbUtrczdJZ1ZBS2pzNkR6d0RYbWtLcFF3cWxHNjVMdHdwU0lCcFBHZnZwdXVUVHFn?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-08T12:41:26+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.86,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "a5690e0d634d527e",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla-SpaceX Merger: Dan Ives Says $430 To $450 Per Share Offer Could Bring Both Sides Back To The Table",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTFNHVVRCdEhzMG9BcWh4TmxObXoyQnlFOGt2LTVpTzZLN3dqSm1PYjFuZnBiMmU4Z3djVU5QOERHVTgtT1F5TWZZaWFLV1pPY3JULV96U2dSZlphUWhuTkFyakJiMHhDLUhOam5UX0JoYWNoUERtUjNsazJKUXRob0Uxd2JUZEpSZUdPOTNYVzdsTGJjTDBXUTZoSmR2SkpJTFVsR3lMalRKb2lGekRSeWNDNURuaFRTcDc3TXhiNDZ2cFR4SlVLUGxEN05BYUNiQkpDM1Voajl2RTBoVVZ0SXUxaThHZWljUXhvZUc3YzQtaWhI?oc=5",
+      "source": "TradingView",
+      "source_tier": 1,
+      "published": "2026-12-08T12:33:30+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.99,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
+    {
+      "key": "596f6a1927ee7441",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-08T11:59:31+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 2.55,
+      "detected_at": "2026-12-08T14:32:44+00:00"
+    },
     {
       "key": "shock_NVDA_2026-12-08_pre-market_surge_t1",
       "symbol": "NVDA",
@@ -804,57 +1144,6 @@
       "published": "2026-12-07T14:27:01+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T14:27:01+00:00"
-    },
-    {
-      "key": "shock_WULF_2026-12-07_pre-market_drop_t2",
-      "symbol": "WULF",
-      "name": "TeraWulf",
-      "title": "TeraWulf (WULF) drops -5.17% to $10.46 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/WULF",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T14:27:01+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T14:27:01+00:00"
-    },
-    {
-      "key": "shock_META_2026-12-07_pre-market_surge_t1",
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "title": "Meta Platforms (META) gains +2.29% to $640.01 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/META",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T14:27:01+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-07T14:27:01+00:00"
-    },
-    {
-      "key": "shock_ARM_2026-12-07_pre-market_drop_t1",
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "title": "Arm Holdings (ARM) drops -4.15% to $154.69 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ARM",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-07T14:27:01+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
