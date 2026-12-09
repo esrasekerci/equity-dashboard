@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-09T15:10:40+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-09T17:33:33+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_META_2026-12-09_reg_drop_t1",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta Platforms (META) drops -2.24% to $645.79",
+      "url": "https://finance.yahoo.com/quote/META",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T17:33:33+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T17:33:33+00:00"
+    },
+    {
+      "key": "shock_MSFT_2026-12-09_reg_drop_t1",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) drops -3.99% to $457.85",
+      "url": "https://finance.yahoo.com/quote/MSFT",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T17:33:33+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T17:33:33+00:00"
+    },
+    {
+      "key": "shock_TSLA_2026-12-09_reg_drop_t1",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) drops -2.30% to $356.32",
+      "url": "https://finance.yahoo.com/quote/TSLA",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T17:33:33+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T17:33:33+00:00"
+    },
+    {
+      "key": "shock_AMD_2026-12-09_reg_surge_t1",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) gains +3.35% to $433.00",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T17:33:33+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T17:33:33+00:00"
+    },
+    {
+      "key": "shock_CORZ_2026-12-09_reg_surge_t1",
+      "symbol": "CORZ",
+      "name": "Core Scientific",
+      "title": "Core Scientific (CORZ) gains +3.01% to $11.47",
+      "url": "https://finance.yahoo.com/quote/CORZ",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T17:33:33+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T17:33:33+00:00"
+    },
+    {
+      "key": "shock_CRM_2026-12-09_reg_drop_t1",
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "title": "Salesforce (CRM) drops -3.39% to $177.16",
+      "url": "https://finance.yahoo.com/quote/CRM",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T17:33:33+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T17:33:33+00:00"
+    },
+    {
+      "key": "shock_CRWD_2026-12-09_reg_drop_t1",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "title": "CrowdStrike (CRWD) drops -3.11% to $249.23",
+      "url": "https://finance.yahoo.com/quote/CRWD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T17:33:33+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T17:33:33+00:00"
+    },
+    {
+      "key": "shock_CRWV_2026-12-09_reg_surge_t1",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) gains +3.23% to $46.32",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T17:33:33+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T17:33:33+00:00"
+    },
     {
       "key": "shock_MU_2026-12-09_reg_surge_t3",
       "symbol": "MU",
@@ -60,74 +196,6 @@
       "name": "IREN Limited",
       "title": "IREN Limited (IREN) gains +5.09% to $14.03",
       "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T15:10:40+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T15:10:40+00:00"
-    },
-    {
-      "key": "shock_NBIS_2026-12-09_reg_surge_t2",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group (NBIS) gains +5.14% to $97.30",
-      "url": "https://finance.yahoo.com/quote/NBIS",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T15:10:40+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T15:10:40+00:00"
-    },
-    {
-      "key": "shock_OKLO_2026-12-09_reg_surge_t2",
-      "symbol": "OKLO",
-      "name": "Oklo",
-      "title": "Oklo (OKLO) gains +6.45% to $20.31",
-      "url": "https://finance.yahoo.com/quote/OKLO",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T15:10:40+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T15:10:40+00:00"
-    },
-    {
-      "key": "shock_SMCI_2026-12-09_reg_surge_t2",
-      "symbol": "SMCI",
-      "name": "Super Micro Computer",
-      "title": "Super Micro Computer (SMCI) gains +5.06% to $23.47",
-      "url": "https://finance.yahoo.com/quote/SMCI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T15:10:40+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T15:10:40+00:00"
-    },
-    {
-      "key": "shock_SNPS_2026-12-09_reg_surge_t2",
-      "symbol": "SNPS",
-      "name": "Synopsys",
-      "title": "Synopsys (SNPS) gains +5.79% to $444.13",
-      "url": "https://finance.yahoo.com/quote/SNPS",
       "source": "Live Market Tape",
       "source_tier": 1,
       "published": "2026-12-09T15:10:40+00:00",
@@ -231,6 +299,24 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "d76d98931074df50",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "title": "Oracle Sentiment Is Near ‘Max Negative.’ Wall Street May Be Too Positive.",
+      "url": "https://www.barrons.com/articles/oracle-stock-ai-sentiment-4360b2f2?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "source_tier": 1,
+      "published": "2026-12-09T14:45:00+00:00",
+      "importance": 100.0,
+      "categories": [
+        "earnings_guidance",
+        "analyst"
+      ],
+      "age_hours": 2.81,
+      "detected_at": "2026-12-09T17:33:33+00:00",
+      "significance": "CRITICAL"
+    },
+    {
       "key": "dfc366e52384864e",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -300,74 +386,6 @@
       "age_hours": 0.57,
       "detected_at": "2026-12-09T15:10:40+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "shock_COIN_2026-12-09_reg_surge_t3",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Coinbase Global (COIN) gains +8.13% to $106.70",
-      "url": "https://finance.yahoo.com/quote/COIN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T14:33:02+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T14:33:02+00:00"
-    },
-    {
-      "key": "shock_SNPS_2026-12-09_reg_surge_t3",
-      "symbol": "SNPS",
-      "name": "Synopsys",
-      "title": "Synopsys (SNPS) gains +8.04% to $453.55",
-      "url": "https://finance.yahoo.com/quote/SNPS",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T14:33:02+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T14:33:02+00:00"
-    },
-    {
-      "key": "shock_CIFR_2026-12-09_reg_surge_t2",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) gains +5.49% to $6.94",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T14:33:02+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T14:33:02+00:00"
-    },
-    {
-      "key": "shock_SLV_2026-12-09_reg_surge_t1",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) gains +2.06% to $41.56",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T14:33:02+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T14:33:02+00:00"
     },
     {
       "key": "74fcc87dcc9ab090",
@@ -457,24 +475,6 @@
       "age_hours": 1.11,
       "detected_at": "2026-12-09T15:10:40+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "804e0b4beeb22afa",
-      "symbol": "ASML",
-      "name": "ASML Holding",
-      "title": "Major Chip Stock Sounds Alarm on Looming U.S. Export Controls",
-      "url": "https://www.barrons.com/articles/asml-stock-china-chip-ai-export-controls-ed9343a7?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-09T13:56:00+00:00",
-      "importance": 72.1,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 1.24,
-      "detected_at": "2026-12-09T15:10:40+00:00",
-      "significance": "HIGH"
     },
     {
       "key": "3c9225382df2faa9",
