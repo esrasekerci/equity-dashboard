@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-08T15:45:53+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-09T00:56:17+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_SNPS_2026-12-09_after-hours_surge_t2",
+      "symbol": "SNPS",
+      "name": "Synopsys",
+      "title": "Synopsys (SNPS) gains +6.81% to $448.39 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/SNPS",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-09T00:56:17+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "be17479cef03ec2d",
+      "symbol": "MACRO",
+      "name": "MACRO",
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-09T00:45:54+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.17,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "ac9c0ad2530c057d",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla’s 4680 battery chief exits as cells hold back vehicle production",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOREt1ZVBDcG9TQU5WajNsMTVxb3F2b2l2SVZtdmk4Zkg0Y2NuN2ZHNzFLaTJCWFNCUlh4cVlXaFU4S21BS0dObU1hMUlsVy1DYmxtTXozdGJ5bDNqeXZiWUxSN3BwSGJQV1F5YU1aQTVRak8tX1JhUUJXbG1xWFdOZ3pPZHNJQQ?oc=5",
+      "source": "Electrek",
+      "source_tier": 2,
+      "published": "2026-12-09T00:34:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.37,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "d658c3e42ef8543c",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+      "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-09T00:24:32+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.53,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "c4d5c4578d38f698",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-09T00:23:14+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.55,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "e0af1ad794b34013",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon same-day grocery delivery hits 3,000+ US cities",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXJJWVFiOFllZzB2NVJLT0lxdC1GVTJZVUFUZWxfak5PaWJiaEYtSWlCb1lDM1BJSW12dkpDZnJLR2ZMQ3pkdDVVZm5mWFBwbTFHa2o4TG5RYTJrYzA3dzlleF9TNWdwc3JBYUktVlZaV3ROdWxwQjFwQWllbE93cjg5dTg2UHhSNDh1dGl2a3ozZw?oc=5",
+      "source": "ABC Money",
+      "source_tier": 2,
+      "published": "2026-12-09T00:10:35+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.76,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "c3bd9448a8370133",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2pRTnh6bXBFVG9pWlFxVFBOZ0JrUWNzRjVVTUYxUXU3QkF1ckM0MlpOTUxnSThnMGs0NXlnUUNXRWotanpjWTAybWJRdmxDVnlpc0pQOFh0TXU1Mjg5dXU1aDEtaTlfamx0dV92dE1EcVI3TjVmSjZXSVRTZGZPMkpQUTBhbGE2YXBFOVRnV1R3RWtkdWVjdV81VEZfdEtuaV9xVFJFaDBDdlh0a3hn?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-09T00:07:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.82,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "9e6e1d935902179f",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSEtETi1IZzFCY3JnYWliT3NEVkNobktOd2lQUVZMZlBzdWRHS1pOampEc1R5YkhJcmttdTdlQ0RIcU02dkNTNzhUT01jaGlnSUIxcFU3NnoxVWxlSFRPd2lyRlFLRlBZa2xJUDZONTRnMkRpekFKRkJVcHhtOVFCSUI1TEp0NHhqRVZ5bU5EelFxdw?oc=5",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2026-12-09T00:06:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "e4ebfc762edf5130",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjZUOWNtN1NEZkg0andDeGlZMmwzVDdYQ3ItcHNIcjV5Nk90QlNDY1g0b1F3Qk4wNklUb3lNV3p4dFlRRkE4aV81YWFSUVF0bGM4SDBGVVlTYno2TEM1dkxWeDIxaHI4V1FqNV9neGdQcTNYMnp4TmdtdjhydE5LZ2NoVTlkZzM2NXFoZGk1eTNiaFBlMnFz?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-08T23:54:44+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.03,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "c8b26f5d238b7d07",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Investing expert says Nvidia must change 'rapidly' after CEO scandal",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oNGY1a2N0N0c4OU1IaXJvdVlUcFhwb2szQ0Jib0o3b3c5d3BMNFZxLW92b3ZpelNMT0ZTTnlpN3NENWZXVlFjUHdOQ3FidVVMbkpFVVVWZ2hwaGs?oc=5",
+      "source": "Fox Business",
+      "source_tier": 2,
+      "published": "2026-12-08T23:49:41+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.11,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "2d0d0c28e9fb032a",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "‘Paranoid About Safety’: Tesla CEO Elon Musk On Why FSD V15 Advanced Features Stay Gated",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVRQWIxVjAzYXd1ZDMwTC1PdUlMMHJsWDdZQTBNVkpQRVVvRGY0UnQ1d0JfWjRVQW4xemplOGkyX3Jtd1RQYTVWUWVkVU9OenVydnQxOFBZQ0JkenBVNWo4VHYtaVdxZWI0MklrRWZURWpLeWotd3o1S0Z3czJpVmFWa1hIblVPU0dVS0wyRGRBQ0JsRWk4US1DcVJ6QQ?oc=5",
+      "source": "Yahoo Autos",
+      "source_tier": 1,
+      "published": "2026-12-08T23:44:21+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.2,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "2346a2dbb894011a",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXJ6NFliZ1dVbEdLXzY3NERBT1E4bnpjeGNvSWx5QnFkbmVVWjUzOEJpU2RXUHU4eWZ2bkRhQm8tZXphSmdrVzl6RjFSb3h6NTBsQVQtdWpCQnpxSWdhZ1A0TXNjbTBDQ1VBaVMzaExJazZFNXlQN1JOVzBnQ2FEdzdVdEV1R005Zkt4aHBlMVl1Q1hVcmhBeTFWOGRQSlBldmIzUXhvTDVLaUFrcWc?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-08T23:24:18+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.53,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "012221677e1dceea",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdGFuX1AwTHZJSUJRNFZUb21Welk5Z09PU0lNbktiRE5ycFZfa2NDQnpoZURIYTVjYmRDRS1jemdTclRST0pfb3d0Y3BJRDdrUkdwTHpxT1pYNHE0ajB5ZnJKUVBpLXFrVU5ZNDViN3FFeVN0VDJpLW9rZ0xyM0ktNDFTdUdLZ0xqNFlIWnRqUEdOMDh5NjE5UFN3TVpjbGE1NW0zTTI2WHJEcVplWE16LVBXNkN4MTc3eWdxNy16Q1duUWh2bllvVXZoV3c?oc=5",
+      "source": "MarketWatch",
+      "source_tier": 1,
+      "published": "2026-12-08T23:15:00+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.69,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "3fad481565c0676e",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related)",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSzltRldmUF9rcUF6MzZ5a0NiWmdTaGJIUGJjaW9RaVNOdEdBcVZ4dUhVMWNKQUxaUzZaR2dlN2pnZHBtbUkwZDZTN1lpYVhXcGlvYnVMemJIZF9hUWdOMzI5VEhSb004eUFTcUlsZ3dTeFR6czl1QVhGR0RMUEhacjM5SXVtbFhWM3Y5Mm5YQUNBSmo2Wi00a0FUY2dhQXFDVjhrd2xfNElRRnlhRThJMWFTWmVKSXNrTHFfRlhHVE5DX1FISmQzaFg1eUkxMXRJYTR1WlFVbzNlckk?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-08T23:13:59+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.71,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "5a8619478b3c4cf6",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) director Walmsley gets 136.293 stock units. Shares are due five years after she leaves the board.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZzd2WHN3U3Iya3BvOGFNMWdOVkdLYU9jUGFkOS11UU16Z1lWeGdqbFNnbG9HVXRSR3R1WXpHSDFnSkJ6MEN1eEpGLUJ3VGxkTDFDbk5SbEEtelJQLUlHckdjbldrYmJHcEtWbV9oakRYd1VVSWF4NGtRcWwzWjJONTJweFN0dDc4REpvam5jbVNFeWlhTXNJTmdwREtaRVE0bTB5YlVLTmwwTG5s?oc=5",
+      "source": "Stock Titan",
+      "source_tier": 2,
+      "published": "2026-12-08T23:10:59+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.76,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "7e22b4b3ad3a9405",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) director Stanton holds 84,316 shares directly after a 137-share stock award.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUF4bnRlVlgxZXZWSGktWEd3RFJfMzNMYzIxb2JQTkJwMzhJOVFTNzZnZmVGNFFybUtoSklGOE5ab1hzbmhiQmdLVmdBc0EybVJYMEQyd1EwaFM3U3RUMVBrNVpmZzlNa3dVZDBvNk5mOGk5eWxoNm5vR1JHcEJ0cEM1LUFNTXd6Yy10ZTlPRGNLTkVzcDR0LVRoeUx2eFlBYnZleVROLU1Edi1u?oc=5",
+      "source": "Stock Titan",
+      "source_tier": 2,
+      "published": "2026-12-08T23:10:11+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.77,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "776545cfa8fa8528",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) director Scharf’s 137-share stock award was fully vested on the grant date.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV245N3lYZUsxQzFYSEstQTRlQnU4aGFUanBxaUNlX2hZWDVMck91MlM1ODRPRm1Xanh0WWY3azBQQkxYRVlwVTZlb0M5dk1JRFg0OUl4ZmFzSzQ1SUJha3RvYU1xYWx3WHBVLW9QYWNtaDg4b21LMU95YkQxbTFBeGR6TU01UjBVS0ZtZWFpTl84dVZac0l0cWNGU1dmR190Xzc3a2ZodU55Z1dx?oc=5",
+      "source": "Stock Titan",
+      "source_tier": 2,
+      "published": "2026-12-08T23:09:53+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.77,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "c542d935d01824d0",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) director Rainey gets 136.293 stock units, with shares due 30 days after he leaves the board.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcUJiR2lwdTlDSUJnWGN2MUQzbmJOOHRZbV83QXFFQ1lXU3oycFFUcTJ1UV84YkpmdE5SdE9VWTdpUzJuanBRVkpqWkZyQWg5VmcxTU1QTGx4MWdkLWtQU3JnX2JTY0xkbE1NVE9QM0U3X3BuZ0tyZDE5VUY0R2ZjYkxKWmxkRWVpVEw5Nkc1cHlaYmE4bTZ4bmVvQ0NjeGxXaWprTnN0Mnk1WXBH?oc=5",
+      "source": "Stock Titan",
+      "source_tier": 2,
+      "published": "2026-12-08T23:09:49+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.77,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "408e68020cdc6411",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+      "source": "CNBC Investing",
+      "source_tier": 2,
+      "published": "2026-12-08T22:56:25+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.0,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
+    {
+      "key": "1642301c7fd5a06a",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "SEC Form 8-K Material Current Report filed by Meta Platforms (Filed:  2026-12-08  AccNo:  0001628280-26-077948  Size:  272 KB\n Item 5.02: Departure of D)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/0001628280-26-077948-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-08T21:38:52+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-09T00:56:17+00:00"
+    },
     {
       "key": "shock_APLD_2026-12-08_reg_drop_t2",
       "symbol": "APLD",
@@ -252,23 +592,6 @@
       "name": "Microsoft",
       "title": "Microsoft (MSFT) gains +2.47% to $469.89",
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:06:25+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:06:25+00:00"
-    },
-    {
-      "key": "shock_TSLA_2026-12-08_reg_drop_t1",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla (TSLA) drops -2.94% to $357.31",
-      "url": "https://finance.yahoo.com/quote/TSLA",
       "source": "Live Market Tape",
       "source_tier": 1,
       "published": "2026-12-08T15:06:25+00:00",
