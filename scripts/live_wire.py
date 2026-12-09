@@ -7,6 +7,7 @@ import html
 import json
 import os
 import re
+import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -204,8 +205,19 @@ def send_tg_message(token: str, chat_id: str, header: str, items: list[dict]) ->
         "disable_web_page_preview": True,
         "reply_markup": json.dumps({"inline_keyboard": [[{"text": "Open Live App", "url": DASHBOARD_URL}]]}),
     }
-    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data=payload, timeout=20)
-    return r.status_code == 200
+    url_tg = f"https://api.telegram.org/bot{token}/sendMessage"
+    for attempt in range(3):
+        try:
+            r = requests.post(url_tg, data=payload, timeout=20)
+            if r.status_code == 200:
+                return True
+            if r.status_code < 500 and r.status_code != 429:
+                return False
+        except requests.RequestException:
+            pass
+        if attempt < 2:
+            time.sleep(attempt + 1)
+    return False
 
 
 def main() -> None:
