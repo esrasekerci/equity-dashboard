@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-09T01:58:58+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-09T14:33:02+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_COIN_2026-12-09_reg_surge_t3",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) gains +8.13% to $106.70",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T14:33:02+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "shock_SNPS_2026-12-09_reg_surge_t3",
+      "symbol": "SNPS",
+      "name": "Synopsys",
+      "title": "Synopsys (SNPS) gains +8.04% to $453.55",
+      "url": "https://finance.yahoo.com/quote/SNPS",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T14:33:02+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-12-09_reg_surge_t2",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) gains +5.49% to $6.94",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T14:33:02+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "shock_SLV_2026-12-09_reg_surge_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) gains +2.06% to $41.56",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T14:33:02+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "shock_ADBE_2026-12-09_reg_drop_t1",
+      "symbol": "ADBE",
+      "name": "Adobe",
+      "title": "Adobe (ADBE) drops -3.09% to $213.76",
+      "url": "https://finance.yahoo.com/quote/ADBE",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T14:33:02+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "shock_OKLO_2026-12-09_reg_surge_t1",
+      "symbol": "OKLO",
+      "name": "Oklo",
+      "title": "Oklo (OKLO) gains +4.98% to $20.03",
+      "url": "https://finance.yahoo.com/quote/OKLO",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T14:33:02+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "shock_SMCI_2026-12-09_reg_surge_t1",
+      "symbol": "SMCI",
+      "name": "Super Micro Computer",
+      "title": "Super Micro Computer (SMCI) gains +4.16% to $23.27",
+      "url": "https://finance.yahoo.com/quote/SMCI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-09T14:33:02+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "64e250fc1cc0b981",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JP Morgan Chase & (JPM): JPMorgan prices $3B subordinated notes due 2037 at 6.216%",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQTMwLUlVUjdHWUhJRlExNnhvNW1WY3FWX1kyWkVYeDlqMUpqYkRJeWdDYXB5UXl0NkF2WlNNQkE1TEtTMXdZZ3JEdzQ5b09uS1JOTFNuejRLM3YzQi1Bang4cHVBTjNwMVQ0bTE0S0ViS2d2UUs3S0FTekVGR1FMMUc1ZDV0V1RHeWZj?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-09T14:30:21+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.04,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "3c9225382df2faa9",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla, SpaceX end merger talks over valuation disagreement",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWmFJdkZLR0ZUbzI1OFRNTFdSUFJDbVBxNU5kY3JSQy16Z1ZCN2Z4M1VJcVNXU0wyV2ktZXdqbFhqM2RkZmFwdll1VVpyR3dSb3kyWWo0WGZiT1M2ZWVRZEYteXB4b0RzVW9TU0MxZWJ6U2lXMzUxNThIV0xXTjhHUWdQam84dlBuaWExeFdn?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 1,
+      "published": "2026-12-09T13:55:33+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.62,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "562c52e2006d9dbb",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Last-Minute Q4 Earnings Alert: Options Traders Expect a Large Move in AVGO Stock",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM0xic2tDVXNFUjZXZnU3cC1zNkxiMDZmTGVZOGJpY3hKTmpocWFqaUpQd1dYTkpYOTZ1Y3dwUmduaGdQeUEtMkFLeUxnZDBDOGppUFN6OVd5T2pNdFIyVDI2UVlDTzhrRFVfMEhqVll0Y3BYaTB5RjJaQnhWVFEtUkQ2aEtXTDRwSzNsQk9GSGdFLTIwSVhQNEM4TmE2NmI1c0NHdEJqcEVZWGd2WThLQnV6eVNEQk5MNmc?oc=5",
+      "source": "TipRanks",
+      "source_tier": 1,
+      "published": "2026-12-09T13:48:50+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.74,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "1c524a231b0fe505",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "title": "Here are Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citigroup, GE Aerospace & more",
+      "url": "https://www.cnbc.com/2026/12/09/biggest-street-analyst-calls-wednesday-like-nvidia.html",
+      "source": "CNBC Investing",
+      "source_tier": 1,
+      "published": "2026-12-09T13:47:54+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.75,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "64f9025cf5396a12",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet Class C Shares Slip Premarket Ahead of Fed Decision and Broadcom Earnings",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejFoUWNlbVdDQ2kweFN6THM0UlZsNmRjTHFhcmc0SGlZdmFYbUhVRWFDNTBMS04tQW9TNFdBR0NmekdXT1lwanZCSnZYdU5JN0EyZHVvLU1lS1ZYbnFTM0oyWWY4bGdGZzRFRzFockE0c2lwOEtQcE1iX0ZXUXQxR3BMdjJ1cEk?oc=5",
+      "source": "Wisevoter",
+      "source_tier": 1,
+      "published": "2026-12-09T13:38:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.92,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "d6ed35fa0438e46a",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPMorgan, Goldman CEOs among leaders invited to attend Trump's AI taskforce roundtable - report",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYkltUUhxcUF6UklWemJsaWwzWjhac3RONFVDbGFLR1JweWpRai1td3JZOGFiWGJfQk9JTHJ0a1RYbGZha3hoSW12YTltVG1iNE5tcjFCbTVmNk9aWU1wV2RIOWhueVEyQnZpMGVhZy1QVFhXRnJ3endXTm1OZnkzX3pxaEZPSnZMUXRVYldhenUtOUd3eTZXLThvZjV1Y2RJazB3ZlQwdzdYb1NFdi1UbDYtRzc2a1gwY3JFSDJwV19xc0gyY2pyb05wUQ?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-09T13:31:07+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.03,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "7b83ede64026bc5f",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Ahead of Broadcom Earnings, Here’s What Barchart Options Data Says Could Come Next for AVGO Stock",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMjdKcEpTMUtVNGZWaWY4Q2g1bXhtM25HS1ZGaC0ybjBaRkJjRG9CRWtFZnJyZ3ZBc3UzSnJROWJwUDhma1Q0MDh6ZjRTY3ZIYjFMMjRHRi16WGhzY2ZwQXRrcFFsdUU0c3RlTUtxSm0zXzZrQWxhUUZBQU1tNW1ReDFaS1l2TDVCeV95YW9xUllfRWxtdno4bGs0cEktZmxmLU5LODVsWDlBQUdOWXFMWW9iZ2ZROTIzeVl5SWZKWGxaNmIzbTVjNDg4QlM3RDBXNkNTQWhn?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 1,
+      "published": "2026-12-09T13:25:44+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.12,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "2cc489b24d4b5621",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "How To Earn $500 A Month From Broadcom Stock Ahead Of Q4 Earnings",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORTI1RFcyY2tES2RxRXpoVUdyWWlpd09abHNiQ2YwbDFGTHA3dGhaTFdtQ2l1RUo1TGl5T1NqZ29ha1ZqX1pnWUtYVzQtTFUyWmRuUGFQdy04UnlsdmpFU05tRExMNGRxUVBrNTJ3cnhmSldhMDUzYlN6WldyV3hyRXNnb1J4QUFIQ19PWURJSElsUUlmbUUwMDhoRHNUZC1pSEN4Tkk3S2dGM3FFUHlsU2M5NGVaYTZvZGVIbndNSjhEc2FsdU85Y25n?oc=5",
+      "source": "Benzinga",
+      "source_tier": 1,
+      "published": "2026-12-09T13:03:36+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.49,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "ebe9f919e679287c",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Stock Falls Again as Failed SpaceX Merger Weighs on Shares",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYm5BRnFmZjdPOUdBaDlSYmNqSWZURzJBdEVyY2VkNmVwZWpBZnBUdjdRUG84em9tWkpfU3RaLUlfLWViSGZ3UHdvTzRmNE5NOVlreS0zWlhobThoXzZoblZTLTJibDZZVDctd0NjbnZpMDk2cTlWbkJWSnFlYU92YUpR?oc=5",
+      "source": "Barron's",
+      "source_tier": 1,
+      "published": "2026-12-09T13:01:00+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.53,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "f422d8c097c6b7c4",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla’s Next Chapter Looks Different as SpaceX Merger Talks Collapse. Here’s How to Play TSLA Now.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd2diXzBSSXNWeHFEQ1R6SjhyeWdJSWxLUlJjdmVjZUVUSkNRVFJUa1N6SWx6RGdiYmVKXzdKb25HTjlEaDJJbWxPWmhvaEcxSVJrQVM3SUI1OVVQVnlXSWpsT1ZsWXJlOHFnaDFhc2xiTTAzYWk0cmpaYmZaMlVWOWJFYnN4b09FMTZIbm1hWkJ6U3VhV01MX2xrX2g4X0NfNmJkMzV0SXJjalJMekkwV1g0aUF0bGxneDB2QjZxUDdVV0w2REw2NktmQlpnX1JDcElTbg?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 1,
+      "published": "2026-12-09T12:56:26+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.61,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "c775e23a370b2c7c",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Slides Ahead of Earnings as AI Trade Braces for a Triple Test: Fed, Nvidia Filing, Chip Guidance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3QUNMT3hSZk9ILXlkeW1Oc0xmamgzeE9TMkNIYnhodmMwZFowY0RoY1d5Q0d5MzFKX3pNWGZVVmd5WUdhMV9DN04wSmgzZXhIMXRnbFJoVDZwOVBRQURkd3FYVzNvc193V3pmaU5GNGxxd2IzTkE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 1,
+      "published": "2026-12-09T12:55:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.63,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "1ca98b10f75d1ab9",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom (AVGO) Stock Price & Q4 2026 Earnings Preview",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iRGhxSDF3M01ZNTRmbUFlOGZxMDVXMnlJUkV1cXFubUZyTVEzMktVU2NFWGNmUk4tcVVYRV9vcGZIS3lSczAtMXItTjlMTzBrTHVZRmluRjdrQmpGN04xVm5hVTBadTN6ZVRkc0ZWRHZ4dGViRUZUVg?oc=5",
+      "source": "theoptimist.news",
+      "source_tier": 1,
+      "published": "2026-12-09T12:52:15+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.68,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
+    {
+      "key": "acc230b8c28728be",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeE9HOGE4TXZ5RDdpNUlVZHloVEx1S1pnTFZ5XzMzdjlkcFBidlFYMUFYQWxWQUNEaVFzOFdHTncwSW9JNm5FWFZ5dG9paEwxT2ZoMk04MVdnTHA0dUtZY3pGNW9pdEROcU03RXF2NDFEU01XVkU0ZzRZMFpQRU5QeHRhcmFseFB2bUNZYUZuZ09weUxLNDVCanZBdFpRVzJvVjRJVWJ2TkdVaUxqb0xQYnFFcTlzOU0?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-09T12:49:44+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.72,
+      "detected_at": "2026-12-09T14:33:02+00:00"
+    },
     {
       "key": "1418fd59fad67cf2",
       "symbol": "NVDA",
@@ -739,23 +1079,6 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "577febd8b2b40e98",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Amazon Stock Climbs as Same-Day Grocery Delivery Expands to 3,000 U.S. Cities",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-climbs-same-day-201010837.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-08T20:10:10+00:00",
-      "importance": 57.9,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 5.81,
-      "detected_at": "2026-12-09T01:58:58+00:00",
-      "significance": "HIGH"
-    },
-    {
       "key": "53856ebbcba146c3",
       "symbol": "ANET",
       "name": "Arista Networks",
@@ -789,142 +1112,6 @@
       "age_hours": 5.92,
       "detected_at": "2026-12-09T01:58:58+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_APLD_2026-12-08_reg_drop_t2",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) drops -5.39% to $12.47",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:45:53+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:45:53+00:00"
-    },
-    {
-      "key": "shock_CIFR_2026-12-08_reg_drop_t2",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) drops -6.17% to $6.38",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:45:53+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:45:53+00:00"
-    },
-    {
-      "key": "shock_CRWD_2026-12-08_reg_surge_t2",
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "title": "CrowdStrike (CRWD) gains +6.94% to $262.50",
-      "url": "https://finance.yahoo.com/quote/CRWD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:45:53+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:45:53+00:00"
-    },
-    {
-      "key": "shock_JPM_2026-12-08_reg_drop_t1",
-      "symbol": "JPM",
-      "name": "JPMorgan Chase",
-      "title": "JPMorgan Chase (JPM) drops -2.55% to $306.74",
-      "url": "https://finance.yahoo.com/quote/JPM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:45:53+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:45:53+00:00"
-    },
-    {
-      "key": "shock_CORZ_2026-12-08_reg_drop_t1",
-      "symbol": "CORZ",
-      "name": "Core Scientific",
-      "title": "Core Scientific (CORZ) drops -3.25% to $10.86",
-      "url": "https://finance.yahoo.com/quote/CORZ",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:45:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:45:53+00:00"
-    },
-    {
-      "key": "shock_FSLR_2026-12-08_reg_drop_t1",
-      "symbol": "FSLR",
-      "name": "First Solar",
-      "title": "First Solar (FSLR) drops -3.26% to $142.34",
-      "url": "https://finance.yahoo.com/quote/FSLR",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:45:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:45:53+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-12-08_reg_drop_t1",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) drops -3.54% to $12.80",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:45:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:45:53+00:00"
-    },
-    {
-      "key": "shock_NBIS_2026-12-08_reg_drop_t1",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group (NBIS) drops -3.62% to $90.32",
-      "url": "https://finance.yahoo.com/quote/NBIS",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:45:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:45:53+00:00"
     },
     {
       "key": "182b078526416146",
@@ -998,57 +1185,6 @@
       "age_hours": 0.64,
       "detected_at": "2026-12-08T15:45:53+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "shock_DDOG_2026-12-08_reg_surge_t3",
-      "symbol": "DDOG",
-      "name": "Datadog",
-      "title": "Datadog (DDOG) gains +10.79% to $193.49",
-      "url": "https://finance.yahoo.com/quote/DDOG",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:06:25+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:06:25+00:00"
-    },
-    {
-      "key": "shock_SNOW_2026-12-08_reg_surge_t2",
-      "symbol": "SNOW",
-      "name": "Snowflake",
-      "title": "Snowflake (SNOW) gains +6.10% to $299.76",
-      "url": "https://finance.yahoo.com/quote/SNOW",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:06:25+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:06:25+00:00"
-    },
-    {
-      "key": "shock_MSFT_2026-12-08_reg_surge_t1",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Microsoft (MSFT) gains +2.47% to $469.89",
-      "url": "https://finance.yahoo.com/quote/MSFT",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-08T15:06:25+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-08T15:06:25+00:00"
     }
   ]
 }
