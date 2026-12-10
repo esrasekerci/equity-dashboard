@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:05:43+00:00",
+  "updated_at": "2026-12-10T23:15:22+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -130,6 +130,32 @@
         "macro_policy"
       ],
       "sector": "macro_policy"
+    },
+    {
+      "agency": "FTC",
+      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "Lawsuit would prevent top players in uniform rental and laundry services market from combining, resulting in higher prices, poorer service The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, rais",
+      "categories": [
+        "FTC Declaration",
+        "antitrust_tech"
+      ],
+      "sector": "antitrust_tech"
+    },
+    {
+      "agency": "DOJ",
+      "title": "Justice Department Announces Resolution of Investigation into Houston-Based Kodiak Gas Services Following Voluntary Self-Disclosure of Payments to Designated Terrorist Cartel and Local Officials",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-resolution-investigation-houston-based-kodiak-gas-services",
+      "published": "2026-12-10T12:00:00+00:00",
+      "source": "DOJ Official",
+      "summary": "The Justice Department today announced that it has concluded its investigation into Kodiak Gas Services Inc., a publicly traded gas compression company headquartered in Houston, Texas, following the company’s voluntary self-disclosure of payments to a designated Foreign Terrorist Organization (FTO) and Specially Designated Global Terrorist (SDGT), the Design",
+      "categories": [
+        "DOJ Declaration",
+        "antitrust_legal"
+      ],
+      "sector": "antitrust_legal"
     },
     {
       "agency": "NHTSA",
