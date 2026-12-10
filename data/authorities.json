@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-10T05:51:28+00:00",
+  "updated_at": "2026-12-10T19:05:43+00:00",
   "items": [
-    {
-      "agency": "SEC",
-      "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "published": "2026-12-04T13:55:00+00:00",
-      "source": "SEC Official",
-      "summary": "The Securities and Exchange Commission today announced that The Nasdaq Stock Market LLC, a national securities exchange, will pay an $8 million civil penalty to settle the SEC’s charge that it failed to comply with a Nasdaq listing rule when reviewing…",
-      "categories": [
-        "SEC Declaration",
-        "markets_enforcement"
-      ],
-      "sector": "markets_enforcement"
-    },
     {
       "agency": "SEC",
       "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
@@ -67,6 +54,19 @@
       "sector": "markets_enforcement"
     },
     {
+      "agency": "SEC",
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "published": "2026-12-10T14:57:00+00:00",
+      "source": "SEC Official",
+      "summary": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "categories": [
+        "SEC Declaration",
+        "markets_enforcement"
+      ],
+      "sector": "markets_enforcement"
+    },
+    {
       "agency": "Treasury / OFAC",
       "title": "Notice of OFAC Sanctions Action",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24511/notice-of-ofac-sanctions-action",
@@ -106,19 +106,6 @@
       "sector": "semiconductors"
     },
     {
-      "agency": "Commerce / BIS",
-      "title": "Notice of Clarifications to the Harmonized Tariff Schedule of the United States for Duties Imposed by Presidential Proclamation 11052",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24712/notice-of-clarifications-to-the-harmonized-tariff-schedule-of-the-united-states-for-duties-imposed",
-      "published": "2026-12-07T00:00:00+00:00",
-      "source": "Commerce / BIS",
-      "summary": "This notice issues clarifications to modify certain existing heading numbers and article descriptions and creates new heading numbers in subchapter III of chapter 99 of the Harmonized Tariff Schedule of the United States (HTSUS) that will be used to implement Proclamation 11052 of August 6, 2026, \"Adjusting Imports of Polysilicon and Its Derivatives Into the",
-      "categories": [
-        "BIS Export Controls",
-        "semiconductors"
-      ],
-      "sector": "semiconductors"
-    },
-    {
       "agency": "White House",
       "title": "Granting Pardon to Joe Louis",
       "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis",
@@ -143,19 +130,6 @@
         "macro_policy"
       ],
       "sector": "macro_policy"
-    },
-    {
-      "agency": "FTC",
-      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
-      "published": "2026-12-03T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "Lawsuit would prevent top players in uniform rental and laundry services market from combining, resulting in higher prices, poorer service The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, rais",
-      "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
-      ],
-      "sector": "antitrust_tech"
     },
     {
       "agency": "NHTSA",
@@ -223,19 +197,6 @@
       "sector": "clean_energy"
     },
     {
-      "agency": "Commodity Futures Trading Commission",
-      "title": "Data Reporting Requirements for Certain Event Contracts",
-      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24209/data-reporting-requirements-for-certain-event-contracts",
-      "published": "2026-11-30T00:00:00+00:00",
-      "source": "Federal Register (Commodity Futures Trading Commission)",
-      "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is finalizing revisions to the Commission's regulations that set forth an alternate framework for reporting of data for certain fully collateralized event contracts (the \"Final Rule\"). These revisions require certain reporting markets, futures commission merchants, clearing members, and foreign brokers to report certain event contra",
-      "categories": [
-        "Antitrust",
-        "Rule"
-      ],
-      "sector": "macro_policy"
-    },
-    {
       "agency": "Trade Representative, Office of United States",
       "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
@@ -255,19 +216,6 @@
       "published": "2026-12-03T00:00:00+00:00",
       "source": "Federal Register (Trade Representative, Office of United States)",
       "summary": "The United States Trade Representative (Trade Representative) has determined that Korea's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represent",
-      "categories": [
-        "Export controls",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Trade Representative, Office of United States",
-      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-      "published": "2026-12-03T00:00:00+00:00",
-      "source": "Federal Register (Trade Representative, Office of United States)",
-      "summary": "The United States Trade Representative (Trade Representative) has determined that India's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represent",
       "categories": [
         "Export controls",
         "Notice"
@@ -321,18 +269,31 @@
       "source": "Federal Register (Commodity Futures Trading Commission)",
       "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts that may be subject to a determination that they are contrary to the public interest",
       "categories": [
-        "Tariffs & trade",
+        "Antitrust",
+        "Rule"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / BIS",
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, Industry and Security Bureau)",
+      "summary": "In recognition of changes in the relationship between the United States and Syria, and to facilitate increased U.S. commercial engagement with Syria in support of U.S. economic and strategic interests, the Department of Commerce (Commerce) is issuing this final rule to ease export controls on Syria. This final rule removes Syria from Country Groups E and D:5 and adds Syria to Country Group B. As a",
+      "categories": [
+        "Export controls",
         "Rule"
       ],
       "sector": "macro_policy"
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Certain Corrosion Inhibitors From the People's Republic of China: Final Results of Antidumping Duty Administrative Review, 2024-2025",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24988/certain-corrosion-inhibitors-from-the-peoples-republic-of-china-final-results-of-antidumping-duty",
-      "published": "2026-12-09T00:00:00+00:00",
+      "title": "Certain Low-Speed Personal Transportation Vehicles From the People's Republic of China: Notice of Covered Merchandise Referral and Initiation of Covered Merchandise Inquiry",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-peoples-republic-of-china-notice-of",
+      "published": "2026-12-10T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) determines that companies in the People's Republic of China (China) made sales of subject merchandise at less than normal value (NV) during the period of review (POR) March 1, 2024, through February 28, 2025.",
+      "summary": "The U.S. Department of Commerce (Commerce) received a covered merchandise referral from U.S. Customs and Border Protection (CBP) in connection with a CBP investigation concerning alleged evasion of the antidumping duty (AD) and countervailing duty (CVD) orders on certain low-speed personal transportation vehicles (LSPTVs) from the People's Republic of China (China). Commerce is initiating a covere",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -341,9 +302,22 @@
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Certain Wooden Fence Components From the People's Republic of China: Postponement of Preliminary Determination in the Countervailing Duty Investigation",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24979/certain-wooden-fence-components-from-the-peoples-republic-of-china-postponement-of-preliminary",
-      "published": "2026-12-09T00:00:00+00:00",
+      "title": "Silicomanganese From India: Final Results of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25126/silicomanganese-from-india-final-results-of-antidumping-duty-administrative-review-2024-2025",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that silicomanganese from India was not sold in the United States at less than normal value during the period of review (POR), May 1, 2024, through April 30, 2025.",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Certain Shopping Carts and Parts Thereof From the People's Republic of China: Initiation of Countervailing Duty Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25121/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
+      "published": "2026-12-10T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
       "summary": "",
       "categories": [
@@ -353,27 +327,66 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Equal Employment Opportunity Commission",
-      "title": "Federal Sector Equal Employment Opportunity",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24991/federal-sector-equal-employment-opportunity",
-      "published": "2026-12-09T00:00:00+00:00",
-      "source": "Federal Register (Equal Employment Opportunity Commission)",
-      "summary": "The Equal Employment Opportunity Commission (EEOC or Commission) revises 29 CFR part 1614, governing equal employment opportunity complaints by Federal employees and applicants. The final rule replaces mandatory counseling with a request for resolution; requires agencies in all cases to issue final agency decisions after investigation, subject to appeal to the Commission with de novo review and re",
+      "agency": "Commerce / ITA",
+      "title": "Certain Shopping Carts and Parts Thereof From the People's Republic of China: Initiation of Less-Than-Fair-Value Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25120/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "",
       "categories": [
-        "Sanctions",
-        "Rule"
+        "Tariffs & trade",
+        "Notice"
       ],
       "sector": "macro_policy"
     },
     {
-      "agency": "DOJ",
-      "title": "Schedules of Controlled Substances: Temporary Placement of MGM-15 and MGM-16 in Schedule I",
-      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24915/schedules-of-controlled-substances-temporary-placement-of-mgm-15-and-mgm-16-in-schedule-i",
-      "published": "2026-12-09T00:00:00+00:00",
-      "source": "Federal Register (Justice Department, Drug Enforcement Administration)",
-      "summary": "The Drug Enforcement Administration (DEA) is issuing this temporary order to maintain two 7-hydroxymitragynine-related substances (MGM-15 and MGM-16), including their isomers, esters, ethers, salts, and salts of isomers, esters, and ethers, whenever the existence of such isomers, esters, ethers, and salts is possible, in schedule I of the Controlled Substances Act (CSA). On August 26, 2026, DEA pu",
+      "agency": "Commerce / ITA",
+      "title": "Certain Preserved Mushrooms From the Netherlands: Rescission of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25125/certain-preserved-mushrooms-from-the-netherlands-rescission-of-antidumping-duty-administrative",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that Okechamp B.V. (Okechamp) did not make a bona fide sale of subject merchandise during the period of review (POR) May 1, 2024, through April 30, 2025. Accordingly, Commerce is rescinding this review with respect to the sole respondent, Okechamp.",
       "categories": [
         "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Common Alloy Aluminum Sheet From India: Final Results of Countervailing Duty Administrative Review; 2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25115/common-alloy-aluminum-sheet-from-india-final-results-of-countervailing-duty-administrative-review",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that Manaksia Aluminium Company Limited (MALCO), a producer/exporter of common alloy aluminum sheet from India, received countervailable subsidies during the period of review (POR), January 1, 2024, through December 31, 2024.",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Certain Brake Drums From the People's Republic of China: Final Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25114/certain-brake-drums-from-the-peoples-republic-of-china-final-affirmative-determination-of",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that imports of compacted graphite iron (CGI) brake drums from the People's Republic of China (China) constitute later-developed merchandise that is circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on certain brake drums (brake drums) from China.",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Labor Department, Employee Benefits Security Administration",
+      "title": "Fiduciary Duties in Selecting Designated Investment Alternatives",
+      "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25049/fiduciary-duties-in-selecting-designated-investment-alternatives",
+      "published": "2026-12-10T00:00:00+00:00",
+      "source": "Federal Register (Labor Department, Employee Benefits Security Administration)",
+      "summary": "This document contains a final rule that clarifies, and provides a safe harbor for, a fiduciary's duty of prudence under the Employee Retirement Income Security Act of 1974 (ERISA) in connection with selecting designated investment alternatives for a participant- directed individual account plan, including asset allocation funds that hold alternative assets.",
+      "categories": [
+        "Antitrust",
         "Rule"
       ],
       "sector": "macro_policy"

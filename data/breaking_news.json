@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-10T18:45:12+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-10T19:05:43+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_AXTI_2026-12-10_reg_drop_t2",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -5.34% to $32.77",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T19:05:43+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T19:05:43+00:00"
+    },
+    {
+      "key": "shock_FNV_2026-12-10_reg_drop_t2",
+      "symbol": "FNV",
+      "name": "Franco-Nevada",
+      "title": "Franco-Nevada (FNV) drops -5.22% to $257.48",
+      "url": "https://finance.yahoo.com/quote/FNV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T19:05:43+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T19:05:43+00:00"
+    },
+    {
+      "key": "shock_IREN_2026-12-10_reg_drop_t2",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) drops -5.35% to $13.53",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T19:05:43+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T19:05:43+00:00"
+    },
+    {
+      "key": "shock_LRCX_2026-12-10_reg_drop_t2",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research (LRCX) drops -6.51% to $179.24",
+      "url": "https://finance.yahoo.com/quote/LRCX",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T19:05:43+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T19:05:43+00:00"
+    },
+    {
+      "key": "shock_NEM_2026-12-10_reg_drop_t2",
+      "symbol": "NEM",
+      "name": "Newmont Corporation",
+      "title": "Newmont Corporation (NEM) drops -5.63% to $108.13",
+      "url": "https://finance.yahoo.com/quote/NEM",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T19:05:43+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T19:05:43+00:00"
+    },
+    {
+      "key": "shock_OKLO_2026-12-10_reg_drop_t2",
+      "symbol": "OKLO",
+      "name": "Oklo",
+      "title": "Oklo (OKLO) drops -6.61% to $18.40",
+      "url": "https://finance.yahoo.com/quote/OKLO",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T19:05:43+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T19:05:43+00:00"
+    },
+    {
+      "key": "shock_PAAS_2026-12-10_reg_drop_t2",
+      "symbol": "PAAS",
+      "name": "Pan American Silver",
+      "title": "Pan American Silver (PAAS) drops -5.55% to $34.71",
+      "url": "https://finance.yahoo.com/quote/PAAS",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T19:05:43+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T19:05:43+00:00"
+    },
+    {
+      "key": "shock_SCCO_2026-12-10_reg_drop_t2",
+      "symbol": "SCCO",
+      "name": "Southern Copper",
+      "title": "Southern Copper (SCCO) drops -5.41% to $143.73",
+      "url": "https://finance.yahoo.com/quote/SCCO",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T19:05:43+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T19:05:43+00:00"
+    },
     {
       "key": "shock_APLD_2026-12-10_reg_drop_t3",
       "symbol": "APLD",
@@ -72,140 +208,20 @@
       "detected_at": "2026-12-10T18:45:12+00:00"
     },
     {
-      "key": "shock_QQQ_2026-12-10_reg_drop_t2",
-      "symbol": "QQQ",
-      "name": "QQQ",
-      "title": "QQQ (QQQ) drops -2.88% to $634.84",
-      "url": "https://finance.yahoo.com/quote/QQQ",
-      "source": "Live Market Tape",
+      "key": "5d476e45268f3e6a",
+      "symbol": "SEC",
+      "name": "SEC",
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "source": "SEC Official",
       "source_tier": 1,
-      "published": "2026-12-10T18:45:12+00:00",
+      "published": "2026-12-10T14:57:00+00:00",
       "importance": 88.0,
-      "significance": "CRITICAL",
       "categories": [
-        "market_move"
+        "official_authority"
       ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T18:45:12+00:00"
-    },
-    {
-      "key": "shock_SLV_2026-12-10_reg_drop_t2",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) drops -6.30% to $39.83",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T18:45:12+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T18:45:12+00:00"
-    },
-    {
-      "key": "shock_SPY_2026-12-10_reg_drop_t2",
-      "symbol": "SPY",
-      "name": "SPY",
-      "title": "SPY (SPY) drops -2.62% to $705.77",
-      "url": "https://finance.yahoo.com/quote/SPY",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T18:45:12+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T18:45:12+00:00"
-    },
-    {
-      "key": "shock_AEM_2026-12-10_reg_drop_t2",
-      "symbol": "AEM",
-      "name": "Agnico Eagle Mines",
-      "title": "Agnico Eagle Mines (AEM) drops -6.19% to $173.79",
-      "url": "https://finance.yahoo.com/quote/AEM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T18:45:12+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T18:45:12+00:00"
-    },
-    {
-      "key": "shock_AG_2026-12-10_reg_drop_t2",
-      "symbol": "AG",
-      "name": "First Majestic Silver",
-      "title": "First Majestic Silver (AG) drops -6.07% to $12.22",
-      "url": "https://finance.yahoo.com/quote/AG",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T18:45:12+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T18:45:12+00:00"
-    },
-    {
-      "key": "shock_AMAT_2026-12-10_reg_drop_t2",
-      "symbol": "AMAT",
-      "name": "Applied Materials",
-      "title": "Applied Materials (AMAT) drops -7.58% to $301.26",
-      "url": "https://finance.yahoo.com/quote/AMAT",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T18:45:12+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T18:45:12+00:00"
-    },
-    {
-      "key": "shock_AMD_2026-12-10_reg_drop_t2",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "title": "Advanced Micro Devices (AMD) drops -5.69% to $412.95",
-      "url": "https://finance.yahoo.com/quote/AMD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T18:45:12+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T18:45:12+00:00"
-    },
-    {
-      "key": "shock_CAT_2026-12-10_reg_drop_t2",
-      "symbol": "CAT",
-      "name": "Caterpillar",
-      "title": "Caterpillar (CAT) drops -7.40% to $532.34",
-      "url": "https://finance.yahoo.com/quote/CAT",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T18:45:12+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T18:45:12+00:00"
+      "age_hours": 4.15,
+      "detected_at": "2026-12-10T19:05:43+00:00"
     },
     {
       "key": "9a4efbe8d891e0da",
@@ -1023,23 +1039,6 @@
       "age_hours": 0.49,
       "detected_at": "2026-12-09T15:10:40+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "ae196ec677bb7ca4",
-      "symbol": "SPOT",
-      "name": "Spotify Technology",
-      "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-      "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-09T14:36:38+00:00",
-      "importance": 65.4,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.57,
-      "detected_at": "2026-12-09T15:10:40+00:00",
-      "significance": "HIGH"
     }
   ]
 }
