@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-09T17:33:33+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-10T03:26:20+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_SLV_2026-12-10_pre-market_drop_t2",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) drops -3.08% to $41.20 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-10T03:26:20+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "shock_GLD_2026-12-10_pre-market_drop_t1",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "SPDR Gold Shares (GLD) drops -1.79% to $346.41 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/GLD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-10T03:26:20+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "shock_AVGO_2026-12-10_pre-market_surge_t1",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom (AVGO) gains +2.02% to $322.75 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AVGO",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-10T03:26:20+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "shock_ADBE_2026-12-10_pre-market_drop_t1",
+      "symbol": "ADBE",
+      "name": "Adobe",
+      "title": "Adobe (ADBE) drops -4.37% to $199.00 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ADBE",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-10T03:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "shock_KLAC_2026-12-10_pre-market_drop_t1",
+      "symbol": "KLAC",
+      "name": "KLA Corporation",
+      "title": "KLA Corporation (KLAC) drops -2.72% to $139.69 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/KLAC",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-10T03:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "shock_PAAS_2026-12-10_pre-market_drop_t1",
+      "symbol": "PAAS",
+      "name": "Pan American Silver",
+      "title": "Pan American Silver (PAAS) drops -2.94% to $35.67 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/PAAS",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-10T03:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "shock_VRT_2026-12-10_pre-market_drop_t1",
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "title": "Vertiv Holdings (VRT) drops -2.71% to $180.01 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/VRT",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-10T03:26:20+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "a9171d04bce701dd",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Megaspeed Denies Links With Chinese CEO Accused of Diverting Nvidia Chips to China",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3c2eVN3QTZIT1Nfcm80X2RFVWNuMHZnSC0wa2RKWEM2LXRkR2FNLTlpaXljRlgwMVlMbGhkWHkydndSRURlVDVMazg1QnFWQmRpUHlwdWNHa2h1ZlFVR2V6V0h4T29fTEFsR3g1ZEU5OEtSNlhueUxQekpTRm5IaHA0ZjVQaEVtNmZSN2JqZF8zaklENW1aVHFSUWRrYlFmVGtsYi1aNW9qSzZuOE80Y19wN29OdGhRdi01RkZxRm5yN1o0YXV6djMzYUxjWHA4?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-10T03:20:20+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.1,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "b014cc98c1fdebee",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-10T03:13:46+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.21,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "45a90eb57a5faebe",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Delivers Strong Earnings as AI Business Drives Results Higher",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWkVFeTBfT1ZsZzcyc3RLUTN4dDR5SURVSjVHelBLaWxNTTJaSkxzYXpoZ1oyTHJVVDRGT1pqNzFUODhZalhRVmhEX2xBdFpGMHYxZGdUVlpGRU9pVV93cURKejBXLTFjNFRfdnIxVXM0RE94VGNvRFRRNTV6Mms0c0htdF84U1FJLWZ5RGZ1UnRsM0FxeS0tdUZjXzBocTBpeDY2VF93?oc=5",
+      "source": "NAI500",
+      "source_tier": 1,
+      "published": "2026-12-10T02:43:48+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.71,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "e296aa06c0abdeb0",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOXVSQlhRQzhfSmg3M3M3VlR6dG1SRUoxaWs0ZmQ1WGMxRnZUZlJmUmlBcURxN09VWFdiVk11SFE5M25GY2pxVi11bzdoT3Jza0RCemxFQklvbWk4ZF9pcU1WRzc2R0ZUdlJrY3FLcDdSRUlTd05FbVAtNnV2eGhDVFdGbmRIRkc5M1FGZ2VuSTFrOHdKUE5pLXI3M214OUpneWJrZnZ2bXo5UQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-10T02:38:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.81,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "a8c05ca45f0e8367",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
+      "source": "WSJ",
+      "source_tier": 2,
+      "published": "2026-12-10T02:20:00+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.11,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "34ea33a99a5be1ad",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon's latest grocery move puts Walmart and Costco on notice",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdEtXVUlyWmtuZ3V1bFpMWXIzQUhwNzczWmpRSmJocEtqd0hROXFMZ1k2d0wzeXQxUTZ2U2JIUnEzVTFISVd5dUVxVUczTDNocXM1cEZXdldLR0k4NWt4bExUQ1JMRjV2T2tLallEMWE2ZkQ1dVBXUXc1NE4tQ3JnM1pmUlViNmN6MkRvUFpFY2prVV9UdGVKSmxRdUVwdw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-10T02:17:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.16,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "ea1e6fc16db0beec",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "‘Wildest Thing’ About Nvidia 10-Q Is That Being CEO For Two Weeks Pays $20 Million: Wall Street Calls Del",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR01iS0UtR2xCbV9DaEhmWW0tbERKLXB5UFEzUXMzZHZ6YWhFaXFqVFZIYnNhUFltMFJaYkR2WjZFeFpDQjl1dWJKRnFfODNTVGFycmlpdUtRc3hYN2Q2cFY4RWFKRGVNRFFPNG1CbWZvVjNhQVE1ZGJoS0g5Z0pvNkZJY0tIcFFZR2ZMNnlXMENldw?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-10T02:02:05+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.4,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "f99895dd20edf56a",
+      "symbol": "ETN",
+      "name": "Eaton Corporation",
+      "title": "Eaton Corporation, PLC (ETN) Stock Forecasts",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2dOdzBYeDdwSk1PUEt0eEthV09mNGhubVpNcWl1TGphM291aUp3NmFzbnJuWGgwazgxSUYtaHl2Sm43QkRHMGlueHNkSEhkNE43OXFYS1R4M2VIOFdWbm1rNVVGTkd4NGJ4d29BNk1nSVdyT1ZWRU1tcms2NE1LeEVLRGJHaWpwQmZn?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-10T02:01:20+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.42,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "a7b12839342efb39",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "BofA Backs Alphabet With $380 Target as Meta's Muse Downloads Accelerate",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUS1nUWNvRHMzNEtRYjJxb1V1SUxwUXpCM2dpMmRoY19ST09Ld3RweEVsNmxNTjIwcEN1VkFxcFN4b1V4TDN3akR6bmRrWC1ZV2oxcTBPZG5RYzI4QXhYemJpUllSZGdQQ0RhcThvSEJWM3NCMnc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-10T01:45:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.69,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "5db853506704cc87",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+      "source": "Reuters",
+      "source_tier": 2,
+      "published": "2026-12-10T01:41:14+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.75,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "e1252f7e62eee475",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+      "source": "Reuters",
+      "source_tier": 2,
+      "published": "2026-12-10T01:28:19+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.97,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "b3bf1e6f8f31a082",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-09T23:53:13+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 3.55,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
+    {
+      "key": "4337a035feabced7",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "SEC Form 8-K Material Current Report filed by NVIDIA (Filed:  2026-12-09  AccNo:  0001045810-26-000100  Size:  142 KB\n Item 5.02: Departure of D)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-09T21:39:34+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-10T03:26:20+00:00"
+    },
     {
       "key": "shock_META_2026-12-09_reg_drop_t1",
       "symbol": "META",
@@ -87,125 +427,6 @@
       ],
       "age_hours": 0.02,
       "detected_at": "2026-12-09T17:33:33+00:00"
-    },
-    {
-      "key": "shock_CRM_2026-12-09_reg_drop_t1",
-      "symbol": "CRM",
-      "name": "Salesforce",
-      "title": "Salesforce (CRM) drops -3.39% to $177.16",
-      "url": "https://finance.yahoo.com/quote/CRM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T17:33:33+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T17:33:33+00:00"
-    },
-    {
-      "key": "shock_CRWD_2026-12-09_reg_drop_t1",
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "title": "CrowdStrike (CRWD) drops -3.11% to $249.23",
-      "url": "https://finance.yahoo.com/quote/CRWD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T17:33:33+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T17:33:33+00:00"
-    },
-    {
-      "key": "shock_CRWV_2026-12-09_reg_surge_t1",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) gains +3.23% to $46.32",
-      "url": "https://finance.yahoo.com/quote/CRWV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T17:33:33+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T17:33:33+00:00"
-    },
-    {
-      "key": "shock_MU_2026-12-09_reg_surge_t3",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron Technology (MU) gains +9.37% to $727.51",
-      "url": "https://finance.yahoo.com/quote/MU",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T15:10:40+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T15:10:40+00:00"
-    },
-    {
-      "key": "shock_SLV_2026-12-09_reg_surge_t2",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) gains +2.50% to $41.74",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T15:10:40+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T15:10:40+00:00"
-    },
-    {
-      "key": "shock_CORZ_2026-12-09_reg_surge_t2",
-      "symbol": "CORZ",
-      "name": "Core Scientific",
-      "title": "Core Scientific (CORZ) gains +6.11% to $11.81",
-      "url": "https://finance.yahoo.com/quote/CORZ",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T15:10:40+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T15:10:40+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-12-09_reg_surge_t2",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) gains +5.09% to $14.03",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-09T15:10:40+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-09T15:10:40+00:00"
     },
     {
       "key": "d5c5eea938a24b51",
