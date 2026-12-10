@@ -1,126 +1,228 @@
 {
-  "updated_at": "2026-12-10T05:51:28+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-10T18:45:12+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_AG_2026-12-10_pre-market_drop_t1",
+      "key": "shock_APLD_2026-12-10_reg_drop_t3",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) drops -9.12% to $11.86",
+      "url": "https://finance.yahoo.com/quote/APLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T18:45:12+00:00"
+    },
+    {
+      "key": "shock_NBIS_2026-12-10_reg_drop_t3",
+      "symbol": "NBIS",
+      "name": "Nebius Group",
+      "title": "Nebius Group (NBIS) drops -10.26% to $89.84",
+      "url": "https://finance.yahoo.com/quote/NBIS",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T18:45:12+00:00"
+    },
+    {
+      "key": "shock_VIX_2026-12-10_up",
+      "symbol": "VIX",
+      "name": "CBOE Volatility Index",
+      "title": "CBOE Volatility Index (VIX) surges +26.53% to 26.23",
+      "url": "https://www.cnbc.com/quotes/.VIX",
+      "source": "CBOE Live Index",
+      "source_tier": 1,
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T18:45:12+00:00"
+    },
+    {
+      "key": "shock_GLD_2026-12-10_reg_drop_t2",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "SPDR Gold Shares (GLD) drops -3.36% to $340.86",
+      "url": "https://finance.yahoo.com/quote/GLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T18:45:12+00:00"
+    },
+    {
+      "key": "shock_QQQ_2026-12-10_reg_drop_t2",
+      "symbol": "QQQ",
+      "name": "QQQ",
+      "title": "QQQ (QQQ) drops -2.88% to $634.84",
+      "url": "https://finance.yahoo.com/quote/QQQ",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T18:45:12+00:00"
+    },
+    {
+      "key": "shock_SLV_2026-12-10_reg_drop_t2",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) drops -6.30% to $39.83",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T18:45:12+00:00"
+    },
+    {
+      "key": "shock_SPY_2026-12-10_reg_drop_t2",
+      "symbol": "SPY",
+      "name": "SPY",
+      "title": "SPY (SPY) drops -2.62% to $705.77",
+      "url": "https://finance.yahoo.com/quote/SPY",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T18:45:12+00:00"
+    },
+    {
+      "key": "shock_AEM_2026-12-10_reg_drop_t2",
+      "symbol": "AEM",
+      "name": "Agnico Eagle Mines",
+      "title": "Agnico Eagle Mines (AEM) drops -6.19% to $173.79",
+      "url": "https://finance.yahoo.com/quote/AEM",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-10T18:45:12+00:00"
+    },
+    {
+      "key": "shock_AG_2026-12-10_reg_drop_t2",
       "symbol": "AG",
       "name": "First Majestic Silver",
-      "title": "First Majestic Silver (AG) drops -3.07% to $12.61 (Pre-Market)",
+      "title": "First Majestic Silver (AG) drops -6.07% to $12.22",
       "url": "https://finance.yahoo.com/quote/AG",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-10T05:51:28+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-10T05:51:28+00:00"
+      "detected_at": "2026-12-10T18:45:12+00:00"
     },
     {
-      "key": "shock_AMAT_2026-12-10_pre-market_drop_t1",
+      "key": "shock_AMAT_2026-12-10_reg_drop_t2",
       "symbol": "AMAT",
       "name": "Applied Materials",
-      "title": "Applied Materials (AMAT) drops -2.82% to $316.80 (Pre-Market)",
+      "title": "Applied Materials (AMAT) drops -7.58% to $301.26",
       "url": "https://finance.yahoo.com/quote/AMAT",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-10T05:51:28+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-10T05:51:28+00:00"
+      "detected_at": "2026-12-10T18:45:12+00:00"
     },
     {
-      "key": "shock_CIFR_2026-12-10_pre-market_drop_t1",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) drops -2.65% to $7.35 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape (Pre-Market)",
+      "key": "shock_AMD_2026-12-10_reg_drop_t2",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) drops -5.69% to $412.95",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-10T05:51:28+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-10T05:51:28+00:00"
+      "detected_at": "2026-12-10T18:45:12+00:00"
     },
     {
-      "key": "shock_COIN_2026-12-10_pre-market_drop_t1",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Coinbase Global (COIN) drops -2.60% to $104.60 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/COIN",
-      "source": "Live Market Tape (Pre-Market)",
+      "key": "shock_CAT_2026-12-10_reg_drop_t2",
+      "symbol": "CAT",
+      "name": "Caterpillar",
+      "title": "Caterpillar (CAT) drops -7.40% to $532.34",
+      "url": "https://finance.yahoo.com/quote/CAT",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-10T05:51:28+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-10T18:45:12+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-10T05:51:28+00:00"
+      "detected_at": "2026-12-10T18:45:12+00:00"
     },
     {
-      "key": "shock_INTC_2026-12-10_pre-market_drop_t1",
-      "symbol": "INTC",
-      "name": "Intel",
-      "title": "Intel (INTC) drops -2.61% to $56.05 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/INTC",
-      "source": "Live Market Tape (Pre-Market)",
+      "key": "9a4efbe8d891e0da",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "title": "SEC Form 8-K Material Current Report filed by Palo Alto Networks (Filed:  2026-12-10  AccNo:  0001193125-26-492721  Size:  159 KB\n Item 5.02: Departure of D)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm",
+      "source": "SEC EDGAR 8-K",
       "source_tier": 1,
-      "published": "2026-12-10T05:51:28+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-10T14:00:06+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
       "categories": [
-        "market_move"
+        "sec_8k"
       ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T05:51:28+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-12-10_pre-market_drop_t1",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) drops -3.36% to $13.81 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-10T05:51:28+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T05:51:28+00:00"
-    },
-    {
-      "key": "shock_WULF_2026-12-10_pre-market_drop_t1",
-      "symbol": "WULF",
-      "name": "TeraWulf",
-      "title": "TeraWulf (WULF) drops -2.77% to $10.88 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/WULF",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-10T05:51:28+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T05:51:28+00:00"
+      "age_hours": 0.05,
+      "detected_at": "2026-12-10T18:45:12+00:00"
     },
     {
       "key": "7991a6b7c089b02f",
@@ -172,25 +274,6 @@
       "age_hours": 0.3,
       "detected_at": "2026-12-10T05:51:28+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "4bbe398c3871f36c",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html",
-      "source": "Investing.com",
-      "source_tier": 2,
-      "published": "2026-12-10T05:05:54+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "supply_chain_producers",
-        "market_move"
-      ],
-      "age_hours": 0.76,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "CRITICAL"
     },
     {
       "key": "1c50cd257236f4ff",
@@ -277,74 +360,6 @@
       "age_hours": 2.31,
       "detected_at": "2026-12-10T05:51:28+00:00",
       "significance": "NOTABLE"
-    },
-    {
-      "key": "shock_SLV_2026-12-10_pre-market_drop_t2",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) drops -3.08% to $41.20 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-10T03:26:20+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "shock_GLD_2026-12-10_pre-market_drop_t1",
-      "symbol": "GLD",
-      "name": "SPDR Gold Shares",
-      "title": "SPDR Gold Shares (GLD) drops -1.79% to $346.41 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/GLD",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-10T03:26:20+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "shock_AVGO_2026-12-10_pre-market_surge_t1",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Broadcom (AVGO) gains +2.02% to $322.75 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AVGO",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-10T03:26:20+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "shock_ADBE_2026-12-10_pre-market_drop_t1",
-      "symbol": "ADBE",
-      "name": "Adobe",
-      "title": "Adobe (ADBE) drops -4.37% to $199.00 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ADBE",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-10T03:26:20+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T03:26:20+00:00"
     },
     {
       "key": "5e4640992fa19e77",
