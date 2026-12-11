@@ -1,41 +1,452 @@
 {
-  "updated_at": "2026-12-11T09:28:53+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-11T12:10:55+00:00",
+  "min_importance": 35.0,
+  "max_age_hours": 6.0,
   "items": [
     {
-      "key": "shock_DELL_2026-12-11_pre-market_drop_t2",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "Dell Technologies (DELL) drops -7.31% to $305.86 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/DELL",
+      "key": "shock_SLV_2026-12-11_pre-market_surge_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) gains +1.71% to $39.94 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SLV",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-11T09:28:53+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-11T12:10:55+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-11T09:28:53+00:00"
+      "detected_at": "2026-12-11T12:10:55+00:00"
     },
     {
-      "key": "shock_ANET_2026-12-11_pre-market_drop_t1",
-      "symbol": "ANET",
-      "name": "Arista Networks",
-      "title": "Arista Networks (ANET) drops -2.70% to $182.99 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ANET",
+      "key": "shock_GOOGL_2026-12-11_pre-market_drop_t1",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet (GOOGL) drops -2.08% to $266.31 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/GOOGL",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-11T09:28:53+00:00",
+      "published": "2026-12-11T12:10:55+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T12:10:55+00:00"
+    },
+    {
+      "key": "shock_AEM_2026-12-11_pre-market_surge_t1",
+      "symbol": "AEM",
+      "name": "Agnico Eagle Mines",
+      "title": "Agnico Eagle Mines (AEM) gains +2.80% to $177.30 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AEM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-11T12:10:55+00:00",
       "importance": 64.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-11T09:28:53+00:00"
+      "detected_at": "2026-12-11T12:10:55+00:00"
+    },
+    {
+      "key": "shock_AG_2026-12-11_pre-market_surge_t1",
+      "symbol": "AG",
+      "name": "First Majestic Silver",
+      "title": "First Majestic Silver (AG) gains +3.20% to $12.46 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AG",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-11T12:10:55+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T12:10:55+00:00"
+    },
+    {
+      "key": "shock_APLD_2026-12-11_pre-market_surge_t1",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) gains +2.92% to $11.98 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/APLD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-11T12:10:55+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T12:10:55+00:00"
+    },
+    {
+      "key": "shock_APP_2026-12-11_pre-market_surge_t1",
+      "symbol": "APP",
+      "name": "AppLovin",
+      "title": "AppLovin (APP) gains +4.02% to $456.00 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/APP",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-11T12:10:55+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T12:10:55+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-12-11_pre-market_surge_t1",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) gains +4.53% to $7.71 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-11T12:10:55+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T12:10:55+00:00"
+    },
+    {
+      "key": "shock_IREN_2026-12-11_pre-market_surge_t1",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) gains +2.91% to $14.14 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-11T12:10:55+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T12:10:55+00:00"
+    },
+    {
+      "key": "0638235aeb5887a5",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2026-12-11T11:59:14+00:00",
+      "importance": 63.6,
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.19,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "7699c0d6831af3fb",
+      "symbol": "MACRO",
+      "name": "MACRO",
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-11T11:57:02+00:00",
+      "importance": 62.2,
+      "categories": [
+        "incident"
+      ],
+      "age_hours": 0.23,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "a896c70caea20a93",
+      "symbol": "COST",
+      "name": "Costco Wholesale",
+      "title": "Costco's Membership Trends Ease Growth Concerns; Earnings Headwinds Loom, Truist Says",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/costco-apos-membership-trends-ease-115651553.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T11:56:51+00:00",
+      "importance": 85.4,
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.23,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "59011bcfc4ebcf7b",
+      "symbol": "COST",
+      "name": "Costco Wholesale",
+      "title": "Costco reports double-digit revenue and profit rise in first quarter",
+      "url": "https://www.retail-insight-network.com/news/costco-double-digit-revenue-first-quarter/?.tsrc=rss",
+      "source": "retail-insight-network.com",
+      "source_tier": 3,
+      "published": "2026-12-11T11:51:58+00:00",
+      "importance": 43.8,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.32,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "7df02aa286b3546b",
+      "symbol": "XOM",
+      "name": "Exxon Mobil",
+      "title": "Oil Prices Sink, Sending Chevron and Exxon Stocks Lower. There Are 2 Reasons Why.",
+      "url": "https://finance.yahoo.com/m/fd07bf03-0de9-3b26-a301-6133693e9062/oil-prices-sink%2C-sending.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T11:16:00+00:00",
+      "importance": 54.1,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.92,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "887439ce255419bf",
+      "symbol": "TXN",
+      "name": "Texas Instruments",
+      "title": "Texas Instruments (TXN) Stock Could Be 21% Overvalued On Quantum Security News",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/texas-instruments-txn-stock-could-111533354.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T11:15:33+00:00",
+      "importance": 54.1,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.92,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "7d0f4d5b0bb17141",
+      "symbol": "INTC",
+      "name": "Intel",
+      "title": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
+      "url": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T11:13:51+00:00",
+      "importance": 87.6,
+      "categories": [
+        "policy_geopolitics",
+        "regulatory_legal"
+      ],
+      "age_hours": 0.95,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "967814b80e312303",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Just Achieved a Major Breakthrough Outside The Data Center",
+      "url": "https://finance.yahoo.com/technology/ai/articles/micron-just-achieved-major-breakthrough-110834450.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T11:08:34+00:00",
+      "importance": 77.8,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 1.04,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "37bccfd75996213b",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Wall Street was shocked by the implosion of the SpaceX-Tesla merger — but securities lawyers weren’t",
+      "url": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/",
+      "source": "NY Post",
+      "source_tier": 3,
+      "published": "2026-12-11T11:00:00+00:00",
+      "importance": 77.6,
+      "categories": [
+        "m_and_a",
+        "analyst"
+      ],
+      "age_hours": 1.18,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "c1d60fcede763883",
+      "symbol": "MACRO",
+      "name": "MACRO",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-11T10:58:42+00:00",
+      "importance": 65.7,
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.2,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "8c94fc1e372bee71",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T10:54:11+00:00",
+      "importance": 53.8,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.28,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "2bd9602c67fdf806",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Stock Is a Buy Again at This Price",
+      "url": "https://www.barrons.com/articles/tesla-stock-price-buy-3882644c?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "source_tier": 1,
+      "published": "2026-12-11T10:43:00+00:00",
+      "importance": 81.5,
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.47,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "efed2ba29491085c",
+      "symbol": "COST",
+      "name": "Costco Wholesale",
+      "title": "Costco Reports Robust Membership Growth, Same-Store Sales Ahead of Holidays",
+      "url": "https://finance.yahoo.com/m/e47d7376-36f6-3c66-b83a-df6e745321ea/costco-reports-robust.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T10:18:00+00:00",
+      "importance": 70.3,
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.88,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "b44ab4a383f84b0f",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire Hathaway's insurance chief warns private equity's attempt to copy Warren Buffett 'could end in tears'",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaways-insurance-chief-warns-101500410.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T10:15:00+00:00",
+      "importance": 59.6,
+      "categories": [
+        "ownership"
+      ],
+      "age_hours": 1.93,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "4d2f8ea3375ecee3",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet and 9 More of Our Favorite Stocks for 2027",
+      "url": "https://www.barrons.com/articles/alphabet-amazon-netflix-favorite-stocks-2027-a0a44589?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "source_tier": 1,
+      "published": "2026-12-11T10:00:00+00:00",
+      "importance": 63.6,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.18,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "d4a175ff3dc3fac2",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "title": "Buying Oracle? Watch Its Nearly $29 Billion Cash Gap",
+      "url": "https://www.trefis.com/stock/orcl/articles/634020/buying-oracle-watch-its-nearly-29-billion-cash-gap/2026-12-11",
+      "source": "Trefis",
+      "source_tier": 3,
+      "published": "2026-12-11T09:54:00+00:00",
+      "importance": 43.6,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.28,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "0a188779668974fe",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Market Chatter: Europeans Split on Tesla's Self-Driving Software Ahead of EU Vote",
+      "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-europeans-split-tesla-093017301.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T09:30:17+00:00",
+      "importance": 52.5,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.68,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "9c87cf09fc25498b",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Federal Staking Rule Sinks Washington’s $4 Million Case Against Coinbase",
+      "url": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/",
+      "source": "Unchained",
+      "source_tier": 3,
+      "published": "2026-12-11T09:30:12+00:00",
+      "importance": 54.6,
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 2.68,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "NOTABLE"
     },
     {
       "key": "cfd1240b78abe144",
@@ -208,6 +619,42 @@
       "detected_at": "2026-12-11T09:28:53+00:00"
     },
     {
+      "key": "cf9b2ed713f007fa",
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan",
+      "title": "Freeport-McMoRan (FCX) Grasberg Restart Keeps Fair Value Debate Alive",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-grasberg-restart-081408555.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T08:14:08+00:00",
+      "importance": 94.7,
+      "categories": [
+        "earnings_guidance",
+        "contract_partnership",
+        "capex_expansion"
+      ],
+      "age_hours": 3.95,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "c6b4516614766a0f",
+      "symbol": "COST",
+      "name": "Costco Wholesale",
+      "title": "Costco's Profit Jumped 26%. Half Came From One-Offs",
+      "url": "https://www.trefis.com/stock/cost/articles/633936/costco-s-profit-jumped-26-half-of-that-jump-won-t-repeat/2026-12-11?.tsrc=rss",
+      "source": "trefis.com",
+      "source_tier": 3,
+      "published": "2026-12-11T08:12:42+00:00",
+      "importance": 43.1,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 3.97,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "NOTABLE"
+    },
+    {
       "key": "f878e95f7df61e77",
       "symbol": "GOOGL",
       "name": "Alphabet",
@@ -327,6 +774,23 @@
       "detected_at": "2026-12-11T09:28:53+00:00"
     },
     {
+      "key": "4213fc9be20056bb",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-agent-instinct-rolls-own-074120503.html",
+      "source": "TechCrunch",
+      "source_tier": 2,
+      "published": "2026-12-11T07:41:20+00:00",
+      "importance": 51.0,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 4.49,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "NOTABLE"
+    },
+    {
       "key": "49a60a6b55dfa75d",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -344,38 +808,21 @@
       "detected_at": "2026-12-11T09:28:53+00:00"
     },
     {
-      "key": "shock_DELL_2026-12-10_after-hours_drop_t1",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "Dell Technologies (DELL) drops -4.00% to $316.80 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/DELL",
-      "source": "Live Market Tape (After-Hours)",
-      "source_tier": 1,
-      "published": "2026-12-10T23:15:22+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "key": "89a068612eb3e281",
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "title": "The Zacks Analyst Blog Highlights Affiliated Managers, BlackRock and Invesco",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-affiliated-062000711.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-11T06:20:00+00:00",
+      "importance": 65.8,
       "categories": [
-        "market_move"
+        "analyst"
       ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T23:15:22+00:00"
-    },
-    {
-      "key": "shock_NXPI_2026-12-10_after-hours_drop_t1",
-      "symbol": "NXPI",
-      "name": "NXP Semiconductors",
-      "title": "NXP Semiconductors (NXPI) drops -3.68% to $242.02 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/NXPI",
-      "source": "Live Market Tape (After-Hours)",
-      "source_tier": 1,
-      "published": "2026-12-10T23:15:22+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T23:15:22+00:00"
+      "age_hours": 5.85,
+      "detected_at": "2026-12-11T12:10:55+00:00",
+      "significance": "HIGH"
     },
     {
       "key": "59ddde6d671cb37b",
@@ -428,25 +875,6 @@
         "analyst"
       ],
       "age_hours": 1.07,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "2650398c1e64853d",
-      "symbol": "COST",
-      "name": "Costco Wholesale",
-      "title": "Costco Earnings Rise Above Views On Surging Sales",
-      "url": "https://finance.yahoo.com/m/38c92f24-facc-3ca0-83fb-f4b804f8567d/costco-earnings-rise-above.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T22:02:59+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 1.21,
       "detected_at": "2026-12-10T23:15:22+00:00",
       "significance": "CRITICAL"
     },
@@ -610,714 +1038,6 @@
       "age_hours": 2.66,
       "detected_at": "2026-12-10T23:15:22+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "e739444e0ecf2921",
-      "symbol": "JPM",
-      "name": "JPMorgan Chase",
-      "title": "JPMorgan Issues Stark Warning on UPS Stock for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-issues-stark-warning-ups-202353594.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T20:23:53+00:00",
-      "importance": 84.9,
-      "categories": [
-        "analyst",
-        "regulatory_legal"
-      ],
-      "age_hours": 2.86,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "487a4347b5a72888",
-      "symbol": "ADBE",
-      "name": "Adobe",
-      "title": "Michael Burry Buys the Dip in Adobe Stock – May Add More as Shares Fall",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-buys-dip-adobe-201517820.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T20:15:17+00:00",
-      "importance": 94.1,
-      "categories": [
-        "earnings_guidance",
-        "market_move",
-        "ownership"
-      ],
-      "age_hours": 3.0,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "07106fbc06c9f167",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "TSMC Stocks Move Lower as November Revenue Rises 63.5% but Trails October",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-move-lower-november-200935558.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T20:09:35+00:00",
-      "importance": 97.0,
-      "categories": [
-        "earnings_guidance",
-        "supply_chain_producers"
-      ],
-      "age_hours": 3.1,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "e5f2c68416893beb",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-      "source": "CNBC Economy",
-      "source_tier": 1,
-      "published": "2026-12-10T19:51:51+00:00",
-      "importance": 59.7,
-      "categories": [
-        "capital_markets"
-      ],
-      "age_hours": 3.39,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "1365be951f0df7e9",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-      "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-10T19:45:39+00:00",
-      "importance": 75.7,
-      "categories": [
-        "capex_expansion",
-        "product_tech"
-      ],
-      "age_hours": 3.5,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "791e1019d4667f6c",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T19:34:53+00:00",
-      "importance": 84.7,
-      "categories": [
-        "m_and_a",
-        "analyst"
-      ],
-      "age_hours": 3.67,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "43fa68d2e17e6fd7",
-      "symbol": "AMAT",
-      "name": "Applied Materials",
-      "title": "Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-4-191017636.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T19:10:17+00:00",
-      "importance": 83.1,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal",
-        "contract_partnership"
-      ],
-      "age_hours": 4.08,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_AXTI_2026-12-10_reg_drop_t2",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) drops -5.34% to $32.77",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T19:05:43+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T19:05:43+00:00"
-    },
-    {
-      "key": "shock_FNV_2026-12-10_reg_drop_t2",
-      "symbol": "FNV",
-      "name": "Franco-Nevada",
-      "title": "Franco-Nevada (FNV) drops -5.22% to $257.48",
-      "url": "https://finance.yahoo.com/quote/FNV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T19:05:43+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T19:05:43+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-12-10_reg_drop_t2",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) drops -5.35% to $13.53",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T19:05:43+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T19:05:43+00:00"
-    },
-    {
-      "key": "shock_LRCX_2026-12-10_reg_drop_t2",
-      "symbol": "LRCX",
-      "name": "Lam Research",
-      "title": "Lam Research (LRCX) drops -6.51% to $179.24",
-      "url": "https://finance.yahoo.com/quote/LRCX",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T19:05:43+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T19:05:43+00:00"
-    },
-    {
-      "key": "shock_NEM_2026-12-10_reg_drop_t2",
-      "symbol": "NEM",
-      "name": "Newmont Corporation",
-      "title": "Newmont Corporation (NEM) drops -5.63% to $108.13",
-      "url": "https://finance.yahoo.com/quote/NEM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T19:05:43+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T19:05:43+00:00"
-    },
-    {
-      "key": "shock_OKLO_2026-12-10_reg_drop_t2",
-      "symbol": "OKLO",
-      "name": "Oklo",
-      "title": "Oklo (OKLO) drops -6.61% to $18.40",
-      "url": "https://finance.yahoo.com/quote/OKLO",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-10T19:05:43+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-10T19:05:43+00:00"
-    },
-    {
-      "key": "262c63c7b1afb8c7",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-10T18:25:01+00:00",
-      "importance": 76.0,
-      "categories": [
-        "ownership",
-        "management"
-      ],
-      "age_hours": 4.84,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "7286eec0590c4cd2",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
-      "url": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
-      "source": "CNBC Investing",
-      "source_tier": 1,
-      "published": "2026-12-10T18:23:13+00:00",
-      "importance": 77.0,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 4.87,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "be3cf20913ff0c5c",
-      "symbol": "BAC",
-      "name": "Bank of America",
-      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-10T18:22:39+00:00",
-      "importance": 77.0,
-      "categories": [
-        "policy_geopolitics"
-      ],
-      "age_hours": 4.88,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "6594a4512592b166",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
-      "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
-      "source": "CNBC Investing",
-      "source_tier": 1,
-      "published": "2026-12-10T18:15:30+00:00",
-      "importance": 76.9,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 5.0,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "5d476e45268f3e6a",
-      "symbol": "SEC",
-      "name": "SEC",
-      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-      "source": "SEC Official",
-      "source_tier": 1,
-      "published": "2026-12-10T14:57:00+00:00",
-      "importance": 88.0,
-      "categories": [
-        "official_authority"
-      ],
-      "age_hours": 4.15,
-      "detected_at": "2026-12-10T19:05:43+00:00"
-    },
-    {
-      "key": "9a4efbe8d891e0da",
-      "symbol": "PANW",
-      "name": "Palo Alto Networks",
-      "title": "SEC Form 8-K Material Current Report filed by Palo Alto Networks (Filed:  2026-12-10  AccNo:  0001193125-26-492721  Size:  159 KB\n Item 5.02: Departure of D)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm",
-      "source": "SEC EDGAR 8-K",
-      "source_tier": 1,
-      "published": "2026-12-10T14:00:06+00:00",
-      "importance": 90.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "sec_8k"
-      ],
-      "age_hours": 0.05,
-      "detected_at": "2026-12-10T18:45:12+00:00"
-    },
-    {
-      "key": "7991a6b7c089b02f",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-10T05:47:09+00:00",
-      "importance": 79.1,
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 0.07,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "7d67011378bedbfc",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
-      "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?siteid=yhoof2&yptr=yahoo",
-      "source": "The Wall Street Journal",
-      "source_tier": 1,
-      "published": "2026-12-10T05:40:00+00:00",
-      "importance": 65.8,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.19,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "33d3eb9b321aefea",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Morning Bid: Nvidia to Jensen Huang: 'Bah, humbug!'",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-nvidia-jensen-huang-053316306.html",
-      "source": "Reuters",
-      "source_tier": 1,
-      "published": "2026-12-10T05:33:16+00:00",
-      "importance": 65.7,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.3,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "1c50cd257236f4ff",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Jim Cramer makes blunt call on Nvidia stock, doubles down on AMD",
-      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-blunt-call-on-nvidia-stock-doubles-down-on-amd?.tsrc=rss",
-      "source": "thestreet.com",
-      "source_tier": 2,
-      "published": "2026-12-10T05:03:00+00:00",
-      "importance": 84.6,
-      "categories": [
-        "earnings_guidance"
-      ],
-      "age_hours": 0.81,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "b09b7eb2293c2c9d",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
-      "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal",
-      "source": "TheStreet",
-      "source_tier": 2,
-      "published": "2026-12-10T05:03:00+00:00",
-      "importance": 71.6,
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 0.81,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "38b364bd57a0d33f",
-      "symbol": "FED / MACRO",
-      "name": "FED / MACRO",
-      "title": "Here is how the latest rate hike will impact your money",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5",
-      "source": "Reuters",
-      "source_tier": 1,
-      "published": "2026-12-10T04:28:47+00:00",
-      "importance": 71.9,
-      "categories": [
-        "policy_geopolitics"
-      ],
-      "age_hours": 1.38,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "4ba553ad195ba7ec",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
-      "source": "Investor's Business Daily",
-      "source_tier": 2,
-      "published": "2026-12-10T04:08:54+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "policy_geopolitics"
-      ],
-      "age_hours": 1.71,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "9a78630bc09f4f06",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
-      "url": "https://www.thestreet.com/investing/stocks/michael-dell-elon-musk-spacex-stock-giveaway",
-      "source": "TheStreet",
-      "source_tier": 2,
-      "published": "2026-12-10T03:33:00+00:00",
-      "importance": 52.9,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.31,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "5e4640992fa19e77",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5",
-      "source": "Bloomberg",
-      "source_tier": 1,
-      "published": "2026-12-10T03:21:00+00:00",
-      "importance": 75.9,
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 2.51,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "a9171d04bce701dd",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Megaspeed Denies Links With Chinese CEO Accused of Diverting Nvidia Chips to China",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3c2eVN3QTZIT1Nfcm80X2RFVWNuMHZnSC0wa2RKWEM2LXRkR2FNLTlpaXljRlgwMVlMbGhkWHkydndSRURlVDVMazg1QnFWQmRpUHlwdWNHa2h1ZlFVR2V6V0h4T29fTEFsR3g1ZEU5OEtSNlhueUxQekpTRm5IaHA0ZjVQaEVtNmZSN2JqZF8zaklENW1aVHFSUWRrYlFmVGtsYi1aNW9qSzZuOE80Y19wN29OdGhRdi01RkZxRm5yN1o0YXV6djMzYUxjWHA4?oc=5",
-      "source": "marketscreener.com",
-      "source_tier": 2,
-      "published": "2026-12-10T03:20:20+00:00",
-      "importance": 63.0,
-      "significance": "HIGH",
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 0.1,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "b014cc98c1fdebee",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-      "source": "CNBC Tech",
-      "source_tier": 2,
-      "published": "2026-12-10T03:13:46+00:00",
-      "importance": 58.0,
-      "significance": "HIGH",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.21,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "834707b039f8c7ad",
-      "symbol": "CHIPS / POLICY",
-      "name": "CHIPS / POLICY",
-      "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw?oc=5",
-      "source": "WSJ",
-      "source_tier": 1,
-      "published": "2026-12-10T03:00:00+00:00",
-      "importance": 100.0,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 2.86,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "45a90eb57a5faebe",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Broadcom Delivers Strong Earnings as AI Business Drives Results Higher",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWkVFeTBfT1ZsZzcyc3RLUTN4dDR5SURVSjVHelBLaWxNTTJaSkxzYXpoZ1oyTHJVVDRGT1pqNzFUODhZalhRVmhEX2xBdFpGMHYxZGdUVlpGRU9pVV93cURKejBXLTFjNFRfdnIxVXM0RE94VGNvRFRRNTV6Mms0c0htdF84U1FJLWZ5RGZ1UnRsM0FxeS0tdUZjXzBocTBpeDY2VF93?oc=5",
-      "source": "NAI500",
-      "source_tier": 1,
-      "published": "2026-12-10T02:43:48+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "earnings_guidance"
-      ],
-      "age_hours": 0.71,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "e296aa06c0abdeb0",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "‘Absolutely Crushes It’: Analysts Laud Broadcom’s Beat And Raise Quarter, $50B Compute Lease Guarantees Draw Attention",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOXVSQlhRQzhfSmg3M3M3VlR6dG1SRUoxaWs0ZmQ1WGMxRnZUZlJmUmlBcURxN09VWFdiVk11SFE5M25GY2pxVi11bzdoT3Jza0RCemxFQklvbWk4ZF9pcU1WRzc2R0ZUdlJrY3FLcDdSRUlTd05FbVAtNnV2eGhDVFdGbmRIRkc5M1FGZ2VuSTFrOHdKUE5pLXI3M214OUpneWJrZnZ2bXo5UQ?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T02:38:00+00:00",
-      "importance": 53.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.81,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "d0b3d82067be7c65",
-      "symbol": "FED / MACRO",
-      "name": "FED / MACRO",
-      "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E?oc=5",
-      "source": "Bloomberg",
-      "source_tier": 1,
-      "published": "2026-12-10T02:33:00+00:00",
-      "importance": 95.0,
-      "categories": [
-        "policy_geopolitics"
-      ],
-      "age_hours": 3.31,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "a8c05ca45f0e8367",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
-      "source": "WSJ",
-      "source_tier": 2,
-      "published": "2026-12-10T02:20:00+00:00",
-      "importance": 58.0,
-      "significance": "HIGH",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.11,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "34ea33a99a5be1ad",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Amazon's latest grocery move puts Walmart and Costco on notice",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdEtXVUlyWmtuZ3V1bFpMWXIzQUhwNzczWmpRSmJocEtqd0hROXFMZ1k2d0wzeXQxUTZ2U2JIUnEzVTFISVd5dUVxVUczTDNocXM1cEZXdldLR0k4NWt4bExUQ1JMRjV2T2tLallEMWE2ZkQ1dVBXUXc1NE4tQ3JnM1pmUlViNmN6MkRvUFpFY2prVV9UdGVKSmxRdUVwdw?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T02:17:00+00:00",
-      "importance": 53.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.16,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "1c490921ecffbecd",
-      "symbol": "AI / DATA CENTERS",
-      "name": "AI / DATA CENTERS",
-      "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
-      "source": "Bloomberg",
-      "source_tier": 1,
-      "published": "2026-12-10T02:05:00+00:00",
-      "importance": 75.8,
-      "categories": [
-        "data_centers_ai",
-        "capex_expansion"
-      ],
-      "age_hours": 3.77,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "3ab0d09348175cc3",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "title": "Investors are bailing on Marvell, but its CEO isn't",
-      "url": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt",
-      "source": "TheStreet",
-      "source_tier": 2,
-      "published": "2026-12-10T02:03:00+00:00",
-      "importance": 53.6,
-      "categories": [
-        "management"
-      ],
-      "age_hours": 3.81,
-      "detected_at": "2026-12-10T05:51:28+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "ea1e6fc16db0beec",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "‘Wildest Thing’ About Nvidia 10-Q Is That Being CEO For Two Weeks Pays $20 Million: Wall Street Calls Del",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR01iS0UtR2xCbV9DaEhmWW0tbERKLXB5UFEzUXMzZHZ6YWhFaXFqVFZIYnNhUFltMFJaYkR2WjZFeFpDQjl1dWJKRnFfODNTVGFycmlpdUtRc3hYN2Q2cFY4RWFKRGVNRFFPNG1CbWZvVjNhQVE1ZGJoS0g5Z0pvNkZJY0tIcFFZR2ZMNnlXMENldw?oc=5",
-      "source": "Benzinga",
-      "source_tier": 2,
-      "published": "2026-12-10T02:02:05+00:00",
-      "importance": 63.0,
-      "significance": "HIGH",
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 1.4,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "f99895dd20edf56a",
-      "symbol": "ETN",
-      "name": "Eaton Corporation",
-      "title": "Eaton Corporation, PLC (ETN) Stock Forecasts",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT2dOdzBYeDdwSk1PUEt0eEthV09mNGhubVpNcWl1TGphM291aUp3NmFzbnJuWGgwazgxSUYtaHl2Sm43QkRHMGlueHNkSEhkNE43OXFYS1R4M2VIOFdWbm1rNVVGTkd4NGJ4d29BNk1nSVdyT1ZWRU1tcms2NE1LeEVLRGJHaWpwQmZn?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T02:01:20+00:00",
-      "importance": 53.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.42,
-      "detected_at": "2026-12-10T03:26:20+00:00"
-    },
-    {
-      "key": "a7b12839342efb39",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "BofA Backs Alphabet With $380 Target as Meta's Muse Downloads Accelerate",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUS1nUWNvRHMzNEtRYjJxb1V1SUxwUXpCM2dpMmRoY19ST09Ld3RweEVsNmxNTjIwcEN1VkFxcFN4b1V4TDN3akR6bmRrWC1ZV2oxcTBPZG5RYzI4QXhYemJpUllSZGdQQ0RhcThvSEJWM3NCMnc?oc=5",
-      "source": "BigGo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T01:45:00+00:00",
-      "importance": 63.0,
-      "significance": "HIGH",
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 1.69,
-      "detected_at": "2026-12-10T03:26:20+00:00"
     }
   ]
 }
