@@ -1,32 +1,6 @@
 {
-  "updated_at": "2026-12-11T12:10:55+00:00",
+  "updated_at": "2026-12-11T20:20:44+00:00",
   "items": [
-    {
-      "agency": "SEC",
-      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-      "published": "2026-12-07T17:09:00+00:00",
-      "source": "SEC Official",
-      "summary": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
-      "categories": [
-        "SEC Declaration",
-        "markets_enforcement"
-      ],
-      "sector": "markets_enforcement"
-    },
-    {
-      "agency": "SEC",
-      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-      "published": "2026-12-07T17:58:00+00:00",
-      "source": "SEC Official",
-      "summary": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
-      "categories": [
-        "SEC Declaration",
-        "markets_enforcement"
-      ],
-      "sector": "markets_enforcement"
-    },
     {
       "agency": "SEC",
       "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
@@ -60,6 +34,32 @@
       "published": "2026-12-10T14:57:00+00:00",
       "source": "SEC Official",
       "summary": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "categories": [
+        "SEC Declaration",
+        "markets_enforcement"
+      ],
+      "sector": "markets_enforcement"
+    },
+    {
+      "agency": "SEC",
+      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "published": "2026-12-11T15:20:46+00:00",
+      "source": "SEC Official",
+      "summary": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+      "categories": [
+        "SEC Declaration",
+        "markets_enforcement"
+      ],
+      "sector": "markets_enforcement"
+    },
+    {
+      "agency": "SEC",
+      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "published": "2026-12-11T16:18:00+00:00",
+      "source": "SEC Official",
+      "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
       "categories": [
         "SEC Declaration",
         "markets_enforcement"
@@ -119,25 +119,12 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "FTC",
-      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
-      "published": "2026-12-03T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "Lawsuit would prevent top players in uniform rental and laundry services market from combining, resulting in higher prices, poorer service The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, rais",
-      "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
-      ],
-      "sector": "antitrust_tech"
-    },
-    {
       "agency": "DOJ",
-      "title": "Justice Department Announces Resolution of Investigation into Houston-Based Kodiak Gas Services Following Voluntary Self-Disclosure of Payments to Designated Terrorist Cartel and Local Officials",
-      "url": "https://www.justice.gov/opa/pr/justice-department-announces-resolution-investigation-houston-based-kodiak-gas-services",
-      "published": "2026-12-10T12:00:00+00:00",
+      "title": "Bel Air Man Sentenced to 1 Year in Prison for Violating U.S. Sanctions on Iran by Sending Millions of Dollars’ Worth of Digital and Gift Cards",
+      "url": "https://www.justice.gov/usao-cdca/pr/bel-air-man-sentenced-1-year-prison-violating-us-sanctions-iran-sending-millions",
+      "published": "2026-12-11T12:00:00+00:00",
       "source": "DOJ Official",
-      "summary": "The Justice Department today announced that it has concluded its investigation into Kodiak Gas Services Inc., a publicly traded gas compression company headquartered in Houston, Texas, following the company’s voluntary self-disclosure of payments to a designated Foreign Terrorist Organization (FTO) and Specially Designated Global Terrorist (SDGT), the Design",
+      "summary": "A Bel Air man has been sentenced to 12 months in federal prison for violating United States sanctions against Iran by illegally sending that nation digital and physical gift cards loaded with millions of dollars over a 5½-year span via his purported San Fernando Valley gift card business, the Justice Department announced today.",
       "categories": [
         "DOJ Declaration",
         "antitrust_legal"

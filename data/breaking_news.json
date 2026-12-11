@@ -1,8 +1,160 @@
 {
-  "updated_at": "2026-12-11T12:10:55+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-11T20:20:44+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_CIFR_2026-12-11_reg_drop_t3",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) drops -9.62% to $6.67",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-11T20:20:44+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T20:20:44+00:00"
+    },
+    {
+      "key": "shock_DELL_2026-12-11_reg_drop_t3",
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "title": "Dell Technologies (DELL) drops -9.52% to $298.59",
+      "url": "https://finance.yahoo.com/quote/DELL",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-11T20:20:44+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T20:20:44+00:00"
+    },
+    {
+      "key": "shock_IREN_2026-12-11_reg_drop_t3",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) drops -10.49% to $12.30",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-11T20:20:44+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T20:20:44+00:00"
+    },
+    {
+      "key": "shock_WULF_2026-12-11_reg_drop_t3",
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "title": "TeraWulf (WULF) drops -9.56% to $9.23",
+      "url": "https://finance.yahoo.com/quote/WULF",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-11T20:20:44+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T20:20:44+00:00"
+    },
+    {
+      "key": "shock_AVGO_2026-12-11_reg_surge_t3",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom (AVGO) gains +7.70% to $347.50",
+      "url": "https://finance.yahoo.com/quote/AVGO",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-11T20:20:44+00:00",
+      "importance": 94.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T20:20:44+00:00"
+    },
+    {
+      "key": "shock_APLD_2026-12-11_reg_drop_t2",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) drops -7.77% to $10.74",
+      "url": "https://finance.yahoo.com/quote/APLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-11T20:20:44+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T20:20:44+00:00"
+    },
+    {
+      "key": "shock_CRWV_2026-12-11_reg_drop_t2",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) drops -5.57% to $41.49",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-11T20:20:44+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T20:20:44+00:00"
+    },
+    {
+      "key": "shock_CVX_2026-12-11_reg_drop_t2",
+      "symbol": "CVX",
+      "name": "Chevron",
+      "title": "Chevron (CVX) drops -5.16% to $199.24",
+      "url": "https://finance.yahoo.com/quote/CVX",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-11T20:20:44+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-11T20:20:44+00:00"
+    },
+    {
+      "key": "d89cbe80311c272f",
+      "symbol": "SEC",
+      "name": "SEC",
+      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "source": "SEC Official",
+      "source_tier": 1,
+      "published": "2026-12-11T16:18:00+00:00",
+      "importance": 88.0,
+      "categories": [
+        "official_authority"
+      ],
+      "age_hours": 4.05,
+      "detected_at": "2026-12-11T20:20:44+00:00"
+    },
     {
       "key": "shock_SLV_2026-12-11_pre-market_surge_t1",
       "symbol": "SLV",
@@ -19,142 +171,6 @@
       ],
       "age_hours": 0.02,
       "detected_at": "2026-12-11T12:10:55+00:00"
-    },
-    {
-      "key": "shock_GOOGL_2026-12-11_pre-market_drop_t1",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Alphabet (GOOGL) drops -2.08% to $266.31 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/GOOGL",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-11T12:10:55+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-11T12:10:55+00:00"
-    },
-    {
-      "key": "shock_AEM_2026-12-11_pre-market_surge_t1",
-      "symbol": "AEM",
-      "name": "Agnico Eagle Mines",
-      "title": "Agnico Eagle Mines (AEM) gains +2.80% to $177.30 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AEM",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-11T12:10:55+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-11T12:10:55+00:00"
-    },
-    {
-      "key": "shock_AG_2026-12-11_pre-market_surge_t1",
-      "symbol": "AG",
-      "name": "First Majestic Silver",
-      "title": "First Majestic Silver (AG) gains +3.20% to $12.46 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AG",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-11T12:10:55+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-11T12:10:55+00:00"
-    },
-    {
-      "key": "shock_APLD_2026-12-11_pre-market_surge_t1",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) gains +2.92% to $11.98 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-11T12:10:55+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-11T12:10:55+00:00"
-    },
-    {
-      "key": "shock_APP_2026-12-11_pre-market_surge_t1",
-      "symbol": "APP",
-      "name": "AppLovin",
-      "title": "AppLovin (APP) gains +4.02% to $456.00 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/APP",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-11T12:10:55+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-11T12:10:55+00:00"
-    },
-    {
-      "key": "shock_CIFR_2026-12-11_pre-market_surge_t1",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) gains +4.53% to $7.71 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-11T12:10:55+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-11T12:10:55+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-12-11_pre-market_surge_t1",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) gains +2.91% to $14.14 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-11T12:10:55+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-11T12:10:55+00:00"
-    },
-    {
-      "key": "0638235aeb5887a5",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-dives-fed-reaction-nvidia-lows/?src=A00220&yptr=yahoo",
-      "source": "Investor's Business Daily",
-      "source_tier": 2,
-      "published": "2026-12-11T11:59:14+00:00",
-      "importance": 63.6,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.19,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "HIGH"
     },
     {
       "key": "7699c0d6831af3fb",
@@ -1018,24 +1034,6 @@
         "analyst"
       ],
       "age_hours": 2.33,
-      "detected_at": "2026-12-10T23:15:22+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "61053dbb77b30cd2",
-      "symbol": "GS",
-      "name": "Goldman Sachs",
-      "title": "Goldman Sachs Issues Stark Warning on Target Stock for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-issues-stark-warning-203535416.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-10T20:35:35+00:00",
-      "importance": 85.1,
-      "categories": [
-        "analyst",
-        "regulatory_legal"
-      ],
-      "age_hours": 2.66,
       "detected_at": "2026-12-10T23:15:22+00:00",
       "significance": "CRITICAL"
     }

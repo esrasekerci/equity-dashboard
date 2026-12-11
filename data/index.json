@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-10",
-  "updated_at": "2026-12-10T19:05:42Z",
+  "latest": "2026-12-11",
+  "updated_at": "2026-12-11T20:20:43Z",
   "dates": [
+    {
+      "date": "2026-12-11",
+      "last_bar": "2026-12-10",
+      "n_tickers": 100,
+      "spy_ret_1d": -2.93,
+      "avg_ret_1d": -3.98,
+      "top": [
+        "ADBE",
+        "MU",
+        "CAT"
+      ]
+    },
     {
       "date": "2026-12-10",
       "last_bar": "2026-12-09",
@@ -24,18 +36,6 @@
         "SNPS",
         "APP",
         "COST"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "last_bar": "2026-12-07",
-      "n_tickers": 100,
-      "spy_ret_1d": -0.95,
-      "avg_ret_1d": -2.1,
-      "top": [
-        "TSLA",
-        "CRWD",
-        "MSFT"
       ]
     }
   ]
