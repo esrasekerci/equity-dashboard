@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:59:41+00:00",
+  "updated_at": "2026-12-12T19:09:03+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -80,32 +80,6 @@
       "sector": "energy"
     },
     {
-      "agency": "Commerce / BIS",
-      "title": "Nordwind Airlines, Leningradskaya Str., Building 25, Office 27.28, Khimki City, 141402, Russia; Order Renewing Temporary Denial of Export Privileges",
-      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24774/nordwind-airlines-leningradskaya-str-building-25-office-2728-khimki-city-141402-russia-order",
-      "published": "2026-12-07T00:00:00+00:00",
-      "source": "Commerce / BIS",
-      "summary": "",
-      "categories": [
-        "BIS Export Controls",
-        "semiconductors"
-      ],
-      "sector": "semiconductors"
-    },
-    {
-      "agency": "White House",
-      "title": "Granting Pardon to Joe Louis",
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis",
-      "published": "2026-12-08T00:00:00+00:00",
-      "source": "White House",
-      "summary": "",
-      "categories": [
-        "White House Orders",
-        "macro_policy"
-      ],
-      "sector": "macro_policy"
-    },
-    {
       "agency": "White House",
       "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
       "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
@@ -119,17 +93,30 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "FTC",
-      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
-      "published": "2026-12-03T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "Lawsuit would prevent top players in uniform rental and laundry services market from combining, resulting in higher prices, poorer service The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, rais",
+      "agency": "Treasury / OFAC",
+      "title": "Notice of OFAC Sanctions Action",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25230/notice-of-ofac-sanctions-action",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source": "Treasury / OFAC",
+      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject ",
       "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
+        "OFAC Sanctions",
+        "energy"
       ],
-      "sector": "antitrust_tech"
+      "sector": "energy"
+    },
+    {
+      "agency": "Treasury / OFAC",
+      "title": "Notice of OFAC Sanctions Action",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25214/notice-of-ofac-sanctions-action",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source": "Treasury / OFAC",
+      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the name of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject t",
+      "categories": [
+        "OFAC Sanctions",
+        "energy"
+      ],
+      "sector": "energy"
     },
     {
       "agency": "DOJ",
@@ -210,6 +197,19 @@
       "sector": "clean_energy"
     },
     {
+      "agency": "NRC",
+      "title": "List of Approved Spent Fuel Storage Casks: GNS Gesellschaft für Nuklear-Service mBH, CASTOR geo69, Certificate of Compliance No. 1052",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "NRC",
+      "summary": "The U.S. Nuclear Regulatory Commission (NRC) is amending its spent fuel storage regulations by adding the Gesellschaft f[uuml]r Nuklear-Service mbH (GNS) CASTOR geo69 Dry Storage System to the \"List of approved spent fuel storage casks\" as Certificate of Compliance No. 1052.",
+      "categories": [
+        "NRC Nuclear",
+        "clean_energy"
+      ],
+      "sector": "clean_energy"
+    },
+    {
       "agency": "Trade Representative, Office of United States",
       "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
@@ -262,37 +262,11 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Commerce / ITA",
-      "title": "Notice of Scope Ruling Applications Filed in Antidumping and Countervailing Duty Proceedings",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25245/notice-of-scope-ruling-applications-filed-in-antidumping-and-countervailing-duty-proceedings",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) received scope ruling applications, requesting that scope inquiries be conducted to determine whether identified products are covered by the scope of antidumping duty (AD) and/or countervailing duty (CVD) orders and that Commerce issue scope rulings pursuant to those inquiries. In accordance with Commerce's regulations, we are notifying the public of the ",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Certain Hot-Rolled Steel Flat Products From Japan: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25234/certain-hot-rolled-steel-flat-products-from-japan-preliminary-results-and-intent-to-rescind-in-part",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR) October 1, 2024, through September 30, 2025. In addition, Commerce is rescinding the review with respect to two companies. Interested parties are invited to comment on these preliminary",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Certain Amine Compounds From the People's Republic of China: Postponement of Preliminary Determination in the Countervailing Duty Investigation",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25233/certain-amine-compounds-from-the-peoples-republic-of-china-postponement-of-preliminary-determination",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "agency": "US ITC",
+      "title": "Forged Steel Fittings From India and South Korea; Determinations",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25398/forged-steel-fittings-from-india-and-south-korea-determinations",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "Federal Register (International Trade Commission)",
       "summary": "",
       "categories": [
         "Tariffs & trade",
@@ -301,12 +275,12 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Homeland Security Department, U.S. Citizenship and Immigration Services",
-      "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Federal Register (Homeland Security Department, U.S. Citizenship and Immigration Services)",
-      "summary": "The Department of Homeland Security (\"DHS\") is terminating the Family Reunification Parole (\"FRP\") programs implemented in 2007, 2014, and 2023 (\"programs\") for aliens from Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras, and their immediate family members. This Federal Register notice replaces and supersedes the Federal Register notice by the same title published on December ",
+      "agency": "Commerce / ITA",
+      "title": "Oil Country Tubular Goods From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25375/oil-country-tubular-goods-from-the-republic-of-korea-preliminary-results-and-rescission-in-part-of",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were not provided to SeAH Steel Corporation (SeAH Steel), a producer and exporter of oil country tubular goods (OCTG) from the Republic of Korea (Korea). The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -314,12 +288,51 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Homeland Security Department, Labor Department",
-      "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Federal Register (Homeland Security Department, Labor Department)",
-      "summary": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year. All of these supplemental visas will be available only to American businesses that are suffering or will suffer impending irreparable harm (i.e., permanent and severe financial loss)",
+      "agency": "Commerce / ITA",
+      "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled Into Modules, From the People's Republic of China: Final Results of Countervailing Duty Administrative Review; 2023",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25374/crystalline-silicon-photovoltaic-cells-whether-or-not-assembled-into-modules-from-the-peoples",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that countervailable subsidies are being provided to producers/exporters of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells), from the People's Republic of China (China) during the period of review (POR) January 1, 2023, through December 31, 2023.",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Certain Oil Country Tubular Goods From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25373/certain-oil-country-tubular-goods-from-mexico-amended-final-results-of-antidumping-duty",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) is amending the final results of the administrative review of the antidumping duty (AD) order on certain oil country tubular goods (OCTG) from Mexico to correct a ministerial error. The period of review (POR) is November 1, 2023, through October 31, 2024.",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Large Diameter Welded Pipe From Canada: Rescission of Changed Circumstances Review",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25372/large-diameter-welded-pipe-from-canada-rescission-of-changed-circumstances-review",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) is rescinding the changed circumstances review (CCR) of the antidumping duty (AD) order on large diameter welded pipe (LDWP) from Canada to determine whether Interpro Pipe & Steel Inc. (Interpro) is the successor-in-interest (SII) to Evraz Inc. NA Canada (Evraz).",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Federal Deposit Insurance Corporation",
+      "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "Federal Register (Federal Deposit Insurance Corporation)",
+      "summary": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permi",
       "categories": [
         "Sanctions",
         "Rule"
@@ -327,40 +340,40 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Treasury / OFAC",
-      "title": "Notice of OFAC Sanctions Action",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25230/notice-of-ofac-sanctions-action",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Federal Register (Treasury Department, Foreign Assets Control Office)",
-      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject to U.S. jurisdiction of these persons ar",
+      "agency": "White House",
+      "title": "Providing an Order of Succession Within the Department of Justice",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "Federal Register (Executive Office of the President)",
+      "summary": "",
       "categories": [
-        "Sanctions",
+        "Antitrust",
+        "Presidential Document"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Surface Transportation Board",
+      "title": "Union Pacific Corporation and Union Pacific Railroad Company-Control-Norfolk Southern Corporation and Norfolk Southern Railway Company",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25371/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "Federal Register (Surface Transportation Board)",
+      "summary": "The Surface Transportation Board (the Board) is accepting for consideration all responsive applications filed in Docket Nos. FD 36873 (Sub-No. 2) through (Sub-No. 57) listed in Appendix A. All the responsive applications, which are embraced by this decision, relate to the revised, primary application filed on April 30, 2026 (the Revised Application), by Union Pacific Corporation (UPC) and Union Pa",
+      "categories": [
+        "Antitrust",
         "Notice"
       ],
       "sector": "macro_policy"
     },
     {
-      "agency": "Treasury / OFAC",
-      "title": "Notice of OFAC Sanctions Action",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25214/notice-of-ofac-sanctions-action",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Federal Register (Treasury Department, Foreign Assets Control Office)",
-      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the name of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject to U.S. jurisdiction of these persons are",
+      "agency": "Transportation Department, Maritime Administration",
+      "title": "Voluntary Tanker Agreement: Proposed Changes Regarding Vessels Built or Repaired in Countries Subject to a United States Arms Embargo",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25370/voluntary-tanker-agreement-proposed-changes-regarding-vessels-built-or-repaired-in-countries-subject",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "Federal Register (Transportation Department, Maritime Administration)",
+      "summary": "MARAD announces that it will no longer enter into a Voluntary Tanker Agreement (VTA) to enroll vessels constructed or reconstructed in a country or by persons (entities) with respect to which the United States maintains an arms embargo as identified by the Secretary of State (hereinafter, \"arms embargoed countries\" or \"covered countries and entities\"). This new policy will also apply to MARAD's aw",
       "categories": [
-        "Sanctions",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Certain Steel Nails From the Republic of Korea, Malaysia, the Sultanate of Oman, Taiwan, and the Socialist Republic of Vietnam: Continuation of Antidumping Duty Orders",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25147/certain-steel-nails-from-the-republic-of-korea-malaysia-the-sultanate-of-oman-taiwan-and-the",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revocation of the antidumping duty (AD) orders on certain steel nails (nails) from the Republic of Korea (Korea), Malaysia, the Sultanate of Oman (Oman), Taiwan, and the Socialist Republic of Vietnam (Vietnam) would likely lead to the continuation or recurrence of ",
-      "categories": [
-        "Sanctions",
+        "Antitrust",
         "Notice"
       ],
       "sector": "macro_policy"

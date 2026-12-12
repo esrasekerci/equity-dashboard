@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T17:25:14+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-12T19:09:03+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
     {
       "key": "7e5d58c5ec8b326b",
@@ -123,23 +123,6 @@
       "detected_at": "2026-12-12T17:25:14+00:00"
     },
     {
-      "key": "1a5b9cc1c38a6bb8",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Not Alphabet. Not Microsoft. Here’s My Top Cloud Stock for 2027.",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVWlHZTNMNERhdkEtOE0xRkVrT1MxRDJPdUJfNnlOa3Qtb0pWN1ZwQmpyVzBaVlVwcENOaUwyQnRkMHlocVljQ3dkcTllNjNVYWUxSHp0UTVjdWhfQktqNmFJUm9CR3NCa0JNWmJnZVVjZTlZZFJqdzNGU3Y0YTlUTWZGLVAydlN2QWZZWEZHRXZCNTRIN2NCa3BfRUo3M3pkcjJUM3prM21wNE9tY0xiM0Y0Y01DWFo4NlBzQm1CTWtTSGd2V0ROcngwbUh6MDB0dTgyYjdoOFUtRk8yajhZ?oc=5",
-      "source": "The Globe and Mail",
-      "source_tier": 2,
-      "published": "2026-12-12T15:47:35+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.63,
-      "detected_at": "2026-12-12T17:25:14+00:00"
-    },
-    {
       "key": "dc66c3a9fd64e0d3",
       "symbol": "KO",
       "name": "Coca-Cola",
@@ -171,23 +154,6 @@
         "general"
       ],
       "age_hours": 1.68,
-      "detected_at": "2026-12-12T17:25:14+00:00"
-    },
-    {
-      "key": "ad2ccfd882d2cf2e",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Sergey Brin Says Staying Retired Would Have Been a 'Big Mistake' as He Tightens Grip on Google's Gemini",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51cVM1bVJMNzBTQWlrRlhSckFKQl93OTJfaEp3akdjZkRLTWtVdUdqLUxlTEVJTVdYZ043UGFfMFdMS2JxQUtjeVF6RmhabU93OXE0TU9nYVo2MmFSSmZPOXNBTkh5UUJHX1dBRkZNUlBjLTlraVE?oc=5",
-      "source": "BigGo Finance",
-      "source_tier": 2,
-      "published": "2026-12-12T15:35:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.84,
       "detected_at": "2026-12-12T17:25:14+00:00"
     },
     {
@@ -1063,213 +1029,6 @@
         "general"
       ],
       "age_hours": 0.92,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "7d0f4d5b0bb17141",
-      "symbol": "INTC",
-      "name": "Intel",
-      "title": "Intel Stock And Two AI Chip Names Facing Export Control Pressure",
-      "url": "https://finance.yahoo.com/technology/ai/articles/intel-stock-two-ai-chip-111351747.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-11T11:13:51+00:00",
-      "importance": 87.6,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 0.95,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "967814b80e312303",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron Just Achieved a Major Breakthrough Outside The Data Center",
-      "url": "https://finance.yahoo.com/technology/ai/articles/micron-just-achieved-major-breakthrough-110834450.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-11T11:08:34+00:00",
-      "importance": 77.8,
-      "categories": [
-        "data_centers_ai",
-        "capex_expansion"
-      ],
-      "age_hours": 1.04,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "37bccfd75996213b",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Wall Street was shocked by the implosion of the SpaceX-Tesla merger — but securities lawyers weren’t",
-      "url": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/",
-      "source": "NY Post",
-      "source_tier": 3,
-      "published": "2026-12-11T11:00:00+00:00",
-      "importance": 77.6,
-      "categories": [
-        "m_and_a",
-        "analyst"
-      ],
-      "age_hours": 1.18,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "c1d60fcede763883",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-11T10:58:42+00:00",
-      "importance": 65.7,
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 1.2,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "8c94fc1e372bee71",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-11T10:54:11+00:00",
-      "importance": 53.8,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.28,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "2bd9602c67fdf806",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla Stock Is a Buy Again at This Price",
-      "url": "https://www.barrons.com/articles/tesla-stock-price-buy-3882644c?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-11T10:43:00+00:00",
-      "importance": 81.5,
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 1.47,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "efed2ba29491085c",
-      "symbol": "COST",
-      "name": "Costco Wholesale",
-      "title": "Costco Reports Robust Membership Growth, Same-Store Sales Ahead of Holidays",
-      "url": "https://finance.yahoo.com/m/e47d7376-36f6-3c66-b83a-df6e745321ea/costco-reports-robust.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-11T10:18:00+00:00",
-      "importance": 70.3,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 1.88,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "b44ab4a383f84b0f",
-      "symbol": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "title": "Berkshire Hathaway's insurance chief warns private equity's attempt to copy Warren Buffett 'could end in tears'",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaways-insurance-chief-warns-101500410.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-11T10:15:00+00:00",
-      "importance": 59.6,
-      "categories": [
-        "ownership"
-      ],
-      "age_hours": 1.93,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "4d2f8ea3375ecee3",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Alphabet and 9 More of Our Favorite Stocks for 2027",
-      "url": "https://www.barrons.com/articles/alphabet-amazon-netflix-favorite-stocks-2027-a0a44589?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-11T10:00:00+00:00",
-      "importance": 63.6,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.18,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "d4a175ff3dc3fac2",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "Buying Oracle? Watch Its Nearly $29 Billion Cash Gap",
-      "url": "https://www.trefis.com/stock/orcl/articles/634020/buying-oracle-watch-its-nearly-29-billion-cash-gap/2026-12-11",
-      "source": "Trefis",
-      "source_tier": 3,
-      "published": "2026-12-11T09:54:00+00:00",
-      "importance": 43.6,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.28,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "0a188779668974fe",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Market Chatter: Europeans Split on Tesla's Self-Driving Software Ahead of EU Vote",
-      "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-europeans-split-tesla-093017301.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-11T09:30:17+00:00",
-      "importance": 52.5,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.68,
-      "detected_at": "2026-12-11T12:10:55+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "9c87cf09fc25498b",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Federal Staking Rule Sinks Washington’s $4 Million Case Against Coinbase",
-      "url": "https://unchainedcrypto.com/federal-staking-rule-sinks-washingtons-4-million-case-against-coinbase/",
-      "source": "Unchained",
-      "source_tier": 3,
-      "published": "2026-12-11T09:30:12+00:00",
-      "importance": 54.6,
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 2.68,
       "detected_at": "2026-12-11T12:10:55+00:00",
       "significance": "NOTABLE"
     }
