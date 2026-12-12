@@ -1,8 +1,246 @@
 {
-  "updated_at": "2026-12-12T05:59:41+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-12T17:25:14+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "7e5d58c5ec8b326b",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft 365 outage hits desktop clients, company says",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnVoUVRveXlwNWY2YUhDekg0X1I5S2QwVkFCdEJhakhKRUoyLWFZMzMxREZFRl9kajBtdUFCUzg3T0pmdHBHaEludVZzRDBpOFFSY3lJSnBIQ2NOV3V6cmVqX0FhMlJpMVVCeENKNTZIdTN5RVhpdS1RTGtIdDdISmJFcXBidw?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-12T17:01:42+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.39,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "acf1f280fb735c69",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom: Brace For A Bigger 2027 (NASDAQ:AVGO)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9YNzNIdlBscXhZalJ0OWtYbnptaGJZRklfNnFESks1aXpyUDZUM19qTlZfcWRPWngtQ1g1cm5wZDNCZGtsektfRU40aTJUSEJPVlFzMi1rcmYtVGJEekp2X1BPOUY0VkNTSzhEOWpQU0ZWNjNlS0QyZDltNA?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-12T17:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.42,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "b7e391bffc00e99c",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire Hathaway Loves This Sector. Ordinary Investors Should Probably Avoid It.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTFxOVFScU54WWhmUzlKRjJkQTdYa2ZjTHBIMWxqaFg2UzRUeldDaTRjVU5WMThXVkR4LU92cm9laGFETGVfbGNKWkFhUTJaQVdyN0RoOHp5RHBYRmJ2NFptNEJzQVJSaFZ5Ty1ackZ1NDdtTjVSbG41ZVFaOGdHOUktcDVPVkltc01BQlZmdE1oRHJWV0ttZldPZVNlcGludTF2Ym5vZ2d1VGc?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-12T16:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.34,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "f0b830efb1394ca7",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Insider trades: Tesla, Target, Kinder Morgan among notable names",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblVhejJEWkhEbUQ3QUJOUEJFNDdYajQ2a2FTeTZTRGlLOUdQSkhSWWtBMzNzYjRJT2gxd3JOamhkbm55aGtGeVNROFBjNEVTYnhMUk50ZWROcEVmTlI3Y1NCV1JXY3pVT0ljcTl1cld2R0dXMVdSSU1kdkN3OE9Pd1pJci1KMjV4S0lPeC1NU1pJQXpIMjl3QV9lb3ZEcU5yU1o3Umx3ck1DM29fRzFKQ01TSlVNODc1anI5VVBrVWR0dw?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-12T16:03:04+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.37,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "6e1828df0ed8e66b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5",
+      "source": "WSJ",
+      "source_tier": 2,
+      "published": "2026-12-12T16:01:16+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.4,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "ada7e7ac02b3d250",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon Paid $3.5B for One Medical; in AMZN Stock, $9.22B Now",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORDQ5N0w4dW43X1RQOGZLekJIbEtaUms5SFdwVDRvWnNhVmk3MHJOaGJuWEk0MDZUUHVNb0hRdlBkWFpJeTNsTUdGTnc3MFpab3h6eW9nRTlmcVQtSGpNMHBYX2J2bzhvRVBGMUc1SlNVaU81NGphNTZIcHFBdzhDYy1VNmtUdTRpRlhVYg?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-12T15:56:40+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.48,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "4ee9d2ece9da585c",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Billionaire David Booth’s Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPd0RYUEd1ZS1iT2FFQkt5WTl6cWlNbVdfdHJ0WVh1WEFBUGN3Q2w0WUVSMVBMN0VldGwxdmM2MVBkUUtBU2FMTUpqTFFiVk1GLUJ3cGJHWWRncEhHLVE3T2xqQU5mUmxZSHRET1dfeHJqOWIxSWk4TjZYNVdkMXdkcXEtbzI3RVV1T3pMY1NhbEwwWUltaEVFYk1OcW4zZUFmTzZRclFuLVpVcUJWQU9IcU5XeUY0SDlQVEtQYVRCVm13QTdIRVVMcDMwYWNTSTFhVnluenlCdGdPaDA3RTlmMXBMYzhaNFFLMFNHVTF1eEgwM3I3TDNZbVpiYXlaWWlEVmhDLU5Zc0Q1ZHo4UEdnejRWOVFGY1dZRVVTcG0zQzBkUG9VZmhBY0dIT2tkOTQ?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-12T15:52:59+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.54,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "1a5b9cc1c38a6bb8",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Not Alphabet. Not Microsoft. Here’s My Top Cloud Stock for 2027.",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVWlHZTNMNERhdkEtOE0xRkVrT1MxRDJPdUJfNnlOa3Qtb0pWN1ZwQmpyVzBaVlVwcENOaUwyQnRkMHlocVljQ3dkcTllNjNVYWUxSHp0UTVjdWhfQktqNmFJUm9CR3NCa0JNWmJnZVVjZTlZZFJqdzNGU3Y0YTlUTWZGLVAydlN2QWZZWEZHRXZCNTRIN2NCa3BfRUo3M3pkcjJUM3prM21wNE9tY0xiM0Y0Y01DWFo4NlBzQm1CTWtTSGd2V0ROcngwbUh6MDB0dTgyYjdoOFUtRk8yajhZ?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-12T15:47:35+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.63,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "dc66c3a9fd64e0d3",
+      "symbol": "KO",
+      "name": "Coca-Cola",
+      "title": "Warren Buffett Paid $1.3 Billion for His Coca-Cola Shares. They Now Pay Berkshire About $848 Million a Year in Dividends",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOQVA1UjVtcExzWm50WkJ2RTlsS0Z2UXNjdHlqUmtmSUo0RklrT0R4S1RiMG9VSnNyZTk5ZEFOWHBBd3BhQ3lTamZHVUJnZ0xfOUxjSVB0T1RfRVFrWTlzWjQ3eGdjM0oyVFJrZjl5WWdpM0hpTzdjcmh0b3hNU1A4RVE0MGxLbDRieF85Uk9nQUMzSWpaaVN0R1ppbDB3UVVXMDhqaDNHcU4zMXFNcDl3cFYxeXY1XzdGTGFYdF9tX096WDVwU3JGRTZxdG05emtYT0lHbjI5VHZOUGxHV01aN3UwajN4bWdYQ2NUSWlMdHV0NUxGR0w1Y0RYR3BpVWRoQ1pManhUM0dWM085cUFVWElib0RJOHE3N2NwYlZQckRGcmZoc2c?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-12T15:44:42+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.68,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "cfcbf65193f80a14",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Warren Buffett's 27-Year-Old Investing Rule Could Change How You View Eli Lilly and Novo Nordisk",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdGZKSGg4RGdsOGVaT0YzWjdLR0g0OHNiZ3RvekQ4MzctdkhtbzNOM3FRXzVQQlZ5UjV6MFlsYmdzMmN1S1JxRGpvenY0NzZULVJoQy1nXzZxOGtpRUE0cTdCWjlnR3BxeVNBZzBCY1NMaXhIT18yRk41Y3BGSkJDXy1rRzZhZ3ZCdVcwYWdSaVl5RGlweXl2VnNrRUgyNzFIWDBTSzEzZUZGS0wyRXFGcklGbEJad2F6ckpLdjQxRE5Lam90bXM5d3NaVUNlYXd1YmRMTklLQzdJU09hZ1VqQmR2N3F4SDhsSm5nUkhkeXJzUGt1Z24zX3NoeFdseDJ0elBtVEc0M0NPV3ljZ1Ew?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-12T15:44:33+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.68,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "ad2ccfd882d2cf2e",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Sergey Brin Says Staying Retired Would Have Been a 'Big Mistake' as He Tightens Grip on Google's Gemini",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51cVM1bVJMNzBTQWlrRlhSckFKQl93OTJfaEp3akdjZkRLTWtVdUdqLUxlTEVJTVdYZ043UGFfMFdMS2JxQUtjeVF6RmhabU93OXE0TU9nYVo2MmFSSmZPOXNBTkh5UUJHX1dBRkZNUlBjLTlraVE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-12T15:35:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.84,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "68e62b19a35cb7b2",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta: A JPMorgan Top Pick Into 2027, FCF Risks Overblown (NASDAQ:META)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRlJhS1pGOTNqWkNJYkVvYk5XVndRbGhVb285c0lxWDBRbzJNUVhpdTZCTHFTMFpkdXYyMTVxbmJJeFNfR0hFNE11SGJILVItVDVxT19CWjJvb2dYOU1pZHFxTkxDU0FsQmF2dnB6SGhoNTh2b0o3ekp1T0hCalhDUVMxTi13N21tVms3VmNGcHlvYllzakZ4Ng?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-12T15:34:27+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.85,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "0629845c5f9fd01f",
+      "symbol": "CVX",
+      "name": "Chevron",
+      "title": "Exxon and Chevron Stock Just Had Their Worst Day Since the Tariff Crash",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNWFvVHZhRlZNd2FDUnB6U1FCbUN6blNUTl9NVVMxakVBTHYzUFBZMDEtUmUxeV9nbzFqS0QtRlZGdm1LNU44di1BRjNFZjFkcGUwRHlzUlY0MmRxUC1nUFVISDRoMjU4Qmd4Y2lfT2w1WlpGWndGQ3JwbC1UOWJOemZjV2xaNDJHT2d3ZDBn?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-12T15:27:28+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "policy_geopolitics"
+      ],
+      "age_hours": 1.96,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
+    {
+      "key": "7acb131b0c81df48",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "SpaceX Is the Real Loser in Nvidia’s Rent-Not-Sell Plan. Here’s the $40 Billion Problem",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHJiODNKc0lrd1kyVHVFYkFybDg1RHRiaHJBaTJnRVlNWlJaNWw4UHJVVjMxWl9zVDM2dHZucXBjVTBBaXRNWVZ0ZXFlcXhEcTRFV2xHQkxwcHBWd1l4dnplVGZ3eUdPUllrV1RaellNMklNQXFwd1pBQjRlOURGeHQtS2NubVhDeXJLX2paNnF2MG9FNGdpWFRR?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-12T15:26:16+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.98,
+      "detected_at": "2026-12-12T17:25:14+00:00"
+    },
     {
       "key": "1ae637fbab39407c",
       "symbol": "ETN",
