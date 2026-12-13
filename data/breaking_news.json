@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-13T10:06:41+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-13T18:40:07+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "592dafef6f718a95",
+      "symbol": "TRADE / TARIFFS",
+      "name": "TRADE / TARIFFS",
+      "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ28zTFBWM1ZYNFA0MmhIM0RKdzBKb2V5VFZobzhZd1I0TUl0U1BtOXRBVG1BVDRzLVg1MEtCYUgzalpPM08zYjFjSnRJMENkSkVtYTA3T3RqdjM4Wm1wQjFpTzZWRm43TFJpNWhEWGdyTEx2dFRGbkQ4TEFsYmExRmxkZHEtMGM1NzNzSXFDYnZZR3dITC1qM0JIRmJSWEU?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-13T15:57:23+00:00",
+      "importance": 100.0,
+      "categories": [
+        "policy_geopolitics",
+        "regulatory_legal"
+      ],
+      "age_hours": 2.71,
+      "detected_at": "2026-12-13T18:40:07+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "4191f2ddd024fed8",
       "symbol": "MU",
@@ -1021,23 +1039,6 @@
         "general"
       ],
       "age_hours": 1.48,
-      "detected_at": "2026-12-12T17:25:14+00:00"
-    },
-    {
-      "key": "4ee9d2ece9da585c",
-      "symbol": "AAPL",
-      "name": "Apple",
-      "title": "Billionaire David Booth’s Dimensional Fund Advisors Reported a $551 Billion 13F Portfolio, Led by Nvidia, Apple and Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPd0RYUEd1ZS1iT2FFQkt5WTl6cWlNbVdfdHJ0WVh1WEFBUGN3Q2w0WUVSMVBMN0VldGwxdmM2MVBkUUtBU2FMTUpqTFFiVk1GLUJ3cGJHWWRncEhHLVE3T2xqQU5mUmxZSHRET1dfeHJqOWIxSWk4TjZYNVdkMXdkcXEtbzI3RVV1T3pMY1NhbEwwWUltaEVFYk1OcW4zZUFmTzZRclFuLVpVcUJWQU9IcU5XeUY0SDlQVEtQYVRCVm13QTdIRVVMcDMwYWNTSTFhVnluenlCdGdPaDA3RTlmMXBMYzhaNFFLMFNHVTF1eEgwM3I3TDNZbVpiYXlaWWlEVmhDLU5Zc0Q1ZHo4UEdnejRWOVFGY1dZRVVTcG0zQzBkUG9VZmhBY0dIT2tkOTQ?oc=5",
-      "source": "The Globe and Mail",
-      "source_tier": 2,
-      "published": "2026-12-12T15:52:59+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.54,
       "detected_at": "2026-12-12T17:25:14+00:00"
     }
   ]
