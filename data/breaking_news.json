@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-14T02:02:54+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-14T10:16:31+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_SLV_2026-12-14_pre-market_drop_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) drops -1.88% to $38.58 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-14T10:16:31+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "shock_GD_2026-12-14_pre-market_surge_t1",
+      "symbol": "GD",
+      "name": "General Dynamics",
+      "title": "General Dynamics (GD) gains +3.19% to $384.12 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/GD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-14T10:16:31+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "ed00e294a26a4298",
+      "symbol": "DDOG",
+      "name": "Datadog",
+      "title": "Datadog, Inc.(NasdaqGS: DDOG) dropped from Russell Midcap Growth Benchmark",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUm11X29jR0Jibm1xOTVfeW5TaXdpYmQtc2hGbzVnRlRYNkRtcGZDN0l0RVllckxJN3dSZGlsdVJQVUVVVGs4R1A0X3YzWXpEVVRESHJsVW50dXVNTHRzMU0zOEZhMF9NdDlGb05iaUZPYTFCc2Z5RTg0NTVNYi1FZG1QOVBJa0poSFZiQzdlMElEc1Nybjg1bkMyd0hlX0o0RUhpSkt1YnJIQU12cnFabGN2T0hUSUg0SkxRb00tQ3Y?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-14T10:10:36+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.1,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "cd89d6115bd7faf5",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "2026 Is Almost Over. Here Are 3 Things Every Amazon Investor Should Know Heading Into 2027.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVVYY3QxWndNbjRzZnltck1JZUs4ZDZBd29jZ1dlNXk5V3Mtc1hwdlZaemhUYzRhanRFM0hVLUc2YUhiUzJFVm1oQ3dCMS1DLWExTEd2a2pVTG96dmUtUlN2cFM1X09mbmZUZEpIMjNINklPa0ZXNUpCSFVyeW1iZUEtQjMxT2JsLXh3bTQzRzFzb3RS?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-14T10:05:02+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.19,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "61405c760b9ad79b",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Paid $18.8B for CA; in AVGO Stock, $300B Now",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNejZWZl9XYjh3OVpmZXBCc1FlUVN6RlZvWGxYXzVyZjFiTllpejBoRGMyRnR1S0FKVVVUU0h3V0RrSHpwYVpjYUN6TXh3STJwUmNpZmdIZXBScm92by1BSDBJV2ZYSnYzbnl5eXNuNFdwazI3SkVONHE3a3dTWWRyaU9VVQ?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-14T09:59:10+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.29,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "510f7875d68fa4d2",
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "title": "Form 144 Netflix Inc. For: 14 December By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXRUcmxVbDFUa3gzUWVwVVJLX1piamVNZ0VtSGVpbnlJVTBBZmJQdnVsMjYzRk5vR2ZBbE14TUJWSWd2VmVHWF90ZmZoUmdTTzNVOWlhOUZWZ1V6UEVfdTdrZXlTZ1R5T1dOMktjb3hMWnplZl8xTGZZWkJIa1FYTEd5UlE0T0RYWmtUWjFtb3hHcHlHREJtczRYcjZwQQ?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-14T09:54:39+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.36,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "20b525bf092e1c46",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Tests Key Pivot as Technicals Clash With Targets",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblJUbHZvUjY0VEtfRmwyRXI4NHpsT3hFQk9mZWdzR1N1elNZUHllYVBXOW5zZGVkNTlVYkxDYXdPcFdvMi1ncENvX3czUm5fbG4xLXNzaHVNODJCaTNDaS12S1IzeVNiZElqWEpUbDRraHNfOU81Q3JlUEk5MktGcjFiZG84YTRDV0JZZTRYSFpwMnhKV0FCaUNJUQ?oc=5",
+      "source": "TradingPedia",
+      "source_tier": 2,
+      "published": "2026-12-14T09:54:08+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.37,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "6dbc83dbdfb2c265",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeVFoTHdfeldiSDdMeVk4NEdOTGlfZE5ySXJoVU1tcS10amp2eTFDb2lpcmFkaGV6dE9IWURhWERhckVxUlo2czhqX3BCRDBXbTktVzlFQWd3bkFTelVFalR6bnBSVWcyczRSU1BjWnF3alJQbzBfbHFCWkVMckFuaFVSb21oYzI4dmNiUkUyMXU4UVd3VzNsQjBlTnFWdzdBZGNZQlVOamE1Rm8?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-14T09:50:01+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.44,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "9837801dc1ac393c",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA Near Key Pivot as Weak Momentum Tests Targets",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2FJRlhGTmRNMkhmQ3NaZmgwSUlrd01la1pRZm90YXRySUt4bmVJZDdXZ2lubTZxMGlabFVHNkdUckFLTkJLekZZV0xBTWtmY1FGOFhSNEN2Qk4wQkRrRHZPekJoRkxrdUoyMU9SUk00UkY5ZkFUNnZna1d4Rl9pMEprZDRBdDJJOTEwRmZlOGtvMDFySkJPNg?oc=5",
+      "source": "TradingPedia",
+      "source_tier": 2,
+      "published": "2026-12-14T09:47:45+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.48,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "a348100b5d053fb3",
+      "symbol": "KO",
+      "name": "Coca-Cola",
+      "title": "The Coca-Cola Company (KO) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oMTlJelNFckRYTFBlR0poeG45a25JX0tGZDkzc1dJa2xRRnZfcDZmTEFLcEh2enBzNjBGd0NiSkw5VTRwdVc0UE9OMUJFYlk?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-14T09:41:03+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.59,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "53647f8f2651da74",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "title": "Oracle to report; G20 summit to begin - what’s moving markets",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHdIOHRRNlhBZDhJbU9CWHJZcFNzc1hvZDhPSG1LT3g0cFY2aXo5c1pIZFUtTnZGYllNcFY5bU83Y1VnLTczWU02TDFFcVhMRXRfcFdCSGxGVWxqdXBwTWtFU1JJaERhUERLdjhJUFB5dDRUaVpyN3ZXazFyM203djJ4aS01alp6VFFtOThaUFhkUQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-14T09:37:16+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.65,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "9ecabbf2e394a723",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXZjSlBRa3l6QWo4dFUzTm1zN0VPbVIzX3gwcU01Ymh1Ukh6YkNGZlROeVE2VC1Vd2NVWFVoWjR1U3BFdmdQcHhOTGpwUHczcVpNNkR0aTRkX0FqSjR5UnJjS1pGazk3d3pvQ24xRnllS0NzQkRYQXlZaTVWZGZZQTNCLXpoTUhxQXhuaDl1TS1VNnhDNUpFbzJUbWY?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-14T09:10:02+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.11,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "5678d0a03339532c",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+      "source": "Reuters",
+      "source_tier": 2,
+      "published": "2026-12-14T08:52:08+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.41,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "2000fbed5c74b177",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "title": "Analysts Lower ORCL Price Target But Remain Constructive Ahead Of Oracle’s Q2 Report — OpenAI’s New AI Model Launch Soothes Sentiment",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZE5zQWxXYUQxa1N1cmktMlFVWnR1VnQyYTQxdHcwbHpzR2lWbWljTzlTdi1SNXJDc29JSE9JMEdkUWM0clcyOXYzNzFhN1BvNU9RbnFxdEZ5OWc3MDBHeEw2M29hdWFyUl8wbkNhTk5HWU9PZnVJd3R0WTVPT3cyX2pMNjJQaTNtV3ZVNi0zam1QVUdjNTRaaHctS3FQUQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-14T08:50:25+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.44,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "8c777b6571a78887",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "WhatsApp, Instagram, Facebook face service disruptions; Meta fixes Business API issue",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTk84eXdtYlRtWGozTUpwWEJiLU01bDFKclVubUQzR2RGN0FGdThMTjJKZ1dOVm1PcEh0a04yZ0R2VkxuRG4tT1A0aGtRbEdKSDR3U19kY2RTdDcwRHZlUkp1T01TYXBBQ3NjX2FQTl9jUVhhdG1JMExDY3VoNG9oaElLcXkyUXZkdFRlaUVLX2tpcW9nU0plR3NxMmZ1ZDFLTU41Z1h2WXJZN3hKUEpCUFljYXo3azc0ZF9LRldkcEhtNndoN1Z1TVFXSkxhLS1nTVc3S3FR0gHbAUFVX3lxTFBGRDZjUmxzVFdtZURmc0dQLXBYMWRRdy1oemtaS2RDZ25wWUF4MXVpYTdHU1FqQW1xblFzcFNXMEtJUWgzYnIxbDRpNGlQQnpsVFBvdGt6NWZxSE9vRmV6QVBLdXBNSWRZOEJuNU4wRFQ1NHBoZlpnLVVlV2tZOHdnY1ZLeC12VTZqYmtHc3dYTzJkUk5NVGJsVlBQSWVDSjVBT0JpYng4V0VodWozb29MN3RvdUxObnVTUjAxRmxFUGk1V2ZSM05jRjB6LTRsWjROMVBiaXlJLU1ZZw?oc=5",
+      "source": "CNBC TV18",
+      "source_tier": 2,
+      "published": "2026-12-14T08:36:40+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.66,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "de646c8f21549fcf",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTGZkNVFjUXd1R1JYVzdzOWlTYVVuVTljNVpHODluNEhnTDNHWEpPb0h1NGg5Y3o3OElEZnd4amU3Z1otTW5FUXllRV9WZDJCZjFLRDhqZmFFMGplaUd0YlExQkhMc3F2Y2YwVUd1UHpaTUJHWkt3cU5SYml4S0R2U3dhalRScTQ2TXJmb21KZDdyX19WME9Rc2ZiUWRoa3p3SEhUUjh0bmJaT1pCN3RpSUVWOXFXUzRBTFRzQnhGOTJabGZydVk2cnZsWnp5N3hjNHE3VWszX3B0OFA2SVVJRUtrQQ?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-14T08:19:42+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.95,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "826440493b51bb76",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "IndiGo cancels 287 flights as Microsoft outage strands thousands",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXJhT0FDcFFwTU55NjFXbndhYnRQTWpCUnhhYnY2WkVWdDRFUHNWS0dqZWNBZDJOLVZhODVqZDgwcHRnWklEZ0ZudEhJTDJQdFdRSzlkZEcyXzJLZ2FyNXVyNF93dDlSTnhnd2wxYjltZHRZZkhHMkVNanlQUmVDbVFjY1JueE1JYVFHTmZrOGY2UWFFMWRlSGYwVHhZeVZ3Mzhxb1pFWXdiTC1rRTg2Skt2bWU?oc=5",
+      "source": "Reuters",
+      "source_tier": 2,
+      "published": "2026-12-14T08:18:42+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.96,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "387c3145fbd21993",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-14T07:36:31+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.67,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "4c968e2bbc9ba6e9",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-14T06:49:05+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 3.46,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
+    {
+      "key": "9962e545c35e0913",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-14T06:41:02+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 3.59,
+      "detected_at": "2026-12-14T10:16:31+00:00"
+    },
     {
       "key": "50152c3265fb784f",
       "symbol": "MU",
