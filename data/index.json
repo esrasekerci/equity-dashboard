@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-13",
-  "updated_at": "2026-12-13T18:40:06Z",
+  "latest": "2026-12-14",
+  "updated_at": "2026-12-14T20:11:19Z",
   "dates": [
+    {
+      "date": "2026-12-14",
+      "last_bar": "2026-12-11",
+      "n_tickers": 100,
+      "spy_ret_1d": 0.25,
+      "avg_ret_1d": -0.45,
+      "top": [
+        "SHOP",
+        "AVGO",
+        "CVX"
+      ]
+    },
     {
       "date": "2026-12-13",
       "last_bar": "2026-12-11",
@@ -24,18 +36,6 @@
         "SHOP",
         "CVX",
         "AVGO"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "last_bar": "2026-12-10",
-      "n_tickers": 100,
-      "spy_ret_1d": -2.93,
-      "avg_ret_1d": -3.98,
-      "top": [
-        "ADBE",
-        "MU",
-        "CAT"
       ]
     }
   ]
