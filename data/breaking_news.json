@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-14T20:11:19+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-15T07:46:00+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_SLV_2026-12-15_pre-market_surge_t2",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) gains +2.60% to $38.73 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-15T07:46:00+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "shock_GLD_2026-12-15_pre-market_surge_t1",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "SPDR Gold Shares (GLD) gains +1.31% to $339.74 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/GLD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-15T07:46:00+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-15_pre-market_surge_t1",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) gains +2.62% to $33.26 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-15T07:46:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "shock_COIN_2026-12-15_pre-market_drop_t1",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) drops -3.01% to $91.84 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-15T07:46:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "shock_MRVL_2026-12-15_pre-market_surge_t1",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell Technology (MRVL) gains +2.64% to $151.40 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MRVL",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-15T07:46:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "shock_ORCL_2026-12-15_pre-market_surge_t1",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "title": "Oracle (ORCL) gains +2.96% to $101.52 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ORCL",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-15T07:46:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "69a97b70732cb494",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia to Suspend Exports of US-Compliant Chips to China",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFRVel9UaTJ2Q1ByYkc1V1MybHp1TndpdnFDUk1DTDdsZGhub3BVaGVHbDI5Z1NZZVV2Rk9DS1BJQlRXY20zXzd5c0xPbV9ob24tdVNPT3ZBdkZFTG5nRjRwU285RHVSRk15MzBUcjFQX1lrRGkzRnJyQXVhVk5DbHRSTWpBelZzSndhTlR6eG1FRTdNd25Dbnc4MTVicHF1bkxOX3hJc3pqZFhZNkE?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-15T07:39:19+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.11,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "d986161a982b5a3c",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta Platforms stock at EUR 619.15, down 1.13% premarket",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOEZpTk8ydFFVOHVlVlBPSGl5aFNJVC1pbGdvMDV5NWN1dTVmZU9uRHYya09hZmJ0OU04THBmMFZmamRuM1ZiTzlWX0V1QllKS3NKWERYcWRfTDd2dkdMUG0tQ3REZWZqZkMwRE5EZ24tM2lPTW14aGZMUGQ5cnpZdVlNekhJVFM1WFBtUHhtNGtxWlVpcHA5NEU4Qm9ITFFaUkJESlRrSklwdEJnbDdyX2RVZmFrNEdHV1FmVw?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 2,
+      "published": "2026-12-15T07:06:31+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.66,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "23925afbb4e06dd6",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVDA: Nvidia Stock Sinks to 18-Month Low as AI Financing Fears Deepen $2.8 Trillion Selloff",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVTN2M3BWbUNKU3JWQkZHRzFzNUpNRDAtYlFuSTA2U2FmbGIzU3hHdzhOVm1feTB0cExESkw1Tm9LMXM1RFNrSG9QT20xUF9vX1lwLTdRZy00d1NpRGRNSnY0Z04tRkY5UDlrOXlPM2s5VE9vTzcxNE1wUms2MVExd3h2UFhsMURUVFN0ZFJjYVRmSTRoTllfVEg3djkweHdZNEQzeUVhQmRUUGthb2xFSTZ0MURSdVNLSDk0UUlFZkFQeWxWdEMtTXNmX1BCVmxFZ0E2VTdpU1hxWHFKWTB4eWpNaTZ4dw?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-15T06:57:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.82,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "acb2f7947acc1de4",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Facebook, Instagram, WhatsApp hit by apparent global outage",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbFA2c2ZocGpYRzdFNU1DOGRuMDRoMDdicE1uVjIyZUtKUGM2Y3dZMEo2ZllmaVVmU1pkR2xuMGxRbHg2RnU1NVlMaDIyUUctTnpUNWRESmVkMkplYW94cjZBS29qX0FOMWUwdXhXdHo4Y0UycGtHckVGUHpPRWxLZ1kxZVZWMEo0TGJFdU9MZklRd3cwdW9hOQ?oc=5",
+      "source": "1News",
+      "source_tier": 2,
+      "published": "2026-12-15T06:55:22+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "b39c82ca41cfa8f0",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Why TSMC stock is plunging as Taiwan’s market loses over 1,000 points",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2tlazZpWlY4UlBoelpoOC0xMl9VM2ZJNEhSWTZRZmstOUpmQ3dyTVpjbTNSN3NWNV96b0VHU3NBREJLV0hESFpWU1FfUVpvNGJIVjhkUTJxekt6Ui1zX3IyblV5X3Rod19OWTc4NW9GblVMV0dsRjVnRWkyWVJJVWJpQUE1enI4ZlZKTG1EUVZ5dDVLaE40S1JTdElsQmFkWEhDa1c5QTQ5QQ?oc=5",
+      "source": "Invezz",
+      "source_tier": 2,
+      "published": "2026-12-15T06:45:48+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.0,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "bf94093f04bb0917",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2FYcDhUU1ZqWTY0T0VZQ2pGWjNVQzh2c0IzM0k0QlZEUE5JbXJLVXZGM09zSHpnX1hlZDRMVzJqd0dzUzFqOGJfR2UxWmlDTmRtM3VDNk5EUFJZRnM5RXFiQXItZmlIZjMxZG85LXZ2WXc2OUVRY0NaN0hkTnRPYXYza1FmT3E1R3d4TmJQSDZKSWpHX3NIbG1FNWI?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-15T06:27:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.32,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "97ff8e6184204512",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Nvidia gives Amazon up to a year to pay for AI chips - report (NVDA:NASDAQ)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTTVOakdnN2dVcVZSc3ZHRlpUREtPeWpuNjFnVW5fajk5aVN3SlJBSV84RmQwN3N6TG5VT1c4N1NJRG9NbFdtZWhkVWhoVXZaMGpncEpqdmdtZ0RleFUtYXBsblhtWk9nTm9FSEwwVlBBWktPYXl5TWM3UnZCUTVlVmJHRFVFVjdubFZUM1BXTnVlU0ZzbWY5WmcyTXpMdU5s?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-15T06:15:32+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.51,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "7f159238edca9dda",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "After Tesla’s 31 Big Drops, The S&P 500 Decided The Next Year",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRkl0VVhuMUhJMnAzMFduNHlOZTRicTFKcmdEQ1FGUVd4Yi1ULTRMeTFSVG1ZSDg4QlNPXzg5bDBZTnJEa3laSDBJM1ZKSVZtUXA5SnVVV3VnQWRvd1R4U1pSSGxUZEYyUUg0UVlmQ2Z1NGV6ckNZOUdiMUNfdjJITjA2MUpZQktJc3FqdDl4bUwwZWZaeC1oa0w2QnRpaUZYNGRiM2JIeklGUXhkM2Zzb2lQZlotYkxfVlVUNTRR?oc=5",
+      "source": "Trefis",
+      "source_tier": 2,
+      "published": "2026-12-15T06:07:43+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.64,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "d34163fc31a43ec0",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Sell TSMC: Shareholder Returns Devoured By Never-Ending Capex (NYSE:TSM)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGwwZUdXWHlhVERXSE5rTW1EMEUxdXJYN3R3OW1UUE1NRkE4QTg5QUlCdUQ2bkxaMnp6b1ZmT20xdWNWRWNTd0RsNjRDWXRGb2hKV0l3UnZDVzlxRmhfUWw1NkVrWk1sdmQ4aS1TZ0VKYmRmVEVuYl9rcW1GaUJMeU41RjBOSTU1SHQ3akEzUEJ5bkMyY3VXTHRsdHJ1Z2ZUamFv?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-15T06:06:07+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.66,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "b51392c51b65218e",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "‘All These Things Are Up for Review’: Texas Democrats Reportedly Take Aim at Elon Musk’s Tesla Tax Breaks, SpaceX Privileges",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWx0UXlDc3RoY2RLclpaUmdOMVlUak5mZ3hsb29MUzhFTlQ3X2VvcHJLYUg1a0E1RHhkTUQ0OXlpbTk4a1FoLTJkektteV9jNTV6NXlHUzNPVkt2eUg3Wmg5elM5ODdoRXRrS3JlTENTam8xem5wX241bG1WWmYtTjY0R2cwc3Y0NWFjSw?oc=5",
+      "source": "AOL.com",
+      "source_tier": 2,
+      "published": "2026-12-15T06:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.68,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "a87a9f2576d3bb00",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Tickeron's Semiconductor AI Trading Bots Deliver 118% Realized Return Amid Sector Boom (MRVL, TECL, NVDA, AVGO, AMD, TSM, MU, QCOM, INTC) -- Tickeron",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPd1ZJeENKWHNUVGVvb0U1djBrM0RGRE1Fc0kxc2p2V0RSRFdOVVdHTlFWM0JuUXJNdVRoNU84cnhOWEI5SVQ5dmlqbC05VlZjeWhLSm43aFVKMHhvVEMyRnp6Ti1pVW1WeHV3TFN6OGY4UUhDZXY1aDZZZFdKZ1JvTGVkbldTazQyQ0U3eDBOS0o4TnhpekZxd1dPeVRaZnlvUnJaTFdXYlRTUjZnT05pVU04bXFIMC1fcVZmZUstTERUSE9tUWJTOFhxeUg5MEp0VE01MkIzcDlKYklvaWkydDdXODFVdzJldVNUWk45Z2xaQQ?oc=5",
+      "source": "PRLog",
+      "source_tier": 2,
+      "published": "2026-12-15T06:02:40+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.72,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "87847e640ce72782",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nscale Reportedly Eyes Arrangements With Google, Nvidia After Delaying IPO Amid Financing Strain",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOXFlbHdJZ1F0NDFpSTdpanpoaVRwNjQ5dVZrSUUyZ2F0d2FzOHN6cjVoenhjSDdWSWVyeXE3YktqWFZxbG82M3ZaakloYVVUM2hXSEFiRjZ3LVp6aUFDbjRtTDVLV2tkdU9vekN1Tjg2OHRvVTdJNF9RY0xCd252bWtualZjZFB4YVhmeE1oV1V6QzVqWDVma09NdkJ0REtXLURScFMyRl9YUQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-15T05:58:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.8,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "72329b48a944d358",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia halts China shipments of AI chips that comply with U.S. rules- Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDZhMnQ3emxsQXJ2ZkJrcl81S3FrZ3J1YjJBazYwQjlYd19WZmIzY01hQXJuSDRJSWg5T0wtbEN4M2NOWHdfMHJrRHpWaVd0NGRjM3ItRGNCOTNlcXZKMThhNzdfYU90bmF3b2lyV0g1ekpSdlJMNzNpd2hfUi03MmVwRTAzcTBJMTU5ODZhS0d1QzBGSVBGZTM2WQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-15T05:53:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.88,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
+    {
+      "key": "7af0efa4453b35de",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-15T05:37:05+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 2.15,
+      "detected_at": "2026-12-15T07:46:00+00:00"
+    },
     {
       "key": "shock_TSLA_2026-12-14_reg_surge_t2",
       "symbol": "TSLA",
