@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:11:19+00:00",
+  "updated_at": "2026-12-15T14:15:10+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -67,19 +67,6 @@
       "sector": "markets_enforcement"
     },
     {
-      "agency": "Treasury / OFAC",
-      "title": "Publication of a Cuba-Related Determination",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24611/publication-of-a-cuba-related-determination",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source": "Treasury / OFAC",
-      "summary": "The Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing a sector determination pursuant to a May 1, 2026 Executive Order. The determination was previously issued on OFAC's website.",
-      "categories": [
-        "OFAC Sanctions",
-        "energy"
-      ],
-      "sector": "energy"
-    },
-    {
       "agency": "White House",
       "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
       "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
@@ -119,10 +106,75 @@
       "sector": "energy"
     },
     {
+      "agency": "White House",
+      "title": "Protecting Americans From Foreign Extremism",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "White House",
+      "summary": "",
+      "categories": [
+        "White House Orders",
+        "macro_policy"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / BIS",
+      "title": "Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Commerce / BIS",
+      "summary": "This notice announces the procedures for companies that manufacture Unmanned Aircraft Systems (UAS) and UAS components to apply for company-specific agreements with the Department of Commerce (Commerce) to onshore in the United States manufacturing of such products. Companies that enter into such agreements are eligible for a reduction of Section 232 Tariffs",
+      "categories": [
+        "BIS Export Controls",
+        "semiconductors"
+      ],
+      "sector": "semiconductors"
+    },
+    {
+      "agency": "FTC",
+      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "Lawsuit would prevent top players in uniform rental and laundry services market from combining, resulting in higher prices, poorer service The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, rais",
+      "categories": [
+        "FTC Declaration",
+        "antitrust_tech"
+      ],
+      "sector": "antitrust_tech"
+    },
+    {
+      "agency": "DOJ",
+      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
+      "url": "https://www.justice.gov/usao-nj/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+      "published": "2026-12-14T12:00:00+00:00",
+      "source": "DOJ Official",
+      "summary": "A federal grand jury returned an indictment today charging Anton Zalesov, also known as Anton Zalessov, a dual U.S. and Russian citizen, with conspiring to violate sanctions against Russian state-owned development bank VEB.RF, formerly known as “Vnesheconombank” (VEB), and for criminal contempt after failing to comply with a federal grand jury subpoena in 20",
+      "categories": [
+        "DOJ Declaration",
+        "antitrust_legal"
+      ],
+      "sector": "antitrust_legal"
+    },
+    {
+      "agency": "DOJ",
+      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions",
+      "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+      "published": "2026-12-14T12:00:00+00:00",
+      "source": "DOJ Official",
+      "summary": "A grand jury in the District of New Jersey returned an indictment today charging Anton Zalesov, also known as Anton Zalessov, 43, a dual U.S. and Russian citizen, with conspiring to violate sanctions against Russian state-owned development bank VEB.RF, formerly known as “Vnesheconombank” (VEB), and for criminal contempt after failing to comply with a grand j",
+      "categories": [
+        "DOJ Declaration",
+        "antitrust_legal"
+      ],
+      "sector": "antitrust_legal"
+    },
+    {
       "agency": "NHTSA",
       "title": "NHTSA Recall 25V359000 (Tesla Model Y): VISIBILITY:WINDSHIELD WIPER/WASHER:LINKAGES",
       "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V359000",
-      "published": "2026-12-14T00:00:00+00:00",
+      "published": "2026-12-15T00:00:00+00:00",
       "source": "NHTSA Official",
       "summary": "30/05/2025: Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. The hose connector may block the windshield washer nozzles, preventing washer fluid from reaching the windshield. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 104, \"Windshield Wiping and Washing Systems.\"",
       "categories": [
@@ -135,7 +187,7 @@
       "agency": "NHTSA",
       "title": "NHTSA Recall 25V410000 (Tesla Model Y): SEATS:CRITICAL FASTENERS",
       "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V410000",
-      "published": "2026-12-14T00:00:00+00:00",
+      "published": "2026-12-15T00:00:00+00:00",
       "source": "NHTSA Official",
       "summary": "18/06/2025: Tesla, Inc. (Tesla) is recalling certain 2026 Model 3 and Model Y vehicles. The fasteners attaching the seat back to the seat bottom may have been improperly tightened.",
       "categories": [
@@ -148,7 +200,7 @@
       "agency": "NHTSA",
       "title": "NHTSA Recall 25V490000 (Tesla Model Y): ELECTRICAL SYSTEM:HORN",
       "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V490000",
-      "published": "2026-12-14T00:00:00+00:00",
+      "published": "2026-12-15T00:00:00+00:00",
       "source": "NHTSA Official",
       "summary": "28/07/2025: Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. The ring terminal of the horn ground wire may be improperly secured, allowing the circuit to open and preventing the horn from sounding.",
       "categories": [
@@ -172,19 +224,6 @@
     },
     {
       "agency": "NRC",
-      "title": "Exemptions From Materials Licensing",
-      "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24612/exemptions-from-materials-licensing",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source": "NRC",
-      "summary": "The U.S. Nuclear Regulatory Commission (NRC) is withdrawing a portion of the direct final rule that was published in the Federal Register on October 5, 2026, that would have revised certain exempt quantities of byproduct material in NRC's regulations and is confirming the effective date for that portion of the rule concerning exemptions for Department of Ene",
-      "categories": [
-        "NRC Nuclear",
-        "clean_energy"
-      ],
-      "sector": "clean_energy"
-    },
-    {
-      "agency": "NRC",
       "title": "List of Approved Spent Fuel Storage Casks: GNS Gesellschaft für Nuklear-Service mBH, CASTOR geo69, Certificate of Compliance No. 1052",
       "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69",
       "published": "2026-12-14T00:00:00+00:00",
@@ -197,25 +236,25 @@
       "sector": "clean_energy"
     },
     {
+      "agency": "FERC",
+      "title": "Implementation of the Executive Order Entitled “Zero-Based Regulatory Budgeting to Unleash American Energy”",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25535/implementation-of-the-executive-order-entitled-zero-based-regulatory-budgeting-to-unleash-american",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "FERC",
+      "summary": "The Commission is revising its regulations to insert a conditional sunset date. This action is in response to Executive Order (E.O.) 14270, \"Zero-Based Regulatory Budgeting to Unleash American Energy.\" The Commission has considered public input received on a previous rulemaking to sunset Commission regulations and provides in this document the Commission's r",
+      "categories": [
+        "FERC Power Grid",
+        "power_utilities"
+      ],
+      "sector": "power_utilities"
+    },
+    {
       "agency": "Trade Representative, Office of United States",
       "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
       "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
       "published": "2026-12-03T00:00:00+00:00",
       "source": "Federal Register (Trade Representative, Office of United States)",
       "summary": "The United States Trade Representative (Trade Representative) has determined that Taiwan's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represen",
-      "categories": [
-        "Export controls",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Trade Representative, Office of United States",
-      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-      "published": "2026-12-03T00:00:00+00:00",
-      "source": "Federal Register (Trade Representative, Office of United States)",
-      "summary": "The United States Trade Representative (Trade Representative) has determined that Korea's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represent",
       "categories": [
         "Export controls",
         "Notice"
@@ -249,32 +288,6 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "US ITC",
-      "title": "Forged Steel Fittings From India and South Korea; Determinations",
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25398/forged-steel-fittings-from-india-and-south-korea-determinations",
-      "published": "2026-12-14T00:00:00+00:00",
-      "source": "Federal Register (International Trade Commission)",
-      "summary": "",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Oil Country Tubular Goods From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25375/oil-country-tubular-goods-from-the-republic-of-korea-preliminary-results-and-rescission-in-part-of",
-      "published": "2026-12-14T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were not provided to SeAH Steel Corporation (SeAH Steel), a producer and exporter of oil country tubular goods (OCTG) from the Republic of Korea (Korea). The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is rescinding this review, in part, with respect to",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
       "agency": "Commerce / ITA",
       "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled Into Modules, From the People's Republic of China: Final Results of Countervailing Duty Administrative Review; 2023",
       "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25374/crystalline-silicon-photovoltaic-cells-whether-or-not-assembled-into-modules-from-the-peoples",
@@ -282,47 +295,8 @@
       "source": "Federal Register (Commerce Department, International Trade Administration)",
       "summary": "The U.S. Department of Commerce (Commerce) determines that countervailable subsidies are being provided to producers/exporters of crystalline silicon photovoltaic cells, whether or not assembled into modules (solar cells), from the People's Republic of China (China) during the period of review (POR) January 1, 2023, through December 31, 2023.",
       "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Certain Oil Country Tubular Goods From Mexico: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25373/certain-oil-country-tubular-goods-from-mexico-amended-final-results-of-antidumping-duty",
-      "published": "2026-12-14T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) is amending the final results of the administrative review of the antidumping duty (AD) order on certain oil country tubular goods (OCTG) from Mexico to correct a ministerial error. The period of review (POR) is November 1, 2023, through October 31, 2024.",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Large Diameter Welded Pipe From Canada: Rescission of Changed Circumstances Review",
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25372/large-diameter-welded-pipe-from-canada-rescission-of-changed-circumstances-review",
-      "published": "2026-12-14T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) is rescinding the changed circumstances review (CCR) of the antidumping duty (AD) order on large diameter welded pipe (LDWP) from Canada to determine whether Interpro Pipe & Steel Inc. (Interpro) is the successor-in-interest (SII) to Evraz Inc. NA Canada (Evraz).",
-      "categories": [
         "Sanctions",
         "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Federal Deposit Insurance Corporation",
-      "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
-      "published": "2026-12-14T00:00:00+00:00",
-      "source": "Federal Register (Federal Deposit Insurance Corporation)",
-      "summary": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment stablecoins through subsidiaries that, once approved, will be FDIC-supervised permi",
-      "categories": [
-        "Sanctions",
-        "Rule"
       ],
       "sector": "macro_policy"
     },
@@ -361,6 +335,84 @@
       "summary": "MARAD announces that it will no longer enter into a Voluntary Tanker Agreement (VTA) to enroll vessels constructed or reconstructed in a country or by persons (entities) with respect to which the United States maintains an arms embargo as identified by the Secretary of State (hereinafter, \"arms embargoed countries\" or \"covered countries and entities\"). This new policy will also apply to MARAD's aw",
       "categories": [
         "Antitrust",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / BIS",
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, Industry and Security Bureau)",
+      "summary": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power deli",
+      "categories": [
+        "Export controls",
+        "Rule"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Seamless Carbon and Alloy Steel Standard, Line, and Pressure Pipe From India: Postponement of Preliminary Determination in the Countervailing Duty Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25528/seamless-carbon-and-alloy-steel-standard-line-and-pressure-pipe-from-india-postponement-of",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Circular Welded Carbon-Quality Steel Pipe From the Sultanate of Oman: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25527/circular-welded-carbon-quality-steel-pipe-from-the-sultanate-of-oman-preliminary-results-of",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Al Jazeera Steel Products Co. SAOG (Al Jazeera) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), December 1, 2024, through November 30, 2025. Interested parties are invited to comment on these preliminary results of review.",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Trade Representative, Office of United States",
+      "title": "Determination of Trade Surplus in Certain Sugar and Syrup Goods and Sugar-Containing Products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25497/determination-of-trade-surplus-in-certain-sugar-and-syrup-goods-and-sugar-containing-products-of",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Federal Register (Trade Representative, Office of United States)",
+      "summary": "In accordance with the Harmonized Tariff Schedule of the United States (HTSUS), the Office of the United States Trade Representative (USTR) is providing notice of its determination of the trade surplus in certain sugar and syrup goods and sugar-containing products of Chile, Morocco, Costa Rica, the Dominican Republic, El Salvador, Guatemala, Honduras, Nicaragua, Peru, Colombia, and Panama. The lev",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Common Alloy Aluminum Sheet From Bahrain: Final Results of Countervailing Duty Administrative Review; 2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25525/common-alloy-aluminum-sheet-from-bahrain-final-results-of-countervailing-duty-administrative-review",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that certain exporters/producers of common alloy aluminum sheet (aluminum sheet) from Bahrain received countervailable subsidies during the period of review (POR) January 1, 2024, through December 31, 2024.",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Treasury / OFAC",
+      "title": "Notice of OFAC Sanctions Actions",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25450/notice-of-ofac-sanctions-actions",
+      "published": "2026-12-15T00:00:00+00:00",
+      "source": "Federal Register (Treasury Department, Foreign Assets Control Office)",
+      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the names of persons whose property and interests in property have been unblocked and vessels, all of which have been removed from the Specially Designated Nationals and Blocked Persons List (SDN List). OFAC is also publishing the names of vessels previously identified as blocked property of persons on the ",
+      "categories": [
+        "Sanctions",
         "Notice"
       ],
       "sector": "macro_policy"
