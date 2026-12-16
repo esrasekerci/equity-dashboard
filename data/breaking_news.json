@@ -1,8 +1,297 @@
 {
-  "updated_at": "2026-12-16T00:01:46+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-16T03:15:03+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_MU_2026-12-16_pre-market_surge_t1",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Technology (MU) gains +2.63% to $762.79 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MU",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-16T03:15:03+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "8860e1efac581a03",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "TSMC picks Texas site for $22.6 bln chip plant in Brazos County",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQajVmTll6WnhBQ0lBQXppZEdycjZUSnExc3lSdTJGaURxSlZnVGhZNXYxMWR0NnRERUdlaVRpS0Y1ZV8tYnVNY29yMG15TFNJUGF5b1BsbjEwaGxYeEZ6U0FLZ0VmdV8tUEdCei1xamcyakVRSm05dmdSdGFrZnIzUGxBTWltSTBtdXUycDVmNzNvTmZXWTZfcDhHZlp3dW9iaTE2NTBBR0hzOVc4WHZncDBqM1hYbk5aZFpvYTRFbw?oc=5",
+      "source": "Investing.com UK",
+      "source_tier": 1,
+      "published": "2026-12-16T03:04:00+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 0.18,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "d32ab7dd58ba2b7d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-16T02:54:29+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.34,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "f0cb29ca5e665a89",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "‘Good Buy Signal’: Ross Gerber Sees Potential Opportunity as Nvidia Stock Crashes to 19-Month Low",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQXFWWDI1QVR6ejZCVHlkNlBvaVZZNHJORHpsZ3JTYkx2dHlnaXJnTXFienliUFJFS3lwcElpbTRlcncwQ1dkRUxjLU5qVTNxOGxFYnM3eWx3dVZLaEhCT3ZyZTlCanh1RDNpSTJybTBaSlNpUVdBZFZDajB1M190WkJCMUFfeGRsakd3dDFCTzNJSjJaT3puZlR2aFIwbWx6eklFV2M4M3lqR3R3WGpOWnFQcWIwMVd0MGxGODQ4WQ?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-16T02:42:11+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.55,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "eb8beddd2d646ec5",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia, Stellantis and USA Rare Earth Hit 52-Week Lows as Selloffs Deepen",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nY3UzOXRzcE9SUnRjZ1RhODFoWEo5NWVGM2NnTWRFZWZOT241alhibHg3dHo1SFQxZXVmYXV4VW9NVmVFNEo0bUFQZ2NOTWZLSnh2X1QzNm5oMU1meGtsMkJoVmFJRi1kMEJuOFNZc1lDZldHVVE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T02:36:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.65,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "6ca291e35bc2c383",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Google Bolsters AI Content Pipeline With Expanded New York Times License as Analysts Split on Alphab",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSVZaX190YnFDNkdNN2ZmdkJDejdhaHlWaF9zLXU5elBQcnNPUWd3bFhhQ3BtOXZDbDZwZU9jeHlQTE9uTUxSR0RBMm1jVGpMckVWcjNnTEplUmpOMzNaNnZNbUxmOEpSTC1Lc2dSbWh0X3IyRzg5UFp2cVFTN2VnT2JoMk92N0FBOFRhLWpIdTV3Qlhielc1ZDBNaDZwRU50dmVRMVpzRF80YkRVSlVxRHk3T1JXbnRmX1lmTjZyU0lBRDRsbTU4SWVyZDhxaWdydkY0bWxYTE5YaTZEUGliTEZTYjFfSDBTU2FyLVpkYUZTME53MHpQag?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 2,
+      "published": "2026-12-16T02:22:48+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.87,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "8dbafc1bb4976607",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQNkhaUG02ZTZpdjlvNkxXR2wtNktCZjNDQnlVLUF3b0poczIzZGw0MzR0aDcxY1BBRjhYRUxaMmRIZlBNN2c1a2xLYmUxSDBXNkxDR1Zwb2xPcm91clN2RFlBa2M2NFNDMTlpVFJnd1d4ZHdRYzZZNi1lZmhSdE03YjI4d3VFZThranhXZUJFNDdFWl9UenZSSzcxb3lpYXpqQUJfSUt2SmpQdzBtbE9ya0g2dS0tOHRwTTdmSjU1RVpWTnJvbDNRbDR1ZGVOODNZLUpUTHNSRWpSMXJXVTJ3aDZRLTZXWENrMXpjaDJFRjN2Tml6YVlJdEFhckY4NVdtS21jejNfVEpQZ2s3TUJ0eF9LMmw5UERmX05wbHk0ckFrVUJlcDV0Z0hvNkdkNHM?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-16T02:20:48+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.9,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "6e4174d59ef51ecb",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTEktaW1TV1c1UnBPdnpyRGdrZU1qMWEzZVBRaVZhMXZ5OEZYX2phbXZ3TVBYMU8zOVJXX2NaVGlYUUlhZkFoYkNmZ05ZZlZmeXJaS3F0WTVLWGdqM0hwVnN4ODB6N01BeVZFYzNBSkFYRlRKN0lscDB6ZWFIZGdBdVJvdEtIMHlNYjNjVUNiNEs4b1ZGeFVYenh0ekNJbGgxOGFIVm1EYm5tOGtpWTJhSlFoSmd0cHNDZmZBNks1WUdEMFNzR0QtdU9oWkV3aE1lUEJkWENsN0JESzk0b0Rmck1uaDRGNU51TzBCLS11OFNUQQ?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-16T02:20:20+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.91,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "8c8e74f6aa8fbbee",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Bank of America aggressively revamps Nvidia stock target for 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDhPclpaVDF4YkZtNXpwUXM4WjQyOHdUeHc1UW9TbzBNWjRNd0hMVmI1cEJaOFhObWJVV0RQUFdzTi1yRGl2OHJTZTNKZ2JGVjRsdHdCbldxUXpXZFNFbmxTbnNuUXpRclJPLUdIOFZ4NWRDMXhpTFhsdjJMdWZjM0g1eUxWUE1SM1I0bTF5c25BVGxBUGU1Qy05TVg5Nk5NNHVLaGR6V2g?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-16T02:03:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.2,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "806582bf5c0f6070",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWkNDaGU2UV9jXzgxNUJoYUdZVFNkY3N6SDZnTHVaQkpsR0xMR3JYY0ZDUEpLLUZySG9vUXUyQm0wMXprcGpYdm1aQXFnZVNGXzZVMG55NXRjM3NHTFVWNE15YTY5czhxQnk0SmNSRnpGcnd5cV91VlNOU3JOUVFweXJnV1JWUy1OMGlvZXJCcGZzRUk?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T01:46:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.48,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "6c0710bcb5d523a3",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "'Make No Mistake': Nikki Haley Says China Is 'Doing Everything It Can' to Get Nvidia Chips for Nuclear Weapons",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM3Q1WUtwY2Rad2p4aWk2YmZTMHlBNURES0FhNk90M1p3RXVLS0htaXJfd0JabEdPdk9JU1ZXSUVKdkdXTUt0R3o2OXBxcUwwSVAzRjJyX2FFYl9QcFNmM3BFNWwzRWtMX215dHZWdkd2X3o1dmhPTzMxVS1wWkFCVHBKTGNGY096MUEtSGFIRU5qZjhDWG44Zlc2S3Jwc0lrRThPMVdlb20xY0EtYlVuV1FfSk1QTk1McWhmUjlWQ3F4Zw?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-16T01:41:30+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.56,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "4078560fc614e2aa",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock (NVDA) Is Under Fire After NYT’s New Sex Disclosure Report on CEO Jensen Huang",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzdnQVc4aW8yUEhjaklVYXduMUNWVldNQ0d2aHQycm9YbUF0ckx2Tmg0aFFUWTRHTWF5SHZDQjJDaWNvQ01ibExKWTNYNEZDQXEzbWJGcWRCVUtmdE56cjBTOEwxRjExakpBOTV4bjBQOVNXdFpMeWh4QnFzMnQ0X1RFWDU2T3lSejJScTdOSzZ0Z3dZeWZvM0FuVVE0ek51Z0hHemg4bGI2azEteVdSdEQyZmwwYWFLS1E?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-16T01:41:26+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.56,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "e160acb3b19af84d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5",
+      "source": "MarketWatch",
+      "source_tier": 2,
+      "published": "2026-12-16T01:35:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.67,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "3082e1e4f82ff44d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia's $2.9 Trillion Wipeout Erases $102 Billion From Jensen Huang's Fortune",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2aVhYbFN4UVZtZmpHZldvQ0ozS0F3b1BlSGRZVWpHTUVoaHpPcGR3OU9TaV9INnNpdDhFelJMbjdISHJScTlaOEZLZmRnZU1hcWpiNF9ZMWNCdmJUU1dPSl9kTTJyc3Y4R0hsejBuamVFNlZkZUE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T01:35:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.67,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "4385da1df1853924",
+      "symbol": "MACRO",
+      "name": "MACRO",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "source": "CNBC Economy",
+      "source_tier": 1,
+      "published": "2026-12-16T01:30:39+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.74,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "8cc071f93914dd06",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVDA, PFE, GRAL, BYND, BZAI: 5 Trending Stocks Today - NVIDIA (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUVJhU1RFYjE5Rkx5WnhlOVRURnJ4RlpvcHJOOFRaY1c2SEZDZDczSUJFTE5VY1ZSb0ZkMVJFaWFfQnFTNzVFNkNYMXFlYzd1aDlBY0tSQlRLSmhzZk81WnNYN0h6THFmN1hhbUVreFlPdjk3aU9XdGZzMXpaZWUtLVJLd0FiR3ZmTXVJTGxQLVRFM3BhUEZBdkM5VTFoOEtielZYVHYwUkplbGZYTFhMcU1tOW5NMnBLOGZsS3JTdzN1dGZ1SDJsY1BDYlNOV1E2b004N1pudWUwZHBiNk5zT1A5SGNxTXhxY0hqcg?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-16T01:15:12+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.0,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
+    {
+      "key": "af6705adfc0fee11",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-15T23:16:22+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 3.98,
+      "detected_at": "2026-12-16T03:15:03+00:00"
+    },
     {
       "key": "cdb47f1a25aabab5",
       "symbol": "UNH",
@@ -520,23 +809,6 @@
       "published": "2026-12-15T07:46:00+00:00",
       "importance": 88.0,
       "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-15T07:46:00+00:00"
-    },
-    {
-      "key": "shock_GLD_2026-12-15_pre-market_surge_t1",
-      "symbol": "GLD",
-      "name": "SPDR Gold Shares",
-      "title": "SPDR Gold Shares (GLD) gains +1.31% to $339.74 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/GLD",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-15T07:46:00+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
