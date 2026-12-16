@@ -1,143 +1,262 @@
 {
-  "updated_at": "2026-12-16T07:04:32+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-16T14:31:52+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_AMAT_2026-12-16_pre-market_surge_t1",
+      "key": "shock_AG_2026-12-16_reg_drop_t3",
+      "symbol": "AG",
+      "name": "First Majestic Silver",
+      "title": "First Majestic Silver (AG) drops -12.06% to $10.35",
+      "url": "https://finance.yahoo.com/quote/AG",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T14:31:52+00:00"
+    },
+    {
+      "key": "shock_AMAT_2026-12-16_reg_surge_t2",
       "symbol": "AMAT",
       "name": "Applied Materials",
-      "title": "Applied Materials (AMAT) gains +2.71% to $298.00 (Pre-Market)",
+      "title": "Applied Materials (AMAT) gains +6.02% to $307.60",
       "url": "https://finance.yahoo.com/quote/AMAT",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-16T07:04:32+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-16T07:04:32+00:00"
+      "detected_at": "2026-12-16T14:31:52+00:00"
     },
     {
-      "key": "shock_AMD_2026-12-16_pre-market_surge_t1",
+      "key": "shock_AMD_2026-12-16_reg_surge_t2",
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
-      "title": "Advanced Micro Devices (AMD) gains +2.84% to $427.61 (Pre-Market)",
+      "title": "Advanced Micro Devices (AMD) gains +6.23% to $441.68",
       "url": "https://finance.yahoo.com/quote/AMD",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-16T07:04:32+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-16T07:04:32+00:00"
+      "detected_at": "2026-12-16T14:31:52+00:00"
     },
     {
-      "key": "shock_APLD_2026-12-16_pre-market_surge_t1",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) gains +2.60% to $10.64 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape (Pre-Market)",
+      "key": "shock_APP_2026-12-16_reg_surge_t2",
+      "symbol": "APP",
+      "name": "AppLovin",
+      "title": "AppLovin (APP) gains +5.37% to $455.78",
+      "url": "https://finance.yahoo.com/quote/APP",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-16T07:04:32+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-16T07:04:32+00:00"
+      "detected_at": "2026-12-16T14:31:52+00:00"
     },
     {
-      "key": "shock_ARM_2026-12-16_pre-market_surge_t1",
+      "key": "shock_ARM_2026-12-16_reg_surge_t2",
       "symbol": "ARM",
       "name": "Arm Holdings",
-      "title": "Arm Holdings (ARM) gains +3.44% to $161.82 (Pre-Market)",
+      "title": "Arm Holdings (ARM) gains +7.66% to $168.43",
       "url": "https://finance.yahoo.com/quote/ARM",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-16T07:04:32+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-16T07:04:32+00:00"
+      "detected_at": "2026-12-16T14:31:52+00:00"
     },
     {
-      "key": "shock_ASML_2026-12-16_pre-market_surge_t1",
-      "symbol": "ASML",
-      "name": "ASML Holding",
-      "title": "ASML Holding (ASML) gains +2.84% to $1308.06 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ASML",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-16T07:04:32+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T07:04:32+00:00"
-    },
-    {
-      "key": "shock_AXTI_2026-12-16_pre-market_surge_t1",
+      "key": "shock_AXTI_2026-12-16_reg_surge_t2",
       "symbol": "AXTI",
       "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) gains +3.00% to $32.63 (Pre-Market)",
+      "title": "AXT Inc (AXTI) gains +7.21% to $33.97",
       "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-16T07:04:32+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-16T07:04:32+00:00"
+      "detected_at": "2026-12-16T14:31:52+00:00"
     },
     {
-      "key": "shock_IREN_2026-12-16_pre-market_surge_t1",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) gains +2.87% to $12.18 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape (Pre-Market)",
+      "key": "shock_CRWV_2026-12-16_reg_surge_t2",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) gains +7.18% to $44.20",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-16T07:04:32+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-16T07:04:32+00:00"
+      "detected_at": "2026-12-16T14:31:52+00:00"
     },
     {
-      "key": "shock_KLAC_2026-12-16_pre-market_surge_t1",
+      "key": "shock_GEV_2026-12-16_reg_surge_t2",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "title": "GE Vernova (GEV) gains +5.35% to $743.91",
+      "url": "https://finance.yahoo.com/quote/GEV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T14:31:52+00:00"
+    },
+    {
+      "key": "shock_INTC_2026-12-16_reg_surge_t2",
+      "symbol": "INTC",
+      "name": "Intel",
+      "title": "Intel (INTC) gains +5.40% to $54.09",
+      "url": "https://finance.yahoo.com/quote/INTC",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T14:31:52+00:00"
+    },
+    {
+      "key": "shock_KLAC_2026-12-16_reg_surge_t2",
       "symbol": "KLAC",
       "name": "KLA Corporation",
-      "title": "KLA Corporation (KLAC) gains +3.14% to $136.88 (Pre-Market)",
+      "title": "KLA Corporation (KLAC) gains +6.30% to $141.08",
       "url": "https://finance.yahoo.com/quote/KLAC",
-      "source": "Live Market Tape (Pre-Market)",
+      "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-16T07:04:32+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-16T07:04:32+00:00"
+      "detected_at": "2026-12-16T14:31:52+00:00"
+    },
+    {
+      "key": "shock_LRCX_2026-12-16_reg_surge_t2",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research (LRCX) gains +6.79% to $182.91",
+      "url": "https://finance.yahoo.com/quote/LRCX",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T14:31:52+00:00"
+    },
+    {
+      "key": "shock_MRVL_2026-12-16_reg_surge_t2",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell Technology (MRVL) gains +5.90% to $157.96",
+      "url": "https://finance.yahoo.com/quote/MRVL",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T14:31:52+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T14:31:52+00:00"
+    },
+    {
+      "key": "9342a726bc6463f3",
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "title": "SEC Form 8-K Material Current Report filed by BlackRock (Filed:  2026-12-16  AccNo:  0001193125-26-498571  Size:  121 KB\n Item 8.01: Other Events)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1816389/000119312526498571/0001193125-26-498571-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-16T13:30:53+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-16T14:31:52+00:00"
+    },
+    {
+      "key": "12d00addbe255108",
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "title": "SEC Form 8-K Material Current Report filed by BlackRock (Filed:  2026-12-16  AccNo:  0001140361-26-048247  Size:  131 KB\n Item 8.01: Other Events)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1902649/000114036126048247/0001140361-26-048247-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-16T13:30:15+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-16T14:31:52+00:00"
+    },
+    {
+      "key": "c902181a73d07bfc",
+      "symbol": "APP",
+      "name": "AppLovin",
+      "title": "SEC Form 8-K Material Current Report filed by AppLovin (Filed:  2026-12-16  AccNo:  0001193125-26-498548  Size:  1 MB\n Item 1.01: Entry into a Mat)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-16T13:16:38+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-16T14:31:52+00:00"
     },
     {
       "key": "2de0331b27e80f0b",
@@ -294,25 +413,6 @@
       "age_hours": 1.82,
       "detected_at": "2026-12-16T07:04:32+00:00",
       "significance": "NOTABLE"
-    },
-    {
-      "key": "58b09693c826293a",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "What Oracle Bears Saw Before The Fall",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-bears-saw-fall-051110609.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-16T05:11:10+00:00",
-      "importance": 78.8,
-      "categories": [
-        "contract_partnership",
-        "capital_markets",
-        "market_move"
-      ],
-      "age_hours": 1.89,
-      "detected_at": "2026-12-16T07:04:32+00:00",
-      "significance": "CRITICAL"
     },
     {
       "key": "888dee470062b628",
@@ -484,23 +584,6 @@
       "age_hours": 3.79,
       "detected_at": "2026-12-16T07:04:32+00:00",
       "significance": "NOTABLE"
-    },
-    {
-      "key": "shock_MU_2026-12-16_pre-market_surge_t1",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron Technology (MU) gains +2.63% to $762.79 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/MU",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-16T03:15:03+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T03:15:03+00:00"
     },
     {
       "key": "eb0fa0f9dc15519e",
