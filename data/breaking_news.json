@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-15T14:15:10+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-16T00:01:46+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "cdb47f1a25aabab5",
+      "symbol": "UNH",
+      "name": "UnitedHealth Group",
+      "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "source": "CNBC Earnings",
+      "source_tier": 1,
+      "published": "2026-12-15T23:16:17+00:00",
+      "importance": 100.0,
+      "categories": [
+        "earnings_guidance",
+        "regulatory_legal"
+      ],
+      "age_hours": 0.76,
+      "detected_at": "2026-12-16T00:01:46+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "shock_SLV_2026-12-15_pre-market_surge_t1",
       "symbol": "SLV",
