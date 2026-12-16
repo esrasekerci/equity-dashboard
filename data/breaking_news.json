@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-16T18:10:25+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-16T22:19:00+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "5ae84ee11fb152d2",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbDlFQWRlQ1dRNGkwY3BFY3NkYkVTVnhHU08zdmZDc0hHUDhaX0Rjb2RvbVlTclRSSHV0aHJjRnc5aEZyaHVmX2oxMDJjOVZHS2Z0cGptSWMwc1V3WnNMbkhkS3M4dGRfVjVZdnVrXzcyV1pXRnhpZ0NEM0V1dGdrWTZybEJoLWNsbzRqQzZxRS1lQTl2eDlRZnZQbGtrUEZnT1J0eDFwYVo3ZHE4Z3RlbmpOSzRUc2NTOElLVFd1REJkdGUxbUE?oc=5",
+      "source": "Investing.com South Africa",
+      "source_tier": 2,
+      "published": "2026-12-16T22:15:33+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.06,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "aad6320eec57733b",
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "title": "SEC Form 8-K Material Current Report filed by TeraWulf (Filed:  2026-12-16  AccNo:  0001628280-26-079803  Size:  187 KB\n Item 7.01: Regulation FD)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/0001628280-26-079803-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-16T22:06:54+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "08080fa005846d92",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "AVGO: SEC Form 10-K filed by Broadcom Inc.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUxrX0JtZUZHQmswaGtiVW4ta0wtdG5yMTVwa1p0ZmVfZFV3M3BuSFYwZmtNS2ZOempRaFZGbTk3QWgxOGZISDFiVkNFNE16eTU2WlRlZmlHLXRTVGRHTmJIQ0d0OHQ2dDdrNExmZnVtT0ltVDBnYk5CUmxBRUJYcl9sYy0?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 1,
+      "published": "2026-12-16T22:04:16+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 0.25,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "be69f92587221f0a",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "title": "Why GE Vernova Powered Higher Today, And Why The AI Infrastructure Market Remains in Growth Mode",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWlkxdENLT3hWM2tienBCQUlaNVVqVlRPN2FiaGpoZlBWZzFJaEliQmQ1SmpLb1pka0NjRVl0TllwcFc0NnB0LWtsQjdaQ1cydFlkdFVLQnNhMzlzVFYxRTZwcmxHTVJxbDFKdTVLYVA4Q1FGRFVYNTlCS05ZVHgtVk1ac0R1enZvWnY0aGxKZEhSQUZYTGFNQw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T21:57:59+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.35,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "fc69d9c2702d9826",
+      "symbol": "BA",
+      "name": "Boeing",
+      "title": "C: Citigroup sets 13-month Boeing-linked note, pricing Jan. 4, 2027",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLb0dpQnlhMkstcXJlOFUyaW9HVHNRMHJJVlo1NTFMTG5OSDlCdDd6Vjdlc2tYYnd6S1V6eVY0c1Q2cXZRY1A2Y2JTbGhTS3pWVllXSnBmY2cyQTBCMTJRbGZYOTNiaENoYm5DanZ4UjBpS3VyMHFfb0c1Z2Qxb00?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-16T21:44:15+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.58,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "d0c1fe3e1ddc3ef6",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnBfUWpXSjAyVlV2b3p0eTFfT0xmZDZmUzdwWXVfS1dkZE1QNm1YbnF5c1VBdUM4dGd0OEdDc1g2TnJISkNWcXlfT0ZJWWRWT1pGNnFtR0t5VVByT2xPaUNlMEF2TTdISlhGeWVIS1lfNE9hTUdQd0QySWFBbWZtU2FsWWd1RTA5Sl96SEVVOEI4S0hobU9GNk5B?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T21:39:01+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.67,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "1520339d4e9d70e8",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+      "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-16T21:37:47+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.69,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "a95d8a4022726f14",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbm1hdlJjeVlma2pLTGFsd2kydkIwVmVVWmhHbWY2SzhLdDVOcHdQTGZnLWVpak1fYUJzNUIyX1BRbHhHOGhwN2ZmVkdpdHhNMkZWSnJfOC1GRjBXS2E0WXRVN3ZtOXZ5MVVuN0JadDdsNmNTY3Rib3lONl9rWlFYaW5qQl9nZkV2YWhZbkJnRHBIZTY1SkFTdGV1eGt1djNGRFE?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T21:32:18+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.78,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "ca32be03f96ad3f1",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Dan Ives Says Apple-Micron Deal Shows Multi-Year Supply Management, Not A Near-Term Fix: ‘What We Want To See…’",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV2s2REJBbF9sQzdHS004V3NpSlpRMWFZMzRoeVpQdi1Zd21NaEdBZWJGS3AweEVxS3NfUV9RTXZIeEZRYzB5STJmcXhlU1paVWhvc2FTX0lHNE1FVW9DVTJ2blM1dDl3cmRZSHhBcldhdDVuNS1meEl2cVI0bERkME9mLUE5T1F6UFlCZGJTZjl2azBJTTJ4QTJHcWMxTEZuaXhiMjgta19VdERUZDRsdDJjeHBZMEpOTE14bnRsY0dPTTBuY29nTzFhUU10UlJpX18xNVIxLTlRWlJaNWtjU0pRcDRYdG9fSUF5TDVFMGVjZjdGd1JkNnV2a9IBgAJBVV95cUxQWmsxQW5HWWRRaHVlM25xYlhFclQ2a3VYWjdpUmp0ellLVTlQb1BLdUFNZ1FNdDEzME9qSFd0dHBLTk1xYVAyaFlObkxzWHJBeWNYWlVVV0lsUDdULTY1RGl3V1d5WVNqQjZtQTZzSWp4cHF0TXRBV09jN0lxUFRGVFlxVDRaY0d3SDBLS1lHMFVSU2x2djBLRGItYkRtNHpUMVp3cHdEWXh0OGY1R1NpMlVzYjVLNzdNdlJqOV9NQ19ubEtGd2Z5Wkp6VmdlN3dLVzQ3UGhvWm9lSFJmejdQNEVidjNNdzRyYTlKRFY3WjhKZkwxS1Z0YWROeDdWeFEz?oc=5",
+      "source": "Asianet Newsable",
+      "source_tier": 2,
+      "published": "2026-12-16T21:30:09+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.81,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "0589e8b914d0322d",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say By Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnNSU2E0ZGtzV28xQm5PQ0lqT2JGaW9RbnZwUWlnVnlqT1ZnbUZpWktJQklTTGNZTVp0MEF6Z01jckJ1YTVRRF84SkRNMzM1WDI5RDFDckxaX1dGVmYxUkN0RjdqaDVpMS1ybmJTcEoxTlFVSkhuOTdZUEFWS3NDS2tuVDBVZ3BxSU92eFVLV25OakZQa3R6RWNYMXBEZ1FPdy1zblNQRGFVMXNTQWdoMjhXTDdWNTRhenNKd1praWQxdw?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-16T21:28:19+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "4646eec6ac9e6bb1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Faces Latest Ugly CEO Revelations",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVB6WmZTQVIwamhtNWppMnRpNWgyd25MbzdUMm91a0JiblY2WHJUc0VCdGQ5NXRIY0J2NTloYjlwR0pqTXlfdGhVbzBtd083YzF2QmtzM1JFem1UdS0wY2c0WWRVdU1Jc3dRc1l2ZnJlNEtyOWtpSS03RVNlN003c2F6VkphUEl2SGQ5WWExY3hXRWM?oc=5",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2026-12-16T21:17:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.03,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "559ac11abdace2f3",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "TSMC Is Bringing Its $23 Billion Chip Factory to Texas",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR2pubjUxUi1oVGNHbmlXT3U4WUNfSWV2MWxYckJRQ1RzRHFQMk5zcGFpNTVaNXJwZTJNWUlfVkxEbXpCbmg4SW9wUkV5VU5FN3JCS0U2NlJJd1p3NXAyT1oyQ244ekhQZlpMYVo2MF9rbXRVRWN3aE5leWYwMFlEQUJqNWRNX3NfeF91SWYtV2dlWDhY?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-16T21:11:17+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.13,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "8776bdeed326cc9b",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeEhZYnJCOVR3Vmc0TEFpMG1GM29YaDl6U3VsdkRYWEVBMzNRb2IxelRVNmZZaXVYS3RHN2FESVVBd0luMUdjVFBLLXBMTkg4U1U1RTFVeGZveE5QQ2h2dTYwVW53ekUyTkRFWkJEUERkcGJzQ3QzaXB0OW1wQ0JLVDdXclZTT0pGTTc0YWktaXBPX29OOS12czRFOA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T21:05:44+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.22,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "54bfd700109e65ea",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T21:05:16+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.23,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "9b8685424e2e3c06",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA Corporation (NVDA.TO) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PRnBzWHBpa3laeGR6YzhER1Z6dHcwNkQzWmZVRExfX0pYZDhPQnQ0NkgtUXk2QjlGQjJfcVozZ3QxcU5KMzJaeDN5SE9qYzhZYmczOFZB?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-16T21:02:55+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.27,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "d67cd2a2ae8528b6",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Samsung, TSMC Plan $155B Texas Chip Investment - Taiwan Semiconductor (NYSE:TSM)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzRtX2pZSEhROXdJdUJGaTBha2JwRzBkN1Y2dnFxNnE4c201MDVweGZWMDhJX284N0c5M2g1OFlnaXJGN3ljZ1RBUmNzVkdHWHVmODEycUpDQ0dlY3p4OXJTM1lFZm1raW1UMklPUVZzeHd5TnZMcUJwTnJnVUx6c092WldJeVBRcmJpZUV0NUl6WlpNQ1F3dEJBMVdxYTlRcERz?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-16T21:02:07+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.28,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "5c3682dfa7040253",
+      "symbol": "VST",
+      "name": "Vistra",
+      "title": "Vistra Corp. (VST) Stock Forecasts",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHYtNXpyczB4UGJyT0U5QXpoUnUtZjBzV0VBdEVXWms2TGI1RTFuZTRnNjBEWVFTLXdkamZFbkhiZDc4OUtBMG5rVXFMbGIyYldORlNrZjZqYnhhQ0xQOWJZUWdFN1NxWXhXWkl0djV3LVVyUzI4UElha1l2Z3hQcTNoRmRZanJBNGZBc0RkNA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T20:52:30+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.44,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "682e30645c6dbf4a",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "‘Lock In Committed Supply of a Critical Component,’ Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUFYUDFVNXdhclg3c2J3M0JCZThER2VGX2ZEZGVJcGRveEE1RXotRmE4ZUtqbnBCYnNtWHFxU1AtTXNXa0FOa3FmUVZCQWJPSVpnelB4TF9zaEtweHMyZFNNQm9jRk9ZbU42Mmg5bnBENXhjWG5xTFhnZ0xlaHY5ZGVFZTNacXFtQkNBRy04RzRBbEtIbDJWemlpeFlQOEZzT2NJ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-16T20:33:26+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.76,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "708914810d930c54",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "source": "CNBC",
+      "source_tier": 1,
+      "published": "2026-12-16T20:13:36+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 2.09,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
+    {
+      "key": "a447ed4053d5aed8",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+      "source": "CNBC Earnings",
+      "source_tier": 2,
+      "published": "2026-12-16T19:42:05+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.62,
+      "detected_at": "2026-12-16T22:19:00+00:00"
+    },
     {
       "key": "shock_SLV_2026-12-16_reg_drop_t2",
       "symbol": "SLV",
