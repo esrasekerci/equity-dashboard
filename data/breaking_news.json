@@ -1,8 +1,162 @@
 {
-  "updated_at": "2026-12-16T14:31:52+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-16T15:04:55+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_DELL_2026-12-16_reg_surge_t2",
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "title": "Dell Technologies (DELL) gains +5.09% to $313.48",
+      "url": "https://finance.yahoo.com/quote/DELL",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T15:04:55+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T15:04:55+00:00"
+    },
+    {
+      "key": "shock_SMCI_2026-12-16_reg_surge_t2",
+      "symbol": "SMCI",
+      "name": "Super Micro Computer",
+      "title": "Super Micro Computer (SMCI) gains +5.86% to $22.33",
+      "url": "https://finance.yahoo.com/quote/SMCI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T15:04:55+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T15:04:55+00:00"
+    },
+    {
+      "key": "shock_GLD_2026-12-16_reg_drop_t1",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "SPDR Gold Shares (GLD) drops -1.86% to $332.82",
+      "url": "https://finance.yahoo.com/quote/GLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T15:04:55+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T15:04:55+00:00"
+    },
+    {
+      "key": "shock_SLV_2026-12-16_reg_drop_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) drops -2.20% to $37.73",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T15:04:55+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T15:04:55+00:00"
+    },
+    {
+      "key": "shock_AVGO_2026-12-16_reg_surge_t1",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom (AVGO) gains +3.21% to $361.19",
+      "url": "https://finance.yahoo.com/quote/AVGO",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T15:04:55+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T15:04:55+00:00"
+    },
+    {
+      "key": "shock_TSM_2026-12-16_reg_surge_t1",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Semiconductor (TSM) gains +3.67% to $329.05",
+      "url": "https://finance.yahoo.com/quote/TSM",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T15:04:55+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T15:04:55+00:00"
+    },
+    {
+      "key": "shock_ADI_2026-12-16_reg_surge_t1",
+      "symbol": "ADI",
+      "name": "Analog Devices",
+      "title": "Analog Devices (ADI) gains +3.46% to $334.39",
+      "url": "https://finance.yahoo.com/quote/ADI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T15:04:55+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T15:04:55+00:00"
+    },
+    {
+      "key": "shock_ANET_2026-12-16_reg_surge_t1",
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "title": "Arista Networks (ANET) gains +3.02% to $196.23",
+      "url": "https://finance.yahoo.com/quote/ANET",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-16T15:04:55+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-16T15:04:55+00:00"
+    },
+    {
+      "key": "f1752f3aab316c5c",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Stock Rallies on $8.5 Billion Apple Deal. Memory Chips Aren’t Just for AI.",
+      "url": "https://www.barrons.com/articles/micron-stock-apple-deal-memory-f1a1e4e5?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "source_tier": 1,
+      "published": "2026-12-16T14:35:00+00:00",
+      "importance": 100.0,
+      "categories": [
+        "earnings_guidance",
+        "market_move"
+      ],
+      "age_hours": 0.5,
+      "detected_at": "2026-12-16T15:04:55+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "shock_AG_2026-12-16_reg_drop_t3",
       "symbol": "AG",
@@ -43,159 +197,6 @@
       "name": "Advanced Micro Devices",
       "title": "Advanced Micro Devices (AMD) gains +6.23% to $441.68",
       "url": "https://finance.yahoo.com/quote/AMD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-16T14:31:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T14:31:52+00:00"
-    },
-    {
-      "key": "shock_APP_2026-12-16_reg_surge_t2",
-      "symbol": "APP",
-      "name": "AppLovin",
-      "title": "AppLovin (APP) gains +5.37% to $455.78",
-      "url": "https://finance.yahoo.com/quote/APP",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-16T14:31:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T14:31:52+00:00"
-    },
-    {
-      "key": "shock_ARM_2026-12-16_reg_surge_t2",
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "title": "Arm Holdings (ARM) gains +7.66% to $168.43",
-      "url": "https://finance.yahoo.com/quote/ARM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-16T14:31:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T14:31:52+00:00"
-    },
-    {
-      "key": "shock_AXTI_2026-12-16_reg_surge_t2",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) gains +7.21% to $33.97",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-16T14:31:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T14:31:52+00:00"
-    },
-    {
-      "key": "shock_CRWV_2026-12-16_reg_surge_t2",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) gains +7.18% to $44.20",
-      "url": "https://finance.yahoo.com/quote/CRWV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-16T14:31:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T14:31:52+00:00"
-    },
-    {
-      "key": "shock_GEV_2026-12-16_reg_surge_t2",
-      "symbol": "GEV",
-      "name": "GE Vernova",
-      "title": "GE Vernova (GEV) gains +5.35% to $743.91",
-      "url": "https://finance.yahoo.com/quote/GEV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-16T14:31:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T14:31:52+00:00"
-    },
-    {
-      "key": "shock_INTC_2026-12-16_reg_surge_t2",
-      "symbol": "INTC",
-      "name": "Intel",
-      "title": "Intel (INTC) gains +5.40% to $54.09",
-      "url": "https://finance.yahoo.com/quote/INTC",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-16T14:31:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T14:31:52+00:00"
-    },
-    {
-      "key": "shock_KLAC_2026-12-16_reg_surge_t2",
-      "symbol": "KLAC",
-      "name": "KLA Corporation",
-      "title": "KLA Corporation (KLAC) gains +6.30% to $141.08",
-      "url": "https://finance.yahoo.com/quote/KLAC",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-16T14:31:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T14:31:52+00:00"
-    },
-    {
-      "key": "shock_LRCX_2026-12-16_reg_surge_t2",
-      "symbol": "LRCX",
-      "name": "Lam Research",
-      "title": "Lam Research (LRCX) gains +6.79% to $182.91",
-      "url": "https://finance.yahoo.com/quote/LRCX",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-16T14:31:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-16T14:31:52+00:00"
-    },
-    {
-      "key": "shock_MRVL_2026-12-16_reg_surge_t2",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "title": "Marvell Technology (MRVL) gains +5.90% to $157.96",
-      "url": "https://finance.yahoo.com/quote/MRVL",
       "source": "Live Market Tape",
       "source_tier": 1,
       "published": "2026-12-16T14:31:52+00:00",
@@ -1013,111 +1014,6 @@
       "age_hours": 0.26,
       "detected_at": "2026-12-15T14:15:10+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "561fbe4e5d5b9de1",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "ORCL vs NET: balance sheet and valuation compared",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-vs-net-balance-sheet-133919831.html",
-      "source": "Investing.com",
-      "source_tier": 2,
-      "published": "2026-12-15T13:39:19+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "analyst"
-      ],
-      "age_hours": 0.6,
-      "detected_at": "2026-12-15T14:15:10+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "f3541c31c7fed818",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-15T13:30:01+00:00",
-      "importance": 74.8,
-      "categories": [
-        "capital_markets",
-        "incident"
-      ],
-      "age_hours": 0.75,
-      "detected_at": "2026-12-15T14:15:10+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "cc8bbf3f536d0689",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more",
-      "url": "https://www.cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
-      "source": "CNBC Investing",
-      "source_tier": 1,
-      "published": "2026-12-15T13:17:23+00:00",
-      "importance": 82.2,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 0.96,
-      "detected_at": "2026-12-15T14:15:10+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "1bed7e39fa50fdec",
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "title": "Morgan Stanley (MS) is Attracting Investor Attention: Here is What You Should Know",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-ms-attracting-investor-130007906.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-15T13:00:07+00:00",
-      "importance": 71.1,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 1.25,
-      "detected_at": "2026-12-15T14:15:10+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "edd7bfd5781597e5",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Go.AI Collaborates with Microsoft to Bring Private AI Infrastructure to Financial Institutions Worldwide",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-collaborates-microsoft-bring-private-130000438.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-15T13:00:00+00:00",
-      "importance": 81.8,
-      "categories": [
-        "contract_partnership",
-        "data_centers_ai"
-      ],
-      "age_hours": 1.25,
-      "detected_at": "2026-12-15T14:15:10+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "f7c62879d467f42b",
-      "symbol": "UBER",
-      "name": "Uber Technologies",
-      "title": "Blackhawk Network (BHN) Powers Uber’s Gift Card Shop, Opening a New Distribution Channel for Brands",
-      "url": "https://finance.yahoo.com/media-advertising/articles/blackhawk-network-bhn-powers-uber-130000401.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-15T13:00:00+00:00",
-      "importance": 71.0,
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 1.25,
-      "detected_at": "2026-12-15T14:15:10+00:00",
-      "significance": "HIGH"
     }
   ]
 }
