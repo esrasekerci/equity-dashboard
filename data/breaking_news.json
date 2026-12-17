@@ -1,8 +1,162 @@
 {
-  "updated_at": "2026-12-17T08:49:53+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-17T10:45:05+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_APLD_2026-12-17_pre-market_surge_t2",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) gains +6.55% to $11.72 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/APLD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-17T10:45:05+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T10:45:05+00:00"
+    },
+    {
+      "key": "shock_ARM_2026-12-17_pre-market_surge_t2",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) gains +5.34% to $179.91 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-17T10:45:05+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T10:45:05+00:00"
+    },
+    {
+      "key": "shock_COIN_2026-12-17_pre-market_surge_t2",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) gains +5.06% to $90.95 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-17T10:45:05+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T10:45:05+00:00"
+    },
+    {
+      "key": "shock_IREN_2026-12-17_pre-market_surge_t2",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) gains +5.29% to $12.94 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-17T10:45:05+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T10:45:05+00:00"
+    },
+    {
+      "key": "shock_LRCX_2026-12-17_pre-market_surge_t2",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research (LRCX) gains +5.02% to $194.15 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/LRCX",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-17T10:45:05+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T10:45:05+00:00"
+    },
+    {
+      "key": "shock_SPY_2026-12-17_pre-market_surge_t1",
+      "symbol": "SPY",
+      "name": "SPY",
+      "title": "SPY (SPY) gains +1.25% to $704.86 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SPY",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-17T10:45:05+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T10:45:05+00:00"
+    },
+    {
+      "key": "shock_AVGO_2026-12-17_pre-market_surge_t1",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom (AVGO) gains +2.02% to $367.97 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AVGO",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-17T10:45:05+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T10:45:05+00:00"
+    },
+    {
+      "key": "shock_MSFT_2026-12-17_pre-market_surge_t1",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) gains +2.08% to $431.08 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MSFT",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-17T10:45:05+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T10:45:05+00:00"
+    },
+    {
+      "key": "522e339112897dd3",
+      "symbol": "GOLD / SILVER / METALS",
+      "name": "GOLD / SILVER / METALS",
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
+      "source": "The New York Times",
+      "source_tier": 1,
+      "published": "2026-12-17T10:00:35+00:00",
+      "importance": 100.0,
+      "categories": [
+        "policy_geopolitics",
+        "regulatory_legal"
+      ],
+      "age_hours": 0.74,
+      "detected_at": "2026-12-17T10:45:05+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "shock_NVDA_2026-12-17_pre-market_surge_t2",
       "symbol": "NVDA",
@@ -60,142 +214,6 @@
       "name": "Advanced Micro Devices",
       "title": "Advanced Micro Devices (AMD) gains +2.88% to $467.54 (Pre-Market)",
       "url": "https://finance.yahoo.com/quote/AMD",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-17T08:49:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T08:49:53+00:00"
-    },
-    {
-      "key": "shock_ARM_2026-12-17_pre-market_surge_t1",
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "title": "Arm Holdings (ARM) gains +3.34% to $176.50 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ARM",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-17T08:49:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T08:49:53+00:00"
-    },
-    {
-      "key": "shock_ASML_2026-12-17_pre-market_surge_t1",
-      "symbol": "ASML",
-      "name": "ASML Holding",
-      "title": "ASML Holding (ASML) gains +2.67% to $1365.00 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ASML",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-17T08:49:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T08:49:53+00:00"
-    },
-    {
-      "key": "shock_AXTI_2026-12-17_pre-market_surge_t1",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) gains +3.77% to $36.59 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-17T08:49:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T08:49:53+00:00"
-    },
-    {
-      "key": "shock_CIFR_2026-12-17_pre-market_surge_t1",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) gains +3.03% to $6.79 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-17T08:49:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T08:49:53+00:00"
-    },
-    {
-      "key": "shock_CORZ_2026-12-17_pre-market_surge_t1",
-      "symbol": "CORZ",
-      "name": "Core Scientific",
-      "title": "Core Scientific (CORZ) gains +2.71% to $11.00 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CORZ",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-17T08:49:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T08:49:53+00:00"
-    },
-    {
-      "key": "shock_CRWV_2026-12-17_pre-market_surge_t1",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) gains +3.18% to $48.66 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CRWV",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-17T08:49:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T08:49:53+00:00"
-    },
-    {
-      "key": "shock_DELL_2026-12-17_pre-market_surge_t1",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "Dell Technologies (DELL) gains +2.91% to $332.10 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/DELL",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-17T08:49:53+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T08:49:53+00:00"
-    },
-    {
-      "key": "shock_FCX_2026-12-17_pre-market_surge_t1",
-      "symbol": "FCX",
-      "name": "Freeport-McMoRan",
-      "title": "Freeport-McMoRan (FCX) gains +2.68% to $49.40 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/FCX",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
       "published": "2026-12-17T08:49:53+00:00",
@@ -1016,252 +1034,6 @@
       "age_hours": 0.26,
       "detected_at": "2026-12-17T00:25:03+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "563b6610f75a35c3",
-      "symbol": "POLICY",
-      "name": "POLICY",
-      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "source": "CNBC Economy",
-      "source_tier": 1,
-      "published": "2026-12-17T00:01:01+00:00",
-      "importance": 70.8,
-      "categories": [
-        "policy_geopolitics"
-      ],
-      "age_hours": 0.4,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "a06b8dd4860dc2ee",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-16T23:18:14+00:00",
-      "importance": 79.9,
-      "categories": [
-        "supply_chain_producers"
-      ],
-      "age_hours": 1.11,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "f537fd997e6adb51",
-      "symbol": "JPM",
-      "name": "JPMorgan Chase",
-      "title": "How Cybersecurity Risks At JPMorgan Chase (JPM) Have Changed Its Investment Story",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-risks-jpmorgan-chase-jpm-231808631.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-16T23:18:08+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "analyst"
-      ],
-      "age_hours": 1.12,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "fee3c26844e1eb26",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.",
-      "url": "https://www.barrons.com/articles/spacex-broadcom-nvidia-chips-ai-tech-6daf6161?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-16T22:50:00+00:00",
-      "importance": 64.2,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.58,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "22abce0a478b2684",
-      "symbol": "JPM",
-      "name": "JPMorgan Chase",
-      "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-      "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?siteid=yhoof2&yptr=yahoo",
-      "source": "The Wall Street Journal",
-      "source_tier": 1,
-      "published": "2026-12-16T22:49:00+00:00",
-      "importance": 97.4,
-      "categories": [
-        "analyst",
-        "regulatory_legal",
-        "contract_partnership"
-      ],
-      "age_hours": 1.6,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "0bda338a59a81320",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "Oracle wants to help pay power bills near its new data center",
-      "url": "https://www.thestreet.com/technology/oracle-wants-to-help-pay-power-bills",
-      "source": "TheStreet",
-      "source_tier": 2,
-      "published": "2026-12-16T22:47:00+00:00",
-      "importance": 77.0,
-      "categories": [
-        "data_centers_ai",
-        "capex_expansion"
-      ],
-      "age_hours": 1.63,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "998b89d3ccb37dfa",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
-      "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-16T22:35:56+00:00",
-      "importance": 77.8,
-      "categories": [
-        "contract_partnership",
-        "ownership"
-      ],
-      "age_hours": 1.82,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "5b95b21d19642ddc",
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "title": "Morgan Stanley's latest call puts new spin on Fed outlook",
-      "url": "https://www.thestreet.com/fed/morgan-stanley-latest-call-puts-new-spin-on-the-fed-outlook",
-      "source": "TheStreet",
-      "source_tier": 2,
-      "published": "2026-12-16T22:33:00+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "analyst"
-      ],
-      "age_hours": 1.87,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "e3374aa8b7065a48",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "Oracle’s (ORCL) “AI Gamble” No Longer Needs a Home Run as Q2 Eases Funding Fears",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-ai-gamble-no-223012844.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-16T22:30:12+00:00",
-      "importance": 93.7,
-      "categories": [
-        "earnings_guidance",
-        "capex_expansion"
-      ],
-      "age_hours": 1.91,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "746d1ddf7e3ebbe1",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Jensen Huang and Nvidia face scrutiny over Megaspeed timeline",
-      "url": "https://www.axios.com/2026/12/16/jensen-huang-howard-lutnick-megaspeed#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
-      "source": "axios.com",
-      "source_tier": 1,
-      "published": "2026-12-16T22:21:08+00:00",
-      "importance": 65.8,
-      "categories": [
-        "management"
-      ],
-      "age_hours": 2.07,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "5ae84ee11fb152d2",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbDlFQWRlQ1dRNGkwY3BFY3NkYkVTVnhHU08zdmZDc0hHUDhaX0Rjb2RvbVlTclRSSHV0aHJjRnc5aEZyaHVmX2oxMDJjOVZHS2Z0cGptSWMwc1V3WnNMbkhkS3M4dGRfVjVZdnVrXzcyV1pXRnhpZ0NEM0V1dGdrWTZybEJoLWNsbzRqQzZxRS1lQTl2eDlRZnZQbGtrUEZnT1J0eDFwYVo3ZHE4Z3RlbmpOSzRUc2NTOElLVFd1REJkdGUxbUE?oc=5",
-      "source": "Investing.com South Africa",
-      "source_tier": 2,
-      "published": "2026-12-16T22:15:33+00:00",
-      "importance": 53.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.06,
-      "detected_at": "2026-12-16T22:19:00+00:00"
-    },
-    {
-      "key": "25557b6f448dbbaf",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-      "source": "CNBC",
-      "source_tier": 1,
-      "published": "2026-12-16T22:11:21+00:00",
-      "importance": 79.6,
-      "categories": [
-        "regulatory_legal",
-        "incident"
-      ],
-      "age_hours": 2.23,
-      "detected_at": "2026-12-17T00:25:03+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "aad6320eec57733b",
-      "symbol": "WULF",
-      "name": "TeraWulf",
-      "title": "SEC Form 8-K Material Current Report filed by TeraWulf (Filed:  2026-12-16  AccNo:  0001628280-26-079803  Size:  187 KB\n Item 7.01: Regulation FD)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/0001628280-26-079803-index.htm",
-      "source": "SEC EDGAR 8-K",
-      "source_tier": 1,
-      "published": "2026-12-16T22:06:54+00:00",
-      "importance": 90.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "sec_8k"
-      ],
-      "age_hours": 0.05,
-      "detected_at": "2026-12-16T22:19:00+00:00"
-    },
-    {
-      "key": "08080fa005846d92",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "AVGO: SEC Form 10-K filed by Broadcom Inc.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeUxrX0JtZUZHQmswaGtiVW4ta0wtdG5yMTVwa1p0ZmVfZFV3M3BuSFYwZmtNS2ZOempRaFZGbTk3QWgxOGZISDFiVkNFNE16eTU2WlRlZmlHLXRTVGRHTmJIQ0d0OHQ2dDdrNExmZnVtT0ltVDBnYk5CUmxBRUJYcl9sYy0?oc=5",
-      "source": "Quantisnow",
-      "source_tier": 1,
-      "published": "2026-12-16T22:04:16+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "regulatory_legal"
-      ],
-      "age_hours": 0.25,
-      "detected_at": "2026-12-16T22:19:00+00:00"
     }
   ]
 }

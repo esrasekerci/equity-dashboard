@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-16",
-  "updated_at": "2026-12-16T15:04:55Z",
+  "latest": "2026-12-17",
+  "updated_at": "2026-12-17T10:45:04Z",
   "dates": [
+    {
+      "date": "2026-12-17",
+      "last_bar": "2026-12-16",
+      "n_tickers": 100,
+      "spy_ret_1d": 1.1,
+      "avg_ret_1d": 2.13,
+      "top": [
+        "MU",
+        "QCOM",
+        "CRWV"
+      ]
+    },
     {
       "date": "2026-12-16",
       "last_bar": "2026-12-15",
@@ -16,18 +28,6 @@
     },
     {
       "date": "2026-12-14",
-      "last_bar": "2026-12-11",
-      "n_tickers": 100,
-      "spy_ret_1d": 0.25,
-      "avg_ret_1d": -0.45,
-      "top": [
-        "SHOP",
-        "AVGO",
-        "CVX"
-      ]
-    },
-    {
-      "date": "2026-12-13",
       "last_bar": "2026-12-11",
       "n_tickers": 100,
       "spy_ret_1d": 0.25,
