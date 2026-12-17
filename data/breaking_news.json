@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-17T00:25:03+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-17T02:34:52+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_COIN_2026-12-17_pre-market_surge_t1",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) gains +2.75% to $88.95 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-17T02:34:52+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "f31ef9abd6be44db",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft Flaw Exploited in Cyberattack That Breached DOJ Emergency Alert System, Stole Phone Numbers: Re",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWkdpYng5QnlfWWdUdXFCRFpOcEFnb2xwcFhpalZZaW1ibVI0UzR5cVBsLWZraUtlX3BUSzNOWlNZSzY4SHJ3U1ZkVTdJQTBQNVhuQy1RNGVyVnlOOHVpQUVDckNERkVjNFRERnVsNzlKb1BjcExYYndycUJ2bmNjVVVGbEpkUk9s?oc=5",
+      "source": "Benzinga",
+      "source_tier": 1,
+      "published": "2026-12-17T02:24:04+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 0.18,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "ff5c866bfbb88b52",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave CRWV, Nebius and SanDisk Jump as $4.3 Billion Loan Eases Financing Concerns for Neo Cloud",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTS0tUlE1aVc4d2tORVdjaVpqR3NxRFdJT2NvVFA3N1AwZ1lqc2M0QVhjN1p2bXBNa0NaWjFKUnRxOHBVWm9ma196QzN5S0xCOGZIdVl6YnZZUnpfRkRzazdWYXpROTNiVEo5Q3JBMV9OMmFoQm5US0xCUDJjV3pYN19rZFEwUVViQVdGSVpXeEJWbEZjMVhES2ZKc3h3aVRUcm0wSlYwNDBUSGlKXzg5RkVweFMwNDVqaTVPbnR5VEhjTnhnYTRjTHd1R29fLWtBbWN5OVJ6WQ?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 2,
+      "published": "2026-12-17T02:20:06+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.25,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "35a19dc79ffc8282",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom (AVGO) Stock Fair Value Edges Lower As Analysts Weigh AI Strength And Valuation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdlBqdFExQ05LSHFUNHpqS2tBNFkwdnl5WmR1Q19tNmtldmFNaEFvekg1TUt0NFBNUzQ0YkxadFN5NTU2SDl3SHNJNjdUc3p6aHBqaXdWeVM3SFpPdzQ0NHlnMzFMMzYxNU10Ymxxb2V2TzIxRzJjaVhzSDZYeEd0N2VvQmhvZw?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "source_tier": 2,
+      "published": "2026-12-17T02:11:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.4,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "043dabcfc77b8d7a",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Why Nvidia, AMD, and Micron Are Climbing Again Overnight — and What Wall Street Sees Next",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTUJvc3R5YXB5dXRTTEczWnMzQ1F0eG1lVHJ0UV94TlczTGR3TzVLbG5nZHl5VU5NMmFGVkFDN3pEQWpSbWN5Tm84M0tvLW8zQ1dXNjBTMThGaHVhNEQ0MDU2ajFOTXpmNEV6RVpFVzF3T2xScFljRU93Ym9MTUJBS0NhZUlKSk4zYXpES3NPNGpVY3JFalZpRmozUEhmanBJS3lndUpSNjJVVXRtdTl2akJhakNRUQ?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-17T02:07:06+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.46,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "480f735c58a73bec",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Micron, Apple ink $8.5B deal for US-made memory in 5G modems",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTJtbXdIcGsyRnZ5V2RvUmNvSXJ2WElVUVlPMEQxX2xMZzlfcTQzTkVxSkNYOUNJUTBER2VLZ2dOUjhQR0hoZWotZmRCdW9IcTEydi1UdW5BUWFCR0pZamYxSWxFaTB5cDVpekY2alEtZGs2T1VhcFBncmw0UGlSN1FtSWp4RHhoRXAtTmZwc3hfVzNMMFBvOTd5MUF2TVExVThIalpjNW8yR2Jua2NmSV93SjFQN2Qy?oc=5",
+      "source": "Investing.com India",
+      "source_tier": 2,
+      "published": "2026-12-17T01:50:55+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.73,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "c1117d0b11d6c4c4",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "MOVES-Citigroup set to beef up Asia banking leadership with JPMorgan hire",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaDhhM0hwVk5wenFfY1RJdkJBV011d05jOWhydXExcnFVLXJydkNvQ0N5Q2xUbEx2U1pnbjhIMzdjaWxoNDJDbUxoa0xXUzVvNVF1eEd4OHN4TnpNS3AtWG1VdnFyVnU3Z2dfUUVPejZWQVlJVEtxdlpaOVh1RkwyWEp6SUpuMlgxUS1hd2psaXhzeDdGTkpXdW4wMVo2ckU5czlQdWRvc0FKVlRpU3ZiMmtibVFEd1lsWnhrbExnSVZMNkZX?oc=5",
+      "source": "www.marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-17T01:50:16+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.74,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "7b2b337f9b92ddd6",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet Chief Accounting Officer Acquires Dividend Units",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbi1HT3drWXdWa2ZaVkZDMi1aXzl5Z2ZrN05Oc1hjNW95X0dWdHFmd2VsUzdqbHdYM0MwVWotNE9SQUNzcTVzT09PV2VaS25WUnNxZWVJQzVCZWROOHNtRFBJY0NtTHZrS0pMZXNYc196Q05VMGRVUnk0cnV2VFFRZ29QV1lSQ2VnendKTXNuMnJ2OTZDMTBCaFpRblhWS1JULUdrZVRRLUVrUQ?oc=5",
+      "source": "StockTitan",
+      "source_tier": 2,
+      "published": "2026-12-17T01:41:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.9,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "741d77dbeab4dced",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Form 4 Alphabet Inc Class A: Philipp Schindler (SVP, Chief Business Officer) For: 14 December",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaWR3bmg2eGpveFZpMGFCRDJBRWNWVnBPbWVzYVRxRnlsNjFqb09KSFYxMXBjYWVORHFJMS1OcDYwdVZ1VTRwM1NZUjVDOUdYZ3RDMDZ5bVpYM3NtQ2RYNUZGZnN5WU54ckI5SWx1ZElIOGN3enI4Y2NjZnR6SFZhcVA1blJLelNZRlRpckFaTVZRNzVRTlU0WGhyc21SM3VxZ0ljRE9aYjV4WnhuNkkzXzhXOWllZDNwQmxEdjg2dDFFZHhWaHlNWV9ZSzNyM1dRcl9ubFlRTklEWndfNlVRX3hDdw?oc=5",
+      "source": "Investing.com India",
+      "source_tier": 2,
+      "published": "2026-12-17T01:29:46+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.09,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "81c03c66bdf92906",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-17T01:22:57+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.2,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "7163b172b9a8ca96",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Form 4 Alphabet Inc Class A: Anat Ashkenazi (SVP, Chief Financial Officer) For: 14 December",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWDQ4OXVOSUtSZ3pDbDZNbWFvNzFaME0yR19hRWxsVHY1ejFFcU5mdms1QjVZMnl1SnB6Nlptc0VJeXV1YkZrV1VXRlF4VmpvWVJUZmVNa2piNWYxWjZzX2l6X2dLSFU2OHZCQUp0ZHBsMlluZThMblRCXzJlZ3V4WWJKQ1l2MVpRTDdPWFlsRklLTXAwX0dSYjBKMTFWVVAzY2dhaXpWS01wSjFJYW5LSEI3X0NuUGJTaEJyYXpxRGdZc3l3RmdqSjEtQWNvSFVyWkhkZW0zdjdWdVk1NFcwaQ?oc=5",
+      "source": "Investing.com UK",
+      "source_tier": 2,
+      "published": "2026-12-17T01:16:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.31,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "4af3582ea3086fbf",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Trump says Microsoft, Amazon to join White House AI accord By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQS00SXhTSmE0VmdCR2paZ2VybU5yMnlKVnpUWHlrbGQ1QmdTTW5uTUp1enJ1aTZtZ1MtcHhiTmRtUmRFOFVPX1NsSGkwaWs3bzMzM2JJd0F6dHcxM0V2a2laTzh6RWlLS2tEOGItcy1HUlVadzZJaDM2T29oZks4T2E3czMwdW5Hc2xPUGZjYkZfQzJqNzF1dGVfdHdzZmRsZzhUMVVSR2l5NzFCVjAya2FTbw?oc=5",
+      "source": "Investing.com South Africa",
+      "source_tier": 2,
+      "published": "2026-12-17T01:09:33+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.42,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "b29fd1b403ee93bf",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4MjdIOGF1N2pRaHNlejgwSlZCSmZjLW1EMTlxVnY4MXMtZ0cxZ3FJWkhRakhxRU5XYnQyRDNvX0tHTnVWcTM5emVKMnQ1c3FwREFST09RT2Z6c3ZDNkRmSWg0aFljQ1loNHc?oc=5",
+      "source": "BeInCrypto",
+      "source_tier": 1,
+      "published": "2026-12-17T01:05:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 1.5,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "93d4cb32dba4fe91",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Form 4 Tesla Inc: Xiaotong Zhu (SVP) For: 14 December By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjY5MHR6Qldwa0hUbEZMb1JleHVSV2M4bm91UU1MS29uWmRuZkZ4XzJnWUpXakhMVEdaODBKYmdlTWdSVjA5cG1INURPMERmLUJCRHNiMlk2TGRhNXdTU0pJZ1llVXR0eVM5Q2FlY2pVZHItdFNLejJMcUtEcng1VHZDVGRsMEpTZXVuR0toWU5RWXNkUzh1LUYwWDBzbnE3NzU5YXNHbUszR3hjZldZ?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-17T01:02:14+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.54,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "41d1f4ef82728771",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla SVP Xiaotong Zhu sells $12.0 million in stock By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUlubW4xZlJaN1lpUTFoaHc3Y1pycWNvYzNRX2pJdlN1NWFWRExXSUV5RU9HTk9ReXpVNHpZelF0cVVCaFYxdGZLVWJJZFAzYVU1V2xTY1p1UExRZFJleE1vRFZXeXU5UFlfaEVvaU9NQ0p1VUpUQjFxeTI1YUI4YWw4Ri1pNVRRdHkyYTVMVm5aX3oxYlpUcnlsRjI3bmVEYXJ4Q2trWDk0MjN0Qy1F?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-17T01:00:24+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.57,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "fa8d7af1ee15f62f",
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "title": "Buy Netflix Stock. Its Too Cheap—and Can Gain 80% Over the Next Year.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNVRTNUE0U2RMOUVkcnE5MjI0VkM3ZW94VnNmRjFvLUdSOW9GT2ZzN3BrdC15cV9QVElEUHU4bGNxQkFHZVMwc1pxMVRrOGR1cWphUUdyMkpSRXpYU3J4NWtzR0dvQ1FGWTk1S21XQ2xZQ0pZczBHWTNRN3EtbEdqTkdFeTBlZlBxZDNlVXVDRQ?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2026-12-17T01:00:00+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.58,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "c67f4678165a38c6",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Form 4 Apple Inc For: 16 December By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMXNSY1kwWEx1Nlg4NHBTVl9fTmZQNndLQjBZVDZSbGhQVGpmS212NERkcHhxaXRDWXl3QTJoQmZjSUpXOEljbG5FZ0d6QnNocW5Tc2t0Wldfb2k3d1lEeHVkLVFCbkdjMGJUVVlENDdKMVk4WG1jREtoVEpHS0tXZXJuWWlFVTNJSURQWlVhMXRxTERocW5IQw?oc=5",
+      "source": "Investing.com South Africa",
+      "source_tier": 2,
+      "published": "2026-12-17T00:59:32+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.59,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "4530d666b8b48958",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet CEO Pichai Acquires 154 Dividend Equivalent Units",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT1dXb3ZCM1JDTGUwcWh6VVU4UHhtbVpxQjNSMUlGbE1EZGhCRUs4dHI4TUNldWVGWWZTU2YzeWY3andyeWVtc0t1dGdFeDVSR0I0NHZManZ2MnVTTFpsLVphMHY1dW1GOTRuUDVBSXNlNDd1SDBBOW9rTEpkOUZEazZla2hzdm1EVWRrdGl5bW5QNVotN3ZxM0o5WFc4VWNGVTFPOWJJa1lwUQ?oc=5",
+      "source": "StockTitan",
+      "source_tier": 2,
+      "published": "2026-12-17T00:52:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.71,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "1651a1b4427a07b3",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaEVTdGxhdkRaclQzX3pOV1dsUkRhWXR1Ujl0UmZXdHlocnBwbVhVMHRJd2RqdjYtZDBfSzc0SG5ZSHRvRXQwWmdxYmUwZWZVUDVUYVdyRndBN1R5ZlRZczRfVXVaMU5OOXFQWnVJQnNFVHNEZ2FEay0xc0RISnlvVGQzc21YdzZEY05WTXhFbUZ4QzNGVUVJMkJPNDlwaUFHZEsybkhB?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-17T00:52:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.71,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
+    {
+      "key": "beede7efbcc63539",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord By Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0oxamx3cmw2MG01SzF2enM5MjI0a3pnakQ4RDlRNW5paVkzZmZQOThaWmxSbFlMNGtTVDZUOXpQd1R1NWlZeEN5eGluaDd3eXNBRURHd09LcHA4cExzb3hCY2xfYno1ZFNuMEc5NzZpZUdWY3ZEZXNxVnNoOVEzNC1RUWEyRHAwektLU3VkR216bXVNTU1KZ0FaNmdGZHpwdGlfRDVESzhieTh6MG55cEpXSW5nZ0dDSUpPbFNaVlFFU2xSd2c?oc=5",
+      "source": "Investing.com",
+      "source_tier": 2,
+      "published": "2026-12-17T00:51:25+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.72,
+      "detected_at": "2026-12-17T02:34:52+00:00"
+    },
     {
       "key": "46ee8ad773ee3eb1",
       "symbol": "MU",
@@ -938,24 +1278,6 @@
       "age_hours": 0.01,
       "detected_at": "2026-12-16T18:10:25+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "d957e62973a6968f",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
-      "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-16T18:06:52+00:00",
-      "importance": 98.9,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 0.06,
-      "detected_at": "2026-12-16T18:10:25+00:00",
-      "significance": "CRITICAL"
     },
     {
       "key": "92abaa717cd25025",
