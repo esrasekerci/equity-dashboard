@@ -1,211 +1,313 @@
 {
-  "updated_at": "2026-12-17T19:54:16+00:00",
+  "updated_at": "2026-12-17T23:18:17+00:00",
   "min_importance": 42,
   "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_DDOG_2026-12-17_reg_surge_t3",
-      "symbol": "DDOG",
-      "name": "Datadog",
-      "title": "Datadog (DDOG) gains +8.02% to $201.25",
-      "url": "https://finance.yahoo.com/quote/DDOG",
-      "source": "Live Market Tape",
+      "key": "shock_DELL_2026-12-17_after-hours_drop_t2",
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "title": "Dell Technologies (DELL) drops -5.08% to $332.00 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/DELL",
+      "source": "Live Market Tape (After-Hours)",
       "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
-    },
-    {
-      "key": "shock_AG_2026-12-17_reg_surge_t2",
-      "symbol": "AG",
-      "name": "First Majestic Silver",
-      "title": "First Majestic Silver (AG) gains +6.92% to $11.21",
-      "url": "https://finance.yahoo.com/quote/AG",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
+      "published": "2026-12-17T23:18:17+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
+      "detected_at": "2026-12-17T23:18:17+00:00"
     },
     {
-      "key": "shock_ANET_2026-12-17_reg_surge_t2",
-      "symbol": "ANET",
-      "name": "Arista Networks",
-      "title": "Arista Networks (ANET) gains +6.74% to $217.87",
-      "url": "https://finance.yahoo.com/quote/ANET",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
-    },
-    {
-      "key": "shock_APLD_2026-12-17_reg_surge_t2",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) gains +6.73% to $11.74",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
-    },
-    {
-      "key": "shock_CCJ_2026-12-17_reg_surge_t2",
-      "symbol": "CCJ",
-      "name": "Cameco",
-      "title": "Cameco (CCJ) gains +5.37% to $67.74",
-      "url": "https://finance.yahoo.com/quote/CCJ",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
-    },
-    {
-      "key": "shock_COIN_2026-12-17_reg_surge_t2",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Coinbase Global (COIN) gains +6.82% to $92.47",
-      "url": "https://finance.yahoo.com/quote/COIN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
-    },
-    {
-      "key": "shock_MU_2026-12-17_reg_surge_t2",
+      "key": "shock_MU_2026-12-17_after-hours_drop_t2",
       "symbol": "MU",
       "name": "Micron Technology",
-      "title": "Micron Technology (MU) gains +5.31% to $844.34",
+      "title": "Micron Technology (MU) drops -7.95% to $791.48 (After-Hours)",
       "url": "https://finance.yahoo.com/quote/MU",
-      "source": "Live Market Tape",
+      "source": "Live Market Tape (After-Hours)",
       "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
+      "published": "2026-12-17T23:18:17+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
+      "detected_at": "2026-12-17T23:18:17+00:00"
     },
     {
-      "key": "shock_PLTR_2026-12-17_reg_surge_t2",
-      "symbol": "PLTR",
-      "name": "Palantir Technologies",
-      "title": "Palantir Technologies (PLTR) gains +6.42% to $194.70",
-      "url": "https://finance.yahoo.com/quote/PLTR",
-      "source": "Live Market Tape",
+      "key": "shock_NVDA_2026-12-17_after-hours_drop_t1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA (NVDA) drops -2.23% to $134.70 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "source": "Live Market Tape (After-Hours)",
       "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
+      "detected_at": "2026-12-17T23:18:17+00:00"
     },
     {
-      "key": "shock_VRT_2026-12-17_reg_surge_t2",
-      "symbol": "VRT",
-      "name": "Vertiv Holdings",
-      "title": "Vertiv Holdings (VRT) gains +5.56% to $191.20",
-      "url": "https://finance.yahoo.com/quote/VRT",
-      "source": "Live Market Tape",
+      "key": "shock_TSM_2026-12-17_after-hours_drop_t1",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Semiconductor (TSM) drops -2.82% to $346.99 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/TSM",
+      "source": "Live Market Tape (After-Hours)",
       "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
+      "detected_at": "2026-12-17T23:18:17+00:00"
     },
     {
-      "key": "shock_GOOGL_2026-12-17_reg_surge_t2",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Alphabet (GOOGL) gains +5.24% to $279.95",
-      "url": "https://finance.yahoo.com/quote/GOOGL",
-      "source": "Live Market Tape",
+      "key": "shock_AMAT_2026-12-17_after-hours_drop_t1",
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "title": "Applied Materials (AMAT) drops -3.24% to $316.00 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/AMAT",
+      "source": "Live Market Tape (After-Hours)",
       "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "shock_AMD_2026-12-17_after-hours_drop_t1",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) drops -3.43% to $489.80 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "shock_ARM_2026-12-17_after-hours_drop_t1",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) drops -3.19% to $186.45 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-17_after-hours_drop_t1",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -3.96% to $37.03 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "shock_CRWV_2026-12-17_after-hours_drop_t1",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) drops -3.29% to $49.91 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "shock_IREN_2026-12-17_after-hours_drop_t1",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) drops -2.96% to $12.80 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "shock_KLAC_2026-12-17_after-hours_drop_t1",
+      "symbol": "KLAC",
+      "name": "KLA Corporation",
+      "title": "KLA Corporation (KLAC) drops -2.68% to $147.25 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/KLAC",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "shock_LRCX_2026-12-17_after-hours_drop_t1",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research (LRCX) drops -3.44% to $192.78 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/LRCX",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-17T23:18:17+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "6aa54368b6eaa375",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "source": "CNBC Earnings",
+      "source_tier": 1,
+      "published": "2026-12-17T23:02:24+00:00",
       "importance": 84.0,
       "significance": "CRITICAL",
       "categories": [
-        "market_move"
+        "earnings_guidance"
       ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
+      "age_hours": 0.26,
+      "detected_at": "2026-12-17T23:18:17+00:00"
     },
     {
-      "key": "shock_META_2026-12-17_reg_surge_t2",
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "title": "Meta Platforms (META) gains +4.01% to $705.08",
-      "url": "https://finance.yahoo.com/quote/META",
-      "source": "Live Market Tape",
+      "key": "987fba068d0a9224",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA: Trading Like A Value Stock At 7x Earnings; I'm Aggressively Buying The Fear (Rating Upgrade) (DCA)",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORzV2TVR2bGZmdjhKbDFBRzlXRzJKR19qUk5FelpEUERVbEJsWS1wb0hZdmlEWVZEbEtkNC0zQ1NoSk9tSGdMbi1sTlVMMnRJNVN6WlltdEhPb2t2WWhTMkxSal84NjAyZ21jZEhCNEM4Unl5dFJHam8yYUNyZE1SV3JSVk80MTdxb0RJXzI2RlNQaW83TGo1T21qWVl2cWhHbUpFMWJ0bV9NU2dUNzJnYnhIMVFHZjhiLTZROW1PLWZURHB6REhlQUZ2LVZiVjZUcmF4b29MWS1Na2pxVXNHRXIxX3lDekVYS09fTFU5VDZOeXFfWDlRMEpHX2xiUQ?oc=5",
+      "source": "Seeking Alpha",
       "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
-      "importance": 84.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-17T22:42:10+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
       "categories": [
-        "market_move"
+        "earnings_guidance"
       ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
+      "age_hours": 0.6,
+      "detected_at": "2026-12-17T23:18:17+00:00"
     },
     {
-      "key": "shock_MSFT_2026-12-17_reg_surge_t2",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Microsoft (MSFT) gains +4.21% to $440.07",
-      "url": "https://finance.yahoo.com/quote/MSFT",
-      "source": "Live Market Tape",
+      "key": "c2beb8e927c0062a",
+      "symbol": "MACRO",
+      "name": "MACRO",
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "source": "CNBC Earnings",
       "source_tier": 1,
-      "published": "2026-12-17T19:54:16+00:00",
-      "importance": 84.0,
-      "significance": "CRITICAL",
+      "published": "2026-12-17T22:15:31+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
       "categories": [
-        "market_move"
+        "earnings_guidance"
       ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:54:16+00:00"
+      "age_hours": 1.05,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "9939afcb6dc097d7",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLXNiQXdaR3JwOVNvMEZuYzMwOEVuQXp6R3UybWQzZmtfeVU0a004UWRYYlNEUEZVSnMzNkUxTzNDcEhGRG9ObzF6cTdpRGRxNHc4TXp4QjhBanE3NVRUa25URXJ6M1hwMnFINVlac21Ed2U4eFVZVEV3bUdQdFhUeWJqTU9LM01oNXVYczIzcl9PZzVQTnlUMnRVZnNDckJOcUFKTWV3TkNiNURpM1BXb1h2UVNiQQ?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 1,
+      "published": "2026-12-17T22:06:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.2,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "4e0d9e3ef1333f95",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSm1HaW5GRVNtS25BckNKdG5zRk1xU1hwMzEtYlRlUjc1Qm9Bb2czTEI3WTFTWV9yY3lxQlNLbTA1UzluUURBa1BWTHJHS0Rzb084VXNUVHVHUWFsNDZjLTFPbG9XaTJQbU5lb081NFZuSmtVLTJON25TNWpwQWZCNl9jMkctSS04VDl2ODdFMjV4TGd5bElvY3pGTnVXUDdHcmNVSVRjSzBBdDRKRHVWdm55dlFLZXNtREZUNWtsU2xsUUQ1aHc?oc=5",
+      "source": "MarketWatch",
+      "source_tier": 1,
+      "published": "2026-12-17T21:44:00+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.57,
+      "detected_at": "2026-12-17T23:18:17+00:00"
+    },
+    {
+      "key": "8be155feaae8083e",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "XLY ETF Price Forecast — XLY ($113.33) $117.19 Upside Target on Tesla Bid and Nike Earnings Tonight",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVVMwQnBMUHB6X1hJWGlmMmFUdzlNWTVGbm5hWnVHZlIxOVh2MXJxZ2tuZTJNYVhVdWxIRUh0N2FlTWl3dFc1ZzIyZ1g0YXJnUTlYY3VPR0Z3cWQ0NktqQjVFZGhEWjk0VURNOTBmc2lSM1NNTVRVUzFKcTZDazZNQXI5U2ZjLUVmaUVZZ3hQV2d0SWlma2lVcVpvUkYzOVdsdjkyM0pXbGwwR0RXMS1rcm1xOVd1aTRaNFFwOUYtbw?oc=5",
+      "source": "TradingNEWS",
+      "source_tier": 1,
+      "published": "2026-12-17T21:33:52+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.74,
+      "detected_at": "2026-12-17T23:18:17+00:00"
     },
     {
       "key": "f220a721ed8ba3cd",
