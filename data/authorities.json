@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:15:29+00:00",
+  "updated_at": "2026-12-17T19:50:31+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -185,19 +185,6 @@
     },
     {
       "agency": "FTC",
-      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-      "published": "2026-12-16T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite",
-      "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
-      ],
-      "sector": "antitrust_tech"
-    },
-    {
-      "agency": "FTC",
       "title": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
       "published": "2026-12-16T12:00:00+00:00",
@@ -210,17 +197,17 @@
       "sector": "antitrust_tech"
     },
     {
-      "agency": "DOJ",
-      "title": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
-      "url": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
-      "published": "2026-12-17T12:00:00+00:00",
-      "source": "DOJ Official",
-      "summary": "A former operator of a Minnesota-based money transmitting business pleaded guilty today for conspiring to launder more than $750,000 in drug proceeds on behalf of the Cártel de Jalisco Nueva Generación (CJNG).",
+      "agency": "FTC",
+      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "published": "2026-12-16T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite",
       "categories": [
-        "DOJ Declaration",
-        "antitrust_legal"
+        "FTC Declaration",
+        "antitrust_tech"
       ],
-      "sector": "antitrust_legal"
+      "sector": "antitrust_tech"
     },
     {
       "agency": "NHTSA",
@@ -450,6 +437,19 @@
       "published": "2026-12-17T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
       "summary": "The U.S. Department of Commerce (Commerce) determines that producers/exporters subject to this administrative review made sales of subject merchandise at less than normal value during the period of review (POR), December 1, 2023, through November 30, 2024.",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25714/certain-steel-nails-from-the-socialist-republic-of-vietnam-continuation-of-countervailing-duty-order",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revocation of the countervailing duty (CVD) order on certain steel nails (nails) from the Socialist Republic of Vietnam (Vietnam) would likely lead to the continuation or recurrence of countervailable subsidies, and material injury to an industry in the United Stat",
       "categories": [
         "Sanctions",
         "Notice"
