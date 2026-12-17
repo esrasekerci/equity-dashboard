@@ -1,143 +1,228 @@
 {
-  "updated_at": "2026-12-17T19:50:31+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-17T19:54:16+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_AMD_2026-12-17_reg_surge_t3",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "title": "Advanced Micro Devices (AMD) gains +10.35% to $501.50",
-      "url": "https://finance.yahoo.com/quote/AMD",
+      "key": "shock_DDOG_2026-12-17_reg_surge_t3",
+      "symbol": "DDOG",
+      "name": "Datadog",
+      "title": "Datadog (DDOG) gains +8.02% to $201.25",
+      "url": "https://finance.yahoo.com/quote/DDOG",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T19:50:31+00:00",
+      "published": "2026-12-17T19:54:16+00:00",
       "importance": 95.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:50:31+00:00"
+      "detected_at": "2026-12-17T19:54:16+00:00"
     },
     {
-      "key": "shock_DELL_2026-12-17_reg_surge_t3",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "Dell Technologies (DELL) gains +8.41% to $349.84",
-      "url": "https://finance.yahoo.com/quote/DELL",
+      "key": "shock_AG_2026-12-17_reg_surge_t2",
+      "symbol": "AG",
+      "name": "First Majestic Silver",
+      "title": "First Majestic Silver (AG) gains +6.92% to $11.21",
+      "url": "https://finance.yahoo.com/quote/AG",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T19:50:31+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:50:31+00:00"
-    },
-    {
-      "key": "shock_MRVL_2026-12-17_reg_surge_t3",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "title": "Marvell Technology (MRVL) gains +9.43% to $174.16",
-      "url": "https://finance.yahoo.com/quote/MRVL",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:50:31+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:50:31+00:00"
-    },
-    {
-      "key": "shock_SMCI_2026-12-17_reg_surge_t3",
-      "symbol": "SMCI",
-      "name": "Super Micro Computer",
-      "title": "Super Micro Computer (SMCI) gains +9.18% to $25.16",
-      "url": "https://finance.yahoo.com/quote/SMCI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:50:31+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:50:31+00:00"
-    },
-    {
-      "key": "shock_AVGO_2026-12-17_reg_surge_t3",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Broadcom (AVGO) gains +6.73% to $384.95",
-      "url": "https://finance.yahoo.com/quote/AVGO",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:50:31+00:00",
-      "importance": 94.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:50:31+00:00"
-    },
-    {
-      "key": "shock_TSM_2026-12-17_reg_surge_t3",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "Taiwan Semiconductor (TSM) gains +6.51% to $355.09",
-      "url": "https://finance.yahoo.com/quote/TSM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:50:31+00:00",
-      "importance": 94.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:50:31+00:00"
-    },
-    {
-      "key": "shock_SLV_2026-12-17_reg_surge_t2",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) gains +3.02% to $39.41",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:50:31+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:50:31+00:00"
-    },
-    {
-      "key": "shock_ADI_2026-12-17_reg_surge_t2",
-      "symbol": "ADI",
-      "name": "Analog Devices",
-      "title": "Analog Devices (ADI) gains +5.55% to $358.06",
-      "url": "https://finance.yahoo.com/quote/ADI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-17T19:50:31+00:00",
+      "published": "2026-12-17T19:54:16+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T19:50:31+00:00"
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_ANET_2026-12-17_reg_surge_t2",
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "title": "Arista Networks (ANET) gains +6.74% to $217.87",
+      "url": "https://finance.yahoo.com/quote/ANET",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_APLD_2026-12-17_reg_surge_t2",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) gains +6.73% to $11.74",
+      "url": "https://finance.yahoo.com/quote/APLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_CCJ_2026-12-17_reg_surge_t2",
+      "symbol": "CCJ",
+      "name": "Cameco",
+      "title": "Cameco (CCJ) gains +5.37% to $67.74",
+      "url": "https://finance.yahoo.com/quote/CCJ",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_COIN_2026-12-17_reg_surge_t2",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) gains +6.82% to $92.47",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_MU_2026-12-17_reg_surge_t2",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Technology (MU) gains +5.31% to $844.34",
+      "url": "https://finance.yahoo.com/quote/MU",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_PLTR_2026-12-17_reg_surge_t2",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Palantir Technologies (PLTR) gains +6.42% to $194.70",
+      "url": "https://finance.yahoo.com/quote/PLTR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_VRT_2026-12-17_reg_surge_t2",
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "title": "Vertiv Holdings (VRT) gains +5.56% to $191.20",
+      "url": "https://finance.yahoo.com/quote/VRT",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_GOOGL_2026-12-17_reg_surge_t2",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet (GOOGL) gains +5.24% to $279.95",
+      "url": "https://finance.yahoo.com/quote/GOOGL",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_META_2026-12-17_reg_surge_t2",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta Platforms (META) gains +4.01% to $705.08",
+      "url": "https://finance.yahoo.com/quote/META",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "shock_MSFT_2026-12-17_reg_surge_t2",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) gains +4.21% to $440.07",
+      "url": "https://finance.yahoo.com/quote/MSFT",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T19:54:16+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T19:54:16+00:00"
+    },
+    {
+      "key": "f220a721ed8ba3cd",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1lZVnZoaWQ1dE93SjU5VnNQeDZ6SVBIb2x2VlZuYmpIMHJUdFlBT3R0STJGVkJVZnRIVS1oQ2NaaGc0STlhU3U4UXc3SWYtTlU4N0RhYzdGZWlvbXBTb1RWX0ZLWEhwcnJXdUxTUHkxbDFuYkotbzBDLUhsRml5cEYzLTY1VFZPT2VweHcxZWU4YWVVWlliQUpnekxVWkRYbTF4S0pEdEVQUDNHM1NvY2NwTVNDR2llbldkUG9feklMMjVjbFhtdndEQlNoVkozM2VN?oc=5",
+      "source": "MarketWatch",
+      "source_tier": 1,
+      "published": "2026-12-17T19:42:00+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.2,
+      "detected_at": "2026-12-17T19:54:16+00:00"
     },
     {
       "key": "e75e91532d664245",
@@ -229,25 +314,6 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "ac49c5929f10b488",
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "title": "Momentum Trade Is Over, Be Tactical on Equities, Says Morgan Stanley's Caron",
-      "url": "https://finance.yahoo.com/video/momentum-trade-over-tactical-equities-184750991.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T18:47:50+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 1.04,
-      "detected_at": "2026-12-17T19:50:31+00:00",
-      "significance": "CRITICAL"
-    },
-    {
       "key": "e45230b903e6a9bc",
       "symbol": "KLAC",
       "name": "KLA Corporation",
@@ -263,24 +329,6 @@
         "capex_expansion"
       ],
       "age_hours": 1.66,
-      "detected_at": "2026-12-17T19:50:31+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "ec66de622b8a1c39",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)",
-      "url": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-index.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T18:08:31+00:00",
-      "importance": 96.2,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 1.7,
       "detected_at": "2026-12-17T19:50:31+00:00",
       "significance": "CRITICAL"
     },
@@ -303,23 +351,21 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "2593d2a808a9f9e7",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-rise-5-6-175541932.html?.tsrc=rss",
+      "key": "1718314acab68bca",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher CEO Calls Texas Data Center’s ERCOT Win ‘Extraordinarily Rare’ – CIFR Stock Surges",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNlgwRTQ2ZWk2d2MwSnR4MXFxRk9ONXFvU084cmVIWlcyRTZyMTJEbXYwOGkyeEk1M0RNZ0tST0FmbEN4SGpoaTNxVTlqS2ZCUEVaODNFSnFYM1RvQnhUYUVOOWo2bS1ieUlYVHd2UWMyOUJ3TGUzUmRqOG5UY1NzdEpWcGlUWWJ1T1ZQZ2lld3NKQ0ItZUF3?oc=5",
       "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T17:55:41+00:00",
-      "importance": 97.9,
+      "source_tier": 1,
+      "published": "2026-12-17T17:57:21+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
       "categories": [
-        "earnings_guidance",
-        "contract_partnership",
-        "market_move"
+        "data_centers_ai"
       ],
-      "age_hours": 1.91,
-      "detected_at": "2026-12-17T19:50:31+00:00",
-      "significance": "CRITICAL"
+      "age_hours": 1.95,
+      "detected_at": "2026-12-17T19:54:16+00:00"
     },
     {
       "key": "0edfa7a14d6bd0b4",
@@ -341,22 +387,21 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "3c31c8a6f4d80609",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group Stocks Climb 10.2% as AI Cloud Rally Broadens",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-stocks-climb-10-175423155.html?.tsrc=rss",
+      "key": "1328a4c34520f27a",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkJmSDQzaUtaUmM1QlZqcmJDZi1XWWNyMmVYcTdVaHZGd3FMQnZwQ3VCUWZJdGEyMEhHY3RhOTBpaWczR2x4Tlo0eHpycV80T1pYZ2I4eHBOb1lwS0N1WGo2Tk15eENHUU1yUl9kUEpCXzFXNmFrOWVqY3FSdWtEMFdrcDF4QzNzQkFQc3lLU1ZWcEU?oc=5",
       "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T17:54:23+00:00",
-      "importance": 95.8,
+      "source_tier": 1,
+      "published": "2026-12-17T17:54:20+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
       "categories": [
-        "earnings_guidance",
-        "market_move"
+        "contract_partnership"
       ],
-      "age_hours": 1.94,
-      "detected_at": "2026-12-17T19:50:31+00:00",
-      "significance": "CRITICAL"
+      "age_hours": 2.0,
+      "detected_at": "2026-12-17T19:54:16+00:00"
     },
     {
       "key": "bbf8ec93bdc7e243",
