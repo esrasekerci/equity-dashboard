@@ -1,143 +1,211 @@
 {
-  "updated_at": "2026-12-17T15:15:29+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-17T15:27:12+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_APLD_2026-12-17_reg_surge_t3",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) gains +9.91% to $12.09",
-      "url": "https://finance.yahoo.com/quote/APLD",
+      "key": "shock_NVDA_2026-12-17_reg_surge_t3",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA (NVDA) gains +7.99% to $133.13",
+      "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T15:15:29+00:00",
-      "importance": 95.0,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 94.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T15:15:29+00:00"
+      "detected_at": "2026-12-17T15:27:12+00:00"
     },
     {
-      "key": "shock_ARM_2026-12-17_reg_surge_t3",
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "title": "Arm Holdings (ARM) gains +10.41% to $188.57",
-      "url": "https://finance.yahoo.com/quote/ARM",
+      "key": "shock_QQQ_2026-12-17_reg_surge_t2",
+      "symbol": "QQQ",
+      "name": "QQQ",
+      "title": "QQQ (QQQ) gains +3.20% to $659.37",
+      "url": "https://finance.yahoo.com/quote/QQQ",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T15:15:29+00:00",
-      "importance": 95.0,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 88.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T15:15:29+00:00"
+      "detected_at": "2026-12-17T15:27:12+00:00"
     },
     {
-      "key": "shock_AXTI_2026-12-17_reg_surge_t3",
+      "key": "shock_SPY_2026-12-17_reg_surge_t2",
+      "symbol": "SPY",
+      "name": "SPY",
+      "title": "SPY (SPY) gains +2.33% to $712.34",
+      "url": "https://finance.yahoo.com/quote/SPY",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T15:27:12+00:00"
+    },
+    {
+      "key": "shock_AMAT_2026-12-17_reg_surge_t2",
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "title": "Applied Materials (AMAT) gains +5.68% to $322.23",
+      "url": "https://finance.yahoo.com/quote/AMAT",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T15:27:12+00:00"
+    },
+    {
+      "key": "shock_AMD_2026-12-17_reg_surge_t2",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) gains +7.48% to $488.44",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T15:27:12+00:00"
+    },
+    {
+      "key": "shock_ASML_2026-12-17_reg_surge_t2",
+      "symbol": "ASML",
+      "name": "ASML Holding",
+      "title": "ASML Holding (ASML) gains +5.22% to $1398.91",
+      "url": "https://finance.yahoo.com/quote/ASML",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-17T15:27:12+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-17_reg_surge_t2",
       "symbol": "AXTI",
       "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) gains +8.03% to $38.09",
+      "title": "AXT Inc (AXTI) gains +7.56% to $37.93",
       "url": "https://finance.yahoo.com/quote/AXTI",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T15:15:29+00:00",
-      "importance": 95.0,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T15:15:29+00:00"
+      "detected_at": "2026-12-17T15:27:12+00:00"
     },
     {
-      "key": "shock_CIFR_2026-12-17_reg_surge_t3",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) gains +18.89% to $7.84",
-      "url": "https://finance.yahoo.com/quote/CIFR",
+      "key": "shock_DDOG_2026-12-17_reg_surge_t2",
+      "symbol": "DDOG",
+      "name": "Datadog",
+      "title": "Datadog (DDOG) gains +5.64% to $196.81",
+      "url": "https://finance.yahoo.com/quote/DDOG",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T15:15:29+00:00",
-      "importance": 95.0,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T15:15:29+00:00"
+      "detected_at": "2026-12-17T15:27:12+00:00"
     },
     {
-      "key": "shock_CRWV_2026-12-17_reg_surge_t3",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) gains +9.38% to $51.59",
-      "url": "https://finance.yahoo.com/quote/CRWV",
+      "key": "shock_DELL_2026-12-17_reg_surge_t2",
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "title": "Dell Technologies (DELL) gains +7.29% to $346.24",
+      "url": "https://finance.yahoo.com/quote/DELL",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T15:15:29+00:00",
-      "importance": 95.0,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T15:15:29+00:00"
+      "detected_at": "2026-12-17T15:27:12+00:00"
     },
     {
-      "key": "shock_IREN_2026-12-17_reg_surge_t3",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) gains +11.15% to $13.66",
-      "url": "https://finance.yahoo.com/quote/IREN",
+      "key": "shock_ETN_2026-12-17_reg_surge_t2",
+      "symbol": "ETN",
+      "name": "Eaton Corporation",
+      "title": "Eaton Corporation (ETN) gains +5.29% to $331.91",
+      "url": "https://finance.yahoo.com/quote/ETN",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T15:15:29+00:00",
-      "importance": 95.0,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T15:15:29+00:00"
+      "detected_at": "2026-12-17T15:27:12+00:00"
     },
     {
-      "key": "shock_NBIS_2026-12-17_reg_surge_t3",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group (NBIS) gains +10.78% to $103.47",
-      "url": "https://finance.yahoo.com/quote/NBIS",
+      "key": "shock_GEV_2026-12-17_reg_surge_t2",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "title": "GE Vernova (GEV) gains +6.38% to $816.00",
+      "url": "https://finance.yahoo.com/quote/GEV",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T15:15:29+00:00",
-      "importance": 95.0,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T15:15:29+00:00"
+      "detected_at": "2026-12-17T15:27:12+00:00"
     },
     {
-      "key": "shock_OKLO_2026-12-17_reg_surge_t3",
-      "symbol": "OKLO",
-      "name": "Oklo",
-      "title": "Oklo (OKLO) gains +8.82% to $20.24",
-      "url": "https://finance.yahoo.com/quote/OKLO",
+      "key": "shock_INTC_2026-12-17_reg_surge_t2",
+      "symbol": "INTC",
+      "name": "Intel",
+      "title": "Intel (INTC) gains +6.84% to $57.32",
+      "url": "https://finance.yahoo.com/quote/INTC",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-17T15:15:29+00:00",
-      "importance": 95.0,
+      "published": "2026-12-17T15:27:12+00:00",
+      "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T15:15:29+00:00"
+      "detected_at": "2026-12-17T15:27:12+00:00"
     },
     {
       "key": "9235799f9cceb8bd",
@@ -157,24 +225,6 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "6051356483e8e574",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Stock Market Today: Dow Rallies As Lutnick Testifies; Micron Jumps With Earnings On Tap (Live Coverage)",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-howard-lutnick-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
-      "source": "Investor's Business Daily",
-      "source_tier": 2,
-      "published": "2026-12-17T14:53:06+00:00",
-      "importance": 98.4,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 0.37,
-      "detected_at": "2026-12-17T15:15:29+00:00",
-      "significance": "CRITICAL"
-    },
-    {
       "key": "84b5c3ff5cdf19b9",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -190,24 +240,6 @@
         "capex_expansion"
       ],
       "age_hours": 0.47,
-      "detected_at": "2026-12-17T15:15:29+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "6f8686759bf19f41",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Wolfspeed jumps 32% on $600 million Micron deal, debt relief",
-      "url": "https://finance.yahoo.com/technology/ai/articles/wolfspeed-jumps-32-600-million-144645283.html",
-      "source": "Investing.com",
-      "source_tier": 2,
-      "published": "2026-12-17T14:46:45+00:00",
-      "importance": 98.2,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 0.48,
       "detected_at": "2026-12-17T15:15:29+00:00",
       "significance": "CRITICAL"
     },
@@ -372,40 +404,21 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "c9f5581c8ef83246",
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "title": "Meta Stock Rises as New Muse AI Agent Targets India's 500 Million WhatsApp Users",
-      "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-rises-muse-ai-134422207.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T13:44:22+00:00",
-      "importance": 81.4,
+      "key": "91f17fad76d17031",
+      "symbol": "SNPS",
+      "name": "Synopsys",
+      "title": "SEC Form 8-K Material Current Report filed by Synopsys (Filed:  2026-12-17  AccNo:  0001193125-26-500401  Size:  132 KB\n Item 8.01: Other Events)",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/0001193125-26-500401-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-17T13:30:06+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
       "categories": [
-        "regulatory_legal",
-        "market_move"
+        "sec_8k"
       ],
-      "age_hours": 1.52,
-      "detected_at": "2026-12-17T15:15:29+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "e5c46abf8ad66216",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T13:36:46+00:00",
-      "importance": 96.2,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 1.65,
-      "detected_at": "2026-12-17T15:15:29+00:00",
-      "significance": "CRITICAL"
+      "age_hours": 0.05,
+      "detected_at": "2026-12-17T15:27:12+00:00"
     },
     {
       "key": "9d8d55aa51e3137b",
