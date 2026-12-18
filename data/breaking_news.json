@@ -1,8 +1,77 @@
 {
-  "updated_at": "2026-12-18T08:42:20+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-18T10:13:34+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_SLV_2026-12-18_pre-market_drop_t2",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) drops -2.49% to $38.31 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T10:13:34+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T10:13:34+00:00"
+    },
+    {
+      "key": "shock_GLD_2026-12-18_pre-market_drop_t1",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "SPDR Gold Shares (GLD) drops -1.54% to $333.96 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/GLD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T10:13:34+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T10:13:34+00:00"
+    },
+    {
+      "key": "shock_AG_2026-12-18_pre-market_drop_t1",
+      "symbol": "AG",
+      "name": "First Majestic Silver",
+      "title": "First Majestic Silver (AG) drops -2.79% to $10.82 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AG",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T10:13:34+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T10:13:34+00:00"
+    },
+    {
+      "key": "4bf1fbb89a04d1ef",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5",
+      "source": "Bloomberg",
+      "source_tier": 1,
+      "published": "2026-12-18T09:01:03+00:00",
+      "importance": 100.0,
+      "categories": [
+        "earnings_guidance",
+        "market_move"
+      ],
+      "age_hours": 1.21,
+      "detected_at": "2026-12-18T10:13:34+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "89990ff584a91aa8",
       "symbol": "NVDA",
@@ -621,74 +690,6 @@
       "detected_at": "2026-12-18T02:30:08+00:00"
     },
     {
-      "key": "shock_SLV_2026-12-18_pre-market_drop_t1",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) drops -1.35% to $38.76 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T02:30:08+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T02:30:08+00:00"
-    },
-    {
-      "key": "shock_NVDA_2026-12-18_pre-market_drop_t1",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "NVIDIA (NVDA) drops -2.81% to $133.90 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/NVDA",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T02:30:08+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T02:30:08+00:00"
-    },
-    {
-      "key": "shock_TSM_2026-12-18_pre-market_drop_t1",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "Taiwan Semiconductor (TSM) drops -3.23% to $345.55 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/TSM",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T02:30:08+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T02:30:08+00:00"
-    },
-    {
-      "key": "shock_AMAT_2026-12-18_pre-market_drop_t1",
-      "symbol": "AMAT",
-      "name": "Applied Materials",
-      "title": "Applied Materials (AMAT) drops -3.31% to $315.76 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AMAT",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T02:30:08+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T02:30:08+00:00"
-    },
-    {
       "key": "070158a4576a7840",
       "symbol": "UBER",
       "name": "Uber Technologies",
@@ -1017,200 +1018,6 @@
       ],
       "age_hours": 1.57,
       "detected_at": "2026-12-17T23:18:17+00:00"
-    },
-    {
-      "key": "184f817f03f24256",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron earnings: What they reveal about the AI boom",
-      "url": "https://finance.yahoo.com/video/micron-earnings-what-they-reveal-about-the-ai-boom-213443400.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T21:34:43+00:00",
-      "importance": 99.7,
-      "categories": [
-        "earnings_guidance",
-        "analyst",
-        "management"
-      ],
-      "age_hours": 2.14,
-      "detected_at": "2026-12-17T23:43:24+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "8be155feaae8083e",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "XLY ETF Price Forecast — XLY ($113.33) $117.19 Upside Target on Tesla Bid and Nike Earnings Tonight",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVVMwQnBMUHB6X1hJWGlmMmFUdzlNWTVGbm5hWnVHZlIxOVh2MXJxZ2tuZTJNYVhVdWxIRUh0N2FlTWl3dFc1ZzIyZ1g0YXJnUTlYY3VPR0Z3cWQ0NktqQjVFZGhEWjk0VURNOTBmc2lSM1NNTVRVUzFKcTZDazZNQXI5U2ZjLUVmaUVZZ3hQV2d0SWlma2lVcVpvUkYzOVdsdjkyM0pXbGwwR0RXMS1rcm1xOVd1aTRaNFFwOUYtbw?oc=5",
-      "source": "TradingNEWS",
-      "source_tier": 1,
-      "published": "2026-12-17T21:33:52+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "earnings_guidance"
-      ],
-      "age_hours": 1.74,
-      "detected_at": "2026-12-17T23:18:17+00:00"
-    },
-    {
-      "key": "4ea7ed6a49708144",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-17T21:33:21+00:00",
-      "importance": 63.6,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.17,
-      "detected_at": "2026-12-17T23:43:24+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "dc03f0ec4c45d4a2",
-      "symbol": "AXP",
-      "name": "American Express",
-      "title": "American Express Plans Live Audio Webcast of Fourth-Quarter and Full-Year 2026 Earnings Conference Call",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-plans-live-audio-211500277.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T21:15:00+00:00",
-      "importance": 82.2,
-      "categories": [
-        "earnings_guidance"
-      ],
-      "age_hours": 2.47,
-      "detected_at": "2026-12-17T23:43:24+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "efb7bd9e02cf5b31",
-      "symbol": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "title": "Berkshire (BRK.B) Could Be 2027’s Biggest Rate Hike Winner",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-brk-b-could-2027-210500092.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T21:05:00+00:00",
-      "importance": 86.2,
-      "categories": [
-        "policy_geopolitics",
-        "analyst",
-        "ownership"
-      ],
-      "age_hours": 2.64,
-      "detected_at": "2026-12-17T23:43:24+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "9cf45b3872b62209",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "title": "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html",
-      "source": "Investing.com",
-      "source_tier": 2,
-      "published": "2026-12-17T20:15:28+00:00",
-      "importance": 97.5,
-      "categories": [
-        "earnings_guidance",
-        "analyst"
-      ],
-      "age_hours": 3.47,
-      "detected_at": "2026-12-17T23:43:24+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "0d41ce6c9decb823",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
-      "url": "https://www.cnbc.com/2026/12/17/dollar-general-is-bound-for-a-boost-in-2027-citi-says.html",
-      "source": "CNBC Investing",
-      "source_tier": 1,
-      "published": "2026-12-17T19:50:13+00:00",
-      "importance": 67.6,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 3.89,
-      "detected_at": "2026-12-17T23:43:24+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "f220a721ed8ba3cd",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU1lZVnZoaWQ1dE93SjU5VnNQeDZ6SVBIb2x2VlZuYmpIMHJUdFlBT3R0STJGVkJVZnRIVS1oQ2NaaGc0STlhU3U4UXc3SWYtTlU4N0RhYzdGZWlvbXBTb1RWX0ZLWEhwcnJXdUxTUHkxbDFuYkotbzBDLUhsRml5cEYzLTY1VFZPT2VweHcxZWU4YWVVWlliQUpnekxVWkRYbTF4S0pEdEVQUDNHM1NvY2NwTVNDR2llbldkUG9feklMMjVjbFhtdndEQlNoVkozM2VN?oc=5",
-      "source": "MarketWatch",
-      "source_tier": 1,
-      "published": "2026-12-17T19:42:00+00:00",
-      "importance": 68.0,
-      "significance": "HIGH",
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 0.2,
-      "detected_at": "2026-12-17T19:54:16+00:00"
-    },
-    {
-      "key": "e75e91532d664245",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
-      "url": "https://www.wsj.com/business/autos/tesla-cybercab-crashes-in-austin-suburb-after-taking-evasive-action-4d3b0016?siteid=yhoof2&yptr=yahoo",
-      "source": "The Wall Street Journal",
-      "source_tier": 1,
-      "published": "2026-12-17T19:21:00+00:00",
-      "importance": 65.4,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.49,
-      "detected_at": "2026-12-17T19:50:31+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "cb8aec6f194f8cda",
-      "symbol": "VRT",
-      "name": "Vertiv Holdings",
-      "title": "Vertiv (VRT) Stock Gets Fair Value Trim As Analysts Rework AI Data Center Outlook",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-vrt-stock-gets-fair-191804868.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T19:18:04+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "analyst",
-        "data_centers_ai"
-      ],
-      "age_hours": 0.54,
-      "detected_at": "2026-12-17T19:50:31+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "1a24c433cf0785fd",
-      "symbol": "NOC",
-      "name": "Northrop Grumman",
-      "title": "Northrop Grumman Announces Date for Fourth Quarter and Full Year 2026 Financial Results and Webcast",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-announces-date-fourth-190000019.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-17T19:00:00+00:00",
-      "importance": 84.6,
-      "categories": [
-        "earnings_guidance"
-      ],
-      "age_hours": 0.84,
-      "detected_at": "2026-12-17T19:50:31+00:00",
-      "significance": "CRITICAL"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:41:52+00:00",
+  "updated_at": "2026-12-18T10:13:34+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -65,19 +65,6 @@
         "markets_enforcement"
       ],
       "sector": "markets_enforcement"
-    },
-    {
-      "agency": "Treasury / OFAC",
-      "title": "Notice of OFAC Sanctions Action",
-      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25230/notice-of-ofac-sanctions-action",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source": "Treasury / OFAC",
-      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject ",
-      "categories": [
-        "OFAC Sanctions",
-        "energy"
-      ],
-      "sector": "energy"
     },
     {
       "agency": "Commerce / BIS",
@@ -169,45 +156,6 @@
         "energy"
       ],
       "sector": "energy"
-    },
-    {
-      "agency": "FTC",
-      "title": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
-      "published": "2026-12-16T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "In a 1-1 vote, the Federal Trade Commission closed its investigation of Sysco Corporation’s acquisition of Jetro Restaurant Depot. The proposed deal would combine the nation’s biggest food and restaurant supply distributor with the nation’s biggest cash-and-carry food wholesaler. View Press Release",
-      "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
-      ],
-      "sector": "antitrust_tech"
-    },
-    {
-      "agency": "FTC",
-      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-      "published": "2026-12-16T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite",
-      "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
-      ],
-      "sector": "antitrust_tech"
-    },
-    {
-      "agency": "FTC",
-      "title": "FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
-      "published": "2026-12-17T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "Significant technology and talent transfers can trigger HSR Act reporting requirements The Federal Trade Commission and Department of Justice issued a joint policy statement today on the Hart-Scott-Rodino Act reportability of “reverse acquihires,” which are transactions typically involving an acquisition of a firm’s key talent and technology witho View Press",
-      "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
-      ],
-      "sector": "antitrust_tech"
     },
     {
       "agency": "NHTSA",
@@ -353,12 +301,38 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "US ITC",
-      "title": "Certain Liquid Transfer Devices With an Integral Vial Adapter; Notice of a Commission Determination To Institute a Modification Proceeding",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25735/certain-liquid-transfer-devices-with-an-integral-vial-adapter-notice-of-a-commission-determination",
+      "agency": "Commerce / ITA",
+      "title": "Export Trade Certificate of Review",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25666/export-trade-certificate-of-review",
       "published": "2026-12-17T00:00:00+00:00",
-      "source": "Federal Register (International Trade Commission)",
-      "summary": "Notice is hereby given that the U.S. International Trade Commission (\"Commission\") has determined to institute a modification proceeding to determine whether importation of certain products violates the limited exclusion order and cease and desist order issued in this investigation.",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The Secretary of Commerce, through Economic & Trade Analysis (ETA), International Trade Administration, has received an application for an amended Export Trade Certificate of Review (Certificate). This notice summarizes the proposed amendment and seeks public comments on whether the Certificate should be issued.",
+      "categories": [
+        "Antitrust",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "DOJ",
+      "title": "United States et al v. Cal-Maine Foods, Inc. et al.; Response of the United States to Public Comments on the Proposed Final Judgments",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25663/united-states-et-al-v-cal-maine-foods-inc-et-al-response-of-the-united-states-to-public-comments-on",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "Federal Register (Justice Department, Antitrust Division)",
+      "summary": "",
+      "categories": [
+        "Antitrust",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Certain Non-Refillable Steel Cylinders From India: Final Results of Antidumping Duty Administrative Review; 2023-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25839/certain-non-refillable-steel-cylinders-from-india-final-results-of-antidumping-duty-administrative",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value during the period of review (POR) December 1, 2023, through May 31, 2025.",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -367,11 +341,11 @@
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Welded Stainless Line and Pressure Pipe From the Republic of Türkiye: Preliminary Affirmative Countervailing Duty Determination and Alignment of Final Determination With Final Antidumping Duty Determination",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25728/welded-stainless-line-and-pressure-pipe-from-the-republic-of-trkiye-preliminary-affirmative",
-      "published": "2026-12-17T00:00:00+00:00",
+      "title": "Certain Superabsorbent Polymers From the Republic of Korea: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25837/certain-superabsorbent-polymers-from-the-republic-of-korea-preliminary-results-of-antidumping-duty",
+      "published": "2026-12-18T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies are being provided to producers and exporters welded stainless line and pressure pipe (welded stainless pipe) from the Republic of T[uuml]rkiye (T[uuml]rkiye). The period of investigation is January 1, 2025, through December 31, 2025. Interested parties are invited to comment on this preliminary dete",
+      "summary": "The U.S. Department of Commerce (Commerce) is conducting an administrative review of the antidumping duty (AD) order on certain superabsorbent polymers (SAP) from the Republic of Korea (Korea). The period of review (POR) is December 1, 2024, through November 30, 2025. Commerce preliminarily determines that LG Chem, Ltd. (LGC) did not make sales of subject merchandise at less than normal value (NV)",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -380,11 +354,11 @@
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Welded Stainless Line and Pressure Pipe From India: Preliminary Affirmative Countervailing Duty Determination and Alignment of Final Determination With Final Antidumping Duty Determination",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25727/welded-stainless-line-and-pressure-pipe-from-india-preliminary-affirmative-countervailing-duty",
-      "published": "2026-12-17T00:00:00+00:00",
+      "title": "Certain Aluminum Foil From the Republic of Türkiye: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25835/certain-aluminum-foil-from-the-republic-of-trkiye-amended-final-results-of-antidumping-duty",
+      "published": "2026-12-18T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies are being provided to producers and exporters of welded stainless line and pressure pipe (welded stainless pipe) from India. The period of investigation is January 1, 2025, through December 31, 2025. Interested parties are invited to comment on this preliminary determination.",
+      "summary": "The U.S. Department of Commerce (Commerce) is amending the final results of the administrative review of the antidumping duty (AD) order on certain aluminum foil (aluminum foil) from the Republic of T[uuml]rkiye (T[uuml]rkiye) to correct a ministerial error. The period of review (POR) is November 1, 2023, through October 31, 2024.",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -393,11 +367,11 @@
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Mobile Access Equipment and Subassemblies Thereof From the People's Republic of China: Preliminary Results and Rescission, in Part, of the Countervailing Duty Administrative Review; 2024",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25726/mobile-access-equipment-and-subassemblies-thereof-from-the-peoples-republic-of-china-preliminary",
-      "published": "2026-12-17T00:00:00+00:00",
+      "title": "Strontium Chromate From Austria: Amended Final Results of Antidumping Duty Administrative Review; 2023-2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25834/strontium-chromate-from-austria-amended-final-results-of-antidumping-duty-administrative-review",
+      "published": "2026-12-18T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Zhejiang Dingli Machinery Co., Ltd. (Dingli) and Hunan Sinoboom Intelligent Equipment Co., Ltd. (Sinoboom), producers and exporters of mobile access equipment and subassemblies thereof (MAE) from the People's Republic of China (China). The period of review (POR) is January 1, 2024, t",
+      "summary": "The U.S. Department of Commerce (Commerce) is amending the final results of the administrative review of the antidumping duty (AD) order on strontium chromate from Austria to correct a ministerial error. The period of review (POR) is November 1, 2023, through October 31, 2024.",
       "categories": [
         "Tariffs & trade",
         "Notice"
@@ -405,54 +379,15 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Homeland Security Department, U.S. Citizenship and Immigration Services",
-      "title": "Termination of the Designation of Sudan for Temporary Protected Status",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status",
-      "published": "2026-12-17T00:00:00+00:00",
-      "source": "Federal Register (Homeland Security Department, U.S. Citizenship and Immigration Services)",
-      "summary": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Sudan for Temporary Protected Status. The designation of Sudan was set to expire on October 19, 2026. After reviewing country conditions and consulting with appropriate U.S. Government agencies, the Secretary determined that Sudan no longer ",
+      "agency": "Treasury / OFAC",
+      "title": "Notice of OFAC Sanctions Action",
+      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25813/notice-of-ofac-sanctions-action",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "Federal Register (Treasury Department, Foreign Assets Control Office)",
+      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject to U.S. jurisdiction of these persons ar",
       "categories": [
         "Sanctions",
         "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Welded Line Pipe From the Republic of Korea: Final Results of Antidumping Duty Administrative Review; 2023-2024",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25716/welded-line-pipe-from-the-republic-of-korea-final-results-of-antidumping-duty-administrative-review",
-      "published": "2026-12-17T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) determines that producers/exporters subject to this administrative review made sales of subject merchandise at less than normal value during the period of review (POR), December 1, 2023, through November 30, 2024.",
-      "categories": [
-        "Sanctions",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25714/certain-steel-nails-from-the-socialist-republic-of-vietnam-continuation-of-countervailing-duty-order",
-      "published": "2026-12-17T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revocation of the countervailing duty (CVD) order on certain steel nails (nails) from the Socialist Republic of Vietnam (Vietnam) would likely lead to the continuation or recurrence of countervailable subsidies, and material injury to an industry in the United Stat",
-      "categories": [
-        "Sanctions",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Environmental Protection Agency",
-      "title": "Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard",
-      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona",
-      "published": "2026-12-17T00:00:00+00:00",
-      "source": "Federal Register (Environmental Protection Agency)",
-      "summary": "The U.S. Environmental Protection Agency (EPA) is taking final action to partially approve and partially disapprove a revision to the Arizona State Implementation Plan (SIP) as meeting the requirements of the Clean Air Act (CAA) for the implementation, maintenance, and enforcement of the 2012 fine particulate matter (PM<INF>2.5</INF>) national ambient air quality standard (NAAQS or \"standards\"). T",
-      "categories": [
-        "Sanctions",
-        "Rule"
       ],
       "sector": "macro_policy"
     }

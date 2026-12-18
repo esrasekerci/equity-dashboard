@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-17",
-  "updated_at": "2026-12-17T10:45:04Z",
+  "latest": "2026-12-18",
+  "updated_at": "2026-12-18T10:13:34Z",
   "dates": [
+    {
+      "date": "2026-12-18",
+      "last_bar": "2026-12-17",
+      "n_tickers": 100,
+      "spy_ret_1d": 3.3,
+      "avg_ret_1d": 4.05,
+      "top": [
+        "NVDA",
+        "ARM",
+        "AMD"
+      ]
+    },
     {
       "date": "2026-12-17",
       "last_bar": "2026-12-16",
@@ -24,18 +36,6 @@
         "ORCL",
         "AXP",
         "UBER"
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "last_bar": "2026-12-11",
-      "n_tickers": 100,
-      "spy_ret_1d": 0.25,
-      "avg_ret_1d": -0.45,
-      "top": [
-        "SHOP",
-        "AVGO",
-        "CVX"
       ]
     }
   ]
