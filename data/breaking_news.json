@@ -1,8 +1,280 @@
 {
-  "updated_at": "2026-12-18T13:07:16+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-18T15:22:56+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_CORZ_2026-12-18_reg_surge_t3",
+      "symbol": "CORZ",
+      "name": "Core Scientific",
+      "title": "Core Scientific (CORZ) gains +8.42% to $11.98",
+      "url": "https://finance.yahoo.com/quote/CORZ",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_MU_2026-12-18_reg_drop_t3",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Technology (MU) drops -10.09% to $773.06",
+      "url": "https://finance.yahoo.com/quote/MU",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_SLV_2026-12-18_reg_drop_t2",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) drops -2.38% to $38.36",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_APP_2026-12-18_reg_surge_t2",
+      "symbol": "APP",
+      "name": "AppLovin",
+      "title": "AppLovin (APP) gains +6.67% to $480.12",
+      "url": "https://finance.yahoo.com/quote/APP",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_CRWD_2026-12-18_reg_surge_t2",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "title": "CrowdStrike (CRWD) gains +7.97% to $260.32",
+      "url": "https://finance.yahoo.com/quote/CRWD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_OKLO_2026-12-18_reg_surge_t2",
+      "symbol": "OKLO",
+      "name": "Oklo",
+      "title": "Oklo (OKLO) gains +5.54% to $21.34",
+      "url": "https://finance.yahoo.com/quote/OKLO",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_PANW_2026-12-18_reg_surge_t2",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "title": "Palo Alto Networks (PANW) gains +6.75% to $497.47",
+      "url": "https://finance.yahoo.com/quote/PANW",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_PLTR_2026-12-18_reg_surge_t2",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Palantir Technologies (PLTR) gains +5.22% to $204.97",
+      "url": "https://finance.yahoo.com/quote/PLTR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_GLD_2026-12-18_reg_drop_t1",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "SPDR Gold Shares (GLD) drops -1.75% to $333.24",
+      "url": "https://finance.yahoo.com/quote/GLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_LLY_2026-12-18_reg_drop_t1",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly (LLY) drops -2.25% to $1295.24",
+      "url": "https://finance.yahoo.com/quote/LLY",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_TSLA_2026-12-18_reg_surge_t1",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) gains +3.13% to $387.80",
+      "url": "https://finance.yahoo.com/quote/TSLA",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "shock_AMAT_2026-12-18_reg_drop_t1",
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "title": "Applied Materials (AMAT) drops -4.24% to $312.72",
+      "url": "https://finance.yahoo.com/quote/AMAT",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T15:22:56+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "f590bfc768e9cfdb",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "source": "CNBC Earnings",
+      "source_tier": 1,
+      "published": "2026-12-18T14:54:36+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.47,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "fb23a8b14271ee6e",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Prediction: Microsoft’s AI Business Could Become a Major Earnings Driver by 2027",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2p4NjFPcm9qdVNDb0pPMDFsWjZNU2dZZUh2cTNCbWZUQmdsTTR4Vk5yUmxsSnc4UkZoc3ZqNHZzNGNRNGEzMjJfc2xlOFA3NGNGdFM1bDB1emZVdHF5SVpxZ2MtMHI1QWZnR0FhSG0xbnlPM2c0UXZtVzFXXzc5THBzX0hMT1BOUGc?oc=5",
+      "source": "AOL.com",
+      "source_tier": 1,
+      "published": "2026-12-18T14:47:48+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.59,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "e3d3d25474c97e21",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Underweight Position in Apple (AAPL) Detracts as Stock Rallies on Strong Demand",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORERiS3hMVXBUdVBXWlE3aXcxenhGRWJ3V3ozODJITER5UmQxdUxzMlVhZDNfQjhqcks2aDgxTXVLc25pS0pWQ0lJamw5NURYaVJ0UXYtVmNxVmRfR2tMVkpKWmljd1RWRTNjUWhsN0h3aGFEN2xmMGpQTHY3aTFRbzgzUVF4R1BtR2ZWWmlyZ1VGYlE5N205Rm1zVkFuR1NITjY5NF82ZnM?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-18T14:03:26+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.33,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
+    {
+      "key": "fc48352e7c2bea0a",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQelZaTHNyWlJwQnhXVzFQTnhSNGxOOGtCZ2xoT0JqNmthMXM2b2YyaGdxTk1oNTBZa0M2Zzh2MlVNNHNCUmVpV1B4UENaTUU0dFBvSGdmazZvWlZwV2V1Q2lHSzZWVmJfakg1YjF2cU5JYWQyWDJUU2ZfaF9WYy00QlhpbjJJUkZaRjUyaEdqdF9JSXlMQTZRTjJpQXRWNGFMNWJiUG93?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-18T14:00:00+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.38,
+      "detected_at": "2026-12-18T15:22:56+00:00"
+    },
     {
       "key": "586e0cb8426b5f5d",
       "symbol": "MU",
@@ -39,24 +311,6 @@
       "significance": "NOTABLE"
     },
     {
-      "key": "20a45410e1af37e1",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
-      "source": "Investor's Business Daily",
-      "source_tier": 2,
-      "published": "2026-12-18T12:58:37+00:00",
-      "importance": 98.8,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 0.14,
-      "detected_at": "2026-12-18T13:07:16+00:00",
-      "significance": "CRITICAL"
-    },
-    {
       "key": "8e62a3101149d319",
       "symbol": "MU",
       "name": "Micron Technology",
@@ -72,24 +326,6 @@
       "age_hours": 0.35,
       "detected_at": "2026-12-18T13:07:16+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "e71fcb377bcd7185",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-18T12:32:04+00:00",
-      "importance": 98.0,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 0.59,
-      "detected_at": "2026-12-18T13:07:16+00:00",
-      "significance": "CRITICAL"
     },
     {
       "key": "6a72545f98766e81",
@@ -230,23 +466,6 @@
       "significance": "HIGH"
     },
     {
-      "key": "7f26b2f1cd1643b1",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
-      "url": "https://www.barrons.com/articles/microsoft-stock-palo-alto-crowdstrike-ai-selling-7b9b92f7?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-18T12:01:00+00:00",
-      "importance": 73.4,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 1.1,
-      "detected_at": "2026-12-18T13:07:16+00:00",
-      "significance": "HIGH"
-    },
-    {
       "key": "c7b8992bfe44791c",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -316,23 +535,6 @@
       "significance": "NOTABLE"
     },
     {
-      "key": "52e475100695f562",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Social Buzz: Wallstreetbets Stocks Mostly Declining Premarket Friday; Micron Technology, Sandisk to Open Lower",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114438493.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-18T11:44:38+00:00",
-      "importance": 62.3,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 1.38,
-      "detected_at": "2026-12-18T13:07:16+00:00",
-      "significance": "HIGH"
-    },
-    {
       "key": "f251b157e296f8c1",
       "symbol": "JPM",
       "name": "JPMorgan Chase",
@@ -348,24 +550,6 @@
       "age_hours": 1.62,
       "detected_at": "2026-12-18T13:07:16+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "8aaae92967e2c731",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron earnings test tech-fueled stock market rally",
-      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
-      "source": "CNBC Tech",
-      "source_tier": 1,
-      "published": "2026-12-18T11:14:04+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 1.89,
-      "detected_at": "2026-12-18T13:07:16+00:00",
-      "significance": "CRITICAL"
     },
     {
       "key": "ae52cac23e45ee8c",
@@ -385,57 +569,6 @@
       "significance": "NOTABLE"
     },
     {
-      "key": "shock_SLV_2026-12-18_pre-market_drop_t2",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) drops -2.49% to $38.31 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T10:13:34+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T10:13:34+00:00"
-    },
-    {
-      "key": "shock_GLD_2026-12-18_pre-market_drop_t1",
-      "symbol": "GLD",
-      "name": "SPDR Gold Shares",
-      "title": "SPDR Gold Shares (GLD) drops -1.54% to $333.96 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/GLD",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T10:13:34+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T10:13:34+00:00"
-    },
-    {
-      "key": "shock_AG_2026-12-18_pre-market_drop_t1",
-      "symbol": "AG",
-      "name": "First Majestic Silver",
-      "title": "First Majestic Silver (AG) drops -2.79% to $10.82 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AG",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T10:13:34+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T10:13:34+00:00"
-    },
-    {
       "key": "63a889071995fdef",
       "symbol": "JPM",
       "name": "JPMorgan Chase",
@@ -451,24 +584,6 @@
       "age_hours": 3.7,
       "detected_at": "2026-12-18T13:07:16+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "4bf1fbb89a04d1ef",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5",
-      "source": "Bloomberg",
-      "source_tier": 1,
-      "published": "2026-12-18T09:01:03+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 1.21,
-      "detected_at": "2026-12-18T10:13:34+00:00",
-      "significance": "CRITICAL"
     },
     {
       "key": "72abef9f15305613",
@@ -760,74 +875,6 @@
       "detected_at": "2026-12-18T08:42:20+00:00"
     },
     {
-      "key": "shock_DELL_2026-12-18_pre-market_drop_t2",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "Dell Technologies (DELL) drops -5.37% to $330.99 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/DELL",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T05:41:52+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T05:41:52+00:00"
-    },
-    {
-      "key": "shock_KLAC_2026-12-18_pre-market_drop_t1",
-      "symbol": "KLAC",
-      "name": "KLA Corporation",
-      "title": "KLA Corporation (KLAC) drops -3.07% to $146.65 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/KLAC",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T05:41:52+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T05:41:52+00:00"
-    },
-    {
-      "key": "shock_OKLO_2026-12-18_pre-market_drop_t1",
-      "symbol": "OKLO",
-      "name": "Oklo",
-      "title": "Oklo (OKLO) drops -3.12% to $19.59 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/OKLO",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T05:41:52+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T05:41:52+00:00"
-    },
-    {
-      "key": "shock_WULF_2026-12-18_pre-market_drop_t1",
-      "symbol": "WULF",
-      "name": "TeraWulf",
-      "title": "TeraWulf (WULF) drops -2.81% to $10.02 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/WULF",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-18T05:41:52+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T05:41:52+00:00"
-    },
-    {
       "key": "c007badf62ffe120",
       "symbol": "AXP",
       "name": "American Express",
@@ -979,60 +1026,6 @@
         "ownership"
       ],
       "age_hours": 1.41,
-      "detected_at": "2026-12-18T05:41:52+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "4ceffad589e3deda",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
-      "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures-fall%2C.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-18T04:05:05+00:00",
-      "importance": 96.3,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 1.61,
-      "detected_at": "2026-12-18T05:41:52+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "c220af611caa5949",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Economy",
-      "source_tier": 1,
-      "published": "2026-12-18T03:58:03+00:00",
-      "importance": 61.0,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 1.73,
-      "detected_at": "2026-12-18T05:41:52+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "fa1e1632d6c7523f",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron Stock Slides Nearly 7% Overnight: Sanjay Mehrotra Calls Memory Market ‘Totally Undersupplied’ Through 2028",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-slides-nearly-7-034104969.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-18T03:41:04+00:00",
-      "importance": 99.9,
-      "categories": [
-        "earnings_guidance",
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 2.01,
       "detected_at": "2026-12-18T05:41:52+00:00",
       "significance": "CRITICAL"
     }
