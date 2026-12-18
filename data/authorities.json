@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-18T13:07:16+00:00",
+  "updated_at": "2026-12-18T18:14:45+00:00",
   "items": [
-    {
-      "agency": "SEC",
-      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
-      "published": "2026-12-11T16:18:00+00:00",
-      "source": "SEC Official",
-      "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
-      "categories": [
-        "SEC Declaration",
-        "markets_enforcement"
-      ],
-      "sector": "markets_enforcement"
-    },
     {
       "agency": "SEC",
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
@@ -60,6 +47,19 @@
       "published": "2026-12-16T14:30:24+00:00",
       "source": "SEC Official",
       "summary": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
+      "categories": [
+        "SEC Declaration",
+        "markets_enforcement"
+      ],
+      "sector": "markets_enforcement"
+    },
+    {
+      "agency": "SEC",
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "published": "2026-12-18T13:50:00+00:00",
+      "source": "SEC Official",
+      "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
       "categories": [
         "SEC Declaration",
         "markets_enforcement"
@@ -195,6 +195,19 @@
         "antitrust_tech"
       ],
       "sector": "antitrust_tech"
+    },
+    {
+      "agency": "DOJ",
+      "title": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
+      "url": "https://www.justice.gov/usao-mn/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+      "published": "2026-12-18T12:00:00+00:00",
+      "source": "DOJ Official",
+      "summary": "",
+      "categories": [
+        "DOJ Declaration",
+        "antitrust_legal"
+      ],
+      "sector": "antitrust_legal"
     },
     {
       "agency": "NHTSA",
