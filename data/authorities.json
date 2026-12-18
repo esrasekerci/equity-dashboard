@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:43:24+00:00",
+  "updated_at": "2026-12-18T05:41:52+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -172,11 +172,11 @@
     },
     {
       "agency": "FTC",
-      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
-      "published": "2026-12-03T12:00:00+00:00",
+      "title": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
+      "published": "2026-12-16T12:00:00+00:00",
       "source": "FTC Official",
-      "summary": "Lawsuit would prevent top players in uniform rental and laundry services market from combining, resulting in higher prices, poorer service The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, rais",
+      "summary": "In a 1-1 vote, the Federal Trade Commission closed its investigation of Sysco Corporation’s acquisition of Jetro Restaurant Depot. The proposed deal would combine the nation’s biggest food and restaurant supply distributor with the nation’s biggest cash-and-carry food wholesaler. View Press Release",
       "categories": [
         "FTC Declaration",
         "antitrust_tech"
@@ -190,19 +190,6 @@
       "published": "2026-12-16T12:00:00+00:00",
       "source": "FTC Official",
       "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite",
-      "categories": [
-        "FTC Declaration",
-        "antitrust_tech"
-      ],
-      "sector": "antitrust_tech"
-    },
-    {
-      "agency": "FTC",
-      "title": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
-      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
-      "published": "2026-12-16T12:00:00+00:00",
-      "source": "FTC Official",
-      "summary": "In a 1-1 vote, the Federal Trade Commission closed its investigation of Sysco Corporation’s acquisition of Jetro Restaurant Depot. The proposed deal would combine the nation’s biggest food and restaurant supply distributor with the nation’s biggest cash-and-carry food wholesaler. View Press Release",
       "categories": [
         "FTC Declaration",
         "antitrust_tech"
@@ -226,7 +213,7 @@
       "agency": "NHTSA",
       "title": "NHTSA Recall 25V359000 (Tesla Model Y): VISIBILITY:WINDSHIELD WIPER/WASHER:LINKAGES",
       "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V359000",
-      "published": "2026-12-17T00:00:00+00:00",
+      "published": "2026-12-18T00:00:00+00:00",
       "source": "NHTSA Official",
       "summary": "30/05/2025: Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. The hose connector may block the windshield washer nozzles, preventing washer fluid from reaching the windshield. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 104, \"Windshield Wiping and Washing Systems.\"",
       "categories": [
@@ -239,7 +226,7 @@
       "agency": "NHTSA",
       "title": "NHTSA Recall 25V410000 (Tesla Model Y): SEATS:CRITICAL FASTENERS",
       "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V410000",
-      "published": "2026-12-17T00:00:00+00:00",
+      "published": "2026-12-18T00:00:00+00:00",
       "source": "NHTSA Official",
       "summary": "18/06/2025: Tesla, Inc. (Tesla) is recalling certain 2026 Model 3 and Model Y vehicles. The fasteners attaching the seat back to the seat bottom may have been improperly tightened.",
       "categories": [
@@ -252,7 +239,7 @@
       "agency": "NHTSA",
       "title": "NHTSA Recall 25V490000 (Tesla Model Y): ELECTRICAL SYSTEM:HORN",
       "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V490000",
-      "published": "2026-12-17T00:00:00+00:00",
+      "published": "2026-12-18T00:00:00+00:00",
       "source": "NHTSA Official",
       "summary": "28/07/2025: Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. The ring terminal of the horn ground wire may be improperly secured, allowing the circuit to open and preventing the horn from sounding.",
       "categories": [
@@ -299,19 +286,6 @@
         "power_utilities"
       ],
       "sector": "power_utilities"
-    },
-    {
-      "agency": "Trade Representative, Office of United States",
-      "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
-      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
-      "published": "2026-12-03T00:00:00+00:00",
-      "source": "Federal Register (Trade Representative, Office of United States)",
-      "summary": "The United States Trade Representative (Trade Representative) has determined that Taiwan's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represen",
-      "categories": [
-        "Export controls",
-        "Notice"
-      ],
-      "sector": "macro_policy"
     },
     {
       "agency": "Commerce / BIS",
@@ -453,6 +427,32 @@
       "categories": [
         "Sanctions",
         "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Certain Steel Nails From the Socialist Republic of Vietnam: Continuation of Countervailing Duty Order",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25714/certain-steel-nails-from-the-socialist-republic-of-vietnam-continuation-of-countervailing-duty-order",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "As a result of the determinations by the U.S. Department of Commerce (Commerce) and the U.S. International Trade Commission (ITC) that revocation of the countervailing duty (CVD) order on certain steel nails (nails) from the Socialist Republic of Vietnam (Vietnam) would likely lead to the continuation or recurrence of countervailable subsidies, and material injury to an industry in the United Stat",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Environmental Protection Agency",
+      "title": "Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard",
+      "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona",
+      "published": "2026-12-17T00:00:00+00:00",
+      "source": "Federal Register (Environmental Protection Agency)",
+      "summary": "The U.S. Environmental Protection Agency (EPA) is taking final action to partially approve and partially disapprove a revision to the Arizona State Implementation Plan (SIP) as meeting the requirements of the Clean Air Act (CAA) for the implementation, maintenance, and enforcement of the 2012 fine particulate matter (PM<INF>2.5</INF>) national ambient air quality standard (NAAQS or \"standards\"). T",
+      "categories": [
+        "Sanctions",
+        "Rule"
       ],
       "sector": "macro_policy"
     }
