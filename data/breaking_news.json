@@ -1,161 +1,313 @@
 {
-  "updated_at": "2026-12-18T18:14:45+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-18T19:55:11+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_CORZ_2026-12-18_reg_surge_t2",
-      "symbol": "CORZ",
-      "name": "Core Scientific",
-      "title": "Core Scientific (CORZ) gains +7.78% to $11.91",
-      "url": "https://finance.yahoo.com/quote/CORZ",
+      "key": "shock_APP_2026-12-18_reg_surge_t3",
+      "symbol": "APP",
+      "name": "AppLovin",
+      "title": "AppLovin (APP) gains +8.29% to $487.41",
+      "url": "https://finance.yahoo.com/quote/APP",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-18T18:14:45+00:00",
-      "importance": 85.0,
+      "published": "2026-12-18T19:55:11+00:00",
+      "importance": 95.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-18T18:14:45+00:00"
+      "detected_at": "2026-12-18T19:55:11+00:00"
     },
     {
-      "key": "shock_CRWV_2026-12-18_reg_surge_t2",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) gains +5.75% to $54.58",
-      "url": "https://finance.yahoo.com/quote/CRWV",
+      "key": "shock_QQQ_2026-12-18_reg_surge_t1",
+      "symbol": "QQQ",
+      "name": "QQQ",
+      "title": "QQQ (QQQ) gains +1.37% to $676.55",
+      "url": "https://finance.yahoo.com/quote/QQQ",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-18T18:14:45+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T18:14:45+00:00"
-    },
-    {
-      "key": "shock_MU_2026-12-18_reg_drop_t2",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron Technology (MU) drops -6.93% to $800.19",
-      "url": "https://finance.yahoo.com/quote/MU",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-18T18:14:45+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T18:14:45+00:00"
-    },
-    {
-      "key": "shock_WULF_2026-12-18_reg_surge_t2",
-      "symbol": "WULF",
-      "name": "TeraWulf",
-      "title": "TeraWulf (WULF) gains +6.16% to $10.95",
-      "url": "https://finance.yahoo.com/quote/WULF",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-18T18:14:45+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T18:14:45+00:00"
-    },
-    {
-      "key": "shock_SLV_2026-12-18_reg_drop_t1",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) drops -1.29% to $38.78",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-18T18:14:45+00:00",
+      "published": "2026-12-18T19:55:11+00:00",
       "importance": 70.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-18T18:14:45+00:00"
+      "detected_at": "2026-12-18T19:55:11+00:00"
     },
     {
-      "key": "shock_AAPL_2026-12-18_reg_surge_t1",
-      "symbol": "AAPL",
-      "name": "Apple",
-      "title": "Apple (AAPL) gains +2.54% to $337.07",
-      "url": "https://finance.yahoo.com/quote/AAPL",
+      "key": "shock_SPY_2026-12-18_reg_surge_t1",
+      "symbol": "SPY",
+      "name": "SPY",
+      "title": "SPY (SPY) gains +1.43% to $727.02",
+      "url": "https://finance.yahoo.com/quote/SPY",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-18T18:14:45+00:00",
+      "published": "2026-12-18T19:55:11+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "shock_MSFT_2026-12-18_reg_surge_t1",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) gains +3.07% to $452.70",
+      "url": "https://finance.yahoo.com/quote/MSFT",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T19:55:11+00:00",
       "importance": 66.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-18T18:14:45+00:00"
+      "detected_at": "2026-12-18T19:55:11+00:00"
     },
     {
-      "key": "shock_AMZN_2026-12-18_reg_surge_t1",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Amazon (AMZN) gains +2.46% to $265.81",
-      "url": "https://finance.yahoo.com/quote/AMZN",
+      "key": "shock_AG_2026-12-18_reg_surge_t1",
+      "symbol": "AG",
+      "name": "First Majestic Silver",
+      "title": "First Majestic Silver (AG) gains +3.32% to $11.50",
+      "url": "https://finance.yahoo.com/quote/AG",
       "source": "Live Market Tape",
       "source_tier": 1,
-      "published": "2026-12-18T18:14:45+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-18T18:14:45+00:00"
-    },
-    {
-      "key": "shock_APLD_2026-12-18_reg_surge_t1",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) gains +3.43% to $11.98",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-18T18:14:45+00:00",
+      "published": "2026-12-18T19:55:11+00:00",
       "importance": 64.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-18T18:14:45+00:00"
+      "detected_at": "2026-12-18T19:55:11+00:00"
     },
     {
-      "key": "fb9c223489dea88d",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Citi Cuts Microsoft Stock Target to $650 but Remains Bullish",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-stock-target-180901143.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-18T18:09:01+00:00",
-      "importance": 85.7,
+      "key": "shock_ANET_2026-12-18_reg_surge_t1",
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "title": "Arista Networks (ANET) gains +3.29% to $226.90",
+      "url": "https://finance.yahoo.com/quote/ANET",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T19:55:11+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
       "categories": [
-        "analyst",
         "market_move"
       ],
-      "age_hours": 0.1,
-      "detected_at": "2026-12-18T18:14:45+00:00",
-      "significance": "CRITICAL"
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-18_reg_surge_t1",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) gains +3.24% to $39.81",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T19:55:11+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "shock_IREN_2026-12-18_reg_surge_t1",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) gains +3.45% to $13.65",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T19:55:11+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "shock_OKLO_2026-12-18_reg_surge_t1",
+      "symbol": "OKLO",
+      "name": "Oklo",
+      "title": "Oklo (OKLO) gains +4.89% to $21.21",
+      "url": "https://finance.yahoo.com/quote/OKLO",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T19:55:11+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "shock_PANW_2026-12-18_reg_surge_t1",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "title": "Palo Alto Networks (PANW) gains +4.85% to $488.60",
+      "url": "https://finance.yahoo.com/quote/PANW",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T19:55:11+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "shock_PLTR_2026-12-18_reg_surge_t1",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Palantir Technologies (PLTR) gains +4.59% to $203.74",
+      "url": "https://finance.yahoo.com/quote/PLTR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T19:55:11+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "shock_SNOW_2026-12-18_reg_surge_t1",
+      "symbol": "SNOW",
+      "name": "Snowflake",
+      "title": "Snowflake (SNOW) gains +3.85% to $296.02",
+      "url": "https://finance.yahoo.com/quote/SNOW",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-18T19:55:11+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "b1840c00f9ceda27",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia’s (NVDA) Board of Directors Tells Congress It Had No Choice But to Rehire Jensen Huang as CEO",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemtFdkY0STdwMS1oRzA3WVNiZ1lsbEtpd3MxVV9lcTRtdWVhaUg1ci14LVBOeHZlSXh6N3lkdWhqN1lRaFk1MEZhc2VyU2dBWkZzS29VY3JUNTlPa2Q1NDhDUXNmbEJaeDRxWkJobVBuNDZ1MXdLdHd6WmIxNjJPakNqdm9XSFVvdWJNeUFhNERfbkZ5eERrU3hxVFAycGdhMnlPLUVLOXNpRDZNYnVicnVhWGxwUFA1LWtiMnppRjlXS3VwQmc?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-18T19:08:52+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.77,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "77bdfdfaca5e76d9",
+      "symbol": "CAT",
+      "name": "Caterpillar",
+      "title": "SEC Form 8-K Material Current Report filed by Caterpillar (Filed:  2026-12-18  AccNo:  0001104659-26-139046  Size:  837 KB\n Item 8.01: Other Events)",
+      "url": "https://www.sec.gov/Archives/edgar/data/764764/000110465926139046/0001104659-26-139046-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-18T18:55:54+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "6a80f0e430f1a031",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030.",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNU0pZLXZUOVp4dTJVdVA3dWQ0ck05WllMQVVWSG1QcEt3ZnZ5d1Vfc2RYYmJZMWdMUjU2QnZCWnZhdTl0bUlFY0pxbktmM0VEUEtGQzNwRndlYWRmYWRtTENoSFFUXzhua1JCOVZhTUVtR1c0ZmhFMHU4bUVJUnJOalYzdDdfdmFESEdmdnd1S055SEhWUjVMQVZlR0hhOTM0ZXNRZ2VNNGRjQjNVcy1uX1QwTF9Ibmd2OHZ5QnhOdDNEQXVZdEZxQnA0dUVmYXlBM3pvWFZia1h6YzJjb2ZYakJEdVVwM1VlcWJoeDNmeGZZejJkMkg2ajN1SDU2UVhMb3hVR29nSGUtQXZfSWprc2N6ODYxdTJwMmc?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 1,
+      "published": "2026-12-18T18:27:38+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.46,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "69a41d20346c5d04",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom CEO Delivers Fresh Challenge to Nvidia as Custom AI Chips Gain Ground",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWHpxMEVHb3Q2Y0ZiTEN2QlhKNHBCV0xUQ3pURXJBMkNyN1RLamxlVDlNQnB3NzVCcDFHeFBSUUp5UTk4NnJTNjNXMmlMWmtTN3Q0MFBKQWRpRXA4RFZaY3NHNEl0cExoSld3M1RrbnpjRm5WZ0tobGtzR041M1VrVVF6UzNSa29QWVB1cTJiVV9uR3d1alpnWWlHc3otbUltT25MM0RTUndoNC1laVF0WGt4b1ZHcVZVZGZCRzFLZDBTWlExeVNtcVFISWxLZ0t3OGtveA?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-18T18:16:56+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.64,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "234a2c46cda09a0a",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSDFBT3NZSnR0WHVMcHhyM2treXhmXzNkMGlZYlh0TjY5N2ZIMllBRTNVZGpaa0cyYkN4eDQyWHNlbTAzcnNKUXNYMWo3Wng2OERqdlZNUmIxR3lPZ3FVT2lkQjJqUUh5b3JJcUp1bW5PeUg1S3YxUW1kZVJJbkNwT2hFd0JvVXFZYUFVOTVFZGVDVVp0aThkMFFqT0JuVzhWUkdneTlIZy1hY1MzdzZXdWpwdUhyNEQ5c0ZSbVozemNaZHg1Q0U3SlRwU2s2R1Z6empRUWpxZTFCMGFLQmFncDdobGhhTkgtWlRNYw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-18T18:13:07+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.7,
+      "detected_at": "2026-12-18T19:55:11+00:00"
+    },
+    {
+      "key": "9d897f90889d5301",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ2hSVmFHQ1VSaGxPZnEtZUJMekZHUEtnVVZSQ3JyVjRWdVlFblpyXzVIclB3QUdLaFN2MTFUQXdSaHR1T1NEeEh6UEhrUUdnaFNZX3Q4VlBKS3RfVGctVUlGRmVFSTNjc1JsbjhNNDFFZGI0enEtNFJsc000V1h6Z25DTFBHUGE0aFoxMDFaR3dSVEpfOVE?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-18T18:09:33+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.76,
+      "detected_at": "2026-12-18T19:55:11+00:00"
     },
     {
       "key": "a588f9e146a686d1",
@@ -173,6 +325,23 @@
       "age_hours": 0.1,
       "detected_at": "2026-12-18T18:14:45+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "c7ea20806b4fa5bb",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research Stocks Fall 2.42% as Micron Trims Its First-Half Capex Plan",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFpUVVlVSkpodnYwOW9ReUg3VDhjaHQtQURZa2JMQXR4X1E2WTd2T2NOY0Z1Y0NJcERkZnZHaFFZWTB6R005OGdDc1lNSTNEZmt1bnNOVzdVelV4eEdMQ183Xy1uWlJEQS1Lb0lvTHJ6VncyRG9rTXdYOGNuMEVWTVZJdnRjSWIxeC1KWGMxN2Q2Y1VyV2M5bGdYRTdXeE40RmlOZGJCdkVhQ0pMUlhiMWRmYXBRbEFEUUh5aVJ2UlNVZ0tPempTNkJLWQ?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-18T18:06:58+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.8,
+      "detected_at": "2026-12-18T19:55:11+00:00"
     },
     {
       "key": "f45fa0b313e86b57",
@@ -194,41 +363,21 @@
       "significance": "CRITICAL"
     },
     {
-      "key": "08bae417c0b6d90b",
-      "symbol": "PANW",
-      "name": "Palo Alto Networks",
-      "title": "Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html?.tsrc=rss",
-      "source": "Yahoo Finance",
+      "key": "5d00a170f79d5c25",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "U.S. Commerce Secretary Howard Lutnick Didn't Drop a 'Smoking Gun' on Nvidia CEO Jensen Huang, But One Still Could Be Coming",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPazEzMTUwR0dXVjJ4T3l0bVk5TVFvb1hOS09BVHdDNDN5dlNFbUJGQTNpU2dLMVpMRWM4RVNVQnBrdXoyakF4X2M2Y2swcG9zZEducDNiRHpJR25kSWVwY0lZZTZWaWlvOHAtTFRPT3l2dC0zX19ScGxtVlpTODd4UTNzd2gxcWNfQjFvc1ppSENyV0Z5UmI1cEJ0QXRPOUZSenNwcU5QalQ5Yml2VUw4V3RzVUd3WVJjcVhPNnV0a2EzbzRnSWFyLUl1MFBINUlJT0JhQmVGUm56bkladE5EN1k3SmZfb3dKbmIyQ3JZaVg4ZE5peW0xOWNsR09hSS1OR3lkN2dhc0ZES2pxTEQzUG1VNXFPY2pqLVI0eFpHOW1nN3R4V1U4UVdmUFRWV0Nu?oc=5",
+      "source": "The Globe and Mail",
       "source_tier": 2,
-      "published": "2026-12-18T17:58:03+00:00",
-      "importance": 85.4,
+      "published": "2026-12-18T18:05:04+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
       "categories": [
-        "analyst",
-        "market_move"
+        "contract_partnership"
       ],
-      "age_hours": 0.28,
-      "detected_at": "2026-12-18T18:14:45+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "1e16c429764c2884",
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "title": "Zscaler Stocks Jump 8.63%, Tracking CrowdStrike Under Their Merger Deal",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zscaler-stocks-jump-8-63-175647295.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-18T17:56:47+00:00",
-      "importance": 89.7,
-      "categories": [
-        "m_and_a",
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 0.3,
-      "detected_at": "2026-12-18T18:14:45+00:00",
-      "significance": "CRITICAL"
+      "age_hours": 1.84,
+      "detected_at": "2026-12-18T19:55:11+00:00"
     },
     {
       "key": "1fdb4945a2500d2f",
@@ -354,24 +503,6 @@
       "age_hours": 1.65,
       "detected_at": "2026-12-18T18:14:45+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "19d0066b5d8cc3a2",
-      "symbol": "UBER",
-      "name": "Uber Technologies",
-      "title": "Olive Garden’s Comeback Keeps the Darden Stock Rally Going",
-      "url": "https://www.barrons.com/articles/darden-restaurants-earnings-stock-price-00c01c74?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "source_tier": 1,
-      "published": "2026-12-18T16:35:00+00:00",
-      "importance": 81.2,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 1.66,
-      "detected_at": "2026-12-18T18:14:45+00:00",
-      "significance": "CRITICAL"
     },
     {
       "key": "8c9c487046934fed",
