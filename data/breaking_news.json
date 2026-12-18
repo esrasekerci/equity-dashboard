@@ -1,143 +1,211 @@
 {
-  "updated_at": "2026-12-17T23:43:24+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-18T02:30:08+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_MU_2026-12-17_after-hours_drop_t3",
+      "key": "shock_MU_2026-12-18_pre-market_drop_t2",
       "symbol": "MU",
       "name": "Micron Technology",
-      "title": "Micron Technology (MU) drops -8.50% to $786.74 (After-Hours)",
+      "title": "Micron Technology (MU) drops -7.04% to $799.30 (Pre-Market)",
       "url": "https://finance.yahoo.com/quote/MU",
-      "source": "Live Market Tape (After-Hours)",
+      "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-17T23:43:24+00:00",
-      "importance": 95.0,
+      "published": "2026-12-18T02:30:08+00:00",
+      "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:43:24+00:00"
+      "detected_at": "2026-12-18T02:30:08+00:00"
     },
     {
-      "key": "shock_APLD_2026-12-17_after-hours_drop_t1",
+      "key": "shock_SLV_2026-12-18_pre-market_drop_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) drops -1.35% to $38.76 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T02:30:08+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T02:30:08+00:00"
+    },
+    {
+      "key": "shock_NVDA_2026-12-18_pre-market_drop_t1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA (NVDA) drops -2.81% to $133.90 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T02:30:08+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T02:30:08+00:00"
+    },
+    {
+      "key": "shock_TSM_2026-12-18_pre-market_drop_t1",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Semiconductor (TSM) drops -3.23% to $345.55 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/TSM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T02:30:08+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T02:30:08+00:00"
+    },
+    {
+      "key": "shock_AMAT_2026-12-18_pre-market_drop_t1",
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "title": "Applied Materials (AMAT) drops -3.31% to $315.76 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AMAT",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T02:30:08+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T02:30:08+00:00"
+    },
+    {
+      "key": "shock_AMD_2026-12-18_pre-market_drop_t1",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) drops -3.34% to $490.23 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T02:30:08+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T02:30:08+00:00"
+    },
+    {
+      "key": "shock_APLD_2026-12-18_pre-market_drop_t1",
       "symbol": "APLD",
       "name": "Applied Digital",
-      "title": "Applied Digital (APLD) drops -3.28% to $11.20 (After-Hours)",
+      "title": "Applied Digital (APLD) drops -3.09% to $11.22 (Pre-Market)",
       "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape (After-Hours)",
+      "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-17T23:43:24+00:00",
+      "published": "2026-12-18T02:30:08+00:00",
       "importance": 64.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:43:24+00:00"
+      "detected_at": "2026-12-18T02:30:08+00:00"
     },
     {
-      "key": "shock_CIFR_2026-12-17_after-hours_drop_t1",
+      "key": "shock_ARM_2026-12-18_pre-market_drop_t1",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) drops -3.76% to $185.35 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T02:30:08+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T02:30:08+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-18_pre-market_drop_t1",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -4.05% to $37.00 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-18T02:30:08+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-18T02:30:08+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-12-18_pre-market_drop_t1",
       "symbol": "CIFR",
       "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) drops -2.74% to $7.24 (After-Hours)",
+      "title": "Cipher Mining (CIFR) drops -3.46% to $7.18 (Pre-Market)",
       "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape (After-Hours)",
+      "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-17T23:43:24+00:00",
+      "published": "2026-12-18T02:30:08+00:00",
       "importance": 64.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:43:24+00:00"
+      "detected_at": "2026-12-18T02:30:08+00:00"
     },
     {
-      "key": "shock_COIN_2026-12-17_after-hours_drop_t1",
+      "key": "shock_COIN_2026-12-18_pre-market_drop_t1",
       "symbol": "COIN",
       "name": "Coinbase Global",
-      "title": "Coinbase Global (COIN) drops -3.09% to $90.00 (After-Hours)",
+      "title": "Coinbase Global (COIN) drops -3.20% to $89.90 (Pre-Market)",
       "url": "https://finance.yahoo.com/quote/COIN",
-      "source": "Live Market Tape (After-Hours)",
+      "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-17T23:43:24+00:00",
+      "published": "2026-12-18T02:30:08+00:00",
       "importance": 64.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:43:24+00:00"
+      "detected_at": "2026-12-18T02:30:08+00:00"
     },
     {
-      "key": "shock_INTC_2026-12-17_after-hours_drop_t1",
-      "symbol": "INTC",
-      "name": "Intel",
-      "title": "Intel (INTC) drops -3.14% to $56.75 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/INTC",
-      "source": "Live Market Tape (After-Hours)",
+      "key": "shock_CRWV_2026-12-18_pre-market_drop_t1",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) drops -3.74% to $49.68 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-17T23:43:24+00:00",
+      "published": "2026-12-18T02:30:08+00:00",
       "importance": 64.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:43:24+00:00"
-    },
-    {
-      "key": "shock_OKLO_2026-12-17_after-hours_drop_t1",
-      "symbol": "OKLO",
-      "name": "Oklo",
-      "title": "Oklo (OKLO) drops -2.62% to $19.69 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/OKLO",
-      "source": "Live Market Tape (After-Hours)",
-      "source_tier": 1,
-      "published": "2026-12-17T23:43:24+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:43:24+00:00"
-    },
-    {
-      "key": "shock_ORCL_2026-12-17_after-hours_drop_t1",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "Oracle (ORCL) drops -2.66% to $116.82 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/ORCL",
-      "source": "Live Market Tape (After-Hours)",
-      "source_tier": 1,
-      "published": "2026-12-17T23:43:24+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:43:24+00:00"
-    },
-    {
-      "key": "shock_SMCI_2026-12-17_after-hours_drop_t1",
-      "symbol": "SMCI",
-      "name": "Super Micro Computer",
-      "title": "Super Micro Computer (SMCI) drops -3.69% to $24.50 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/SMCI",
-      "source": "Live Market Tape (After-Hours)",
-      "source_tier": 1,
-      "published": "2026-12-17T23:43:24+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:43:24+00:00"
+      "detected_at": "2026-12-18T02:30:08+00:00"
     },
     {
       "key": "d280fdce925c39db",
@@ -157,24 +225,6 @@
       "significance": "HIGH"
     },
     {
-      "key": "2031d81995f4d637",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Dow Jones Futures: Nasdaq, Nvidia Fly As Palantir Leads New Buys; Micron Falls Late On Earnings",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
-      "source": "Investor's Business Daily",
-      "source_tier": 2,
-      "published": "2026-12-17T23:23:22+00:00",
-      "importance": 98.4,
-      "categories": [
-        "earnings_guidance",
-        "market_move"
-      ],
-      "age_hours": 0.33,
-      "detected_at": "2026-12-17T23:43:24+00:00",
-      "significance": "CRITICAL"
-    },
-    {
       "key": "78718bc29b27b75d",
       "symbol": "AAPL",
       "name": "Apple",
@@ -192,57 +242,6 @@
       "age_hours": 0.4,
       "detected_at": "2026-12-17T23:43:24+00:00",
       "significance": "CRITICAL"
-    },
-    {
-      "key": "shock_DELL_2026-12-17_after-hours_drop_t2",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "Dell Technologies (DELL) drops -5.08% to $332.00 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/DELL",
-      "source": "Live Market Tape (After-Hours)",
-      "source_tier": 1,
-      "published": "2026-12-17T23:18:17+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:18:17+00:00"
-    },
-    {
-      "key": "shock_MU_2026-12-17_after-hours_drop_t2",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron Technology (MU) drops -7.95% to $791.48 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/MU",
-      "source": "Live Market Tape (After-Hours)",
-      "source_tier": 1,
-      "published": "2026-12-17T23:18:17+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:18:17+00:00"
-    },
-    {
-      "key": "shock_NVDA_2026-12-17_after-hours_drop_t1",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "NVIDIA (NVDA) drops -2.23% to $134.70 (After-Hours)",
-      "url": "https://finance.yahoo.com/quote/NVDA",
-      "source": "Live Market Tape (After-Hours)",
-      "source_tier": 1,
-      "published": "2026-12-17T23:18:17+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-17T23:18:17+00:00"
     },
     {
       "key": "6aa54368b6eaa375",
