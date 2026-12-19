@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-18",
-  "updated_at": "2026-12-18T10:13:34Z",
+  "latest": "2026-12-19",
+  "updated_at": "2026-12-19T09:48:04Z",
   "dates": [
+    {
+      "date": "2026-12-19",
+      "last_bar": "2026-12-18",
+      "n_tickers": 100,
+      "spy_ret_1d": 1.15,
+      "avg_ret_1d": 1.84,
+      "top": [
+        "RTX",
+        "LMT",
+        "AAPL"
+      ]
+    },
     {
       "date": "2026-12-18",
       "last_bar": "2026-12-17",
@@ -24,18 +36,6 @@
         "MU",
         "QCOM",
         "CRWV"
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "last_bar": "2026-12-15",
-      "n_tickers": 100,
-      "spy_ret_1d": -1.27,
-      "avg_ret_1d": -0.58,
-      "top": [
-        "ORCL",
-        "AXP",
-        "UBER"
       ]
     }
   ]

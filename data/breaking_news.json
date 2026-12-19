@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T08:15:11+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-19T09:48:05+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
     {
       "key": "e49b91cf3f3b822c",
@@ -1034,125 +1034,6 @@
       "age_hours": 2.46,
       "detected_at": "2026-12-19T01:27:52+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "61441160455305ef",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "What Stands Out in TSMC’s (TSM) 63.5% Sales Jump",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzhHRGc1MHo3YmswMy1DZ29TRWVkY1RqbDVaeXNBWlpqT1dxVUpaX29jRFA3UWFsYy1fTEFXT1ZaMzQwVGpjMDltRjRQYzRlal9QU0FjVjlyZHRUeS1oYzBFWUNnVU8wcUtFeWYzSmtENTU2NnRmbzM2cGRQeGl4RXZDR3I3MkJjakxGeUxn?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 1,
-      "published": "2026-12-18T22:37:36+00:00",
-      "importance": 68.0,
-      "significance": "HIGH",
-      "categories": [
-        "data_centers_ai"
-      ],
-      "age_hours": 0.71,
-      "detected_at": "2026-12-18T23:20:21+00:00"
-    },
-    {
-      "key": "f62c59496ea22956",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMGFRZXN3RTdzenNNNjJuZm5xSmFZcU5WNnpvUTVCeFBPeFZDWVB1NEloN1ZPbXc0RFdNclhENWF5NFJfSjRmaFZ0b2ZNMmdoRV94WUNDbVBqdXFOYnNsVXBVbk9HdUlEN1dKWU5iQTBZX3BnZk5ER0VtRThTMEpTaVN1TG45b2c2WTVXaEdhUFdrNDlwOHFJc1I5eWRiMXM?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 1,
-      "published": "2026-12-18T22:37:33+00:00",
-      "importance": 68.0,
-      "significance": "HIGH",
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 0.71,
-      "detected_at": "2026-12-18T23:20:21+00:00"
-    },
-    {
-      "key": "9b57eaa1c6b2e2ff",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUk1kWmV3WDFVbkZTXzR5SThlcjRENXNFMHZlWDJqa0RsblZXZEZDanZKUkw4UDVMLVM2ZmcxM0h5OHI4ZlFkUTB3Y0pLLXpaX0VqQ2JIM1UxSFZreGFPbHk4N2FNX1BVczR5OWQ1bWFncW5wSml4OEVGa1c1UlZ1RzVYdGlOeEs4b1pWd2FEeXNNNjlsSzdHYU01VGN6OUxuR1Z0X3UwWHhBWE5xRGpjbUxiaFVoOTFWLXdpYkI4aTFQVFZhSDdfU3VWR2RUcUJnTXBGOHoyY3M3bnhLODZhb1ZEVEtHb19aWGF4MnFHcFNJNGlpa1F6dnR3?oc=5",
-      "source": "TradingView",
-      "source_tier": 1,
-      "published": "2026-12-18T22:34:04+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 0.77,
-      "detected_at": "2026-12-18T23:20:21+00:00"
-    },
-    {
-      "key": "f838ad9245d58557",
-      "symbol": "AAPL",
-      "name": "Apple",
-      "title": "Apple and 4 More Stocks Get Analyst Attention",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXdxanFFUXpleDlfRzVWWHo0bFBFeTNGdXhOd3JFdjN2OUQ1a3I3dElyQW1kTjhHaTBtWC1xMkRjaDRUV0JJYjhBZXdFOElFdS1FOUs3RXBlNmRJbzduRzUxdGtDelFyc3ZiVnBmb2NOZFJ0Mmo5WTVOSmh4emF5VVU1Mk5ocHlHVWluR3ZLZFM?oc=5",
-      "source": "Barron's",
-      "source_tier": 2,
-      "published": "2026-12-18T22:34:00+00:00",
-      "importance": 58.0,
-      "significance": "HIGH",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.77,
-      "detected_at": "2026-12-18T23:20:21+00:00"
-    },
-    {
-      "key": "13826932e04ce70f",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOY2NDVEMtRm5oQXFPbUh5alZDTThwM1JGNDhqUzN0blM4dmIzMFhuV21mMWlGWWZENHpoTTQ2RUpIRVBfWnB1MExxODlzUWJaUWFiUGExY0NKa1l0dHZ3X2FaVUlVLVJ0REVrcmpYY1pGTjMtdnBaSktVbzFEX2FXWFpBUkdqVzBBdEZUakFNZzRTVnBLV2lrYmRUWkIxdWJKU1NUNTBUM2FKTWFGX0QzckpYQjUwN1BqT1czelh2UmtUZWpWaXVoVGpUZFdXRVRMNGdObUJTOU5LNXNweXZLb0VEdWk3M2NQUlVEQ3pPM0JnM0t4V0tiNXRkSGlkTDg0NHl2WldmTzlTNWlwODY5TXh1SGZhSUlJdUVQdlB3?oc=5",
-      "source": "The Globe and Mail",
-      "source_tier": 1,
-      "published": "2026-12-18T22:30:07+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "earnings_guidance"
-      ],
-      "age_hours": 0.84,
-      "detected_at": "2026-12-18T23:20:21+00:00"
-    },
-    {
-      "key": "45c665a610cf346d",
-      "symbol": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzdWpqbGlDQm1RNHFzekpKZHZVdzFCM29SN215Y1labS1NdE1mcUFFSDh3TEJzQXBYWjVZdE10V3hKOXJySmhoaHR0OEE4Zmx4QkZQX3IzZ2FXN1F5NjNYdEY2aVdzTWh5cEVGUWpwNC1McWRBLTZWejZSZ0x4QQ?oc=5",
-      "source": "Barron's",
-      "source_tier": 2,
-      "published": "2026-12-18T22:24:00+00:00",
-      "importance": 58.0,
-      "significance": "HIGH",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.94,
-      "detected_at": "2026-12-18T23:20:21+00:00"
-    },
-    {
-      "key": "f4980d8618755a64",
-      "symbol": "GS",
-      "name": "Goldman Sachs",
-      "title": "SEC Form 8-K Material Current Report filed by Goldman Sachs (Filed:  2026-12-18  AccNo:  0001193125-26-503443  Size:  152 KB\n Item 3.02: Unregistered S)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1920145/000119312526503443/0001193125-26-503443-index.htm",
-      "source": "SEC EDGAR 8-K",
-      "source_tier": 1,
-      "published": "2026-12-18T22:23:02+00:00",
-      "importance": 90.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "sec_8k"
-      ],
-      "age_hours": 0.05,
-      "detected_at": "2026-12-18T23:20:21+00:00"
     }
   ]
 }
