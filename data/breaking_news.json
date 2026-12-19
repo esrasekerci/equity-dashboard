@@ -1,8 +1,331 @@
 {
-  "updated_at": "2026-12-19T09:48:05+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-19T14:16:55+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "cd7267ee1c7e7be4",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Google CEO Sundar Pichai Once Made a Surprising Prediction About Elon Musk — Here’s What He Said",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMHBWNzJXdmFyWWtzYlhSLVMzLXJHaWJXT2VNMnNUMkxsRHdzTzB5STFKZVNuUFZUNDZNa1V1SWdvbTEwWUk3NDFMTEJiRFJVaEVQOWdDaWxyOC1zTEJsWlp5TVZ6MXc0NTI5a3htQUFhdjhKR3NhZWdua3ZqcllsN0RJenVKaFpBQ1RiTUNhUmcwRW1OYS1TUUtCcHVEdngxOFozQWFzSVB4V0J4TXZhS0ZyUjFtV0Z4UVVLZEdfQ0E?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-19T14:00:07+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.28,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "db27036c78c38356",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "When I Come Back Like Jordan: Chicago Bulls Vs. Nvidia Bulls (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeE55RXh4dUswRDkySGc1b1VvbHJiUHZFVUZ1NFRqbG1ZaTduVlUzWDlvYU1sVlVrSnp4eHdBVkcxVGxhTWVjV1dFZzBTMDhyd2VPRmE1UEJhRERzandvMi1IcjJ3eTA3ZlBJeEFmUDF6OHRnZm5IV1FOeUo4eGs1cjhaUGV2bGxzUEMycHE3T3F3bHJmS1hVZGF6NXdGZE92?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-19T14:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.28,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "a6167ded62477275",
+      "symbol": "CAT",
+      "name": "Caterpillar",
+      "title": "Caterpillar or Eaton? Here's Where I'd Invest $10,000 Today",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1JvQzM3c0YwX0ZOVnF3ZWxHMmhfMXNQdG9kOVBPMi1FWWN2Z2lLTzhOeXJSWE00dmdtcDMtZWNJMVNhTU5WdjJVUzRVUUhxVzh1Z1NITFluV0FlNUFGOWFvanVZTGp2MTBaMjY5bDdyUktNUUlqaVBUYUxYQVo4SU5naDZVOFkxa21EbDBJcw?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-19T13:50:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.45,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "e9f7ec309c0c70f7",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla stock faces China minerals question as trade truce extension is discussed",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXpVR25ZYWNsa0l1dXJtemJOSVFmSDUyeUE0QkRXcDZyVU5meUotS0NSbWxnYzNDV3JBZmJxWDNvdlZFdEo3UFREbDBwREFHbG9zQU5UN2g4Y3p4YmZJRUFJNUdTWUhLMFBIYzk0VU1XUnRMZ0VNRFUwbnZpYk1sUllERnh4djFqZHl4TkhFVmtJWXpLYTVwOWt4aUpmOG13Z1ExbEJNV19PS0o3eEFudGhjY3RYS2prT2c?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-19T13:44:39+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.54,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "7225de0ee055cf92",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+      "url": "https://www.cnbc.com/2026/12/19/stocks-to-buy-in-2027-according-to-bank-of-americas-recommendations.html",
+      "source": "CNBC Investing",
+      "source_tier": 2,
+      "published": "2026-12-19T13:37:15+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.66,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "9f91d9e5b8295daf",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple Stock Up 20% in 2026, Trades at 37x Earnings",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa2hMbVZlTWJGZ1l4MFdyYlVBSmZiSVV1eVItUkpXNWhiQU5pUWU0RzVIU3RpYU9pV3hDUEZIQ2tzWGNPOHBvb3dfQzkzTFloVUtUeF81M0dEU2UwUVY1MFd3MjN0MW84NlEteVdKaTNndEJiUTlPNGdVSUJzanczRWg3Zi1TVG80SEFtMldJWF9GWE1makdn?oc=5",
+      "source": "shattered.io",
+      "source_tier": 1,
+      "published": "2026-12-19T13:31:04+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.76,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "6fb99f48c083e4bc",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVDA Rejected at $159.19 Resistance",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkppTTlweEZCYzR1MHpYNEpBWmxQNU40LW9yZDFJbVNuZDNvTUNqeUkxRXgxY0liZUdnM2E2cmJkVXRDMGFFSWd0TEV1dUF5UXFOR1B3Qjhwb19VUjZCM05vZmo0bkM5cjhpbmdtcG81UlExNDVQSTlHYTR5YWE0V0FYdWsyVnJOekdFTEI3R3FySlEtSkpKRzJMM1AxU1lQUWppZVFqMEhjQnBmTloxYWMzWk14QnZCVmtDS3VvUzBsZTd2QlY2eFRJNG51Zw?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-19T13:28:02+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.81,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "221142c05818055d",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWFJUVFtU2VOSHVrN1dENm1FWTZYSnBnQTZ4aDFlR3ZRWGZLMGMxRzVrY0V0X3Bad3I1NXpwQ0lXR0VuaVgxRnpGUkViUTBLeUxfZDRySDVUQXM3UHE0QXYydWZTcUw0WklvQTBpcENqQ0duZkhaS1hSdHBkY1EzSERUQk84Tk5TeUVfS3BPLVJOQ2xSdkZJ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-19T13:20:35+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.94,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "606eba1c018fe957",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock $141: Week Ahead After a 19% Rebound From Low",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUF5STZMMFNKMFRGcG5VNHFTWkFZZTc3N1g0U3JsaFIxSjU5ZnB6Q1JhQWRjdFVrSVJ4N1k1NEplZ0hBZFhTeXVPbjRLZklGNVI2V2J3SF8wZkNWVDRfWXZqdDY3UUJFMjRBNVVGaFB4bUp2V3YxMy1LU0M5YTk5eGM0ckVUNEh0UV83d0YzOGpWMmF0UXB4cjA0SUpoZjBpQ3RDQVE3RVc2NmNFRVdfUktHTTlZbjVfVTBr?oc=5",
+      "source": "FinanceFeeds",
+      "source_tier": 2,
+      "published": "2026-12-19T13:20:32+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.94,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "74a91d56ef0ff244",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "MSFT Holds $430.41 Support, Eyes $493.20 Resistance",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXVQSFFtU2hkOWdYbHNDeW50NWFTYVJHeExXUzNoRG1YRHY5ZkFHOTFCeGZaWHN6Q25uMXV2RURxbWJFM2dUS0tURmZwNjJOdVZUdW5TWjBIdlhQbXdCZXM2VmR6eTl4QnRTQ2QxdkxhTi1WMXoxakgzRUxaT3JtT1Y1Rm1TOUdKMlpJdHd1Z1lBaVQ0WGNzQWRvNGh2OWViZmw3Y1FjX2RmRGhMakdHVmtiWjJST3ZzcWozeTNqUQ?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-19T13:14:02+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.05,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "1c5c126b2512e3e1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock: A Cloud Firm It Invested In Just Landed on the Entity List",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lteVQwekc0WV9SUm5NRUtRRlBrQWtTZEJGZVlRZ1B4N2hDM0xrMGNTWlRKam5Mb0RlcVVCT2swRlhsVGxFYUE2TmRzOWVpQTdERUwyaWJRaU1la2NFMHAxQWIyU093TlVSMWRYNHU2eE1oQm4yMU5xR0F0ZDZYWmt0Rml2SjB5QTUzWGtBMXd1a2VKQlhwNmgtcEJhZw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-19T13:03:39+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.22,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "4b61eae3edee46dd",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0NPRE5rQzcwTW1lV3UzdUN1SENVdHYyMDFDc05Edzd6eXBkNlhiajVvS3VJU0E0YWZQRTNFdlhVaGNJNHU5V3lTRXNyQzZsR1Y5VENOZzFFbDQ0S0R4VXlsSjVBaF9QMEhZUEJ6RmsxTmJBVnVRRnd4OUJ2aUwzRDZaZDNBOVhOQU44bDdQQjlpUDd5S2FsSHpvQUphaHhXS2p0LUlrLXlBMVZDVWVQSm5FakYtUQ?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-19T13:00:29+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.27,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "9516246467f278e8",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "(MSFT) Technical Pivots with Risk Controls (MSFT:CA)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGhiYzlDTG9GUnJqaFoxSHZDQnZLenJiUUNPVllYNGRGWXA2UmJPVGstZ3A5cUNDUjI0WFJzOTZNTGVOdWthR0c5ckc1TlF0R2RKalZJUEI3MmtXVGJSTklzU0dMdVVPaloxQTFCT29hT3lDVEl3TUhxZ0NJR0tTV2FQY1ZyY2dfbjlHOEY0a1pLRThSN0NJZXFqcXBSSnM?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-19T12:47:05+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.5,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "a461f06737adb231",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "(NVDA) Proactive Strategies (NVDA:CA)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQankxRTFTVnRWVURNWGpCaUt2V1NOMG9mb2RWc0l4Tmlsb2FvYzlib3lzMTFycGRkU3FFdGJLMlF6aVhjeDhNR3hfVVQ1amlTZDFFOHZlUFBZdGxPTGtWVU5FZDZrdDR3dEVIWFRHTDhLR1NQSHpFVzVSeFhKRGRTVlE2cTVfdjNzbDI0?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-19T12:45:03+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.53,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "5b791a6fdfbc329e",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "(META) Strategic Investment Report (META:CA)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTTVNMmVrQ0ttQUE4b0wzaTFYMTgxX2ZwbnVBUFNzY09YaGdOdHhHVi0xWnZQSjNIazZMRW15UmNFYXFRNzJQWmhKeVJXM3hoWEQ0YXlnWVNjNWRPb0c4U3hRTlBWb3RXZVZtMURDdkZaYzBUSGpHdnRhN0NpeFRFc2drakdQNHozbjFqbFF5UHQzR3Bi?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-19T12:41:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.6,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "fed84658475af085",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPM Breaks Below $314.67 Support",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ1ZTRklkaUU3aGZuSDVWbEZqa3ZoSHNIVnlSZEhFay1YWmpvdlpPWGtxWHE0YVlOVkt5dHpTOWFlUjFFUFF0RVNOa2dwQzY1QWF4cE12QU80Y2FYX0JPUW1FckI2bWk4bHZ0Q2ZhNXRwZ2JQOXd0a3Z5aGtxMHdDQjdYUDROZkVDWXlJY1N2aUQxei1SSVNBUnp5UWtJbTdYSDdhZlFpODZscEEtQlNyb2tsUjFMbGtGTlJoYktScVpETmZTRFpTd3l6RHlOaktobWFvRWxBNi0?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-19T12:36:02+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.68,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "8a5e234020b35aa7",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire's Top Three Holdings Reach $158.7 Billion, 47% of Abel's Portfolio",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10dko3QzNGRXVpMjM5Q0pwZGZPX2d6cmZEbnkwZGdiWGhNa2hCNHdsR2ZMME1RQVN1em9wdmxUcWh6b1RPVHd0SFRSMUJrbHNvaFdRNUVGZW9NTVIxdkEtTkF6M211eV84d245VmtMTy1VSjJqUmc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-19T12:35:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.7,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "ee838aba00981e34",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "I Expected Tesla and SpaceX to Merge by Christmas. I Was Wrong, and This Is What I'm Doing With Both Stocks in 2027",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc1A5SW1zUktONnZvYU9Sd1Z1YnVxNHNWNm16SkN2MFk5dV82RHJEenVQUEJmM1BFUlhLV0Y1V1JLRzMtRTZHYi1JNG5sSG91QklVaEFOZEhmVXlHdVdfSjJ2WW9LajJ3M09tMzhTRWpKWEdiRFdWOHJMbzVCQ3JHT2gzOW1adk5zZUQ3WF92NjBacmpJN3BCVE9IRzJEa19OaVVlaDc3azlTbVAtM1o2cjNxUVI0bmlRUTFOcmR1aw?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-19T12:27:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.83,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
+    {
+      "key": "a439e1053141401a",
+      "symbol": "INTU",
+      "name": "Intuit",
+      "title": "INTU Rejected at $320.62 Resistance, $244.54 Support Next",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUGV0SU8tNTJIb09JT0NhbkhFYkI5UVVhaXFwYThrVlp2YTd4SEUtZngxU3JJY2pqN0Y0OWpTYXlVNWN2ZGVmVy1pV1QwQWFEYVJJRXlGM1NpXzZ0amJSYktIbDBDZ3o3VXFXbU0zSXBleUtoNXZrcTAyeFE2eklzOGJneU4ycDNfQmhuMWxHTUhDN29TZXJ2ZV9jSEJ4aHBxby1nR3hNRDRTR2NUWlEyTmhCaE1RQ2Fm?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-19T12:26:01+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.85,
+      "detected_at": "2026-12-19T14:16:55+00:00"
+    },
     {
       "key": "e49b91cf3f3b822c",
       "symbol": "TSLA",
