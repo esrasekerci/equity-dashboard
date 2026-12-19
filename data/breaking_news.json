@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T08:13:54+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-19T08:15:11+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
       "key": "e49b91cf3f3b822c",
@@ -19,6 +19,23 @@
       "age_hours": 0.37,
       "detected_at": "2026-12-19T08:13:54+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "1a16a715fc1edf34",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Grace Meng reports Alphabet purchases, L3Harris sale By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNENpSHZzMFVSMDg3WHFQblVqNjdGS0pocG9wbXRKcVlCSjZ0TGx1MDVKU0NnNkM3RkNxVUpodWJxZ2ptR2RnMXJXWGVkRS0yZTR6a0JvREZ1RWxSYnFSRm9aZnFYVWpGNlZ3WFJtaXlRbE1aRlR0WFhJalFZQ0tZaDN6dTRHdmVfcVhsX1ZFemRmQ0ZkYThlcFpwUFFpNmxjcjMydEV4b3lPR1M1MXJxN3FR?oc=5",
+      "source": "Investing.com Nigeria",
+      "source_tier": 2,
+      "published": "2026-12-19T07:12:02+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.05,
+      "detected_at": "2026-12-19T08:15:11+00:00"
     },
     {
       "key": "8f627dee76336994",
@@ -39,6 +56,57 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "7eae728391f28da3",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet: Misconstrued, Unloved, And On Sale For Christmas",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHo5YmROVG9MWC1MOXlmdnQ2VVc2bnRRc293U3ZpSjJmMkJPaThLcGx2cEVyRENxb19vV0JVMk1HaTlxWnNuMEJxQ2FTb0FVQ0ZlejBxMHdiTEJXMTNsQTBhZGNJYnhtTTZ0WktsRHo1Z2pIRzFUb29xS3VNOVBYR19pYm1Ibnp0MXdaaE1VS2o1WllNaFRBVU5aSDM?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-19T07:01:42+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.22,
+      "detected_at": "2026-12-19T08:15:11+00:00"
+    },
+    {
+      "key": "95669302981d37d9",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Warren Buffett's Successor, Greg Abel, Is Set to Enter 2027 With 47% of Berkshire Hathaway's $338 Billion Portfolio Invested in Just 3 Stocks",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPRlVNNkVUUUhOU0ZENVlMZmQySVp4bFVJSGJPb3NCZzNfY3l4ZXN1c05OOTNfYkY3eWhwYTlsT2RsZ20yQjZua3dvYUNMZ25Wa1pFWXZNLXRScTlNcnhieTZXaG5GbXFiX3V1WE9SMEdEYW5QbVR1elg3Wm5aSENMdUdhTy1UQWh1YndpcUZ4ell2WFl1a2tvSGU3SGJLYWVKYkxPSzM0cGFIRjJrVklNNElpdUU1MGh1YXlhWXdURVQyXzZfWnJhVllhbV9ZMVZyRmtuT0Y1Y3ViSE9BeDMzMnVkRU1sZlhCRkROWWpiRFU0d1hYSXdVU2J2Tmo3Ml8wVm1abE1QdFZDcWhta2NfSG15a3RBcV9rS1ZrSi10aVhGbGZNTkNtY2lnS253NEZweTdvUDlQeWJxMktzWFp0LQ?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-19T06:56:15+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.32,
+      "detected_at": "2026-12-19T08:15:11+00:00"
+    },
+    {
+      "key": "9a8377b820a8dd42",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Form 4 Amazon.com Inc For: 19 December",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUzR3cnFPY0lyQ09pQ0JXN2Z3OF9pMEtwUXVxVWlmWldsTVR5cEVGVGpROThVMnB4NEtSaU9FTm1tVFZlMXJDWTh1VDV0QkZXMXNOQm5KT29IWVg1WlVZTTdNZXVQQ2tUVm8za3JWT2JVSXhfQ1ZDYTIxT19sRDROamlFT21lT2FIM005ZFFxREF6LVdXOHpXbGJNRVJrUQ?oc=5",
+      "source": "Investing.com Australia",
+      "source_tier": 2,
+      "published": "2026-12-19T06:51:25+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.4,
+      "detected_at": "2026-12-19T08:15:11+00:00"
+    },
+    {
       "key": "3ed5b95a7688d22a",
       "symbol": "MU",
       "name": "Micron Technology",
@@ -56,6 +124,57 @@
       "age_hours": 1.4,
       "detected_at": "2026-12-19T08:13:54+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "bd79076dfc1d0de0",
+      "symbol": "NOW",
+      "name": "ServiceNow",
+      "title": "ServiceNow Flags Exploited AI Platform Flaw While Analysts Trim Targets and BT Lines Up Sovereign Cl",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZGhsWVh5M19aUzgxN2x2ckg1Q3N5dXhSNkV0bE0xa0lkeTJpcmgxdjFYQVRIRWVnVHhmWV9NLWRwVkpFd2F0WmoycXpsSlkxTTgzX2l6dGhMeWFrZkxoWUhIWThtLU1oZXNWWDlTSTc4MWMxbWY1M2dLRHo5azFPRzBhdFE3aXd6YWJRbi16YkQ1Q2ZJTDEwR1J5S01XV0k2VEVBcGNhS2l6SGdfVWdCTzMzSS1sbzFGdUcxaC01U2VRTlg4NkRmNWlSd0VEUk5uS0FNWno4QnRpblBDaUdHYkFEVXp1cFFWOE1EZjFRZnhzaFZPRlQ4U3JYX3lwZw?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 2,
+      "published": "2026-12-19T06:33:03+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.7,
+      "detected_at": "2026-12-19T08:15:11+00:00"
+    },
+    {
+      "key": "4d0af4fce84fab2d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Board Discloses to Senator It Consulted Trump’s National Security Officials Over Jensen Huang’s Return: Report",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUhnV1M3QXkxbi1CVTI2RFVRVFlzWVk4MG4taktWZlJyWS1TdkF4Nm5mRXN3OEdmUTFIVHFlXy14WkN1akZfTjJ2ck80aTdYbUtvc3g3UXY0ZTNoWlBhYVpaQkVYa1pwVWNYVG43cUt2Y2hCLWRzRFBJbFFfNEZNRTBvUDk?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-19T06:26:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.82,
+      "detected_at": "2026-12-19T08:15:11+00:00"
+    },
+    {
+      "key": "5712d95070eb277d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Board Tells Senator Cory Booker It Consulted Trump Admin Officials Before Reinstating Jensen Huang As CEO: Report",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZndVZ0xsdGk2NlF4MElPNUhTd29RM0o2TW1iU0J6ZFNBWEtueG5zaXpYREdzeXhFYjR4cVZ0SU9ab2Vvb3MwYlVwU3dqQTE3a2xXYk44d2lSUThOdmhzWXR3QkZVNENMMWZxSXBLdWJLYmRYNHZMVnl5cndOa2xCSk03N0RBYThOc1ZXYi1nSll2QkJVUUhnRTQ3QjktelVHUG8weHFOOTVwZXlZTC1teW1nUXNwbXNQZlpwOVVZYm50VEd6cmc2dTdYb3Y1Z2JmTUhsaVRBY2NyYlJhdWZkVVJPaW5ESndLN21iU0traVZ0MDRJTElIeWJZS1lsemVJajBqSDdqMDBXWmpE?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-19T06:25:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.84,
+      "detected_at": "2026-12-19T08:15:11+00:00"
     },
     {
       "key": "5ce3c7a30d11a5fa",
