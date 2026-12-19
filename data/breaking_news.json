@@ -1,8 +1,110 @@
 {
-  "updated_at": "2026-12-19T19:12:02+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-19T21:40:02+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "69f4d0bc87d9eea2",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Grace Meng reports Alphabet purchases in custody accounts",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnhFMF9fc0ZKOTJjU3JVMVJaOTAzNWhNZjgtLTYtNWx5UEtjYTlXc19FOEFVT0FER2dCUHRpSDM0c3pwN2xLTWRlNFJpSjJrQURhT2VxQ2c0bjhoeVBneDhUQl9YeU9FMmpiUnlIRHB4M0JMbWVDUE9LOHhhVU9CUlZpODVWNHdZaFVWTTRaamtueUxTb0RIcFNDZUVHbTQzMExxZzZ3cTV3MVhUR2tlRG9RQ2d4LTMzZ3c?oc=5",
+      "source": "Investing.com South Africa",
+      "source_tier": 2,
+      "published": "2026-12-19T21:13:05+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.45,
+      "detected_at": "2026-12-19T21:40:02+00:00"
+    },
+    {
+      "key": "2f474395876d56f5",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Grace Meng reports Alphabet purchases in custody accounts By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZExuQU9oTUQzUmNRajVuTlZNLUJHc1Z3ejBlaTRQSjJZT1BKOFJoV1lIOXRXNDcyaWVsUDlqZldUeE96eFpKWGdQOEhTamVDWlNuNlkxN1FlZ25DTDRod3N6YkRoNzQ0UVFacVJVNVNLdjZ5d2JmdjNtaF9VazNzY1gzOHpkQ0hRNzREX1Y2NEp3VkJVLWhuZmR6TzE0WmVJZktxeU5lM0gzMmZEZzEtaGxsTnYzOUN4LXc?oc=5",
+      "source": "Investing.com India",
+      "source_tier": 2,
+      "published": "2026-12-19T21:04:57+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.58,
+      "detected_at": "2026-12-19T21:40:02+00:00"
+    },
+    {
+      "key": "d96d5c485d0cffae",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft Rides Tech Rebound as Wall Street Split Emerges on Price Targets",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWkt1aXhtSzdHSHc3Ry1CQWJTRVNPSll1UThBWC1OZDJzRi1EdGZDMU80c0c1YkFfV3FWYTl0bjM5eVY0VGhuaWdjS1VFMG5xb2NBSDZFVC1MbG1DVm9iX1BfWFNrVnFJa0YycG8weE1VYURSTkMzeUtkblc0VlpCVVRvRmRHQmZhX0R0NGVyX0dINkFrTnFiYjdsaWhGMnYwY2Z4NmV0ZldaRWRsUXZOdUdVSkdHX3dVLWpOcjVWWVQyQTZPZE12U3paRURUUHZndzV5R3h1US16V1Z6UkE0?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 2,
+      "published": "2026-12-19T20:42:53+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.95,
+      "detected_at": "2026-12-19T21:40:02+00:00"
+    },
+    {
+      "key": "ab3301e40bc24ee3",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "AppLovin Stock Nears Golden Cross Despite Warning From Analyst Who Flagged Nvidia Risk",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN0FRSzEyRXhSUGpGVHZLZHU1WmNTV1BUcVdFaG4xYldoekExanRfb1NxN241Z0tGd1piZEZoMkYwOVY0NE16cWViSW1DWnBKdHRjRXoyRElVZWk5X0RKS0tUanF1aXNaZFd2NmQ1cExacFUzYUhHZkl6WG5YR29IRkowOFFrN3lCTTRfVFM5UzRhVmg1c1hUeFZXQ2FnY05IenJ2aDBHRnhZcUdGVUZrcFlDNHpsdDJIQTFwVUtvVmFtamNVdy1NSGhBem5VRllEOEhmWEpadEdoN0E?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-19T20:40:04+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.0,
+      "detected_at": "2026-12-19T21:40:02+00:00"
+    },
+    {
+      "key": "b6b210c42226eaf1",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "If You Had Invested $10,000 in Amazon Stock 20 Years Ago, Here's How Much You'd Have Today",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSVNOdkUxNkQ5bk9KMmR3dWZRR2k1cVltdzNVTGpMQkpvQkxYUFZ1UHZzMDJJTm9LZjlHNnFkcjB1TGpnNW5zeHBNci1WRllIZFdHSFB2RVpuUTFoU2hJSHNfaXdudjlYbk95cHQxTlVPY0VSblk1Vk9kRUxHaVJZenVRQlR6eFZDNFl3VDk0ckV3Q25sY1BxR3VPbHhRdEZWXzFxTXl3ZlVldWR6R29JMHprb24yVXl5WkNwNmthS0FvcHN1RzlHd2JwbFNTY1dNUGtVWWpMV2Vvc2xyTHFpQ05SSEJ0TEV1a08zQm9TU3pBbnZ4S2Rjak5vZw?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-19T19:52:33+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.79,
+      "detected_at": "2026-12-19T21:40:02+00:00"
+    },
+    {
+      "key": "ce99bf0c8763ad16",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet purchases by Grace Meng reported in custody accounts",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRnZac21TRUVsQXVLb055OTgyNVJtdUVnd3NVekxJN0RaRlB0LWFUSUplQVFoWlRrVFNTbkNIOHRNYk9KWmV3c2l1bWZEbEQtMjRTMWphbENqSDA2ZmRYU2JlZFRGQmZUT0UwNVZITnlHa3ZEUHM4ckp4R0JmdlF2YVJOZkktWVk5cXh4X2NYUUVaQWc3SVFDa1lZVTF2OXVTWVU2LVA1UERGQWdZRTF4b05TQWZpQUhGYll2TTRLNA?oc=5",
+      "source": "Investing.com Nigeria",
+      "source_tier": 2,
+      "published": "2026-12-19T19:52:30+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.79,
+      "detected_at": "2026-12-19T21:40:02+00:00"
+    },
     {
       "key": "5f53c3df57a65e04",
       "symbol": "MU",
