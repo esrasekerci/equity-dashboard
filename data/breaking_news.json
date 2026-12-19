@@ -1,8 +1,195 @@
 {
-  "updated_at": "2026-12-19T01:27:52+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-19T02:23:04+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "cbd157bd987b9687",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple's $8.5 Billion Memory Chip Deal Strengthens Its Hardware Strategy",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR3ZPVkU5ZkJ6elQtWGwyTERkOEh1aXRXbzI5Mzc0U1F1YXY0YmN2RVVtYkVLRldhVWJPZ2QxV3Y0em1Oejd2VXdxOFd2Y1hKdjNxTktjcHZNLVZGMjNSWF9WRDdSbzRIQmNxRlZPMElvQWw5Mk5CN2h4UkhjNW1kREdVV1NBanZDSENIZWdkWVVKb1pzbms2cHZNNWlLUlE?oc=5",
+      "source": "Coinpaper",
+      "source_tier": 2,
+      "published": "2026-12-19T02:18:59+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.07,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "d513f1e81744bee4",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire Hathaway buys $308.4M in Delta Air Lines stock By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSmo2VW4zcFpWRlFpbnJYcW0wdllmanpmMlIzU2VDaTNtclRxemVBd2ZKQ1Rmc0lFZXhfWTRpdGgtQm1kNTNfR0lONGRzQ1pxQTZwN2pIcUVnRVBkWVNxYVZxMWg1ZmxNSWN5dHBnT0Q0STVVb3lNQVRaa0dRUHpWM19ROFpPdS04bVI3U0ZJMG1jN19vbzhRdExsMkZqOHB0ZkRBTkhzM2dXVEhGU0J5VHdNTkFDdw?oc=5",
+      "source": "Investing.com South Africa",
+      "source_tier": 2,
+      "published": "2026-12-19T02:05:50+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.29,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "838de990d11b3eae",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "BRK.B 10% owner Berkshire Hathaway bought $308M of shares (Form 4)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDdsV1BGZWlxOTNuQVFIb094eWtBaWZFNXB3VVhEbmFfS05XNzZuNVVpbVBQMmllT0lRdldpbUY1c283UExEVFFkYkc4YmVSVTM1YWNGM2NNOURLLWoyU3lNUlZheThVT3RsNXRzS09qa0NIMDNtR2xEZkxQeXROV29kbDBSazJnZVphSTR5ZlRmRi0zS3BzNUtKbVlpRUNkOENVcVcxWnRmYU9pMjRF?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-19T01:54:04+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.48,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "bc27eb1bc94b895d",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire Hathaway Class B Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZXo4bVNEWE4wM3lhbUYwYktsdmotNnZuODVicUZFWTlGQmN0YlJIOFMwZHljWlR6SFBMaXdhVHRDOTlhMmRRTXQ3aXlfcHhFbVhROXlxcEtsSkxnRUNRcFl3Xzl5RDBJUEV3U1dDYTg0VFpMRUdOWW45T0NxWjB3cFJhVTlZclVlM1FOSE94bURxeUhi?oc=5",
+      "source": "CryptoRank",
+      "source_tier": 2,
+      "published": "2026-12-19T01:32:10+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.85,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "01a593f36a4bb79d",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet purchases by Grace Meng; L3Harris sale reported",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUkdkM2FNa0h0UVhySG5qTFhGOXBwUW1NR3BqVFpyNFhPZ3BqdVdOcG5TaDlSVGZXLUVIUDhLUGh4Z3ZfOWV2UktLUWZSS2tNZ1k1SzdmenlyVDBJdjRqZGZ5eVZiZjFvd2pxUzJjam5ieENYMnU5dmhWRFh2UTJHcTdRLUpPdmlwR0xFX05Ec0xLOUV1WXIzRE5CT2hzMWNWODVrbFkwWVFHRTVLWVdqSVRjWlVBRlU?oc=5",
+      "source": "Investing.com Australia",
+      "source_tier": 2,
+      "published": "2026-12-19T01:18:45+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.07,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "50a04b7b84c32fd1",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Elon Musk’s $500 million Nvidia chip claim still hangs over Tesla",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDdZczhVakpidWloNFdmdkZBOFRfS3VUTEpteDh1ZFFwSEhYSWhFcncxVTR0RGlOX0txaXNLMFFRUGVyRUlzRXlLS2ZTZ01TLW50MGt5SHM0TXZDdWNhNzlFLVF5dnY1cU5PNlp6ZEZ0UWtzZ3lnMlBFUmFBalFpekF4bzVaV1FaZ05lc284Ukx5VmpoTm1qRHFmU0NYSVRkZHpmMlJfalU?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-19T01:17:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.1,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "645fe235f8955ba8",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet (GOOGL) Is Being Sued By Four States Over Advanced AI Development",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHJwNE9MTzZUSGRmcGNCbWlUazhjTVVVY01KV2RSdTR4T2ZrYXdtM2tMRTVoUUNzazFNRllZS2NQZTVWNXIxSlBnbFZyaGt2V3B6d2V2TnFYdVJkaXZyNWNUbk9FOFpLUWowRTY0ZjdnWGZNTFRYSC1OQVVZTmMyNDZkT25adGp5UlB6NWJWT1FCTU91eGRtNHFB?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-19T01:15:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.13,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "8ac617fc993291b6",
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "title": "Qualcomm completed the acquisition of aiMotive as stock edges higher",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzJ1YTYzV3BBQlQ1bTR1WmdfVndJRm82RnlYQjdaWHluZzY4Z0k0c3R4QW5GRElUR2ppVlFtTTdtUHJTdWVpMmpfcUdpNktBRU5YeGo3ajN0dVp0ZDU2TUxYTi10a2c5aFM3OGxGNUMyaUQ4WnNJd2VCVnppbW1nZzFTdFpzR2JDVGFlXw?oc=5",
+      "source": "Traders Union",
+      "source_tier": 1,
+      "published": "2026-12-19T01:05:39+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.29,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "013fb347aa48af22",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSzZ4Szkzdm45Mzd3WTRYV25PaFRCbHEzLXRYc0dUaUE0YWtlVzV6ZF8xMURqTUprTWhKX1JBZmRkaVRYNUZuTFNjaUpsWGFnMnd4b1E0RnpYZ1BOS1hSclRUVExzeElJYmh0LVJYS3pIMmpwSlJ5SDV1UGFka0dhbTJXNXRZaVJYUXdQV0gyLWNHWFU1NkgzcTFNZEQ4ck5EaFRidERIZEQ1aEdfSlRISTZHcExtN19aN0xtS0Vtbk8tbHZNbHlkdS05Ukx5Uktsejl3N1A3a3RhREk?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-19T01:02:35+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.34,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "c290a935679093ae",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia (NVDA) share price outlook 2031: Earnings growth and Wall Street forecasts",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWU92Tk5SazVSbmpwclctMmoxdUJ2ZVRmeU5kaHRXVzRkRzhmLWFFQ1EzcTBDelNERTJpQWxqcGJrbWJ6alIxTHJiOXItMlpkQ1N3bVRfbEcybGptSVQ5NDhwUG0zU3hQb0NPRWwzZjdKRHhpUUswMnRsdkZfSlZlNHg5R3JodjZFM0psVA?oc=5",
+      "source": "Beinsure",
+      "source_tier": 1,
+      "published": "2026-12-19T00:59:39+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.39,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "85ee3fa92f467f51",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "If You Had Invested $10,000 in Nvidia Stock 20 Years Ago, Here's How Much You'd Have Today",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM0oySFpKWUh4aGUtXy04bllrQjM4Z1U5UThfamE0UUtWT2o0YnhfQTI4Q2p1blhyVk9uRG5odVV5MTlBU19xdS1EMHd5TDc2U1VaVDB2cUszSlA3TnVHazZGOWpWRWxEY0ktMkNOQVZuSzcwbndoRVU1V21kS2ZNNVNuZldSOFZzZGVlWmEzajVvdDhreXc?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-19T00:53:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.5,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
     {
       "key": "265ac866772eba4e",
       "symbol": "NVDA",
@@ -19,6 +206,40 @@
       "age_hours": 0.65,
       "detected_at": "2026-12-19T01:27:52+00:00",
       "significance": "HIGH"
+    },
+    {
+      "key": "458f58faf6a52a18",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONUhWU1ZFbEQxOWpnSEJkMWVicmZnMFl1alJzZTlab19TVEhXemJycEo2aVdRYnB5RWVKR1MtcWVPbjNQdmw3ZjZuc1hBTGxzNGI1SFhzNlNYNFFUUzlfeUQ4NTdEUlBvbVlaRW1ldUp6VGx2cTZhX1pjRVFfUG1KdzRQdnhBTkktenFXZ0JTd3JsbXF5ajMtQi16OA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-19T00:34:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.82,
+      "detected_at": "2026-12-19T02:23:04+00:00"
+    },
+    {
+      "key": "f2102b130146d573",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "FDA Approval for MOUNJARO issued to ELI LILLY AND CO",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGI5X3l6cUVlOHlfNlB1cEJnZUpnbXhlY1d6OWo5ZjFxbmRIVHJ0dmdVbnpmdXAzcFMzVmNEcTgzNmNCVXppYUFGMFNSVVB5eDNNa0NiS1FVM0pjVmNVMmllUFRTZWZETlhSdXBUTWxZRUtIdmJ3RGpzR1ZWa1RfbEFXWnhCV1BOVHFPRTZTMnJnOWdwNXpDSHRXNA?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-19T00:31:35+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.86,
+      "detected_at": "2026-12-19T02:23:04+00:00"
     },
     {
       "key": "a230b9c65ae0de25",
