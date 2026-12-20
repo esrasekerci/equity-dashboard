@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-19",
-  "updated_at": "2026-12-19T09:48:04Z",
+  "latest": "2026-12-20",
+  "updated_at": "2026-12-20T09:55:16Z",
   "dates": [
+    {
+      "date": "2026-12-20",
+      "last_bar": "2026-12-18",
+      "n_tickers": 100,
+      "spy_ret_1d": 1.15,
+      "avg_ret_1d": 1.84,
+      "top": [
+        "RTX",
+        "LMT",
+        "AAPL"
+      ]
+    },
     {
       "date": "2026-12-19",
       "last_bar": "2026-12-18",
@@ -24,18 +36,6 @@
         "NVDA",
         "ARM",
         "AMD"
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "last_bar": "2026-12-16",
-      "n_tickers": 100,
-      "spy_ret_1d": 1.1,
-      "avg_ret_1d": 2.13,
-      "top": [
-        "MU",
-        "QCOM",
-        "CRWV"
       ]
     }
   ]
