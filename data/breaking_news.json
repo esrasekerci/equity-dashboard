@@ -1,8 +1,76 @@
 {
-  "updated_at": "2026-12-20T15:22:12+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-20T15:46:28+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "9c1d1d5b3681818b",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUxWczNLQWRhUzJURDlJTGlpT2Z6VHdRelRsWXN0d3ZLSzFYZGFFUE92WmVHUDA1WTZKX0dsNzllRDF4MGY4dV9JZkt5bnhHRG9hMXJXNVlfdy1IVFpEVW5RTG9uVERXN01rSlg3V2NhNGF6MEg0YlRNbDBxb1hSd1M3U0ZadXJ6ajdscnF3?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-20T15:30:00+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 0.27,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "824b072471adf373",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10%",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN2drZGZfUnVzX0pyZGR6SHhtUEJTRWFqd3FLdlEwaEMtVVdIeE80Q0pNS1R6SFdkaVdoa2szOVhPMzBMZmQyWDBmblhONmtseC0zUFdnM1BVdEJSX2d1OGtYaEhzSTFicTNNWW9IWHZlVjVCZEI4cF9nTERHS2lxS2RwTlZVMTRWZmc?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2026-12-20T15:29:00+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.29,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "0ec1d4e7e3e306f9",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Buffett's 'Sinking Prices' Playbook: Berkshire Stock Jumped Over 70% After Three Major Bottoms",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zWWVSNldmdFB1ZF9yUlU2WE1oOEhnTlRSRlo3ZEpPXzltQ3FGaGQ2Qkc3MXJ5aEV2bnp0MnlObFZsN0o3M09QTnpJRlNPNW9zQlZzNEZVc3RkZ3JVNjhid2Y3eUxZSzlmeWwzeVJPSFlUSDJac1E?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-20T15:25:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.36,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "fbf40fd5887a00ba",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Grace Meng reports Alphabet purchases, L3Harris sale",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXlIc0hlZ3RCVlRobkd5Vl9wVC1jUHBuaEFFRkprejNhaGJoekpUNHFzSUREYjdzdGw1RjMtNW1wc3hfSHNLMXUxZC1meGtydHBkc1E3ellnYTdUYm93aDlybjVQak43cWhhbXY2TU85Rk8wYVhibk04UnJUWk9TUmowZklRV0JnQ3dmLVlySWdwYU1zaGM0VDM5S0VtdGVQQWh0Q2xRR1N5T2FTUXJkbWF3?oc=5",
+      "source": "Investing.com South Africa",
+      "source_tier": 2,
+      "published": "2026-12-20T15:22:30+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.4,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
     {
       "key": "63fb00019cc6a1e8",
       "symbol": "CRWD",
@@ -36,6 +104,57 @@
       "age_hours": 0.24,
       "detected_at": "2026-12-20T15:22:12+00:00",
       "significance": "HIGH"
+    },
+    {
+      "key": "df715a270f9d653b",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Nike's Dow Seat Looks Unsteady as Analysts Eye Meta, Broadcom and ExxonMobil as Replacements",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wTFRkVnVOSzBJZGhsOVBGQUtjOXNPNER0ek9yU2QtelRfNS1qZXNMSUJCNnJuRklIMExfOGd2c3lSQVhWT3lvUmhzY1BiTHVYMU1ab1JfTzZvSzJLei11SGt0aldjZnlrSHFBVDVpeDZKMUpycEE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-20T14:55:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.86,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "cb9c3e3aaa981dfb",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPejBhVjBfZnNxRVNLTm00cDI3UENwZTQxZWFFTk9QSDl4dWM1aXNuS0Z1b0U1Vl90U1NtMEgyZDFGMV9Xc1BlRUJaQ0lBa2xfZkRhbmtEUjdheWdBTHVvaVV3QmpNV0pYeERVaFhibEtjUTBkc3lISlBDY0lUeGs0Y1pLdjAwbUlkZXZUdi1vZTJpLXRpR0s3OHU5Vng0Tmg4OUk2RS1lZDFHbWdmU1plZ2R3ekZNeWhWTFdv?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-20T14:51:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.92,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "6c14ad106873cade",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple COO Sabih Khan Sold $38.8M of AAPL at $353 a Share",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3JsVTJSb0tzOVljZXVVckhfUlJVM19KdXdCcGRURHJFX2docEdhdTBuMG0tSDZGV2dCdHJVZTZtNUY2b3Y4QnA2OXUyNlNvV0NaZi1UM21NVGd3aDlqRHpLRjhKenZ4cnV6VWVOaTgzZERRZVprRDRuNTU3UEhiX2M4NnVVaDFueFE?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-20T14:47:05+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.99,
+      "detected_at": "2026-12-20T15:46:28+00:00"
     },
     {
       "key": "c3b8b447d4b6647d",
@@ -74,6 +193,108 @@
       "significance": "HIGH"
     },
     {
+      "key": "fc53c2def5474510",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon: Getting Ready To Steal Nvidia's Thunder (AMZN)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNU92SlhmZ0ZpeExPQXJGaTNyclNGQXdRTDZaX2NPMEx2b1VlMGJRcW4yY1lYUUlZbnZ5bG9udUF3RF9Pa3ByeWxRUHpwQUo0TUZsRVZ0RzU3eEdWMzJ0eU5za2IxMUs5OUpWc1VkNmlLVVNyeFlHMVc1MVRQZU96VGtpS2taZzBLa3lvYTh3cw?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-20T14:35:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.19,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "82f3875fbe8ca156",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0dJSkZOMnlpR1VxdTRvbHUxbnFiY3ZPZkdwN1RYR3Q0b09xRTJoZWFfM0YzbUVORXJfV1NFdm5PZ0hTOTdHTHU3QWt5SlBxYlY0aVdTbVU1bExCN2ZlbDBKR0VFU2NkMWQ4SU9NWWxMNDNmMGRnZ1VoUE1raUpOVkZ5eGxRWUlyM3RkelhUQWZtMUE4WG1haEhyLTFveVhqWXAyOUxwZGk4Vmdx?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-20T14:33:56+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.21,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "2fa69615f77da8f5",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia: At 8.3x Multiple, This Is Opportunity Of A Lifetime (NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbUo1NHdmaDlGbEs3bmZUQUs0QjBCbnB0ZWpvSUFIck5qdC1sMElmWmNXTzFzS05IWDRtRVQwd1drVXJSNkEzbDBRNmIwNG9RaDhkNmxNaWlwUFRtWkxDaUlHNUs4clFoc3U1YU10NXdoRUI1ZjljNmNwdkU4czhiNXRVRHQ3bmtGcE1mSXZXbWpkMGpJbGpxY29GWEVZczQ?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-20T14:30:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.27,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "665824dbb163d7c0",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "TSLA Stock Jumps 4.6% to $393 as California Reviews Its Driverless Permit After a Cybercab Crash",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUG5FYnluNXRBN3NMWFVGRkpaeWprMzNILUlxMXh6QkNmM1NwMDFrYUNVY1l5d3UxM2ZTdXFoQUltRzQwRGZpNVdWclZSNHREMVY0N2VtMUl6WFNQLWdpZV8zdk5FM21vYTlEUmVYcHY5dldhZkt3VTdTY1Faa19YOEpUU0luM050OUtDZTRXQ1RmcUs5Z2gzMGgyU3hrYndneF9ROTVwS3A0NklfZ2x5YzVVYWJkb3dsSnhuRA?oc=5",
+      "source": "FinanceFeeds",
+      "source_tier": 2,
+      "published": "2026-12-20T14:20:21+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.44,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "cbfff134b6fd2375",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Cathie Wood's Flying Taxi Bet, Gary Black Questions TSLA Robotaxi Demand and More: This Week in Mobility",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOXNOeXVfRTF4a1o4OHBPckdRYnAxaklFSUtMb1RFVVZONmZTa3doeWVlUVNMUDJhLUh3OVp1RDZmZWd6U2NQcTF5WUtiR1lTTk95YVdSb1RHMWNTVTFCbnAzenVON0VmMDhsa1lTSmhQUF8yeUUyWHZNNjRtd3ZOVDRieTZ6cFVkelVUNHI0aWoxMVFRTEJGQXdxTk9MNTZSUGsxLTNfcjhqSTNBV181WFNuYU5pTjgxVno2TU5OaUhtd1NlWVNwNGM4bG54RmY1c1g0RVlrNEJwcUh5TmRDYUpZTFVhb3FwZnB3Y0EtOA?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "source_tier": 2,
+      "published": "2026-12-20T14:16:41+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.5,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "6e421654624ecfa5",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRVVJWi1JUy1nQ2dlV0U1Y01YX2YwMGtIZDBWcjM2ZTFqbWgwQkxJUDR2TXhXc0l3OEtwYmFyZ1VBTWRrS2xOZ0x6YnVmdTh0ZGZ4am0tSWw3ZWpKU2kwajhtZkhTMVZKNlhJRGRNdDlyWUtPTlMzYllmOGdaZ0hvZDVWdzF3VW5TQWdlaWpLZUlMOEVJcTZ1U2c1T0k0NFZiSEdpYnBWYW9fdDRDSzZhYnByQTVCYWFVZXB5VE93WnNaSDBwaWtkTWhMQndEVkdSdTRUMUVsSVBhdw?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-20T14:14:17+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.54,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
       "key": "70cb20de126dbeec",
       "symbol": "TSLA",
       "name": "Tesla",
@@ -89,6 +310,74 @@
       "age_hours": 1.16,
       "detected_at": "2026-12-20T15:22:12+00:00",
       "significance": "NOTABLE"
+    },
+    {
+      "key": "bde8c68e260d68ba",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Wiped Out $2.8 Trillion in Value. Here Are the 3 Things That Must Happen for the Stock to Bounce Back.",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNclJKWnl0eUNkQ3lxTm1fbmNXYVJPS1l6elVvbWRNRXhsVmdBbHYzbnpFalQtWGdWNldXMm5UMkpCbDk2UkQ4ZUxUaHpPRWV6dzZfQkNJUkJCaEZCbEt1c0RHV011NWhmM0wzYkpzT08zOV9HaDRjcUFZNS0xYXRMOHpUSEQ2aVY4QU5YM2RlRWE0Vm94VVVXTEJFc3FOTm5YTXY5WGxwUkU3RXhOaTB4OFlmdUJIOVpYMWtld2ZfWS1zRHIyV2FrTHlycjlzbmdBVVlnZVJFbGJTNUxDY1Vad1E5N0xVWDZnZWVFdmJTNzMwcHpyeUdLRzVKUDZybFpFM2tOcVZXeWxpUk9CcHVuRFh3TW05Y3lIREE?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-20T14:08:11+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.64,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "acbbbfb5fbe4afd3",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Notable healthcare headlines for the week: UnitedHealth, Boston Scientific and Eli Lilly in focus",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZmdhcXh2dlloeWJ4OHZEU2lQdGhzRm5yVzFMOFpEV09hSklUOWxqSnJKVFg5WS1xaTcwemRWNlpITTNxTjEtZ2ZkWFl1dXhRQkNnZjREampDUVI3cmZpQ05mUkgxeU95bF81elVhUXAwc0tqQndEQUJJU1VrQ21Ma09nN2xCODJIdTVtYXY2aThuUE9qc3ZHSHk0UlZIMndrMDJIRFZYcmVFYVJkcmYyU0ZjWUdZMlM5VzNQbl9TVHZEaTVuaFVvVGlyWGpGR0lPWjE4VlhZZG9TVXZWM19PR01JRmFWaG03RVpQWWsycw?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-20T14:05:58+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.68,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "908c6c17498d56a3",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "I Don't Trust This Tesla Rally (Technical Analysis) (TSLA)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOXVaMkRCRjVEZHJueDNhaGNuS09uY2RfY2YtTlphRUlpY3JsZDJsUVk4cC1NdDhYVVhGemVUOW0wZG5wLXdfcjVvQWVlY1lyWXJ6N0lSTVpRTlBMRy1IOGhuTFRJeVpXd09uTHZHbHVncXBIVEdLOWRPVU9sX0t3QzN5QzE0dGUtSWs1dDVwdUJnVFk?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-20T14:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.69,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "1e661491bd47a9bc",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Palantir CEO has a blunt message for AI copycats",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjJNRkVVUXNpMmpjRGlyQXQzMEo3RkdSbTI2aDdzaEJaV0k2Q0xxZ3ZhdzZuZFlrSFk0OURwa3RPdGpnaURmLVNteGxqMEdQY3Fvem1SQmV6REZoQVo0VlV6S3RsZURSY3N1aVA1VWl3OWNuaGlZNW03bHpHSHllbW9Wa2NXbzlEbnZSSTBDU2NwNHlTYmc?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-20T14:03:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.72,
+      "detected_at": "2026-12-20T15:46:28+00:00"
     },
     {
       "key": "b95cccb8cffc519e",
@@ -108,6 +397,40 @@
       "significance": "NOTABLE"
     },
     {
+      "key": "094fb30c94adcf23",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire adds more than 5 million Delta shares, lifting stake above 1…",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGgtSzNCd01tbWV4dGYwNzBPd0w1WU5RQnAxVndVcGtNVXIxRXNlWmVKWENFSnVPRm5MNV9VeHlua1ZXeE5fX085dl9TdDZUTnRWU0d5enljU01oSG9XY0J3end5a0tlQlNPSnQtMzRMWDhnYnVhcHlKT19aOGxsaVQtSHhQTm42RUJsQjhNQ2NYVTlHM3c2eQ?oc=5",
+      "source": "Rich Picks Daily",
+      "source_tier": 2,
+      "published": "2026-12-20T14:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.77,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
+      "key": "f83225f97c32e9cd",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia faces $2.8T value loss, must address governance and export risks: report",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVduYWU4RFo4NVk4NDhTRVZxQjVmNktDc2hodzVrWE1zcDk4ZzByUHo1SjM4cjdIS3FBaEtYM1g5bzlYNFp6UEVjaVFVeG9BTTNlTGxCZ2p2RTYzYjNFUTl3XzZTMUFSWGRrdDBNT09UWEtlaXE4S0pVeG54WV8tLVZPTUdKdEJHdFJEdlA2ZmZKc3ZGejVsZnZzcmFCeTZTUUtSdDhn?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-20T13:56:35+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.83,
+      "detected_at": "2026-12-20T15:46:28+00:00"
+    },
+    {
       "key": "82049db97242824b",
       "symbol": "CORZ",
       "name": "Core Scientific",
@@ -123,6 +446,23 @@
       "age_hours": 1.46,
       "detected_at": "2026-12-20T15:22:12+00:00",
       "significance": "HIGH"
+    },
+    {
+      "key": "bb564cee01083538",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkNoVGdMRHQyY09rRkdFaVl2UXYteE5UZXF1SkNObnFpeVRvRTdPWk4xTVVuQkVjb1h2WXB5QVZuLWVKS0NHajBGU0JiMUdVTE9vMFExTmRlQUVDbC11bDhsRDJTb1RxV0tsNHNnUnQyZk9CNjRjb0pFUWt2cEhBb3U5czdpRUlLWnh1SFNIbFBnZWI4V2NqbHJ4QV84dw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-20T13:50:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.94,
+      "detected_at": "2026-12-20T15:46:28+00:00"
     },
     {
       "key": "5c88c3d543291a9f",
