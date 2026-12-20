@@ -1,8 +1,110 @@
 {
-  "updated_at": "2026-12-19T22:24:27+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-20T00:01:58+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "67cd041dd9975ffe",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple’s Houston factory ships its first Mac minis: What to know",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN012Q3d3T2QwVWJPTi0tNmNjTW8yTVBvUWY4YUgxdlNyODh3eTFXMWc5cDhvVkVfNkl4bktNNUZwQ3RJcGtIeUFOWW44Z0NyaDI5NUJMbWJIU2k5US1DTGpXVWp2RlRIRU05MHpxUzZaTVV3cWhSVVgwZzAyTmc0WlVtdENxZ3gycWVXcS1pM3ptVzJTbjEzd1lzZFFOQQ?oc=5",
+      "source": "Appleosophy",
+      "source_tier": 2,
+      "published": "2026-12-19T23:55:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.12,
+      "detected_at": "2026-12-20T00:01:58+00:00"
+    },
+    {
+      "key": "57c4ff5b6fb92f72",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Wells Fargo resets Nvidia stock price target",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnNoQ1dYeFA4bzRuVkFoMTdtb0l3eTJJSVJQSzV3R0VxVzNzTmhkNi03VE41WFJLLVplWi1UbHpNTFZLYkxSZFlPeTFhd28wdThpTWdtZTFSTUtoczFyY2s3Nk5UTzlUNDlxeVYyUGEyOUVVaW41U1ExRUktbDFfTnJfV2VsbEFGbnpiVDg4TFc?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-19T23:47:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.25,
+      "detected_at": "2026-12-20T00:01:58+00:00"
+    },
+    {
+      "key": "368c126bc7a27de2",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGpMalVNeE1IM3Z3UnFhMFk4Q1dvaTFWWmZaVTdub2hOa25UeWs4eWV6ZlFaM3NFWXo4RURnUzN3WWJKbFRTX18wbk9zVjNVQXc4ejJTUXZSUzJnVVQyQU5jcmJ0UVZ1bFM5Qmowb0UxQktyNGQ3TmJFd3BfVURDM05rQjl2bUMwQzlyWTlTWHhyd094SnBOVDhDSHczRFFDc3NrdFJSYlZENkwxamNrOXBOYlBMYUxaTDdCejZrUjhoYkt5cE9jZXpCSTQ3eTZyUzFOQmdqZHFYZmRJcUpzUnMyMkZqZ2wwRWJYY0h5QWU?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-19T23:10:14+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.86,
+      "detected_at": "2026-12-20T00:01:58+00:00"
+    },
+    {
+      "key": "bc7d198914197cc6",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom CEO sends a strong warning to Nvidia investors",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUXhJVjA3WmdzLVh0OVhZeWEyMEpyUVgtdlNXMFZnRUlEX0djdkZKUncxdGZnM1d4LVhpZkhIMGJ1RVU3VlJKTUVVNUN1OHpDN0o4dUp0SWZyWTJneFQ4d19iZjAtU2ItNDdQWm54SFBrYnhycUpVWkctanZkMlRjc0pLZHpjRFh6WGVqTk1aS1VwVlV6OUVwNnNCLW0wSUU?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-19T23:03:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.98,
+      "detected_at": "2026-12-20T00:01:58+00:00"
+    },
+    {
+      "key": "066320f1fe9a8e7c",
+      "symbol": "COST",
+      "name": "Costco Wholesale",
+      "title": "5 Changes Making Costco A Less Budget-Friendly Place To Shop",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhUkhwYkFQbXBwc3FlWkV0eU11WEY0d3RRdWRqUGJDVWd4Uld2QXJ5WDhYcmRKbjk1QTFUVUIyVTRWU0JHTnpxOWZ3YUd0bDMzbU1uOW84azlOeTkwYVZEdmlnVm5iY0hwSHdybzJGclFKZWhPRy1ZWnpZY3FMUQ?oc=5",
+      "source": "Tasting Table",
+      "source_tier": 2,
+      "published": "2026-12-19T22:40:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.37,
+      "detected_at": "2026-12-20T00:01:58+00:00"
+    },
+    {
+      "key": "9279af6799378e17",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta is making it harder for teens to endlessly scroll on Instagram",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdld3MWJtc3E2MzAwX2ZSVXNtWHV4RXdBemNjMmthTXBHZVRhOXdpckpibWFzeERaZ3I0WE1EbWFXUlFqZF9tc2s4THVpMTFjN1BUeVBjeXNQRFRIbmViQndQYkJ0RW5seUxEdGJEbXJ2bkNPSjBOSkNnMUVjT0xWSTJzS09nYkxTdEx4M0xwMURwYWp6Z1p6b1BuUk00SVIzTDR2TGljcklILWNHR1ZobXR6V2YyUnc?oc=5",
+      "source": "Toledo Blade",
+      "source_tier": 2,
+      "published": "2026-12-19T22:18:06+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.73,
+      "detected_at": "2026-12-20T00:01:58+00:00"
+    },
     {
       "key": "f1fcbc6a60e8e1ca",
       "symbol": "CHIPS / POLICY",
@@ -20,6 +122,23 @@
       "age_hours": 0.24,
       "detected_at": "2026-12-19T22:24:27+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "2e4f9e5068fdad0b",
+      "symbol": "LMT",
+      "name": "Lockheed Martin",
+      "title": "Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWY3WHJXOXJLX2pPN0dTcXZWOU9VWlVzWS02LVBHbHZwWWJSZlhkdkdqYUNvUU1kS0ZRTXJaQnhUS2VEZWtqc2hFTDFicFdJVHNsRGpvaWFESXdScjY2OGZJSDhXQ0dDQ18yTHdFNGRqU1RtV0ZzeEtZYV94STlGdjJTdlhtYmM?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-19T22:09:46+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.87,
+      "detected_at": "2026-12-20T00:01:58+00:00"
     },
     {
       "key": "4520a44a35e5229c",
