@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-20T19:27:40+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-20T19:38:18+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "7ddacf185f934fc7",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Tokenized Nvidia stock gains 46,800 holders in 30 days, Token Terminal data shows",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lSjA0dXNFVkI4MWI1bjQ1YTZ4R2NiMWxYdm5aY2RDeGlkeVFaWVFyNnh4VXlIZkNuMUFqU21JYzh4MmM4T0ZYYU1odHdCdWdVaWFmTXpMZ2lpR0U3amJJa2J5RXVYV0pidWJSQ2dXNTlkMDN4WFV2YmxR?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-20T19:07:18+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.52,
+      "detected_at": "2026-12-20T19:38:18+00:00"
+    },
     {
       "key": "9a99f1dec4b27e1a",
       "symbol": "NVDA",
@@ -20,6 +37,23 @@
       "age_hours": 0.35,
       "detected_at": "2026-12-20T19:27:40+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "00631510339061df",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWRiRlk0NEdWM0lGWmNXZWpJOGdtZ1poMTBvLXY1UE45YTlpZUJ4UHZsNXlIQWVaU2FWNzRaYk5wdlNjZ3IyQVFQcnZwWDZXV1E3Tk9Za24zenZzSlFLNjV2MXZXb3Y1eDZaN1had0E1THZTOFFjeEdBRE91Z1E0TEdBX0xXczRETlJyWVZUYw?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-20T19:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.56,
+      "detected_at": "2026-12-20T19:38:18+00:00"
     },
     {
       "key": "a69e07789fe5d5e9",
@@ -40,6 +74,23 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "b447ed2b8e63d0f1",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron logs $63.6B quarter as Apple commits $8.5B for US-made memory",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUFBZEVMRmo2aEo2SU42UEIxblZncHBQYVBHcW80WFNlbzFWM0VJZ3ZUZTBHbENmV21uVEpEaGtvLWxSb2Rva24xMnEwVkJsUzNzUnBIRkcxU0t3Mlg5TkVOc1pzeGdLVkhMeks2NmxXM1FhNWxMT3ppWG95bFVNZDAtbDdmRDBaT2o2OVBkMHdKVGJDb2U0V1ZDc1VwWkFxRGc?oc=5",
+      "source": "Dealroom",
+      "source_tier": 2,
+      "published": "2026-12-20T18:44:22+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.9,
+      "detected_at": "2026-12-20T19:38:18+00:00"
+    },
+    {
       "key": "2ae469c0c858ba16",
       "symbol": "MU",
       "name": "Micron Technology",
@@ -56,6 +107,40 @@
       "age_hours": 0.78,
       "detected_at": "2026-12-20T19:27:40+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "99e2b3f35887cc47",
+      "symbol": "SHOP",
+      "name": "Shopify",
+      "title": "Stacked Store reports 200% retail GMV growth on Shopify Plus",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52Zi1EbmxLMi1BNDdKN2FHb3BlZ2U4TWs4M3pUUHlMWm4yaGRpNnk4d3VrYjZuOHVqd29FMndZb0dxaVBxc0ZhSUFGeUtNRHJhWGdEdTZNa3ZpaWFiNUZEbU9FQQ?oc=5",
+      "source": "Shopify",
+      "source_tier": 2,
+      "published": "2026-12-20T18:39:30+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.98,
+      "detected_at": "2026-12-20T19:38:18+00:00"
+    },
+    {
+      "key": "a03bc2ad0de581f7",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5",
+      "source": "Reuters",
+      "source_tier": 2,
+      "published": "2026-12-20T18:34:09+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.07,
+      "detected_at": "2026-12-20T19:38:18+00:00"
     },
     {
       "key": "679c458ed07c8ca7",
@@ -93,6 +178,40 @@
       "significance": "HIGH"
     },
     {
+      "key": "d2d22573d0ca01f3",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Google paid just $362 million in EU taxes outside Ireland despite $100 billion in European sales in 2025 | World News",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNV3VpcUVDZkFrSVUzaldHVFN1SC11cmFLVVpZTXlWUGhIeTBESEViT1lKOVI5b2VfSWJfODRRcjVTWDAwMGZ0eTJaNTdWbzczNTJrRnoybzY2WTBEeVpPQkkxTWlONlFreEVKQWtEZTR4QWZnX1RlNGFDTktkOWhWLS1PWmY1QjBYdnVuYzBzRnBJOTY1TkFVVU53NnR1SEFRbkRJU2hLM3FsbGo3U3UyRHdFcmlLbFBaQTR3R25MV0EyZ0pySFgzaUp4M1IxcXR6VHJJbWxid3c4TlBxZ01FekxKbVFqUHJrRlBJMXFxU3ZIY2xWalJSZtIB_gFBVV95cUxNVVlmay1YN3hKU0w3YmhCbDdqM1hIQ0xWY1J4RHRJSjZxM3p3Sm82eGlaRHQzV3VNWWREVG1LWFJNWkp0UDlxM2o0NjZNR3gzWm50V1g0TldVSXJjRnpzM0o1UzAwdi1yR0htMktfVE1HUU42SGc3LUxIQjdMY295akVLQ01SOFQyWEdOTUxQRldNMFBNRHEwd3JvaDZRUEJNc280Q3l4VzZycDF1QzJqcW1UWEhVMzAyREdRMUF2UUEydGxHYVU0Y3JLYmV6M3Jfb0RZdHRKbnRZeHlOd283bDJOZzU5NldkQ1B0WjkyaWxNRnFDUmpwX0MzTENWQQ?oc=5",
+      "source": "Hindustan Times",
+      "source_tier": 2,
+      "published": "2026-12-20T18:10:45+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.46,
+      "detected_at": "2026-12-20T19:38:18+00:00"
+    },
+    {
+      "key": "0b651a03ee5af2f4",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wRHJKblo3cm9JYTZaeGpjQnlkWmlpU3QtcnRsVEFpMS0tNko4LWNFVWNiM1J2cVJoTXdvYUN1d0t5cTJQbE9lOXVaa2Z0ajdPQWc?oc=5",
+      "source": "Longbridge",
+      "source_tier": 2,
+      "published": "2026-12-20T18:02:43+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.59,
+      "detected_at": "2026-12-20T19:38:18+00:00"
+    },
+    {
       "key": "5b001695b9059675",
       "symbol": "MS",
       "name": "Morgan Stanley",
@@ -109,6 +228,57 @@
       "age_hours": 1.43,
       "detected_at": "2026-12-20T19:27:40+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "f325980a8a751cbc",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon CEO Andy Jassy Sold $5.1M of AMZN; $36.2M in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSkdnSk1STnJuREdCTDlFUFE5TFpmZHM4aUQ2a3FKUlpYYW1CZlpScFFsR2ZxLUZtenJNZ0F5Y0Q0TldpM3g5UFpaUkFNN1cwX2luZ3RMT1RqWG5fZ3h0S3ZMUk1LQlpZM3JmRm83ejRQd1JQdGpkbU90eFdTYTJqZ2VkcUNocnlL?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-20T17:55:56+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.71,
+      "detected_at": "2026-12-20T19:38:18+00:00"
+    },
+    {
+      "key": "740e56b2584bb08d",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLU45VTQzVHp2bUd0MDdRUkJuYVNCYkZhRmFXN1d2RFAzZ1NQeWZVSjBWNXkzdzliSEx4YXBhMkVham1yYURaWmdNelZPRlhDVW5oUFhEYzN1TThydmtkZldIX1RFcnRTWFI1dk44dG1JWk1YSHJabHFVdTFFTkRyd3BwZXVxdmtnWXc2a1dfdTgzOW9WV1NQOGlFTUtkV0EwUnZ4bWNfTHpYeE9XbG9ESU9kRW5ZalJYeTFyTDA0TVNnalhfUnZ3eWNwSkRJYnhLTDBXS2t0QTNpVHI5cy13RGFn?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-20T17:55:44+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.71,
+      "detected_at": "2026-12-20T19:38:18+00:00"
+    },
+    {
+      "key": "b1242770b0838f4b",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple plans iPhone notification replies on rival watches in Japan",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVlJydTdlNXl0N3JXZWhkMkYtakgyVzRoeFlTWGJnWll2VEdFTUFSYXY0dU90NUxiMXYxUWlZT19sTWo2b2M4T3JSMGRtSHp1MXJqc0dJRk5uNlNwZmpET1g4VWl4Ql9oYmp5OFAwTENOYXd3NEExNU9wSFN6S1YxbjctSVhkYklIYXM4TWpiRFBjNnd2?oc=5",
+      "source": "9to5Mac",
+      "source_tier": 2,
+      "published": "2026-12-20T17:44:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.91,
+      "detected_at": "2026-12-20T19:38:18+00:00"
     },
     {
       "key": "989533b56b6b536d",
