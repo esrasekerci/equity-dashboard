@@ -1,8 +1,212 @@
 {
-  "updated_at": "2026-12-20T09:55:16+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-20T10:27:39+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "67de4cf87cec2453",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA Corporation (NVDA) stock price, news, quote and history",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2026-12-20T10:23:54+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.06,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "e521c2cb20b3714f",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell And Lumentum: Why The Plunge Opened Up 40%+ Upside Potential (NASDAQ:MRVL)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUFFMVlLYXM2UVFnSkJqcy1pNlViYUY4LS1jMWpvcmllYTh3OUtCRGFxVFJoNDY3b3Nmd2NKRTdLWmt0MFBqeFUwWm1pQ25CTlczUTR5a0FqSVI1cVhoNkExazBNbXR0cXFyQ3hLbWFac3lwS2ZCYXViUlJaYzF6dlMwWm5PVlFZdFUyUVQwbGhheWozazVsZElBb25pM3hZZVVVSDZxbmF4S2l2a0dGcno3LWF4NTRxaVJR?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-20T10:04:52+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.38,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "c28ed2fdaefae375",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-20T09:38:42+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.82,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "e06da24783961053",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0owa0FOWDhSdno3Yy1jaWdQU0tNbVF5NzZVdTliVDZDLVNFVU9kQ0pNS3luemhKbVI4ZHFuXzBITjRLYnpGNGVXUVpHTERDTWxFV2h3VXpfNHV2SUtpMWZWekozeW1zQm1qanp6STA5bXN2QmlNaVJkR0lGU2tfUXpnVlFZMlVXU0RELXEtOA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-20T09:30:10+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.96,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "5a73b7a005bc6fa0",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "META_TITLE_QUOTE",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-20T09:23:54+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.06,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "e0956544b18cffd8",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "YouTube Is Alphabet's Most Overlooked Business",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcExHN2hXd3Q0UmVrcXBVWF9wbVlSbS1pa3NybVVKVXlkZzBUTW5EX1o1M3FnZjEzR3NiVFFBTmRJb3p0bUJsNHBZeUNUOUQ0elhMcHF6X3dmOHZVaXIyUHdYZl8xYW1qNkZaMkVoeWNwVDBBNHNWb1JzeU1EUVJZbFlyNUNrdEYwV2o4NUUyenhvYzIxVERzczk5bVhFdGxhaWJYZmRpRmgxSjRuR01sVTNGQnc4cGRJTXh2eHJRbzFLemE4cGFDZUduNm1YblU?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-20T09:22:03+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.09,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "dc2a6ff0ea681df3",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Shares Rebound as Analysts Forecast Long Term Earnings Growth",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kSmN3cjJLdmM0NkdXTkNLNnQtY2xZVXU0YnMzbm1JV2tUZVZJZGhMXzZBYjJ5am0tZlhNMHV2OGhhTS1SX1NFOXR6WUt6M2ZsZXZHZ2VHYnl2Y0tBc2RlSW9qaE5JaDVoaWlXaE1vTFZ4REFldkVBdDdn?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "source_tier": 1,
+      "published": "2026-12-20T09:17:23+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.17,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "1ca6257ae96fed91",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS0p4MTA1TGx6Z0pkbmhBdy1FY2piYXpDWm9zOTFJS0lTX3YxT2tZNENBSnNDa1FUNHBmUkdyOUZ1ZmIxXzVnNEJIRHlZZ0xYRlA4Z1gzY3lZeEhqaGkyS1Fzd3lCR0VYdGQ3UGRuMzFXb0V2cUtBZExxdFh2S3N5TUw1SVNhOWs?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-20T09:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.38,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "199d34604b0793fa",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "title": "Oracle: Risk-Reward Dynamic Still Favors The Buyers (NYSE:ORCL)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORm1sTUFoRU5RblJKdHJPOVZocXNxdFZBbWhxNWNSYUtIOWJpWHlnZjhyLWpJSGZqbW9WWDBPWEJLYkl2eXpSYkVtako5c1hqQ3EyR1A0WEpvM0NzeEY5aUNNYjhScDhiZDd5akJVR0VsaUU2b2Z6VXlEVXRFWXhXUlRlV0xsZ0NHV19nTHcxS0hFN1NYa3c?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-20T09:01:51+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.43,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "163cb40c70a92578",
+      "symbol": "CAT",
+      "name": "Caterpillar",
+      "title": "Form 4 Caterpillar For: 20 December By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMy0td3lJZ3phNjg0UUNpMUU5SG02TnZXUWpOcFVKTjhQZENxeVB1VERxWG5aNFM1YXJWQ3BmU3FBYnlKRzBOMzAxM3FyeDQ2N2NqeW9NTkFZNENHZjNfOGUxUGFsZDlnY2NvcExFcDR0RDdESU1RakVLTGp1U0dLZWRGeUs1TzVHWDlSNkY4MGdCXy1lWUVPQ0xwaw?oc=5",
+      "source": "Investing.com Australia",
+      "source_tier": 2,
+      "published": "2026-12-20T08:41:06+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.78,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "5d15e4250bd0414c",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Jumps 4.6% to $393.33, but a 15x Sales Multiple Keeps the Valuation Debate Open",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGZCcnJJNWtOdXc5VG9VcnRjeWhDcXNSRzZxR0NiZGNwMzNjMXExcV9MaGlvLUtoSFFFM1VFYk9tRVhMdmM1MmtPUHViQU9UNDlVdUZ3Y1VZbjAyMjZTWjhMYmdGU3NmaDNkUjQzS0lKRTYxRXctMkloUWZYTmFwc0toc1ZKdFFUTDZDTnVyekw5RnBpdVdDNFpxb0pnY3lkWk5qZEtITVZZenhpWkVBVi02dW1oNHVsSmhWd1pn?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-20T08:39:05+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.81,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
+    {
+      "key": "a02ff8b906cd8a2c",
+      "symbol": "INTU",
+      "name": "Intuit",
+      "title": "Intuit Inc. (INTU) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WU29DMUY2QTYyZHRXYXNsdUtydzloQ3FON3lnZ1NmbjNvTEZYZDJwcnhERVA5ZW1QTXZ6NTZ3YXdMZFZIOG8zX181STNlUUJmQlBjSVh6ZTAzWlZlRmVuc2pB?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-20T08:38:42+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.82,
+      "detected_at": "2026-12-20T10:27:39+00:00"
+    },
     {
       "key": "f2ddc7e9c54b7658",
       "symbol": "INTU",
