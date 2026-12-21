@@ -1,8 +1,78 @@
 {
-  "updated_at": "2026-12-21T07:52:44+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-21T11:23:07+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_VST_2026-12-21_pre-market_surge_t2",
+      "symbol": "VST",
+      "name": "Vistra",
+      "title": "Vistra (VST) gains +6.25% to $148.60 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/VST",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-21T11:23:07+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-21T11:23:07+00:00"
+    },
+    {
+      "key": "shock_META_2026-12-21_pre-market_surge_t1",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta Platforms (META) gains +2.15% to $727.79 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/META",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-21T11:23:07+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-21T11:23:07+00:00"
+    },
+    {
+      "key": "shock_NVDA_2026-12-21_pre-market_surge_t1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA (NVDA) gains +2.40% to $144.61 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/NVDA",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-21T11:23:07+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-21T11:23:07+00:00"
+    },
+    {
+      "key": "7779cff0a184e85b",
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "title": "The Zacks Analyst Blog Highlights Vertiv, Arista Networks and KLA",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-vertiv-092900459.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-21T09:29:00+00:00",
+      "importance": 100.0,
+      "categories": [
+        "earnings_guidance",
+        "analyst",
+        "data_centers_ai"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-12-21T11:23:07+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "shock_ASML_2026-12-21_pre-market_drop_t1",
       "symbol": "ASML",
@@ -77,23 +147,6 @@
       "name": "Palo Alto Networks",
       "title": "Palo Alto Networks (PANW) gains +3.35% to $503.77 (Pre-Market)",
       "url": "https://finance.yahoo.com/quote/PANW",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-21T07:52:44+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-21T07:52:44+00:00"
-    },
-    {
-      "key": "shock_SNOW_2026-12-21_pre-market_surge_t1",
-      "symbol": "SNOW",
-      "name": "Snowflake",
-      "title": "Snowflake (SNOW) gains +2.61% to $302.57 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SNOW",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
       "published": "2026-12-21T07:52:44+00:00",
@@ -308,40 +361,6 @@
       ],
       "age_hours": 1.85,
       "detected_at": "2026-12-21T07:52:44+00:00"
-    },
-    {
-      "key": "shock_FNV_2026-12-21_pre-market_surge_t2",
-      "symbol": "FNV",
-      "name": "Franco-Nevada",
-      "title": "Franco-Nevada (FNV) gains +5.49% to $264.00 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/FNV",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-21T05:58:16+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-21T05:58:16+00:00"
-    },
-    {
-      "key": "shock_GOOGL_2026-12-21_pre-market_surge_t1",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Alphabet (GOOGL) gains +3.48% to $292.33 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/GOOGL",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-21T05:58:16+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-21T05:58:16+00:00"
     },
     {
       "key": "12f5932cd4946134",
@@ -1012,350 +1031,6 @@
       ],
       "age_hours": 1.91,
       "detected_at": "2026-12-21T01:37:30+00:00"
-    },
-    {
-      "key": "811cdb2d597756f6",
-      "symbol": "UBER",
-      "name": "Uber Technologies",
-      "title": "Tesla Challenges Uber With Lower Robotaxi Costs in US",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LOG5jLWY4VVVXbXo1dkFJNzlyYzdQVk9TT0g3XzBtWHBfMjRna2ZhUExzYjB5akgwbUNjX1VMVTBSRVctWkFZeUhjcEVFMlVBSWpoVVNIZ3ZxY3lVWE1RbGNNSnphT2hFQmRBNlNObEdscXpxNlE?oc=5",
-      "source": "BeritaJejaring.co.id",
-      "source_tier": 2,
-      "published": "2026-12-20T23:41:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.94,
-      "detected_at": "2026-12-21T01:37:30+00:00"
-    },
-    {
-      "key": "9892cc5ad272d438",
-      "symbol": "UBER",
-      "name": "Uber Technologies",
-      "title": "Tesla Robotaxis Challenge Uber and Waymo on Ride Profit",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04LVN1TkxUd2FfYXVydW9MeER2ekNGeW9YOXRpYkpYRmRFdFlqTnZlUm1ObXFUa3RqSmFiUW5ndC0zZ05MOUdtVlhGdUhXR2NHejF4YWVHVGItWlJTVHY4d1F4OTdyd0JwT3FrY2RlRWVvQQ?oc=5",
-      "source": "Demokratis.co.id",
-      "source_tier": 2,
-      "published": "2026-12-20T23:38:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.99,
-      "detected_at": "2026-12-21T01:37:30+00:00"
-    },
-    {
-      "key": "457ca6ab7182d923",
-      "symbol": "OKLO",
-      "name": "Oklo",
-      "title": "Form 4 Oklo Inc: Alexandra Renner (Chief Product Officer) For: 9 November",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRC1YSUYtRVNMb0tXNDJOdnpERndJakpDN016amNhZlR0ZVg0ak5CV0M5TDI1cExYd0tESlBieDZuOUFYYjU4Z1N0ZlByQnBWbEUxbUYtQ2NTRExfSVNwSUtwMzRCMzFNWXJFaDdDUGpWS0NsVFFUa1BLQ2JudE1DS3pfbFBad0pDYU1DdFFwOERXS0dfM01HRGNFM0J5ZGh0dHNzQnlrcFpRXzFZaWR1cDRJejFsZzhxMjF2QVcxZ1phcTVsc25yRDdn?oc=5",
-      "source": "Investing.com India",
-      "source_tier": 2,
-      "published": "2026-12-20T23:11:40+00:00",
-      "importance": 61.0,
-      "categories": [
-        "ownership"
-      ],
-      "age_hours": 0.54,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "1527ce9249505c30",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "Dell Technologies (DELL) Expands Its UAE Industrial AI Footprint",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-expands-uae-231115497.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-20T23:11:15+00:00",
-      "importance": 67.6,
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 0.55,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "f9b67cb76fa35daa",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Amazon Plans 20,000 AI Glasses for Drivers as Wearable AI Gains Momentum",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcFlrMjBkTHdXNWdVbnJPdUo3Tl9PVERjUElWTklzdkhaYXR6RXlhaW42aGFlV19HRE9lS0dTU3ZkcFlCOEtCbWN0bUpZa1UxbmFCc3I2eFJxRXRBVi1FbEJ5MjlPMXg3cjdVa0tJY2ptU3FHWlRGdGNVdEtDWHoyQ28yQ0xrdjVCaktqSUFBVVBoRGptY0dVN3NHc21XVW45a2c?oc=5",
-      "source": "Coinpaper",
-      "source_tier": 2,
-      "published": "2026-12-20T22:35:54+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.23,
-      "detected_at": "2026-12-20T22:49:28+00:00"
-    },
-    {
-      "key": "feaf78ad321abad2",
-      "symbol": "CHIPS / POLICY",
-      "name": "CHIPS / POLICY",
-      "title": "US Senate unanimously passes bill tightening AI export controls",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmIwbE5OQmhGZUN2V3VwN042T3lLS2pUd0kzdkhzVllrMEVYZGpIc3dyUDQ4NTFIWjY4Q0F2TW1UNU5mM1kwV2otdncyRDVQd1ZvVXhwaHVKZXctdHRYOTJVUXM3OTJreEpsRUtYdVBXUVhsSVF3M2lBeXNYcm5GT2l2U0hHMzZfNnVYOUVLYlFxMkxmb1hqZTdTcjBva1FVVWszaTlPUWNXZw?oc=5",
-      "source": "Semafor",
-      "source_tier": 2,
-      "published": "2026-12-20T22:28:00+00:00",
-      "importance": 77.3,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 1.27,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "dcdb141dfd92eebc",
-      "symbol": "CHIPS / POLICY",
-      "name": "CHIPS / POLICY",
-      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYlpONmNlSWE0eFp3eFpENTZSSllnb2tEZmxlcmdqUG01Y2V6bjhQVzFBX00xLUdxMUxOQTVXTVk0bTVVN05XZElvcHY2MVRZOW9ydEF2STBZZWxwQnFsUkt2dmJYaGNBd1NmRXJLUExkMHBMQkJuX2ZpVE5NNlpwWU9jNE52ZWRucGtoNzlKUXQya2lrSnBnckh0VUx5SjVsVTdHYzVVcjg0R2gyYlFCLWVMSzhBNDRhRXNhRnNfOWU1cVprSXdKOENwbnpMalFsNndZ?oc=5",
-      "source": "Los Angeles Times",
-      "source_tier": 2,
-      "published": "2026-12-20T22:23:00+00:00",
-      "importance": 77.3,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 1.36,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "e5a38201729fe825",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model? (NVDA)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjU1SUtZVVdfQjNuWVljeGpPbWdQazV0TWZwa2tmZGYwOXRDU2VXU3hKZXFLczRlbjBYOG9XNmk0TzNCRHNXSEJxalpGaUxwRGlOQ2I0LVJ5WVNTQ2R5NFJRTHJRaGh5dlRvN3d4aGN5bGNBYnVkdWc5c0luamV0WHFkN3BBZHMyNGQ0N1FhMnpiOGRMUTdESXNmRDhpcHFUWDVCdHpkNFhUZFpzc1E?oc=5",
-      "source": "Seeking Alpha",
-      "source_tier": 2,
-      "published": "2026-12-20T22:05:01+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.74,
-      "detected_at": "2026-12-20T22:49:28+00:00"
-    },
-    {
-      "key": "f5595a21de357261",
-      "symbol": "BAC",
-      "name": "Bank of America",
-      "title": "Bank of America says 4 of 10 bear market alarms are lit and 3 more are closing in",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVd6RUtFeGZSMVBaZWxMYUJXT3FIb2lIZ2VGTFNZaWtQTHdzY2dEc0Y0X3YwV21zc0ExOWhSSEtZRTlXN2d2bllnLTVxY0FDUWhiYTZXNnNPN25xTThfbFBsTnU5RTdLcjBWN1hiNlVBQWZNOElPSFZwQ09GMEJiWVg2bWQ1X1JnWTFseDJhZlFuOXBYdWI3TmRVdWh6LTVfNTJwUng5YllKV1ZrZ2FFelBiejRramdo?oc=5",
-      "source": "TheStreet",
-      "source_tier": 2,
-      "published": "2026-12-20T22:03:00+00:00",
-      "importance": 70.5,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 1.69,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "561534cd09242b16",
-      "symbol": "HON",
-      "name": "Honeywell",
-      "title": "Honeywell Wants Control Units for the Rivian R1S, R1T, R2 and Lucid Air and Gravity Stopped at the Border. The ITC Is Listening",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONmMteFJtdnFqaTNJaEhPMk5rbGR4di1RYnNEdVh0dVNhSlRlZ1N4RWtoT0h3ajdlU3V6YzNLQU5ZTXhEeDNhN2poQ01hV3Z5VlRrY2wzM1dTX3NicmxPRDNvajk4Yk40dS1HT2xjWXhTc0NiVHRjYVRmbS1FQ01OTzRUbTBWVmZJektaVk5yODNWdnJIcXZZYnMyMkdJZw?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-20T22:00:00+00:00",
-      "importance": 53.4,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.74,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "47f2b0a41ce984a6",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Analysts Slash Nvidia Price Targets and Turn Bullish on Broadcom as a Safer AI Bet",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2tlUkYwdU11d2dNNUxJM2lGc09wSnBxSlJEaTI0MF9meG45Q1lqNjRFWWdXdGRlNTZ4aXZFcmJJeHBvWmxqcENhZEVscVBjaGJuNjk5RGhpX2hMSzdlaGhhbG5WckVXYUR6MTQxdkFqc3hUei12SlFZLUhlbFBpaUFlUzV2Z0t0cmpQdWZtaGhtdWhMcGV4OFpDOUVKTEFOWTQwSHVyOGJUTjNvRWtIRjFYeTZQSVJ6alljMUdRQmNxZHZNSWV1c3FfNlh3dXJvQVhKcHhn?oc=5",
-      "source": "Benzinga",
-      "source_tier": 2,
-      "published": "2026-12-20T21:50:05+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.99,
-      "detected_at": "2026-12-20T22:49:28+00:00"
-    },
-    {
-      "key": "4af5fed45ac6fcbe",
-      "symbol": "AI / DATA CENTERS",
-      "name": "AI / DATA CENTERS",
-      "title": "Water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMC1fY211YzhCaUNjbVJNcE1JWXBTMDNHLTRnRnRFcjZXcThQTl9RbWZXVFpfcHVDTjdFTXUyTkdyUEt0SGNsQlFDVzJTX0U5dDBDdG55eFE5a1hqT2ZMVkVPNEtvTXc3Z1dubGdrQW1kcDlNbENBbjRxcElLZ1RmQXctZmJwY3pWYVVHTHVva3BiYVpLd1hpY09CLURoR2tHMXJNWGNMS2FTak9lM01wR2lKZ0ctSDlaa05SbjZmZVI?oc=5",
-      "source": "PBS",
-      "source_tier": 1,
-      "published": "2026-12-20T21:33:51+00:00",
-      "importance": 77.5,
-      "categories": [
-        "data_centers_ai",
-        "capex_expansion"
-      ],
-      "age_hours": 2.17,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "2ba4cd42622acce0",
-      "symbol": "CHIPS / POLICY",
-      "name": "CHIPS / POLICY",
-      "title": "Senate passes AI chip export controls amid Nvidia scandal",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDdOZG5PWWVaQmN2amtQVG5hajhoZGF0bmZfRUUtX3JIb1FxZTZBRXBFNXNNaDVNOEFfUzBRY29PR005RGlzV1RfR0ozSi1ILWZLcFMzZVE0anpPSUtyem40ZzRURUJ3cjhuRGhwbWV3QjU5UkFHc0NPYWZaLThRWg?oc=5",
-      "source": "Quartz",
-      "source_tier": 2,
-      "published": "2026-12-20T21:32:18+00:00",
-      "importance": 76.4,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 2.2,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "1ce221397c19e7a3",
-      "symbol": "ASML",
-      "name": "ASML Holding",
-      "title": "ASML270129C01710000 interactive stock chart | ASML Jan 2027 1710.000 call stock",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tc2J2NVc2X2FVWG5NYjFkU2s0OVpWWUdteFlpRDlvZXpVeU1EaVFDcHQyTXNwZWppdXhyN1Z4cFFSM1RkNGJKcFk2dERVZUN2VnBxQS1GeU1vWmlKSGFsSHpXUTI?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-20T21:30:41+00:00",
-      "importance": 52.9,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.23,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "08eabb41576b92b7",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "SLV270331P00046000 Interactive Stock Chart | SLV Mar 2027 46.000 put Stock",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lMkdraUJWclhCajlsMGdjeGZncC1SdGN0ZFRuMWhtako0eFB6Yzg1Q1h2T0MtNlUxLTFNRTBZM2VoYlBsRTBLOEd2Tm5iSXVuQkdLXzRNZ3hNalExSUhF?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-20T21:21:59+00:00",
-      "importance": 52.8,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.37,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "1f588644e44442f5",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVzFiYktqVDh4RkxNNDRNSUdNR2I0X21uYWFFTmJYSFRsRUJXZ0gtNGhXWTkyOHBzYzBSWlRhWkFTR1lZbHFlcC0xeldoMGtnMmtLWnBrSU0yUWNsTDZfaG5TdjlYeVZnNGR3YWNhVXBhUElEcWZfYW56bXF3V0ZjWGoyMEVZQXNQVDJnR3RlU29fd2dGOFhCcVJnYzFKb2ZoTDZHejFxeFRsa2t1V3lTVjFISExXMEl4OTY1bnBBV2xVcHJ6TXZuRmdjZ3c1bDEzaHBvWi13?oc=5",
-      "source": "Benzinga",
-      "source_tier": 1,
-      "published": "2026-12-20T21:20:05+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 1.49,
-      "detected_at": "2026-12-20T22:49:28+00:00"
-    },
-    {
-      "key": "a42c9cbb4a557f74",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "COIN Apr 2027 75.000 call (COIN270416C00075000) interactive stock chart",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10dk1LekltMmVKWjVLZVBvR2d6aXF0cS1UMkxxSERzYkZubms3WXNqaG5FRG9YclZTZjM0OUU4UEFzbzlKVHRiT3QyZlpiT01zbnkzSGs3N0pHUkpiQW51bTJPX0xldkZCUXZKRXB3?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-20T21:16:28+00:00",
-      "importance": 52.7,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.46,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "6e24e2e5531f8b74",
-      "symbol": "ADBE",
-      "name": "Adobe",
-      "title": "ADBE261218P00235000 interactive stock chart | ADBE Dec 2026 235.000 put stock",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMRG5oN3pBeU80bUpyeGd3N0tJamF0aW9mZXBrMnFLUzNBc3g2dXJBWUxxNkxJVDdqNUpnTHZ5RF9VdnFYSFNWb1VjNzFBQndXb2g1S3QyaVZZcEFUMkRXRUZ6RVo?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-20T21:11:58+00:00",
-      "importance": 52.7,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.54,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "cf10859ec0278f7a",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "GOOGL Dec 2026 257.500 call (GOOGL261221C00257500) interactive stock chart",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RS09ma2dIVkNBblVNaEwzSnVQQmNHOTRqNmp0NnRSVnk3bGQ4dTByZVVWOFdGVlVoUXFhMnBRMU8xa2NXM2Q1Skh4WU9SSHpxZTNlZURQMGVFVEQwekdMTFdzMlQtbDFVTEhoWndwZw?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-20T21:10:28+00:00",
-      "importance": 52.6,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.56,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "4b442b8a9d734037",
-      "symbol": "SNOW",
-      "name": "Snowflake",
-      "title": "Form 144 Snowflake Inc. For: 20 December By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNjhzblhwWTd1UEswYk9vUnBpM2JtSGZpaWtwQ0VfRnJKNDBObkJNOWFhbzRFY1hKQnhrTXBOYl9yMDRKUEt3bHhSNXI3YXRzNEZtNlNqWFdaZkpJNXVrUlY2U1dCdjAxdExOc2E3SzZMTjNYWjNISENuUWlVUmpxY2pVa0RWaUEzMmdBb3ZsWUpkZExXVUk5RFY3dUt3d3NE?oc=5",
-      "source": "Investing.com India",
-      "source_tier": 2,
-      "published": "2026-12-20T21:07:55+00:00",
-      "importance": 52.6,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.61,
-      "detected_at": "2026-12-20T23:44:18+00:00",
-      "significance": "NOTABLE"
     }
   ]
 }

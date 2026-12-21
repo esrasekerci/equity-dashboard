@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-20",
-  "updated_at": "2026-12-20T09:55:16Z",
+  "latest": "2026-12-21",
+  "updated_at": "2026-12-21T11:23:07Z",
   "dates": [
+    {
+      "date": "2026-12-21",
+      "last_bar": "2026-12-18",
+      "n_tickers": 100,
+      "spy_ret_1d": 1.15,
+      "avg_ret_1d": 1.84,
+      "top": [
+        "AAPL",
+        "BRK-B",
+        "RTX"
+      ]
+    },
     {
       "date": "2026-12-20",
       "last_bar": "2026-12-18",
@@ -24,18 +36,6 @@
         "RTX",
         "LMT",
         "AAPL"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "last_bar": "2026-12-17",
-      "n_tickers": 100,
-      "spy_ret_1d": 3.3,
-      "avg_ret_1d": 4.05,
-      "top": [
-        "NVDA",
-        "ARM",
-        "AMD"
       ]
     }
   ]
