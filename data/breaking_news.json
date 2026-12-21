@@ -1,8 +1,280 @@
 {
-  "updated_at": "2026-12-20T23:44:18+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-21T01:37:30+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "33a5aaf88a98fd74",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGJzMjVoSzZxYTg1RVJ2NmE3blZQNUtRNnpZT3N1V05saWRPWElrc2ZBQ3dmYVB3a25QSXg1ZF93aUdvdWFTLWZ0czJrMzZoRVZ1UDliMVVuSGstbWw2d2cyU0NZQmhacVNTLUMxTHVjTnE2dHZ6TElaOTJRZDRoQlNGWkNLd0FkYmpzcnRsNURFaEVNQm1IVGNSR0J3M1AtSjViY3BR?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-21T01:21:15+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.27,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "4079e956562d469b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1I0MmNqa0lZeEpLN1F2aHQ1aWw3dnBIQW05YXpqdmMxTmh5UkREc1hvc0hxWjR1cEhmdjk4RXZjUU9aWlJHdy01RlZEVWZGbmpBUzJ0Z1JpT0dFSnlRUmFPOGdlcTlaTk0zTDVuc0lGcG1MOUdXUWlwSEswWi1pOURMUXVwR3BpTmVfaFl5ZVRqVzFFUlFnenBnWFY4N2FfZ0R3?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-21T01:09:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.48,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "c1529ae35cacf127",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia stock on track for a 2026 loss despite nearly doubling revenue",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBJWmgxQ2tubTE3NFFDTXNuV0tYVU9xa3RzbWFnYVREOEJwWnRCR2pBcU9UMDJNa2JicDV3LTdJYjBEWXI3OWMwRFduY193S25zWUdaSDhheUpMUGpTd093bUIxZlFKek5GX3BhZHkwc2ZsTEwtaHpvd212amo?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-21T00:55:22+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.7,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "12df60604a61b6f3",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+      "source": "Reuters",
+      "source_tier": 2,
+      "published": "2026-12-21T00:51:27+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.77,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "f368915718e35348",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Form 4 Advanced Micro Devices : Paul Darren Grasby (EVP & CSO) For: 11 December",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdDRSc3RrT180clhkZkU0b1RCUE5nakM2am9RX2VSRmo3cGZvU2FZYmt3M2xuOVEydU53NXYyeTVxa2x1OFpXbzJUR21naDE4YVpYcFdCMzgtbFQxUlVodUxxUHBpQVRzMms0V0M0UVROdExWcmJ2QnJrVEhsY2RtZHNOYTBLNXB3UjlDWlNPUmlrSzBSUUpqejdNd0s3UDl2M0RYYWpKNmtZT2h4WXhDczhqeElHLVljTnBKcGV3cHlBWGhHN2pFczhZNEtDT3p0?oc=5",
+      "source": "Investing.com Australia",
+      "source_tier": 2,
+      "published": "2026-12-21T00:27:15+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.17,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "cafb567aa879f85d",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Wall Street Cuts Nvidia Targets While Raising Broadcom as the Safer AI Trade",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ON0VWTUU3Q2ZYMXI1dzlyeTZ2cHdvQlBDQXlvMkV6blFIWmtudjBJeTZTVGUtMXVGVC1XcklsdnVDb19qOWRlS1dVd0VjWkxPSjJ1VTUyTU1DV2swLU1ESkZRV1BEWVJnaEdIc0ktY24yenhxVHc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-21T00:25:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.21,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "96ec205bf848f3ee",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "amd executive sells $3.17M in company stock By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSmhZc3luLV9aUDJXMHhDa1cxd3lFY05fTTYydHhRNHpEMnFlTG1DMldrdWlCS05JVi1NYzlkZ2drTUdFbnJDM292MHpGcVdqT0o1Rl9FVWNjbTJtSzJ2a0ZKU1A5UzVMRlB1T2VwWmhCWElONnBocXFlR0t4OVRFNkJhV09PUVJMUEJMTW1RM2plenA2dFJXOG4xT0Rwb2lndGQtVQ?oc=5",
+      "source": "Investing.com UK",
+      "source_tier": 2,
+      "published": "2026-12-21T00:16:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.36,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "1c2a0dd8be715fb5",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "ROSEN, A LEADING NATIONAL FIRM, Encourages Alphabet Inc.",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQSVB5RmZ6U2p2NDc5M1dqWlUzcV9GX3hfaGltYnRVT3VpSVZfMHZGS19yQjFUQUFXZk5YZm9wd0dfTWdWUk9nMmRERGZucXRUYXI4MUZBOElNbTV0bHFEWWNDd0kwa3FFbGhFSnBWbk9Wa3FkRTZ4Y2l4ZGFwaFgzMG14S3dFNlo2ek5ROWhTelN1UWNoRkY0d3VkT0Nwa0lUQmRKVG90cGRmd3ZiTE50QXI2T21XcFFRdDNyRkhheVJ5cm85bkwwMjlNRzNVRmNSaWxMMXg0ZEpHaTJ1Ql9CVEMwYXZnaFZhcVFuMlp0dzFmaVJzQXAwLTFfZFh5TEphM2VpcGM3UTFCb1BzMG9UQjRwVVlyQTlOd0xENE1qTTBBWlNXbFlMQ3R5RmpJdw?oc=5",
+      "source": "GlobeNewswire",
+      "source_tier": 2,
+      "published": "2026-12-21T00:12:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.43,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "c4cb67490d3d6526",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Shifts to GPU Rentals Amid US Export Restrictions",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rZnE4N1FYbUU1VXc5Rl82UUZmX3c4c0VrbENVOWNIRXhyWVBmdWhiX0ZMVXk1eXlYLU5WRy1XQk1waU9lYm5iWlAxYmFjQ3dfZldlbGR4SEZKNkN6RW5ndWtOMS1uOXpHOUc3eklB?oc=5",
+      "source": "Peradaban.id",
+      "source_tier": 2,
+      "published": "2026-12-20T23:51:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.78,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "19c84b361e4124ae",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Restructures AI Chip Rentals Amid US Export Curbs",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FdlFjcnBXeDFfN25tb2hHSmlmblQxM04zODRDaEljWldZTVo5M3NnUGNXRWpIVEFmRU9oXzNMUEFCUjBkMU1ubEx5TGNxbFVKUDN4cDdfdl9iZGEzOU9FS3VCaFFxQktPYml5T0ZDazJHTGRU?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "source_tier": 2,
+      "published": "2026-12-20T23:49:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.81,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "274503c97f1f54d0",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Retains AI Servers as US Tightens Export Controls",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42alJEbjJQMDMzaE9YYVNFbnFRZFJEYnpteDBDZUpsXy1XTDNNRWlJSGNKMFJ1Skx6RTlGamx6S2xZODFXTS1peVR4T0V4X3RUdkVoUURCY2dQRlhoaEtaTmFTZ1NfS3YyZ3FBbw?oc=5",
+      "source": "Demokratis.co.id",
+      "source_tier": 2,
+      "published": "2026-12-20T23:47:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.84,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "969540f015d5026a",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "title": "Tesla Robotaxis Challenge Uber With Lower Ride Costs",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45XzB1Sl9TN2NUTlBFVjRJZE5HamFrMG01OHFRYkt4TENfQlhSbXFveGRRc2t2N0ktRFQtM2VIXzk3a1p2UzZCSEZkOHRXU0pzcjN0UDlFR0hGUVAxRDYxaGN3ekJlaFRjcWhv?oc=5",
+      "source": "Peradaban.id",
+      "source_tier": 2,
+      "published": "2026-12-20T23:45:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.88,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "3f48989c5725b5db",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Shifts AI Chip Strategy as US Senate Tightens Export Controls",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SdTQ1ZVBZZVc0c1RrWnBqY3BPWUdfNlQ4Y09kR0trX0puSUtNWHJxdWNqSEg0ODRCdnJSWGRsUkdDTmF4MDlkenhVMEdWa0NqeWhXUGlocjNYQjN4V2l6aHFYcw?oc=5",
+      "source": "cwibc.co.id",
+      "source_tier": 2,
+      "published": "2026-12-20T23:44:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.89,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "6fdb690c4ad2d10f",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "title": "Tesla Robotaxis Challenge Uber and Waymo on Ride Profits",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56OFFpc2plckZRRnZOWXN2V0x2R3MyTmloQ2huUkowamMzSHVTWmRJbzZLYlNJcWVYTHpvXzFxbzY5akg3czc3dVhrcUdpcl9ncVg5cGpYVEE2V0pvRFVlbkxSQ094Zk0?oc=5",
+      "source": "cwibc.co.id",
+      "source_tier": 2,
+      "published": "2026-12-20T23:43:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.91,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "811cdb2d597756f6",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "title": "Tesla Challenges Uber With Lower Robotaxi Costs in US",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LOG5jLWY4VVVXbXo1dkFJNzlyYzdQVk9TT0g3XzBtWHBfMjRna2ZhUExzYjB5akgwbUNjX1VMVTBSRVctWkFZeUhjcEVFMlVBSWpoVVNIZ3ZxY3lVWE1RbGNNSnphT2hFQmRBNlNObEdscXpxNlE?oc=5",
+      "source": "BeritaJejaring.co.id",
+      "source_tier": 2,
+      "published": "2026-12-20T23:41:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.94,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
+    {
+      "key": "9892cc5ad272d438",
+      "symbol": "UBER",
+      "name": "Uber Technologies",
+      "title": "Tesla Robotaxis Challenge Uber and Waymo on Ride Profit",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04LVN1TkxUd2FfYXVydW9MeER2ekNGeW9YOXRpYkpYRmRFdFlqTnZlUm1ObXFUa3RqSmFiUW5ndC0zZ05MOUdtVlhGdUhXR2NHejF4YWVHVGItWlJTVHY4d1F4OTdyd0JwT3FrY2RlRWVvQQ?oc=5",
+      "source": "Demokratis.co.id",
+      "source_tier": 2,
+      "published": "2026-12-20T23:38:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.99,
+      "detected_at": "2026-12-21T01:37:30+00:00"
+    },
     {
       "key": "457ca6ab7182d923",
       "symbol": "OKLO",
