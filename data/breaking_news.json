@@ -1,8 +1,280 @@
 {
-  "updated_at": "2026-12-22T04:00:07+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-22T04:20:00+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_TSM_2026-12-22_pre-market_drop_t1",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Semiconductor (TSM) drops -2.25% to $350.00 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/TSM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-22T04:20:00+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "shock_AMD_2026-12-22_pre-market_drop_t1",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) drops -2.60% to $491.80 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-22T04:20:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "shock_ARM_2026-12-22_pre-market_drop_t1",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) drops -3.11% to $191.06 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-22T04:20:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-22_pre-market_drop_t1",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -3.56% to $39.25 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-22T04:20:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "shock_INTC_2026-12-22_pre-market_drop_t1",
+      "symbol": "INTC",
+      "name": "Intel",
+      "title": "Intel (INTC) drops -2.94% to $57.46 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/INTC",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-22T04:20:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "shock_LRCX_2026-12-22_pre-market_drop_t1",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research (LRCX) drops -2.68% to $186.01 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/LRCX",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-22T04:20:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "shock_MRVL_2026-12-22_pre-market_drop_t1",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell Technology (MRVL) drops -2.80% to $170.00 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MRVL",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-22T04:20:00+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "368640be04864fde",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet Stock GOOG Extends Higher With $400 Wall Street Target, Huge Army Contracts and Gemini Launch",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWmVHWEVMNU9CWFZsOUdNcGtJeU94WEFGYW5KY1YtV29pQ1VCaVZPZ1NjcXlrN2dMNjRPelhfa2ZFMlBFZk1NYy1tbmZiQWdYTWlJRmlMWDNwdDVab0pvY051d0cySGRCdzZzeGZIeVFfY2cxcHVja3BRcmUtbTBEN2E4REVSWmRwVS13TkR0cDRZaG5tNFdnT01wMFNnbDNqVUJvYkVKZUNUb25fLU0xRzJjb0xSNDN0OUZMUE5TVzdESE5qRk5GNE8wbXF6WG12bENqTmliVUFXNkU?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 2,
+      "published": "2026-12-22T03:51:18+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.48,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "6173ba463240bd71",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPMorgan Chase Series GG Preferreds: Attractive Income From A Strong Credit Profile",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNekdPMDEwLThCVTJ4amZTazBXQ3ZYdi1wSFVweDFMYm5PT3lHSHF2ZG9WZ0p1T3JfWEUyQ2NhVzZCVG9NbjBEOFlBRVAyTVFsMUJMMkd2cTN1dWZqNVBuUXdLNnUzRjh5UlpqMzJsZXI3clFCZ201TFNOb3M2SjRKUzNZbFBoTEFIWk1Oa1d5Tm1idXF6NWhhTk1ONThKZFNteFJkR2lXWmVlVHNBQWM4ZGJoTUtFbzNYeUk3TVVVR2c?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-22T03:36:37+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.72,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "2c7a16d68ba2c32e",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Autonomy Valuation: $216 DCF vs $393 Close",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbTQzQmxpeExKN2taSDJONmhhRmdzQmZMTzBoRzgwbm5EOWtiVmJsRVVGT0lCWHc1by03aU45akF3SW5YcGlSOGtjR1BqQ0VkbzNKQjVRNjZEOXF6bm5KTFJqN0R1UXdHU01SWk1MRjcxYUJmZmdYaFBpUTd3UmhOQW9qTVVlRmhmN2tVcGNvaDZaWlJmS28ycjNLWG5ub2JnTl9ndVFB?oc=5",
+      "source": "shattered.io",
+      "source_tier": 2,
+      "published": "2026-12-22T03:33:25+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.78,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "d053c6ec06acde82",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom’s Major Anthropic, Google Deals and Custom Chips Send AVGO Above $400",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY1FNdmZwdWhZeXBxbUFyLWJaT0szRGUta0NscjVKbmpWbFNhcFhwVjBodmhDRmNrT2Y4ZXR6Y1Z5WHNndEVaMGNRanE3RlhLT2c1clQ2MGQ4UVdwVHJQU0I4LUJLUWdNZlpZdnJVWFZqa2pVOFZkajdBLUFOOTFLMmx5QmJzWk1jMXlZenBCcnRGOFNTLXlpN2RaRzQtNUgtY3E4UFlnWEJybTJwUHNRM3ZXSWlPSVJCN2c?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 2,
+      "published": "2026-12-22T03:21:14+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.98,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "93e1f1a64c9ace99",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon Nuclear Expansion and Anthropic Investment Put $340 AMZN Stock Price Target in Focus",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGdLOHRGVGFiN2xWckluM2lfdnpQVmxxSmJMYWMzeUJtSEV2NnN6c1piUDgtb25NSl9UaDMxelBqcFVweHJKUk0tM0FqcTlFQW1WMlh6TVgzMWoyZFNEaDhaWE5LOEIybFlXQlF2OVhDeHZBd0NIOFpRSDgxYkJNTWNJME5Zb3BfNjB1dXY0TDl4aEYxbTdSZnZHUk9KSENpcThrOHVrSVJ0WERKWGdBZE1NWTNfa25reGF5c0RFM2ZsbW96XzAzNW1pRzZPQQ?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 2,
+      "published": "2026-12-22T03:16:13+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.06,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "c7e596eeec99831f",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft links Ivanti credential abuse to AI-assisted Storm-3429 campaign",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hbGJ1MzBxMWxOSUlqd2tZT1RVc2loZTZsVmlwaWROMzJWRC1mNlVYdHdOOWszTlNfZGI2ZGdFMkxlTzNTem83cFhLSlZ6djZTdnd2V1psVEQ0MFdxd3BJeXlJMHphbDhMdXh4MlYzb3pEdTR5VkE?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-22T03:11:08+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.15,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "02fdc5c080ad8d09",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "title": "Palo Alto Networks (PANW): Citizens JMP Raised Target 26.5% as Cybersecurity Demand Accelerates",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU3daS0FwYTFRYlJScE0yWllmXy1vRzliWWFXQ2hIZWxPd0tEWm9aX2ZJMDl1YXRQbUhjbmZucDdUQXV6NUZ3MVZjRXFvRUtjOXRCWmk5eU1lNVVVSTh4QmI4N0dLbEdLUmluSHdNQjVGTWxsaUp5Zks1aVdTbTNGZWZOeWQ0dVpRT2R5ZjNXUEpscDVoa2d2dXhzdnhtTVFYS1pPQzROLTVJSkRIUzE0MHRkWU12eVduQXQ1bk9KYWVpRGM2MUh2bVhSVjgtWmZNbkZSOFY3R3JpdmdVVEtCU05fWDRpQXc4N1hkOHB3VTNtem83SnpzaERqVmxiajE3WTl0Q2ZR?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-22T03:01:38+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.31,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "c3b3aedc171158b2",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock (NVDA) Rises 0.2% for 4th Straight Session (Dec 21)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZy0wbHpOLXFubjE5azVjLU9pN1Q0Y1hqTVdwTjdkbk04cFBqOHlFTkc1RUp4dG4yTGNxamZqbnVEV2kybzN0YURLSVhqZmlDeW5OZi02bXlsTWt6TkxyTXNGRF9yblI3cEFXbEE4aDFpT0NvV09WaHlieHRPTUppMQ?oc=5",
+      "source": "Gotrade",
+      "source_tier": 2,
+      "published": "2026-12-22T03:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.33,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "74aeb88c36e1d43c",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia (NVDA) AI Chip Export Curbs Pass House 331-0",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUlZDU2plMjlCdmg4OUlxRGV5X2dXWjVpaGhVcDBDZUxYN0NjWVRLRjBldS1SQUtlQ2JVM3VXQ1U2TXNOZkQ2NDhOejRobC11LThIa3Y4YTZZSmdjMnhEdndxT29obEJxWHExbDR1ODllaW43VEVWWFI5YTIzZlJXR2xvd2dKTGhzZkE?oc=5",
+      "source": "Gotrade",
+      "source_tier": 2,
+      "published": "2026-12-22T03:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.33,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
     {
       "key": "f8610b45033c6bc6",
       "symbol": "NFLX",
@@ -21,6 +293,40 @@
       "significance": "NOTABLE"
     },
     {
+      "key": "09ebe661b7306b3f",
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "title": "Chip Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQdWlYWkNOckRlenNhd012WG5meHVjWmdDY2EzT3JXblp6VngwOEJqUUxhVFdHY1M1YmZrcHZmNFh6N2dLYXlBdC03ZnhyWW45SUFNamJ5dFBacjJzdkpONkZkSXRrU0tHSzFYRkFfVllTYWRPNjdKWnUtal9kLXdZeHlHa2JFMVoyYlJOdVYwMDJ1SmYyT29xWnZEOFdSS3dUTUtwYjREXzZhdkU0SThHVzBqQ3hYY2J1ZkZYTHRDU2lVd1pzcUM2NEZscFNFcVd3WHRXUi1UeTVxMl9hTTRCN09HRGhGSVVpbS1qRjl6bG44cTJaUlJoc3hJVG1YTGVRdTdjTmxXcEZqdXQ0ZFFmdzcyTlZ6aDhvSG9YdzJUWHBTTm5JY0RXSXMtLXQ?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-22T02:49:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.52,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
+      "key": "15ee1aeea66f3615",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia’s Hugging Face takeover faces Europe’s scrutiny",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN0NCSjJ1Z1JDMktURjVqY3dGY0Z3S1hmclNYZXVwNnp6aE83alRxc3pTYnA0YnN3cUdvdHpDNjQ2c2FUd3lsTGNUbEVNS0RGbzBoSVF2RjBDeFo1NFZMaHVGWmdtWnh4aXAwN1VDRktNTmZBTFU5cTNySnMwakxMSA?oc=5",
+      "source": "Cryptopolitan",
+      "source_tier": 2,
+      "published": "2026-12-22T02:32:15+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.8,
+      "detected_at": "2026-12-22T04:20:00+00:00"
+    },
+    {
       "key": "93695fd5fd2cbd6a",
       "symbol": "CCJ",
       "name": "Cameco",
@@ -36,6 +342,23 @@
       "age_hours": 1.47,
       "detected_at": "2026-12-22T04:00:07+00:00",
       "significance": "NOTABLE"
+    },
+    {
+      "key": "28dacd03f0309121",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "U.S. Stocks Close | Short covering sparks a rebound in U.S. stocks, with the Nasdaq surging 4%; AI-related trading picks up across the board, the Philadelphia Semiconductor Index rising over 8%, and NVIDIA jumping 12%; amid stagflationary clouds, U.S. Tre",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1ZlTzJhQ2tmbl9oZmVUVHBmMGdWUUEtaHRyeUN1Z1V4eTZIbk5wRXEwTzM1Ny13cDZoekpiWEdhQjFBUDVucHJpN0xsc3ZTS2t3ODlQR2xzVnJKSk9CZmtJSXR1WExQM1VZeWFFVUxlRkpWS2o5N1Y2YmpJNWhWa3JjaDU3RzZhSWJrY01Gd3ZXY2U5ZUpGMUJ1U0s?oc=5",
+      "source": "富途牛牛",
+      "source_tier": 2,
+      "published": "2026-12-22T02:25:56+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-12-22T04:20:00+00:00"
     },
     {
       "key": "c4b2d814e6144b0a",
