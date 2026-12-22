@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-22T19:30:47+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-22T23:23:43+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_COIN_2026-12-22_after-hours_surge_t1",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) gains +3.93% to $100.90 (After-Hours)",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape (After-Hours)",
+      "source_tier": 1,
+      "published": "2026-12-22T23:23:43+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "fba3bd8bb76ac58e",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Form 4 Eli lilly: Juan R. Luciano (Director) For: 21 December",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEdnQWlwYlhPRlZjSExaZFQ0UUgyOHcyUmRUTFVHUkJFUzZialNIbzQ5ZWF5UVZPRHpmXy1oYXVDRDVzbXRpT2pYbW5Wbkg0dnFhNFljSVpES1Z3Z3E3blVqMHJQZnlGVlM4TWIwNEZINzBuZHFOOWhmdkVNTWxoTk9EV0U5U2c3cHVCMXNRdlhrWVBEbjdvcF80b2tqR2t0bzBvX0tPc3hPSFJub1d6ZFYwR2lfZWl0?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-22T23:18:04+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.09,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "3495a45013c9dcda",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "SpaceX and TSLA Stock Recover as Morgan Stanley Sees Major Growth Opportunities in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzJfZVlsa3FGdkluS0JjSDFVMUlZYktLYUpDVnhPS3g2RW05clVnY19BUVA0X2JNZ1A1ZUxYbWY4Yk1rLXJUZzhtTFBVME1EU2VLcV9TVUxRMi01RURrM3VmSzgtSkJsNnhFVlNpRzNyMWhQTEo5NGdQZzFGTlFydk81LWxxX2FlWTZBaDV5Z1RLWDBURThNdVlWa0RUQ1FkNnphYm1vZ3h0RGF4X1J6SjNjTW9jWFZYVDRkczBCZ1hDUlJySTg5TU53?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 2,
+      "published": "2026-12-22T22:59:17+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.41,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "e5650460c17f3a36",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Citi’s Stock Picks for 2027: Meta, Amazon—and Some Surprises",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYjhXV2RpSUhJNm8zT0lfZ1hTSmFneXVYSWtDZGxsUVdiYzVKelhMajlrTFZibDRGd1ZyVDJhWXJ6cWFkME5FY3JCTWNMRzFTd3Z1azg0M211ZURxSU43dG1LZ0pFTXBLcFc2TWRreDUxbXdZZmhtQkl4N2dCYXNNNy1R?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2026-12-22T22:53:54+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.5,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "b2473126b7f37eba",
+      "symbol": "BA",
+      "name": "Boeing",
+      "title": "Boeing Unit Wins $913 Million US Special Operations Command Contract",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2pYLThoa1kwb3FRN2p0Yi1tQWhGSE5XVW5FakY0OUtOd0VoNHU0Vnl5WG1ZY0JFaHF5TGR3ZHg2SmR0TkNaRDNGcEJjQUtYWS1DZzhJQ2EzMkUwb3BjQ0Jla3RJYTJvSUpKcGN2RXp2ek1MUHlaeElJaWNnN3BLTG92NHdGSUVPVjd6dENfS0FaUnlNcXdISlItQXNYeE1GVVRPVWd4VHhzR0FZQ1NFTXQ0MGkzRURYRFpabg?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-22T22:52:24+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.52,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "7b9660cd2425201b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTlJJV2NUVzYzdEtZcXE5eVRJZ0R5SGp6bjFteTEwc1IyZFlYSEs4VDR0QXNwX3FRMmIzbWVRbXQ2UG1tNkhHVUV6WHRoemZBaDlIbUtqVFBzRUc0Vm02eTBJMEQyUExKUGxySm5PNkVSdld1SHpYQ3dBbmx3ZFNBem5WOE5GSTk0YkQ0S2p4YUFhSW9jRzlZcUlTbXA1a09EbTBwdGR4Nm5hMW1WV0FkSlFaeE42ZEdobHBMRjRPc0wyejA2S00teXU3SGk1TG44?oc=5",
+      "source": "MarketWatch",
+      "source_tier": 2,
+      "published": "2026-12-22T22:45:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.65,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "f4f630f0530157a8",
+      "symbol": "POLICY",
+      "name": "POLICY",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-22T22:38:03+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "policy_geopolitics"
+      ],
+      "age_hours": 0.76,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "015b3d7898207591",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFpJV0tTRGtoZXhQZWVHVng1LXBvZllLdnpta1E2Q3pncmdlckdvWno0RlNEUG1XWWxFTGRqNkstN0U0dUdCWEJabXl0VVJfTGNPTWU5SUxLT09QSjNwRTZjVmdTUm9KZnJ3ZHRScTV3R1ZpSF9iaTRaanJuVzhnS1RkUktZR211MmV6MWJ3QzROSDNodm5uemRLWk1KMm90RVpFdzFWbG1rMDgwZWZtMnRyZFhBYkRTVTlOWGJZcW5tMXVxVXI5X3Z6Z3MzVlR1aTlkWTk3UQ?oc=5",
+      "source": "Investing.com South Africa",
+      "source_tier": 1,
+      "published": "2026-12-22T22:20:57+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.05,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "7a29ec1b019a3bd8",
+      "symbol": "CEG",
+      "name": "Constellation Energy",
+      "title": "SEC Form 8-K Material Current Report filed by Constellation Energy (Filed:  2026-12-22  AccNo:  0001868275-26-000134  Size:  235 KB\n Item 8.01: Other Events)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/0001868275-26-000134-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-22T22:19:32+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "ac2ab700b78a73a1",
+      "symbol": "CEG",
+      "name": "Constellation Energy",
+      "title": "SEC Form 8-K Material Current Report filed by Constellation Energy (Filed:  2026-12-22  AccNo:  0001868275-26-000134  Size:  235 KB\n Item 8.01: Other Events)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000134/0001868275-26-000134-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-22T22:19:32+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "6249fa0945f266d6",
+      "symbol": "VST",
+      "name": "Vistra",
+      "title": "SEC Form 8-K Material Current Report filed by Vistra (Filed:  2026-12-22  AccNo:  0001140361-26-049274  Size:  168 KB\n Item 8.01: Other Events)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/0001140361-26-049274-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-22T22:16:15+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "a85f1cb076b5dd8b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2026-12-22T22:07:56+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.26,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "866b06b4baee2595",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Form 4 Palantir Technologies Inc For: 22 December By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzBJZlRFZGlMdVhBVC1lZFNXXzBCb214NXYxazNZd1l1dzlmemFIcWFzbk1QQkxDaUhtZjZHYVViRHlvRERVbkxpWnhPckJlWmx4bG1NTmlVeEFoVl9rZUd1QVBVN3ZsX0NyenBGZmJBZDVMcUVXclU4ZDlXWGRLY1VfYTZWdFhMRFRUWnIySFVNNVdhVFpmOFlPakxJazNNUTB1UkhOM1EzUG9IaWc?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-22T22:02:56+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.35,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "b9a29c72f1b6f595",
+      "symbol": "TXN",
+      "name": "Texas Instruments",
+      "title": "Texas Instruments (TXN) Dips More Than Broader Market: What You Should Know",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1JXeUZlWmdBMlZDTjM3ZGY1RkJOYTYtUHZSa2xZenFUS2lMVmhFTm1Nd0hLUUZCT0UtTThGYkxvdWF5eUdsS3VDX0RDQndoZzloZmpHSnNORXFTSmNGc3ZSakgxLThhcVV1TUdzbG03QURjbTBkNl9DaEU1T2Fwc2trQnBkS0F2bF9SaWpfVnQ1TnRvY1pYRmZtY1U?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-22T22:00:06+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.39,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "abf5fecc03c44187",
+      "symbol": "SLB",
+      "name": "SLB",
+      "title": "SLB (SLB) Rises As Market Takes a Dip: Key Facts",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPXzRnR0VWa0wzVTd5blFMbUh0QXY3WFc2UG5oSE9pRUJtMHBFZVU1dFYzOWozZGZPOTZidkJTNlNHZGQzc3BUaEZXYlVSZGR6VDZyM01QQURYR1hnOFRBQ1JsZjZHN2RaNmowZ1RWRlF1Nm1MQlZWcnNhRnh6YU9zeXBVLW9Zc00tQkVlSUlqVl9jbE9ZbEE?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-22T22:00:05+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.39,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "58a79142dcec0db4",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeUkxME5RQmM1b2JfRElIc3F3clJpTS13X1lzR1lOTndFTWU1aEx5dGM3czNHX1ZMRFMzZ2JWU1RJQ0loVVM3MVpFdnJveVhxa0xpcUtSTjRJOXF6bDNGLTYwWEJlQzYwQk9XYm9zYkppSUZ3LU1mdU9CampDV0RJTXJ1V0hNVzRMQ3VUMUtjWldGUDh0Y0tTTA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-22T21:50:02+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.56,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "3b4bdde8079319b7",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Why the Market Dipped But Meta Platforms (META) Gained Today",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOODdqSVQ0V1d0OXllMUJ6aldlYkR6U2NmMXRublBxUmc5bzVCQ2lNanV1bUhrREhSSnA2WFJzOGZOVUlNcFNDbVo2MWtPMzhiTDNONi0wSVRvV2FHak1UdWRKVGQ3aWFJT0cwRDN0cUVOaFJRMGtDYWVfRjJzUWVCNUtaU0Q0ME9UcXFhLS1fbGR1OTU0X0RuUzJHVFMyUQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-22T21:45:04+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.64,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "bc1bc7d3afa16785",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon (AMZN) Ascends While Market Falls: Some Facts to Note",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMVVMSE5CbU95YWlhMUlwWWYzVGpZZkNQc3YwY0lPTGEzbklYY2FnTVF2dHpGUEZ5VlVoNWpZU0E2ajhmbVhoc3M4YmdLenBuVVpQZm9LQlNjTFkxeWdwOV9TZ2l3LTRoS3BJeXR6akV0SkhxZ3lqRXVjekRnSVllODZVUjVwaVVl?oc=5",
+      "source": "Yahoo Finance Australia",
+      "source_tier": 2,
+      "published": "2026-12-22T21:45:03+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.64,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "3a586b89d78e232a",
+      "symbol": "ANET",
+      "name": "Arista Networks",
+      "title": "Arista Networks (ANET) Dips More Than Broader Market: What You Should Know",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGZUR0F6WUEyV2tfck0xTmNQcGdTcTUxQWgtaWNxMXpuQnhCWUZTTTF3YTdjd3hIOGc4SWFWUG9Vc0MxWHF5bV9adXpGMXNneWNBRHo4ZUM5bXlKcXVuQmN4YmVOLTZ1T05pXzF1WUlTZDhkZFN3bExLc1hZYkcwUVEzcGpfV1pQMW1jcGJhWUNFZXplbDI4Z3pTOA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-22T21:45:03+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.64,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
+    {
+      "key": "784b2056fead3fdf",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "source": "CNBC Investing",
+      "source_tier": 2,
+      "published": "2026-12-22T20:56:26+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.45,
+      "detected_at": "2026-12-22T23:23:43+00:00"
+    },
     {
       "key": "shock_APLD_2026-12-22_reg_drop_t2",
       "symbol": "APLD",
@@ -251,23 +591,6 @@
       "name": "Cipher Mining",
       "title": "Cipher Mining (CIFR) drops -10.71% to $6.56",
       "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-22T18:21:53+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-22T18:21:53+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-12-22_reg_drop_t3",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) drops -10.70% to $12.06",
-      "url": "https://finance.yahoo.com/quote/IREN",
       "source": "Live Market Tape",
       "source_tier": 1,
       "published": "2026-12-22T18:21:53+00:00",
