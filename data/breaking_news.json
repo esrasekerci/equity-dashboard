@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-23T15:54:32+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-23T17:37:04+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_FSLR_2026-12-23_reg_drop_t1",
+      "symbol": "FSLR",
+      "name": "First Solar",
+      "title": "First Solar (FSLR) drops -3.06% to $147.70",
+      "url": "https://finance.yahoo.com/quote/FSLR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-23T17:37:04+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "be0a08b2169f6d06",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Semiconductor: The 'Silicon Central Bank' Correction; A Rare Entry Point (NYSE:TSM)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOTItYUlEVlk2TGJHdTBpQXh5UUxkSXliRDdqVXVla3d4X3FJclBpX2lvbWpHM2paWGN2NGxQZ0JyazlGODNWQlF3SFFyNE5GbUJWcGtHVnhLSmx3eS1TdDdvM1hDb0p0VDBFcDNoX2htOUZMV1o4dGxzclBFaW5sLUhVOXZNb1hVMGk3UHFsUUM0X0s0MExxVGVFUW00aDZnTVllTkpQak5NSGkwbGFn?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-23T17:31:30+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.09,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "01c22c8fd8d7a61b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Chip stocks fall as export curbs weigh on equipment makers (NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1MzZ29KNjFxWGRpZXBzNk1OOXprRjNEQVR5M0RGSHdQcmQ1VHBfeEU1NVRQQm5OR0Z5UDVIcWtGVDMxUFVRWkNJckFfZDJKSENHMG5FR3JuVFJrTXY4cVNFV1NEUWJqNWM5aWd6SHdDUElfdWpaUERFSDdYS0g3OWNRblFIak5nZ0dPblkzbm1lSnRyRG5XNjdzSHE?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-23T17:31:12+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.1,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "b0edd978834293a9",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Jensen Huang Shared Whiskey With PwC Boss Before Scandal - NVIDIA (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbndmbk8takFuMTYyTWZhSV9Fbkc0REpfRURPZnZTOFA3YkU5NFBFbHR3dUo0V3NQcVQxM0UtWWVzQnFjQjk2Mkk5OUxha2U3eG05Q3lVaWFpYl9IY3Y3TmRXYThiQ29QSF9kN3pUZXNmY1dSaUw0eEl3MTNHaGRibzJ6R2VXWHROb1JwZTZWeVh6dkZsSkE?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-23T17:31:06+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.1,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "c57f711c6fb8a1c2",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "What Eli Lilly’s Worst Falls Did to $500,000",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdUxGUkxZTVpVWDJtS1BIWGhqdDk4ZkdFTXlocWx4WGE3RE90SUFHc01MR3RoYkVTQTZYRTRpN29PVEZJbW9QSG5GNUNmUGd4SlY3OGFOTm10T1NUQ1dvWVF3MmxhLUhJSElXLVZLY3phYWlZeFRJd1RTMlhtOVZRYUwyVjQtYUVGbzBKU0xwbktWbWVmMFVSZS1mNFV6ZnhSa3loTDln?oc=5",
+      "source": "Trefis",
+      "source_tier": 2,
+      "published": "2026-12-23T17:30:04+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.12,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "87a98a3aa8ebfc75",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom stock rises as this analyst upgrades AVGO to Buy",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblZWZXU3VEw0ZlJfMVZ2UktSZ0MzVmRSWXBaQWJTM2Jxa29hNEwyUjNrTHBicGdreFdBcnZiSWdCUF92R1ZxQ0RmVlQwMTFNYzliUE4yMDZ3c3h0THZsR2xNUmEtN1h6djdPZG5GVHJRVWNGY3RUOWFHTU01ZC03M3ZvVUlJSDY4aFFoM3RMQ05mb2RseFRwVmZSYk8?oc=5",
+      "source": "Invezz",
+      "source_tier": 2,
+      "published": "2026-12-23T17:28:06+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.15,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "557433ad33d1c182",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla receives German approval for EMAG asset deal: TSLA consolidates near $389.44 support",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTBFclhoYkFKb01QNDdLR0xUSERYVjRva2wzZ1dZLTg4eXBKb3RTOE9KREVGbWFUSEFQZHUzVURLNU1vM0ZKdXUydFdPNDZuU3FvLUFLUjJsVk5WQzdzZVBGcXZmWkEzeXM4OGZJQW5FclhzZExGVnlYOGxYbE5kS19FeVFLZw?oc=5",
+      "source": "Traders Union",
+      "source_tier": 2,
+      "published": "2026-12-23T17:19:53+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.29,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "3055b4c27a937726",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Musk Critic's SpaceX Stock Bets Keep Paying Off - Tesla (NASDAQ:TSLA), Anthropic (NASDAQ:ANT)",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdTZ5V1haSG5LalAxT2c3ZGVZd0VCbkRXcHhpcHVUcWRQU3lKNzl6a2pUUEdHUmFHUnNsN0hNQklpZlUyRjBKZmFFa3NESElKSk1Gc3Nna0VldGozVHp0ajA2SUdRakZ5U1BFaHZ6LWhDOG80SDNXOS1EeUJtSFV0RjdoNWpMT2pRR25RVS1qZFVLcHpTWkJHTVpGR0t0X2hwVm0zdUdpN1FtQnZDWDk3bnRuUER0OFNBMkVMN1J5YUhGUXoyT0ZrWUUxU244QlNsZ05JbWxnazJmeVp4Y2JOYVJ6TQ?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-23T17:16:39+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.34,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "9ad1743ee224b8cf",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia: The Valuation Has Collapsed, But The Growth Story Remains Intact (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSEl0YlNWNndJdTh1X1VFTUN4MWs3UmR1bEY1a09nZVJUSk5VanpLcjNPdEZUcW1qM2Nac25USUZxdm9scmVzUFFYYzMyNi1Cek00eGlyRGZNN25TQjYySHJXX1NlSzAxZ3dQWkZnNElLZnZlbWdzbjNSVVNfb3JaYnJ2MzVwTVp0bl9qeDMwbGNHWUl6VDNWV203TWpaMWF3MWE3bllURnlSVlZoQ0Q0ZA?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-23T17:16:19+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.35,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "4be8caaf966f5606",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon Stock's 2027 Debates Focus On Agentic Shopping, AI Spending",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWEFDRlRQbDE3VDYzMENpZkRESE0zY2l2eU9RTGFZbE9VMjZUZkpRYVZ4eFRSQUdfYkJtT1V1VDdTeFF3c3hyWlFIYllaX3VQS3MwU2lrMzJ6aG5UejcxNkFRTlBqY1ItczhLU1BTaFBSOFI5Qzdscm15bkNEQXBXVmcwLXo?oc=5",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2026-12-23T17:16:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.35,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "5d1ee05bb546a9a1",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Giga Texas, the Tesla factory near Austin, as visitors and neighbors see it",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNclNDRWw5VVdXVUk2dHVjY2tVdi1pNjJ6aTl0eUJBVm5FbUhkUTNKWTliaGlrNE1ZOHlEX09qOHp5dW9qclkyaVUydHRPTGFLNWhoMHlibzJ3ci15ZzR0am5RT29rTXRhNzJlem5DTnJ0MzZydWtROEYwNW5qa1dzVVZqbjhkNXIwYUhjdEZaZ3lhR2htNEdmVUhlSnNqTXYtX2hMSTc1VHBlbm5GZzVONnFJNUQ?oc=5",
+      "source": "Tyler Morning Telegraph",
+      "source_tier": 2,
+      "published": "2026-12-23T17:11:51+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.42,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "f113cb5356da04ea",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-23T17:10:38+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.44,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "5ba0ef84e9548cc3",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Form 4 TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD: Kuo-Chin Hsu (VP) For: 21 December",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQXhYZ0E3NmZOUmxxM1hRQjdhY1VUT3g1WUxWc2ZqemhUTnB4bC1qOFlZUnZPV0poMGFWci1GRXJNRzhSSkJ5cVYtaGx1UTAyYURkYkdsVTdPdWpieDlFVkZodVg0R2FXMUtOTjByckprRjJnR25MZWZidFhrSTNHeUhVY05oODZjRHQ5VTV4REF0QkVPWlFBQV9HVkJWSFFKdENUX1VzbGdsTW85SExfUmdFX2l2Sm4ybnZtRUxuT2ZIa19PVmNCMWZkalBHUDMtWnNWRzhFSQ?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-23T17:06:27+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.51,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "c576fcf65bd01318",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Form 4 TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD: Lipen Yuan (VP) For: 22 December",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd1dBdEdkR3VyMTlld3Uzanc0d291dkdhM2tMMWI1enNyVDBJU0ZJTDZPNXkwaWtmVEpYMVU4WkFPMUpKUDZCNFEyU2ZGeFdUbkNLTVdIRmd4alF2aGcwVFlvLVZaQXZiZ0w0NHJYaDFzZU5uQmpFdlByWk0ySHZWOFRHMkN3bEZaVWZlNDFwNU51OFI0TEt3YzQ3WW92YnJMTlZmcGZnVlpsY2tlQXlHcXFpaElSWWRtUGpYTVk0ZjhsVmtLY0s0S19JZDc2UlZFRDUtb0dn?oc=5",
+      "source": "Investing.com India",
+      "source_tier": 2,
+      "published": "2026-12-23T17:06:27+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.51,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "6e7dc26bcf01e39a",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Trump Wants Only Nvidia's Top Chips Kept From China",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUl9Tcmx3Y3dzNlFWX3RVelh5cllPdVNmVmV4T3RIZUNhZzR2Q0NVbk9GVGdKUjcyQnZobXFFb0N4LWZXWUtrWGZ6Z21EV0NuaU85ZU5fb1RfZE1HdnJlWHZ5UklFWmswSlhqMXpzdFh4YjBKcTlYOU1EbS0xdzBNZGZ5OWFmUjdudzQzZ3RrcFc2NU1NWURsRg?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-23T17:02:22+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.58,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "535f589dafff299f",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Morgan Stanley sends strong signal to Broadcom stock investors",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDkwaUJQRG0zcWE2ZzdtRnpOam9oMlNZMmdGaWRud3ljWFZDREVNNUxnalRfMC1QWDR5RUo5SmQwTG03Nm1FUXJDNE5UNVNFYVZRUWFWYmlNWTU2Y3o1M2d1dUVUWndONkVFOTFTMEx5ZmdiWU9TdTJtQkdKWmJSaHdjZDZGbnY4UTFBTDZ5SkxnQ056MmtXUnVKYy1DbV9iNmZGa3Nwd1cwaFlXNlVQbllLS0E?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-23T16:47:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.83,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "e55a4b8ad887e75a",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Reportedly Looks To Enter Robotaxi Race In Germany – Hamburg Rollout Eyed In 2027",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdHU2V0U3emRvOGQ5S1FpYWtzWDdoUW5LQk9tSjRWR3lPdDM1Nm9aYmk4QUlZUHBldEFFbENVMmZtOEdqOW5ONmI5bjRydFEyZThIeHFsazl5UENSWVRlQkVPSXJiZlNxRXlkTjBRYU1EZW0xd1JtdVdsczlaOEoxeFkyUFR2NDMzVHJRbEpadzFTZERyNUo1bHNURXRqSk0?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-23T16:39:52+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.95,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "fabe693952d5eafd",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia CEO sends clear message to stock investors on comeback",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWVExaDNPc0JwbXlWSFliUVJ4RTVSSXNjQ0dXOU9UWWF6MTZvRWtXcGdDR19PVHBUU3NoVE1DNVlzQ0JMeTI4LVp1TTJBU0xXVUtPRjNJb3JJaTRfbkMyZFVpT1c5SnNvZ3loUEg5UHNiNG5RYnIwclBmaTFwWkJ0X3hQLWJYVm82OGJHU0trOERWQm5IV0hz?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-23T16:17:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.33,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "1696ee8c091ee03f",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (NASDAQ: TSLA) Ends 2026 Down 10% As Merger Collapse, Robotaxi Wins, And A Flying Roadster Shape A Turbulent Year",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORGp1UTJOS1FIcmtHYlVuTWpPWnBCbjBaTktNcU0ybElsSHUwYUZsMkRXYmhaY05MNDlrUnhmM3ZMLXcwTzIyODl3SktqekhlY09ZN3JUOXBEUXROUVNld1dkZTZUYnVJNFFFdTNTeWNIOHZxZGp5ajEtWHdvWlpJRFJEVFNDZloyNDA3dEdBTlZkTU90amdiS24wN1RoVXdwWk5mVFFhc3BYajlLU3U3ZFdGZWZHWWNxSnMxOXVBVkN0dGVsTmlEVU1CNFZsMDBzM1V4UnpwTzJjUUJzZmJJWG05dGpLN2tVWFpZU3k5dUdOcGRX?oc=5",
+      "source": "Foreign Policy Journal",
+      "source_tier": 1,
+      "published": "2026-12-23T16:14:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.38,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
+    {
+      "key": "9e168a4c4b0f84d8",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet Inc. (ABEC.DE) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sWUNRVjI4bTYxaktsZ0tjSk43MjJPNjZCeENRZzhWZC1uVl9XYnY2Umo0ajZjaFZSLXBjRFJPRUlfR180ZTN6WEdUM3NvYU43U1hUSzh3?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-23T15:55:01+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.7,
+      "detected_at": "2026-12-23T17:37:04+00:00"
+    },
     {
       "key": "14738c5b5da13325",
       "symbol": "MACRO",
