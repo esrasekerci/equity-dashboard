@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-23T07:28:18+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-23T10:43:36+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "4743c2455362e4bf",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Heads for an Unusual Down Year. History Says the Rebound Could Be Huge",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwZXA1YXlrNUZtS01Md214OFYtTWJ5MzdLdVQ3NmNjR3kydUVhc2pxazJ1TUs3T05JLWFYWElTQkNDSlJzSXk4Q0VYTmEwTmtBbENPYnMwMkdXSUhneDVaQVBRbUVhc3I5djBXNVk5TUFtclFBOUE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-23T10:35:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.14,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "bac6a71d454a0fe9",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon Instinct Partnership Signals Measured Shift In AI Commerce Agents",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLThtbUk3bGV5MDB6OERCVTFoOG51WU1LRy04YkpFTGItOVlPZlM1SzBZM1ZEOGVqc25YN2ZORkJucUxGYlNHQWN6aGhyblVVSjN6V0F0LWhDNmxOVFJEMUZYWDM3UXE4bVhHYXRIR1Y1cEF6MWVQeU8tb1paYzFyQ2VuUFVSd1dTS2JHV0NPbjlnYnpqZ0ZRd0p0ZEh2TGlxWi05ZmVadElfRm4yRk5fdFBMMUxHZVdMa1pZYWp3?oc=5",
+      "source": "Crowdfund Insider",
+      "source_tier": 2,
+      "published": "2026-12-23T10:33:05+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.18,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "e61c2a7483d87966",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Faces a New Risk After Reportedly Backing OpenAI's Chip Loans - What It Means for Your 401(k)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YRzhjSk1leTF1bExJOVdUcm5NRlpYLVNBeTd3UXVjdWM1T3d5cEpvUlZHUmNaSTdBMzV5Z1lPOWt3WU84a0dEQXZwTnoxWXNkYTZlU3gwSC1aSlFVT2dVZmdLeERQYm04Rlk5UA?oc=5",
+      "source": "FinanceBuzz",
+      "source_tier": 2,
+      "published": "2026-12-23T10:30:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.23,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "9cea1d1aabcb447b",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Uber Co-Founder Travis Kalanick Switches to Tesla Cybercab, Says It Is ‘Quickly Becoming My Daily Driver’",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZzFXNVNOUDFaLWRqekdJeENXQkhuVU16MWZ5bk5yT3RMblJ4WC1BcFJERDluYmVmajNsZTFDbFJNdTNhWVZVMkpBTks2cHN1cHNGMFVhYzZrOWxBTV82NzNfRjFzVnlCdHVhVmVTc3JTUG9jdkw3SlVPZG5OYWtwVjVOYVFXOERRYU9CTExtQy1MSkFxYXlKUjFyZ1E1SmdTdWdZdFYta2JsMjVfVk1oQzYydW5oOW5jeTFxR0VzRUlQOTVFa1lBbGJvc1BTYV80TWwzaTdDbkxqY25TbUlnYjlCcDdzY2pLYjZyc1RaaWNRdk12OG50SlVpc3gtN3Y4ZVoxczdvTTJwamxhQmowZF9remZNRnhoc3c?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-23T10:25:30+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.3,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "d75983e2c8127379",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "GOOGL Rebounds Off $259 Low; Eyes $296.69 Breakout",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWDhUaU9XQ2ZHcGtTNEs1ZDJCRl96Y25GYUFfNDY2NEkzNDBUaV9MS0RDOVZPQjllU0tVV1M4amVPLUxuMVNRYjJnb293OVg2Um1GeFBNcmFhb1BMbDZ3ejF5X0lOTG9UdHN6RVktWEZCNWpPWDBlZTg5ZWRuUVcxMl9YdEljVE9oTkt4T1ZGazNBZw?oc=5",
+      "source": "TradingPedia",
+      "source_tier": 2,
+      "published": "2026-12-23T10:14:39+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.48,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "c8d2a67e1f014826",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly and (LLY) director Alvarez received 9.45 shares",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQks0RFhqM2xiNndMRENCNHVud2Y2NjdjczZSa1pfUTJjTnR4NDJ3Z2dxaDdQdXBHUjhlZlRha0JaRkcwNTFyX1BTVWE2VksxRnBIVHc3UHFEVXItc1VBd3Ric3J0YUJ5ZWZTMEJjS1RNNzVXTEFZMHNRYkgtSm82STV2dmpEbDJGQUk0YmdOQWZ1RmN2RDBSaWhHUFNRX0NuWVRiNFJXaUhmeXdFVWtZNDQ5M3M?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-23T10:10:42+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.55,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "9608a72c220c0fcc",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Is Doing Something for Only the 7th Time in History, and It Signals a Big Move in 2027",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc1dvWjQwdVZobEdRVVNTaW02cElWZlc3ZzBXTEdaOGZORXZWb0tkWi0zY0d0UmZtWFRYSUFvX3RYbEk4X2lsOTNfZ29FTXpwM1k4Vjk0OUtrajR2bVF4aWYxUS1FaS1BNmpFSFFDSXZEMDNua0VpRnhhekNZdDVOZlAteHp2YlNIa0gxYUd1YXFUajZIVlp2WlFtZ0ZUV3c?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-23T10:08:01+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.59,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "66b0aec260eca589",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom’s $125 Billion AI Outlook Reshapes Apple Comparison",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcm5XNEFTN1FjNEtSS1U0cWhkSGt0eERjS1U4YUdXdzZTb0U4b2ZJV3pLejZDMG9KWlFHVTlMNEdQWFdNTFJyRFB3RDZzYWhlcVVKRmNVVkJMYTdFV3ZEU25KS3hIVVpxU3Mxd0V3NmdDMW9jNE0xdFFOY1lKQl9yUU5Ia204aUdDaWNwSXRqLXhtSzZ3NDNlbU5hRkZvQVg3YVlQenpYcmlkSTl6Rnk5by1aYUd6eXVITW1yWg?oc=5",
+      "source": "JournalArta",
+      "source_tier": 1,
+      "published": "2026-12-23T10:04:42+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.65,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "b735c104704f646b",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Receives German Approval to Acquire Certain Assets of EMAG",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2xYTlFYOHFscE5FdWIxcmFmeTlEc0RLMEpUYjBzM3Bmc25teEt4RVJES0gwc1UzdTZ6MmoydjNBSE9Ua2JNQnF3OXRxVFlJeE5DQ1lOLXdDb21tTGtRS2pDZFQxQ0hzNWFjVVpQM0xFT3MzUk94VEtDWWdpa1RGNnFmNEZzcWxsZDBLZkRQa19YbEMwNUpEbVNpRm94SlI1SmNNTUdhOENERUpab0RoSUNXazlsejN3?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 1,
+      "published": "2026-12-23T10:02:20+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.69,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "fefb21b3141d5310",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Barclays Remains a Buy on Tesla (TSLA)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3ZkU1REWG1pb3lpQXVTTmgydkUxUjV1QjR0cnBWUGhCT2JHZFlyVmJxRkJ5VlFsS3o1Ml9xV281TlZQZl9TS1dnRnQ2MHdJYlpyeVBSbDJINUphTjMyMWI3TWgtNmQ4WW9NV3FCZjM1TmNJdW5RT0FSNDA4emJNOFJ1RUhxMGFRa3pMbDlYMUVPcGxVTkhBeVVMYURzZDRGbUx1VEhjUTVvdVRHdGtnQ3RsSUNWcDdWZjhES2N3?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-23T10:00:55+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.71,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "46ca17279c4b9259",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Weekly Recap: Amazon faces NYC warehouse licensing and a block on delivery-law enforcement",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdHBickNmX2hEX0RqTy1TaElnZUUtQi1oYU5hZVFEQXI0WU9fQnRaR0NXNF96QVRpejlpQ1hJMjVEOXFac3IwWkRncHJ4SVNSWkFvNDBlRk9iOS1BMFlRSlRiWXFxdzBXMlAzdGtUaXNmN0lKT1lSeUxRdktuSmpYZkRGeEVlSUtOUldQU2JNRWM5S0JkZ2NVYkVYU3ZvbW9OXzdMUnBXMDhRbk1DOGJzT05JSjBaNjkxRllFaUU0Wl9FMkxkQUpid3JDZTZURnVuSDRBVmhXSVU0RXVzZklJa2VRS3l1QQ?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-23T10:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.73,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "c4ad3889120ea8af",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon (AMZN) Opens Store to Outside AI Agent Instinct",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IVnZTd09rbGliQXhMSFYwcVlVbjdKZ3UyZVhqaVNUR0FmVjVxR1lJQy1FaFFTTUVuZWkwNGFIM2ZMTVhFVDFwYThmQVdVdDdpU21XRXhwRVZZZm9obVEwXzRGeTd5Y2xoNElGSkRmc0NaM1dITWJNZDhn?oc=5",
+      "source": "Gotrade",
+      "source_tier": 2,
+      "published": "2026-12-23T10:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.73,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "4888625c56ca1026",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia ( NVDA) Slide 5% on Export Curbs and S&P Credit Downgrade",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM044RGtiQzNReE5aZm9ucHJGZXNQWmVPZEJUV3Ixa0lodDE4Q1dwdEZ3TjRLWFFHT25rTGFLR1ZqZ0hXT3NYSmpPWXQySXhvXzBXcXdzbGJDNk5JTkxBZnRHT1pDY1dMWktEWkxQdzRtaWt5NFZueGdMTFJKeU0tdnVJVnlldE55dWp2N2p3VzhqUE5tZ01jc0NROVVwX1hDdEdWZA?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 2,
+      "published": "2026-12-23T09:45:39+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.97,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "d7443705f380c91f",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRlI2Z2V1QUR3M2JRczJZbEp6Zk1PZzZpWExlYUdVQXZPZmN3VC1fNThkWGs4aUlRZXB3NER5ejhYSURkaWRiTzNSREhBR3R5YlMzUUJqNzlqYmhsVHB6aHV1ZTFoeHlJUWFrSlA3NkJRdHc4UndKdWlSMk5NU2JWcUVoLXBkMlZIS3NwcnAzS0pDRU0welRrQ3BFMUZqUy13U1Z1QTRUTW5YdkZ6NGJCN2NGeklnRjJuOWdTTm1kM1k1dXp1OW5XeGI0cF8wZWk5N2tSRzNvWl94ejVRSHZXVXRfU2YyeUtiUWhLYUNCY1QzQQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-23T09:30:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.23,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "707fe7f180bc1cb6",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Donald Trump's Investment Team Bought Nvidia Stock at Least 29 Times This Year Ahead of the President's Intervention to Get Jensen Huang Reinstated as CEO",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQblpiSmY1Z05ZZ21mMFF3WEY3clQtbjNEUlB2OWd3cG95Z09nMC1ud0hEQmN2azdZOG45dEVCYzNEZlRDTkx0QkJqUnlvOVg4ZHg5ekVpMUZCdnQtaDFST3NmV3NzbENvbEFGOXFlSmFpV29nVEw1M091UjFYZE50R2RSaWg0Z1RyVEZ6TnctelVIckJFZ3lDaEZlNzJjekhHMExB?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-23T09:26:02+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.29,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "ded964b12acdd9bb",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "Citi, HSBC, and JPMorgan commit $900M to India's clean energy financing (C)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXR3RTF2eHZQR2dkVXcyWTFXUFd6Qzh1Q2lwU3QxSHRiYXI5aVVrZmdQc0J0UndXM2ZVcUZud19PcFBfd3B0M29nQUh0dW95LXFsZFNZcFljNmFGQ2tFanl4LTlFMnhtU1ZtSWcxcVo4M0w1aGxDdlVoalNBSlVFMVl2NG5QdHFZUDVlb2VKbkJFbnZCRWNmN0M1VHpGbGY0ejZz?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-23T09:24:37+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.32,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "0268ae226100e03c",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Just Lost Its AA Credit Rating. But 93% of the Stock’s Drop Came Before the Downgrade",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYmdUWTBDT2NqMEdDNTRReUdhXzVWZjhRQkdOUk5jOFBpOG4yU3ZHWW9XcVN5RjN2YWIxazc2UVcySkNxanBMN1BFS05FZHJKaFRxeGhZeTMzRlpJaEl3XzVQRXpHN1pPaW1iZmR4cjd1NDlJUGhaZW85Mnl5WmM3ZG9Bdk1WQQ?oc=5",
+      "source": "FinanceFeeds",
+      "source_tier": 2,
+      "published": "2026-12-23T09:21:04+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.38,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "41621474e22c7f26",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0Q2X1JNc0JXZGtSV0xiRXV5Und6VG54UmFYMGJlNHN1U2FQNWhLNTczVV9fSUhWMU1JMmdxenhwQUNPTVRTX3EzWmU2YTY0YVZSdTlvNVNlQVRoVTNXdnRkS3Y1R2Q1SjZVRlIzTTFHZUVoVFpaTXRMWmF5NVZETFBGNkJmVzR5Vndlc3F1VkZKTVhsTnc3dzFjaTRnN0NiVkJwR1pqOVlCWC1STjJPRWt6cDduY0s4VXU1VC1qSEY?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-23T09:18:12+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.42,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "84666b6cec6e2770",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Stock Market Today: Chip Stocks Sink on the China Export Bill and an Nvidia (NVDA) Downgrade, While Most of Wall Street Rises",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeTIyN2YzVklEYVE3enRyY3RCNklvcVdOaWxZcVNzSkVNMWVYXzktVGIwXzg1cXVRNnk3Wk4yX3BsYzFPN3M2RTJheDFHQUNJV2hxOHViU3RlSFNISFcxc3JmdmhibzVOdXI0azhLUFlMbF9ZWlg4cWRMd2Z4T0dSb3N3THlwRXpINlFQVExoWndJM2cxRml5THJvMDk5TmpJdkpzVQ?oc=5",
+      "source": "ChartMill",
+      "source_tier": 2,
+      "published": "2026-12-23T09:08:21+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.59,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
+    {
+      "key": "d076e739fc6456eb",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Brookfield sells stake in Google-linked hydropower plants valued at $3.4 billion",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXNsamowMkI0dUhEMHAyRVRvNFhhblhmTmRBNXgydWticW8wbFJsZjY5VjJ2Y1dfVlc2R2tkRVRFUTZQTXNBVUN1aXZvVnc5QzNJS1oteVA5NnJlNVAzMzdqelE5U0JPZTllemZHZjIxMXdvUlA5VFM3NVFLY0hkQVQyWXYxWUcwUjE5Q0ZlZkpHVnhwSEdDNGg1VGQ0dExvaEMySzZoVTd2OFJ5THc3WmwtT090eDhuY19ac2VsOWc5cU0?oc=5",
+      "source": "Reuters",
+      "source_tier": 2,
+      "published": "2026-12-23T08:54:09+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.82,
+      "detected_at": "2026-12-23T10:43:36+00:00"
+    },
     {
       "key": "572faacf913aaf18",
       "symbol": "INTC",
