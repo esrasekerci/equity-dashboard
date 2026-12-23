@@ -1,8 +1,331 @@
 {
-  "updated_at": "2026-12-23T00:36:14+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-23T03:28:15+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_TSM_2026-12-23_pre-market_drop_t1",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Semiconductor (TSM) drops -2.81% to $337.33 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/TSM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-23T03:28:15+00:00",
+      "importance": 66.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "f3232f1d0c50f13e",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVDA Dec 2026 117.000 put (NVDA261223P00117000) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kcG1yMS1ib050SDlQd0c3aVZRclVfX3VrNFlZZWdFZUp4Vl9tUkY0akl2cHhfRXdtUXlCSzVmbDdBMGZsTDJXbHJ0NXI5emU0RUY2MFZaekZtQi1iaFNUUTFYWHNfdw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-23T03:26:04+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.04,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "8e0ed544f30478f8",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Trump Administration Leans on Existing Laws to Police AI - Microsoft (NASDAQ:MSFT)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNU01S2YyNWNEeE8tb1NqcWpZelFXdmxKcE1jTGhOYkFYMHp4dEFXdVR6VGNmZHNnT2xJTS1MLU1LNGVpNlFMdmFoMkxBaFdtVUozNjJWRHRjZ2xpOGd2RW12NVFSRXc4eFhZaUkzZ3NIdW1PaTJpM2x5Yzg3N1B5cV9OUHF2QlNaSE9YRUxFY2l0cVZ2bk9oZ24yeEpLdndhN3QyZmVqc0NNMUs0dUFlazFKZWJyVXJISFVoNFJzSW1Qbk01Snc?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-23T03:10:38+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.29,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "accd051e99a23d56",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "title": "CrowdStrike’s $43.9B Zscaler Deal Links Payout to Stock",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM0twUzlreVVXbllQbjV3bkpyOTBYbkJSU1hDSm1PTF96YzNzU1gyM0xkYW94cGZUMVFzakxaVEMwR0dVRzVqSjZia1RId2JDWURray01ZFYxMTllVVRFRnU5MlFaRlctNlNKSGtpbE01QVpmLUY3YW9QOW9mdHdPWUhwWVkzMmVFMGNBc3NGTTNNRmRoWGtNQmk3bl9EZGtRRzdCY0h3?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-23T03:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.47,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "d543791ab9193612",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple publishes a support document to help you take better care of your iPhone Duo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOejB1REN2OHpZdlJXTnJ3U3dpYTRsQmMyS1dXY0xuanAzNlMtaXotNTdtbHZXVnhOT2RGbXJkNG4xUGpwZ19QRDA4S3QxZVBOd29XY3VMZTJzdEJRQXpoTU9CeE5IMzExdXdZd2pfZ0tCNmswbUFaNjJJcjRQOWw5b0stQ0htdFozbFlTVV9pc0xQSFJlcUhHMFFhbzUzRlptb0g0OW1jcHd5aEdaTVNTT2FIeFRnX3lTTHc?oc=5",
+      "source": "Appleosophy",
+      "source_tier": 2,
+      "published": "2026-12-23T02:57:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.52,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "55d0dfc1ea945c45",
+      "symbol": "BA",
+      "name": "Boeing",
+      "title": "Boeing (BA) Investors: Kahn Swick & Foti Alerts",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOT0FLSjZrVnFMb2NpLVJPTC03RHk1aXJDbVphNnJaeHFvOGFIM1g2alZNQ0VjN0NsRTQ5YjRTRjdjQlgtMVhsTUZxbTJuak1jSWN3d3huWnZiRXNvNXN0NWVVMHZEZGYxT3lPdzVySVpVak5Damp2SHhtaDdmNUt0WFFLVzY2T2FWbEp2OVBqUTgzUW1yRmpGalhramVWWmRZOHdGVGFDZEtzb0lUdi02NHNoVU1WYVkyMGJMMjU5Tk1jcXhFai1iNk9KUUQ0RXdRQmhxb0FhcjRmbTg4QXpnTFItd05CQko2S0dtbTl2dnpiZU41cF96clFBUm10OFR3V3RKb0ZNXy1DRE13WDNOZzFaaHM?oc=5",
+      "source": "GlobeNewswire",
+      "source_tier": 2,
+      "published": "2026-12-23T02:52:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.6,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "496db96d5435381b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Price Forecast — NVDA ($134.19) $156.67 Upside Target on $130B Q4 Guide and Chip Export Bill",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV180TXBiaE9iaUluUEpTeF9oWDlCRTFRTE5Rd3NjVG8xMU8yZWEzcURhSmJSekdzTzFhZzBxNGRqMjM1czFiTTZxQzZIY2U2MVl5cG5NZXdnbE1pampHZkM5WGxlSVFZUzdQd2xhNzJDZGNfWl85X1MxazEwWXNxRXFodFlQRUktQTR0VXU0eTZjZm43eG5EUTNjT2tNUGhqN254bGNKWVhNSHBGWHdobDR2bEJpemVsZkhEME9R?oc=5",
+      "source": "TradingNEWS",
+      "source_tier": 2,
+      "published": "2026-12-23T02:49:02+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.65,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "85bcaac8edb74c7e",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGxCNHVaSmcxZlZ0RWxjUDZ5NnJYb0JfcUNsRHlIYmNrSndtT25ieFA5NVJBYzZRbVRSaERTYzdVYWVIY2h2ajVnd1FYOFVUd3NJN0pYWGpDekFmTXJNR0NBMWk5SW9Rc1c5Nzd6T1pMRFdSWE1mRWFnYV9IV0VUT2hpeWRDLUUxOFk4SERyLVBqSDRPVl9GZUt4WTZQTVVSQ1F5NjZ3T0tKeUo1aG1YcGZhYzFtdWlNLUU5QUtONU1mN2MwSjJabUYwSV9UenBGWkF2cExOMGxRZnVSRXk40gHkAUFVX3lxTE5saEN5Rk5kOElHaDBHcmdhNWpGMTQxMDhxYTVEV1p4eWhzRU1rMHB5RW1jRDBjdHptYzBhc3J3TjJpLVpWeDk0bmUxTllNN2hRQWFmcEVCUm5kQm95S0g0ZzdzaTVLNW5FZ1pHaXkwdnhVcmY4MG9JQWlWNkNoSW5ZZlRmc0RhWUc2ZlY0dnNXRl9UeElHbUpsWnFlQ3FNUUVFd1dXTXNLRThsSUh2bFBRMkFxZE1VMXBueWFmQ1V0WVp1c09zV0NSaG1PNDVUcFctT1RzaWtJWnRFVmx3V1I3Mlkwbg?oc=5",
+      "source": "Asianet Newsable",
+      "source_tier": 2,
+      "published": "2026-12-23T02:45:01+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.72,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "c48b438de5117ece",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Jared Moskowitz reports Amazon stock sale of $100,001-$250,000 By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaGhTX3d2VXU5dWpqRU5UNWJFTDN6YXdLRFRXaFZTa3R0VWt6T1RMLUtFRlBZR2syMzI3THJQRUtZUEdxeFFpbk1rOXhWSkRKeFpXbVlGUm5qMXRJTW9ORU9HLU5sTzRORGlfQWw1SG9iX1RjYkVsb1JNd1hQOU1pZHlYRUZOSkROS3FNYkFhb0Y2QklzWk1SYVh2R0FwZUZsamJ1UFUzN1hRU1N2d25PaXlta3lWRXowZGc?oc=5",
+      "source": "Investing.com Canada",
+      "source_tier": 2,
+      "published": "2026-12-23T02:36:58+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.85,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "95115457991bae49",
+      "symbol": "SHOP",
+      "name": "Shopify",
+      "title": "Shopify shares rise on Toronto stock market",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mZDVzWHMwb3lJOVlIZ2diUE5yblZSeU1keW5nVWJ4dk5xT0lra3JaQjdTS3pmVDBkU3EzWXZXM0JmWGg2UDR0RzZqQlBFQmZMMWRmZXNXUXJ2blA0SXpEMUFR?oc=5",
+      "source": "재경일보",
+      "source_tier": 2,
+      "published": "2026-12-23T02:14:06+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.24,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "2c1f43879763c01e",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "‘Extremely Sophisticated Attack’: Apple Issues Warning as iPhone Users Targeted",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRkEtZmxrVVVySkZYZk1VUUJQeEhRRjJFLW80bUFIeFlPSll0cFFpd3dtT1hrSTFHYW5uY29KNVh5RUN3QlEyTm5CaHdBc1Q4UDJ1LVFaeDBfaEkyTV93bVp1SkNxVmpNX3piQWpFaHlpVlY0OWpsLTZ0NlQzSDEzVk5RMDhKLW9sYXc?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-23T02:13:21+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.25,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "a5d38aa0fdc9b562",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOWVVoc2tjdjNsQnZHcFpWMHU1TVQybHV5aVlmSHFyWktpeE1sZDdUQ2FJVVpfWEFQenJoTks4aTg5cEhvZlJOMWJUUDJMMTZvaWdzRzUtT0tqYllxeFllNEwweEVhaFY5Zy1nRERBbVRUcGJpNlVoSEJCTVlQYzI4dkJZNnZxUVhmeC1HbU5nLWZ4Ukw1MldCQnVfRlFHdHNIcEJRdVI5M2NhY09yNm9fbEpRb3lnbDVGSTJHbjIxd3ZELVRXQ3NFM28zTUx4cDhCcUJtWXVnUFVnc3p2R2k4YllyMThtbnZ5RnBLR1lwSmxWTjBMcTJXYWRoOEJ5RndOUk9wX3JVWDlDOHZTYnlUay1rdnVmLVZOdG9CVHlPQk5UeHFvUFh1cFljRQ?oc=5",
+      "source": "www.marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-23T02:08:28+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.33,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "33c8b363661cec55",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Cramer's Christmas Stock Picks for Kids: SpaceX, Anthropic, Lilly, Amazon, Apple",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92VFhHVldMempKcU96dWxKUFVzeGU3bnlfaVAtMDVXQ096ck9SSERLdlBrZU5JLUhmWDBkaGVaMEtjeC1JbzZaNHk4U3pxc2QyVVU5M0ctVi04RHZoclVBTl9nTFdiLWhjSUg1TlFvZ1QzS2htbEE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-23T02:06:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.37,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "ed4ec3a17bb403e2",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Sued Over Alleged Autopilot Failure in Fatal Crash",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzNrQ0J3WUtLRjJJTDEwTGd2bTVXU2pkTDVhYXUtOTlNd0Y2Zi1kU0ZCRVpuRmNrZ29ZOWdHYXhVVlp1Vkgtc1RnMFlMWkZDZzZ5SFJwaGhFcnNWSFQ0NDJkN3NWNHROb09PeHJka0FQd0RhYTVWYTZzWDBTZk1iR1ZtdlcwX1hTc05kU0hMSFI5WXU4VWJfZHprTUhoNmJtbUtnNk4wQXozdFctSDJFRA?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-23T02:06:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.37,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "b0a988de05a5ddd8",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Short NVDA ETFs Soar Amid Nvidia Sell-Off",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDQ2LWNxbTVzeGNWZnFOM3RyVXNReXdMLWYxMi0zb1dfV0tQQ3FFVE01Z3NlcXNXU05NV1BYeVlNZnJteTR2T3hzZERUdHM5aHRRNkJlZVViSExpbVF6Q3JKT0Nrak5hYWFnRmpaTDZmM2xfTzNhWmFUQ1diX25mU2U3VTdsOFkzak10cXV2WnVXdw?oc=5",
+      "source": "Briefs Finance",
+      "source_tier": 2,
+      "published": "2026-12-23T02:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.47,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "f1e416931f5e3d34",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Cathie Wood Picks Flying Taxis Over Palantir as Archer Aviation Buying Spree Continues",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckNMTld5NW13TXhMWjQ3Si10dEd5OGl5ZlNVMTd5VVo0UGN6WFhPWFUtQWExOTJwamZwMjhoWWUwMW1oZkVqQll4VC0wQk50V0hkWDhSYnM1RUlFOGxJV3QxU3dVSHpuV0ZWb0hzTC1WMHFkTjZtQkY5WHh6aU16TWs3VXhYTWNYM0g4Qi1PYWtrVWQyT05TXzF4Rkhxdm9rT1pYRDlYcXNDSS1VSVo5Z0NFQkxWQXQ4dVhnLXc4VWdHQQ?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-23T01:41:01+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.79,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "48a9351bc0ec9fe4",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia (NVDA) Valued Poolside Tech at $1.2B of a $6.6B Deal",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmlXTFV6bDJfWTRjbTVNVFBrTEFCcmVRQW1HRUE1SFBpeFNISTRBck1CLWdsRTBRUVdLTkZVVi1CZWcxeTJJTnNLalIwWVBlSnNqd1ptMVB5RHVRd0ZjMWFNX2hPLUJZNW1DcnhfZU1jczc5SDVTamJDQk5qY01GY2FJN0pCc3dETXZZ?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-23T01:34:56+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.89,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "8b1ab7b528960d35",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Cathie Wood’s ARK adds Archer Aviation stock, trims Palantir",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3gybVVlUldZT0dUWkY1NmM2MGtkQ1RoNW5qaHlpNHNhaWlGSFpXdWFRQU5pdDVtTnE2TExieDFCb0xDOWZaWHIwX25QQU9WUU40LWFBTFlJMVZFYUVkSnRCMzlRRnFWS1IyY0c0bVZ0ancxYmV3aDZmRk15Y3Awa1VHbzJQLXRrejI0SGg3OFRsbVFUQTY5SERaYXJNaF9tcV9HcXlHZmZPTFpGZzNHbGVVMDd5dw?oc=5",
+      "source": "Investing.com",
+      "source_tier": 2,
+      "published": "2026-12-23T01:30:35+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.96,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
+    {
+      "key": "108e69e7309ced66",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "This Sector Has Been a Major Flop for Greg Abel's Berkshire Hathaway This Year",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbVdQalI1aG92RVZYTEFXaHczM1BuTVpra0ZHMmp0dFZZbmVZeHJyN0RQRDVTX1ZpdlNqS2pDdFdVZFNoSGhRZlRwaDB1Q2dpakxSbk9XdlJDUm9rZjJDQVNtdFNiYjN2cG1ZdEdUUktqaGFiT2JlZW9VaWZ0UFdReVIzQ1B4VkRmVmdzaFZ3NHF6SkJQR2dHN0FtNVVSQWVTY01XS3hTa1dfU0lfVnVfOUlYSXRkTW9rOUY2RXQ4aG1xZ3BOOFUxMThzUWNmMzBGMlhvd0lBd0tBNXdWbE94eDR6cmF6aENBZlpYYncwZWdlNEZadjVxMA?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-23T01:29:09+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.99,
+      "detected_at": "2026-12-23T03:28:15+00:00"
+    },
     {
       "key": "48bfeba221d69e5f",
       "symbol": "NVDA",
@@ -865,57 +1188,6 @@
       "detected_at": "2026-12-22T19:30:47+00:00"
     },
     {
-      "key": "shock_TSM_2026-12-22_reg_drop_t1",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "Taiwan Semiconductor (TSM) drops -3.35% to $346.06",
-      "url": "https://finance.yahoo.com/quote/TSM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-22T19:30:47+00:00",
-      "importance": 66.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-22T19:30:47+00:00"
-    },
-    {
-      "key": "shock_ADI_2026-12-22_reg_drop_t1",
-      "symbol": "ADI",
-      "name": "Analog Devices",
-      "title": "Analog Devices (ADI) drops -3.00% to $357.18",
-      "url": "https://finance.yahoo.com/quote/ADI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-22T19:30:47+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-22T19:30:47+00:00"
-    },
-    {
-      "key": "shock_ARM_2026-12-22_reg_drop_t1",
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "title": "Arm Holdings (ARM) drops -4.80% to $187.74",
-      "url": "https://finance.yahoo.com/quote/ARM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-22T19:30:47+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-22T19:30:47+00:00"
-    },
-    {
       "key": "95e7cb63700e49a9",
       "symbol": "COST",
       "name": "Costco Wholesale",
@@ -986,57 +1258,6 @@
       "age_hours": 0.46,
       "detected_at": "2026-12-22T19:30:47+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "shock_APLD_2026-12-22_reg_drop_t3",
-      "symbol": "APLD",
-      "name": "Applied Digital",
-      "title": "Applied Digital (APLD) drops -8.66% to $10.40",
-      "url": "https://finance.yahoo.com/quote/APLD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-22T18:21:53+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-22T18:21:53+00:00"
-    },
-    {
-      "key": "shock_AXTI_2026-12-22_reg_drop_t3",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) drops -15.58% to $34.36",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-22T18:21:53+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-22T18:21:53+00:00"
-    },
-    {
-      "key": "shock_CIFR_2026-12-22_reg_drop_t3",
-      "symbol": "CIFR",
-      "name": "Cipher Mining",
-      "title": "Cipher Mining (CIFR) drops -10.71% to $6.56",
-      "url": "https://finance.yahoo.com/quote/CIFR",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-22T18:21:53+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-22T18:21:53+00:00"
     },
     {
       "key": "d60a007f28d41e82",
