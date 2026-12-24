@@ -1,8 +1,195 @@
 {
-  "updated_at": "2026-12-24T17:51:28+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-24T21:32:48+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "6ca8cca5dbc09815",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWDNRZ0ZxaWFVWDJPR2k5SWFIQnk2QW9sWENIS0pYX1dqcTM0QkxnSkFDQ2JKUl9GY3JOMnhmUThOdm9oclA5TE5HanM0OWVOd0t1LTV4U29Zd3E2WDNGYzBJWC1pSDFoLVZTRjMxY0YzZG0yVkh0T0hMVllkZXc1UnByMDNodlgzbExObDl5aHRMclhXNFpjMTN3?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-24T21:20:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.21,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "77aa82685264bcfa",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "title": "CrowdStrike Stock: Priced For Perfection And Positioned For It (NASDAQ:CRWD)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFpMN01EMEFoX0d2X2dMbXZ4dFN0LWdmNWxMTXZod1NyUTJ3UHdCZXloYlFYZTNLUGpWOFg5ZVN5WUVLTkYzcXpmMDdYWlZXQzBFaHViSWF0MXctb0cwd2RfcUFHLVludnhZbWZxbDVQVWt3UE1pdVhtN1BiSzAxQU80MVJBMHEtc0UtVUM4bU9jY29Bem5hTGhEMG1vNU1nTVlLVQ?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-24T20:47:42+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.75,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "cf986c32c4540a18",
+      "symbol": "ASML",
+      "name": "ASML Holding",
+      "title": "ASML Bets on Case-by-Case Licences as Trump Prepares to Sign Export Bill",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSXoyai1ad3dzVDc1MS0ycnJBanNHcTBoQnl0NGRmLVJweGxWM0VMczQwRHZVVDFUOVRHRFItSHh2NWZtNjlXMkZrRGtkU1NkenpZaThpY0ZBa05md3lkaWRUTmMzSWFtdUx5bVB4aUdmcHBZNWVmVExxcGxsUHdxejY0SlNKMDBZV1dpY1BWaDBDSEM3XzJzSUpWdWVTay1rMHRUTTNQWXQyU0EzaUpUOFZsc0hGaWotSV95ZHo3UjRTeGZNaHcxOGRNeGxsVllVdl94UEFIZnE5ZG0y?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 2,
+      "published": "2026-12-24T20:42:52+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.83,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "c677b38931edf27d",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple Reportedly Plans Camera-Equipped AirPods For 2027",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVV2emktaDFrb3RaMjFqT1Z6MXpMclp2ZnZNTzRpVS1pVDFOU2JidW5DaHpvX1VUY2hrRUotNGp2a240bHFTUHBDMk1Da1BMdDYwOWNXZWVYSWF5TEtKTVV3S2RKdUlCaXM0d1R0bmNjMFhKaFl0VFpRVFlYVzlLZDVOVVowU29MYXhZ?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-24T20:36:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.95,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "90ad8621a7a70eae",
+      "symbol": "SHOP",
+      "name": "Shopify",
+      "title": "Visa, Shopify Hit New Highs As Holiday Spending Picks Up",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWVhY0VIVGcwbG0wVEdBS09pejk3MDM3Y1ZzRkZUZXlFbXZ3Sm1yb0didE5qa2pVNGxFM05iOW81V0prVHFuZktIdXlqQndKaHFFbVM2bkl1X09Ra1VrakZrVDBURGd3TzBIUXUzUkhMREFrTEFIV2ZrNERVQkZjV3NUeFlJSEVxcE5jeG1jeno5Z0dybDRJSXBzS013eWk2SHRBOEFoa1pCbVU?oc=5",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2026-12-24T20:33:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.0,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "1eafd0fd2f36614f",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Why Alphabet Stock Is Rallying Off a 52-Week Low Today",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ec3BzWkl3TVNRN1gtbkI0c2FMbnFyVHpRS2Etemh2MlVTMFY2THZWWU0ySy0wa1dvbV8zcnBfU0pSeDZ6cW9qeXBXQ3MyaHlTeVl6S0FiVlJseTQ4X3VIc2g0ajVELTdWTGpVOV9wU2xVYUpaTWJoVw?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2026-12-24T20:09:21+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.39,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "b10de5902cc1b628",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire Hathaway (BRK-A) Stock Price, Chart & Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PMk9HU2N6c0syUXlVeEZHZmpZU1o2cEwtYWpQaEVYTTNyaUF0SVV0QWZYZDd0YmVUNHdsanRkQTRjalRzVXN6LUhtRk5TMWZfSWdLMFRR?oc=5",
+      "source": "www.debelegger.nl",
+      "source_tier": 2,
+      "published": "2026-12-24T20:08:16+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.41,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "0c5506726fea243a",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVy12VWg3aXgxWEFyNExIdDZNdlZLbF9VV201eWQ0Qmw4dTNQT3hxZUNIZVhYaWlqd1NtbzNBTkJLeEpiUlBMT1Z3SlVra2RRd2RfWlZ3blpYNWRQbGZVVDI3ZkQzWU1yRV9DTGJmOG82THlLZEMyMklpZHNOLXkzc2V0cTRPT3NROWFKbU52dlZoSEJaaHloY08yNzRyZw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-24T20:04:46+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.47,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "82104cc64c2608a8",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnBtVFdLbU9FSWVTNWRuMU53c0hHLUtYclV6YUlsN1BDZHlNaWhXUXo4TlpkcmlwZUcxYzVvck1NclM2Y0huNU9wOW1VV1FtelhPTTcwY2x6VDNkNXBPd3RqYl9kVUlQRDFDMDU0V3FwSHA1UUhsTlJPRWNTN3dfUXpQWmx1UVVaVmlBcDVtRjVuZFNfOXVyUkV5SQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-24T20:02:34+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.5,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "3ecc53511e154e5d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Coinbase Overtakes Robinhood in Tokenized Nvidia Trading",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSURCLWdSTWhXZk9XUXBvay1mR2h0R1REaGJYYzJ6SHZSbEVDeGFGY3dQR2l0VnhRRW1HUFNCV25nNkdPOXpCSnFlWXkwOUdLRmJMN0R5cmUxUjczY0hUSzZoTXZ6Zm1fTkQ5S19FRnd6Mko3QnVWQ09yNHdJWktEM0Vza0JGczVGNmExeDk2TjNhbFMyY3Nzb0hPQ2YtamRMTkZyQlhlZUM0dlJ3Q0lIVzhLRWh3ckRuaGc?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-24T20:00:05+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.55,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
+    {
+      "key": "03120a4f5ae2e524",
+      "symbol": "WMT",
+      "name": "Walmart",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWmVFS2x2YS1INDRlLVpMTzBZMV9IZkRmeUFaeV9wSXVfdHZDNEowMTk1eEhlNDZhVWhQd0NvLVhRT1RRRDBwNVFoUUdhV3J0YXNWa2FNWHJUNFVMVFhIZ2drU2RRa21YeXVCUk1vbHFjSi1LVUt4UjIwQ3hTM2c5d0E1RW5WNzUzVUQ3VzhEdVhYNndjZUExaTRiYkJGckpjTU5OYmE5cERlODF0ek1BdGgxa1BadW1QU0lUQ3Z5YkhIVEN5cGpnWg?oc=5",
+      "source": "MarketWatch",
+      "source_tier": 2,
+      "published": "2026-12-24T20:00:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.55,
+      "detected_at": "2026-12-24T21:32:48+00:00"
+    },
     {
       "key": "9f9920756ce8f442",
       "symbol": "TSLA",
@@ -782,23 +969,6 @@
       "significance": "HIGH"
     },
     {
-      "key": "shock_ORCL_2026-12-24_pre-market_surge_t1",
-      "symbol": "ORCL",
-      "name": "Oracle",
-      "title": "Oracle (ORCL) gains +2.70% to $121.00 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/ORCL",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-24T10:45:13+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-24T10:45:13+00:00"
-    },
-    {
       "key": "ad4116c47557fb15",
       "symbol": "GOOGL",
       "name": "Alphabet",
@@ -971,40 +1141,6 @@
       "age_hours": 1.34,
       "detected_at": "2026-12-24T10:45:13+00:00",
       "significance": "NOTABLE"
-    },
-    {
-      "key": "shock_SLV_2026-12-24_pre-market_surge_t1",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) gains +1.72% to $38.51 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-24T09:20:45+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-24T09:20:45+00:00"
-    },
-    {
-      "key": "shock_COIN_2026-12-24_pre-market_surge_t1",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Coinbase Global (COIN) gains +2.65% to $100.83 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/COIN",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-24T09:20:45+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-24T09:20:45+00:00"
     },
     {
       "key": "47bf6d5bbbfcc0f7",
