@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-24T02:49:38+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-24T09:20:45+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_SLV_2026-12-24_pre-market_surge_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) gains +1.72% to $38.51 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-24T09:20:45+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "shock_COIN_2026-12-24_pre-market_surge_t1",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) gains +2.65% to $100.83 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-24T09:20:45+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "9ecf24a953b3b9da",
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "title": "Goldman Sachs to Take Controlling Stake in Korean Navigation Service",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWZwS1BwdUE0TTRnQ0J4R25pV1hJYmdCZmRvV0hoUTQwaC0zSG9JNnZvbEQ1ZXNHMG9IeGk4eTJQNDY0QWNhSXpjQ1ZBTFB3dm9pc0pMSHZYbnNEUXZaYUNTazdPNXhnMHJEdGFSZ3VoZWpIdlREMUhXTHVJQVpQZ0hkZ3F0WFc0dU1sSzFoNlc5MGlrMmpvWENlVTZxZW9UTXJfR0liZjZaeG5ESmp2al9VRUtlVTJRTG1QdlJB?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-24T09:07:20+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.22,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "4d638e08044339a3",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta Platforms Insider Sold Shares Worth $1,062,850, According to a Recent SEC Filing",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONV8xQm5GVkNPN0FjVjBubWtGQldmTlY0SEwtVzFuZHg1MEFIR3lCd1VyQm9yekRhQUZhTUZER2g4ME50NXFHanlwQUlHZWdyZEpsbmZpVzlSQ3dILVhwUF9kVEZDeU9fLTlTN2NNSDRwMXQwajJxWWxyN0hydFdiMm9DZXo3N3BNYWtVem81V1hSb3N5QWxiWElvLWtVc3ZLT2VFY2h0RnFDa2VBRWJ0S1daM2dNdU9acXNPOTJjYzRxaEh3bzVSR2tzR0lhOFR6TEE?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 1,
+      "published": "2026-12-24T09:03:08+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 0.29,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "81cdefa293aea0c5",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Here's the Broadcom Stock Price I Expect in 2 Years",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNlJwS3BYRVdGS0hqbld2RXBJR0RURzF0elZTdDBSWVFTYkVtRUI0ZGpMOWp4Y3lIYTAxOEs0blJtOGVTdXNVQmlwcmNTUURYd2NScXJNdWg5a1VJV0pNblU5MGJJVmNvaDljeWhOM3o3VEJaUEt4MEFDS3plaUVOaw?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-24T09:02:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.31,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "9bddc54885d1a2e0",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYThuVGs4VUxPV1l5RmFodHlJT1cwQlkwRTlibmJGZnp2NTYzX09keEJOenRmM2tIZDU5U242SDVvU2lRZG9LdjQzMi14U0dLYTlVQjItdDBLN21WampFN2dFdGtvb3dxTzZjQnpqbnRQNjBIQWRBcklPSm84eHdtZDVYcERKdmJlaTJiOHJHTEdhaXpiMXJNem1tVnJfbmM?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-24T09:01:44+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.32,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "4dc3bd7e95e5d15c",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Elizabeth Warren Says Retailers Keeping Tariff Refunds Is 'Plain Wrong' - Amazon.com (NASDAQ:AMZN), Walma",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQejNsT2FrVWZUMHkzYWlUTWVZMWFQMzBRbkRoS1BBYXE0QlNCYXZMUFpkRUxMVVNjM2RrbUswMUZxRWsxM2RCNk1KUy1GNlpyY1hFMG54eEExZnlZTjJ2Tk1qOWhyX2hPV3hFc3I1MEx5Ylo0bmRzLXFWaWpCeEdEMUE0cWVSRzN4UGJITUZUTnluTkdGdnRYOFBodjFkUmY1d2xGZGdQNDdfYXBtY3lOR0cybVhYYWJibzdZd04yQnJmQ2hySFpSVA?oc=5",
+      "source": "Benzinga",
+      "source_tier": 1,
+      "published": "2026-12-24T09:01:26+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "policy_geopolitics"
+      ],
+      "age_hours": 0.32,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "e4c9052d41610c80",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Michael Burry calls Broadcom 'natural winner' as Nvidia’s AI dominance fades (AVGO)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGVVRnY2cmg5WXFOckZfZkYzUElqUW1mOFJkeTd6NzFKLTBsd05qVEhEZC1HVml0UDZtVzdTclgwSWtWUUxFTzIzS0NMTGEwM284Q1JHSHBlaWYtSm11VVJYdUxDOWliVTNkaFFDN2MxcmxBazZRRFpIVlZMTUJ6NGxkWnl3TkVTcWdXQXJENG8wQjFHYlo2YXQxZVlCaHk5WGV3V3hQUTU0OEp0ZC1UYg?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-24T09:00:29+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.34,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "9207beafc4fef410",
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "title": "Goldman Sachs to take control of South Korea's TMAP Mobility in $449 million deal",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONEd0eDZzbmpnUUFpNVE2QjZKdldJVTBlUTJFM1ZYVWlydktaVExRWEJya0Rnd2ZGM2c5M0FUdDRVY0p0MTExX3pXVmFORzNsNi1Ea2VmTFlNa2EzSDQ4TmVzcDlWZVZiZERodzBXOVJTeUhGeTRUWnprUzNqaWdwald1WG5kdExhc1c0LVQ0MWF1ZVpKWktHU29UR1NRcHVzV3NMcUNXS3pnMTBzUlhuRFpsQk1hY2h3b3otNE5vOXltNGVm?oc=5",
+      "source": "Reuters",
+      "source_tier": 1,
+      "published": "2026-12-24T08:53:43+00:00",
+      "importance": 73.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.45,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "773d09f458dc3b87",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "‘Excited To Join Them And Support 10 Times More Open Source AI’ — Hugging Face CEO Says Nvidia Buyout On Track",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUFIxYm1JWjRrcUI2NzFBTjU3T3FQQzY2OHVWR2hPREl2QmJTQkdza1cxWUlERF9fbkswQXNkblNuSUdWUU9fOVZackRJM1RzSEllVV9laWF0a3h3U2NHN2VrZks5MFB5aGdnVEZ5V1VGR081aS16WEpaRUJ6TDdfVzNzZkhDaUpsdWU3YmR1eHF6MmRROE1XY3ZLLUpDdHZNa3lBMFVydVlXNFFVM05TTXlFMGpfVm1nLTN0U1YtWGNJalktWGhybU5xZ1BwcWZZZ2pJeDZmMmVLQzZBblZBSmt6WlRnREFpWGJZRGNIVnZZZmFDOHhPelRsUQ?oc=5",
+      "source": "TradingView",
+      "source_tier": 1,
+      "published": "2026-12-24T08:48:04+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.54,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "62a1ba3bc5653cb1",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Why Is Broadcom Stock Up? AVGO Rises 2.8% as Chips Rebound (Dec 23)",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdXBGel8tSENxSjh4RU41eGs0NXN5bnhaZmpLem1RU1hheHNVYXVnbF9HTmdQWUJPbVFjbktxeGstLXk5clRkMWd5a2hWalRHZlVMMFBQNmc4ek9zVGFMcU9NWTNRdS1jd2VWcU5TLTRDdl82VWt4NzhUT1lfWFdua05SYw?oc=5",
+      "source": "Gotrade",
+      "source_tier": 2,
+      "published": "2026-12-24T08:41:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.66,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "987cf18e23db75f5",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT0FPb0ItQjB1dXhUR0lNT2UtcDdCM003eGpHWnY5bzZQcU5nZXhqYWZsVk9hS091YjZxelhJUzVnQUZhVTVWZzZxMjNTcmhjTTM1T1B3d09COTRfXzNERV9JVUswVFpVeEFQeFFqUm1GbmQ3eGg4T09NMVVZa2ExQ3MxQ3hHOXNOeUxJTUdnQ3MwNzRRSkxLSW5zNkFSb3NIUU5JLXB1TFVOZWtJQmY3aC1DbDdSZW85Y1RxS1J3ejE1SjRQa25rTmFobXRKQlhua3BYZmVJQUFEaDA?oc=5",
+      "source": "WEEX",
+      "source_tier": 2,
+      "published": "2026-12-24T08:31:55+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.81,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "3cdf1f8e38666459",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon.com, Inc. (AMZN) stock price, news, quote and history",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FUDFQenF3VGxzbElPQUNQOWFWdmw4VkhoVlY1b1gyRVRaa2Noem9BbzJWbkt2Yi1xS0pLdWVHYTdOakpJUG5ueERzRjFQc0ZFUGc?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2026-12-24T08:30:58+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.83,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "bde8d8726c9c1973",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Rebounds After S&P Credit Rating Downgrade",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEROTkhwVEFtSldCQ2FrRzRjSmRmd0w4ajdpemh5VHpuWlJjdndlV1p5cXptTWI4bGpicVItYWd2UTU1UUlBTEpPZmNkdWZhRnlvb2VLTG95aExqSVVXdGNIS0pXdjVnZnhiYmxKRzRGTWJxTzZ5aUNkc3ZTaWlLb1BrUGlwU05VOE1sbDZfdk5tQjhV?oc=5",
+      "source": "VT Markets",
+      "source_tier": 2,
+      "published": "2026-12-24T08:26:15+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.91,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "be140429b0bdb5aa",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Insider Sold Shares Worth $3,635,667, According to a Recent SEC Filing",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdG5YZjlWTmxldmFycFY3TDhyMHBtVU1ndFhWWXVHNDg2ckFfbjhWTEVrSWRKdmhscmhhMXYxUnY1bDBVeTVsTndadTBKOVRWNkFLMXNhemxFVGt6NWxZdS1lbkxOZFpjVUxsVW9EOHRqMm1YQ2JiUUwtRzl6YnlpRFpxd1NwYUE5S2lFbXNFX2RDNS1lVS1ZN1lTdHdqaFFVNXFCYVREc3FCU21vS19nUzVxaG5rejVHYnAteUhIcERxc3QwMzZMc0h3?oc=5",
+      "source": "www.marketscreener.com",
+      "source_tier": 1,
+      "published": "2026-12-24T08:21:27+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 0.99,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "0a35cafa734ba893",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54dVVIOUJySDh3c3g3empLZDQtdDBlbnF0NVlVQlJDS2FES3lKYWV4c0ZpakN4UUFlaC1sX0hJdVlsek1YYUxkT2NTb1lhZWNYbjhKOS1jVllYVXJRMk9YUDlIVC01dnM1SHRvR1VNdFdJdVdRNFFpMkRJTmxHSVE?oc=5",
+      "source": "AOL.com",
+      "source_tier": 2,
+      "published": "2026-12-24T08:17:15+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.06,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "1587a22464ac8995",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Key facts: Amazon backs Vistra plan; AWS revenue up 39.3%; Amazon signs 20-year power deal",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcUszQ01CSktod1dNbzV1aHFESldBZFRpTDFTS2JadmRKNUt1ODRZU0NtdjJ6bTloRVNFNWhyQmRWcEZkN05LUlRlZVFGSnNvdlFCMkNqeV9QY3d3aVpzbEQ3X2ZmR3R6NmlJVnRHbmpiY3RrNG01dWZoeTI4WUNBaVJHVGpDLTVhQS10Nk9JMk1TSFVVQnVKOXNrTEpKdlBIdGJlME5JcVRYaDRUNjRsdlUxMkw2WmZQRExqczRzSmdTUzhiMC05UjJkdVBRWjRaMVRTbUltWlNHSTNXY0ozVU53?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-24T08:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.35,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "851c1ee7bd633eb4",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Key facts: Apple forecasts growth; agrees Micron deal; fixes flaw possibly used against targets",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMUJBMUk0bHpwYXZNc3UxTzBwbUE5NEtZNXdsdUV5UXk0blR6TGZLajJtNXdRbkoxbHlFdTQyN0tYOEt2ZTcxNG8zS05UMGx5ZFFnc2xVRVVyZEQzbUNYRG8wTHRNU0VUWnRwb0RPc0lUN0x0ZlZoU2hWSlhBUVR4N09FbTdiQ1VJLWtwMGJUcG1SaEFnVEdXa196cVRnbEwyYmZaQWhfTlE1bnFORERpdmR2Ukh2T0p1ZGVfYnV0VGNuMHZVOEd1Y0REUkJxYVJLR3dvZTl1SkNidHAzWXUtMld4M0lkRlg1VHc?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-24T08:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.35,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "ead0f8d55fabf361",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Key facts: Broadcom lifts AI forecast to $125B; UVA sues; Erste upgrades, targets cut",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU00yeFN5a0p3cldhOGNLakZScW1CcFpUMXF3SW02d2dtSE9uaVRDbkp5d2pWOXNZM01wbU5tY1ExZThRbUdYWXV0Nk8zUV91NzVkNUEzUWVRLURrSm0wQnVWT2F2bXRoM1lkazktMDZSV096Z3QwY2trUV9vSXJKX1Nkb2JncHplU2lVY3pQbDVocWN6VzFfSEZ5V21LcHFvX3JYODVreHJwUndaNEFsTmt1N3JfT1dxWHkzalJ4WDRGMjg2eTdBclY5SVVNcGMwUXZHU0lQeW5Ddw?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-24T08:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.35,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
+    {
+      "key": "435357aea94afc89",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "title": "Key facts: Oracle cloud grew; used $24.4 billion in free cash; secured $42 billion contracts",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU19yNDRkMkJQSHVmcVJBX0lmVVpYQ2dSczNkOGoxT1gyRVEyd1UzZEZOeWdWRlFEeUF2T095QjZaZkd3UHlOTC1lYkdYQlYycDljWTMxdVlpZi1xb2YybFNpMy1rVk9iRXM4bmJWc0hId1ZVeFdfV3BQRlhvU0ltWXRKR3hwNlJJMkpCby1DazIwVWtLcGdvU01jX1A0bFBJSlVQZGc3dWxEdS1kaklSSTY4N3BfVHZDSGotMlFYYmQ1M1JfYUQ5azU5c19MdU94X2hZaTVCVUkxcDZhQWNiMm1pVQ?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-24T08:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.35,
+      "detected_at": "2026-12-24T09:20:45+00:00"
+    },
     {
       "key": "9635c202f4990af2",
       "symbol": "INTC",
