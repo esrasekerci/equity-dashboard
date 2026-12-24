@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-24T11:06:32+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-24T16:39:11+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_IREN_2026-12-24_reg_surge_t3",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) gains +8.52% to $13.73",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-24T16:39:11+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "shock_SLV_2026-12-24_reg_surge_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) gains +1.47% to $38.42",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-24T16:39:11+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "shock_COIN_2026-12-24_reg_surge_t1",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) gains +4.16% to $102.32",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-24T16:39:11+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "shock_CRWV_2026-12-24_reg_surge_t1",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) gains +3.34% to $57.60",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-24T16:39:11+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "92ad89e081a268fc",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHFRZVZCTmFYcXdsZHljbUdkekhRYS1hR0llRk9fc05XRjFPNnJxN3lnU3N5MGM5RFRGNG4zRFJXZUM1RmlJc2xFLU9xT2VtVVVtSF9IMHlmWE1nM3hOMGZMUXlNdmxpRm1YUWpYNE1KbTVGa0tJYzRIenVzNWFwMjRWZTV4ckVyTFlXaThqSUIzS1VXSTFEMm9pV1E4RWJrTG4tRWpkdUw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-24T16:29:05+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.17,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "6cbf072e34dcda12",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3lsMEh0cVhCNnp3bnVhNi1ydTNDSjZZQUo0R2VNNzI2My1Za1VDMktwWVhpYlo2Ti1RVXY0dGItZzZROU5FNnByVnpnWlR5RXVSWW5Wamw5OF9ZU2dYRk9RUVB5VmdjRlF1LTdBNExDblJRdDNyMGpCeUlLOVJ0WHVEdXg3WUo1OVo3SlhTRS1VaG9Rcm1BeENSaWQ3dW5yby1oXw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-24T16:27:35+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.19,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "d5e90db5253c3810",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-24T16:13:24+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.43,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "2560d79a65fc9168",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "title": "Palo Alto Networks Advances on Acquisition Plan and Strategic Upgrades",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZUlZlSVY1MTZKSXF3c2V3ZjQwdXVsaWswWGptNVh4RU4ycUtnLVNfVVdSR0NCT1NQYmY1aHZvclZHZWxSTWR1Skw5ZEVPMHV0NDM0bUdQeF9ybi1BZy0zZ3dR?oc=5",
+      "source": "재경일보",
+      "source_tier": 1,
+      "published": "2026-12-24T16:11:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.47,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "1aab0a5c3a277381",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA Corporation (NVDA): Underweight Position Weighed on Relative Returns",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlJrMUFnbzdXSWhwdWtQNmRQTzFlVE01Z2ZIcFNhdW10eDh3UC1uZGUxdG55eE84VW40Y3FFVnpGZE1OSjBad2xjN2dpd1VZdk5GUWVmWVJoVWd1b3pSQVJvSmZPdVNxODJKVGtWSUJNMWFzcU1qSlVYYUw5THhwQU96dFRXVzhoMENIcVJnMkZPLV9GNUVPMHlJUkN3YWFuSGowZHhVQUk1NV9TSWc?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-24T16:10:48+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.47,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "cdbb3882b6b57f41",
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "title": "TeraWulf could owe $400 million under New York’s new data center law",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nd2pobFhqQ0htWDNHU1c1d05kME05YXdsTjJ2X3lGMEpqdVZHZ0E2RW1WNjZCY25BdnQyNXM2OXJfaEF1QTUyQ3IxYUJNekt0Q00tVUd0YzJCR0RHUGpRUUt1MGRXZDlEU2VrNG1GVVFsVTVWellz?oc=5",
+      "source": "www.techi.com",
+      "source_tier": 2,
+      "published": "2026-12-24T16:03:11+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 0.6,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "95988b06ec5dbd6a",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+      "url": "https://www.cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
+      "source": "CNBC Investing",
+      "source_tier": 2,
+      "published": "2026-12-24T16:00:00+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.65,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "93becf70144a1e53",
+      "symbol": "INTU",
+      "name": "Intuit",
+      "title": "Intuit Shares Rise in New York Trading Amid Analyst Price Target Revision",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3ZmJJdnlfY3dGQVd1RHhxb3pVVFMyRngwdDluRkN1WklDclRuVm94RVczRFczTGNiLUFrQS1FMnBlWm1PSUxjSnQxbXlvU3lJMnFHNUFfZnpEdTdSSkszT0RR?oc=5",
+      "source": "재경일보",
+      "source_tier": 2,
+      "published": "2026-12-24T15:31:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.14,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "fdc5a5252b2e7b70",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "title": "Palo Alto Networks Stock Faces New Risks After Cybersecurity Buying Spree",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNnk4LXlTN3VicmFQN2k1N2JJU0FtRXdBSkFJZDZCbmFad1JMVGtDY2RpamtHTmVZN2RNSGRZZVRuQ1VKVDFoTUhmY051dFhoVTlJZk04OHc5dFhncmZGR3F2S2Y0RmRpbjVXdWdmRTNKRUl2VTVvaFRzc0tIRERSTlpEdTdfTnRsaTNYY2JUZDdUcEdabWsyZW9hUl9KcjZjQVE?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2026-12-24T15:23:00+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.27,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "b2b87ed2a135bb1f",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom CEO Hock Tan Sells $17 Million of AVGO Stock Near $400",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMHlmU1ViamFiR1M3VzY0MUVwNktRbERpRTZwRmJlRWNZWDZ3emczQlhJcmZCQ0JabUJzYlBreUR2VmJjcG9kZGwtLVhYYUN6b3ZNbnIxR2Zra2VEc2YySlJoby1SU1hSQ1pMSVRJcjFDbnRkRFlWN3l5QlNzZFMxQUQ5N2NSY3Fkb1NwM1NMU1QtdS1XR0J0SHA0ODZUWW5OZEVObEUyZnQwUDVYNm9xZURTSTBWdzl3WDhGd1Q1UjdZVXYydXVyOWFXNGR3Y1ItX3h2bXBoaXJidEdCTVFz?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-24T15:22:23+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.28,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "6e1035fe224c62a7",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia stock outlook: Buyer support and positive momentum signal potential for further gains",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaTdQVGRPZDVPQWNLMjFxLXgtamlnN3UxM0xSdC0zWkdQRC0zbmhEYm43dGFFUjVENmhpYndZZUJrMk4zc2Y2b2ZJcGpGR3BDWDNwcl91QkhXeUdxZi15RGJxcXd2ZlNTd2E2bWRQazFySHNIX2xrTHRpajQ2cUllZEd0SDlpUkJLMlBCbk5kVHhNQQ?oc=5",
+      "source": "Traders Union",
+      "source_tier": 1,
+      "published": "2026-12-24T15:10:46+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.47,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "1cd397aa0cb1f204",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (MSFT) Rents US Data Center AI Capacity To Chinese Firms",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzFLSENnTURqV0lfdV9DazNJRXBpOW1IakU4S1h6UVljbnpvMmEwWEVKemZUdHhrZG1IR2JLbzZMY1EyQU1UTDd3Y1ZKRS1NaXlqZjFPVGxlMV9mSXRMMWxaSzhzaXU4dk5pZlM4LU9IWHU0WHNHRUFVb184bldKUlV4bGVjVHdSekZoUDVQR2h4Nm1pakRv?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-24T15:10:19+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.48,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "69702547bef20de4",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2026-12-24T15:07:00+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.54,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "b72fb7fd81a99f4d",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Gains 2.75% as Erste Upgrade Cites $26 Billion AI Chip Forecast",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUtiUEVZdC1oZi1EWHcwTVRLOG5Da3pGaDBGb2I0VWkxWV9nWU1vbXpaYUhqN19VMjlhazB1LTROODlvM1BXTzA5SHlGNW5WeXdvTm9ZOVcxQkUyTDczMFFrR2RQMGlQZTB4UkI1bFI4S1Q1T0tKVXREeVNXODdmOWRyTUsxTEZQMVZEN2NzR045NnJ4VUY5d3hHSV80TXdkcVZsS1FJY3pabTRjdVE?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-24T15:06:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.55,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "273b19e6260ec203",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Morgan Stanley Cheers Broadcom’s Jalapeño Chip. AVGO Stock Has Spicy Potential.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYk5RMGZpVzVuUHZYQ0lLOTg1S2IxRFhXcmpjeWlOTjFzN3RhRk5Kb2V4YlFhdWRtdVYxOGNMMXV6Y0dFNGNjR0pwSUZGQ2NBa2JZR0FodnlYRlJPV2VSTW9sSmVKcnFOdG1WclU1S3ZsVFdBcmQ3MUVHdUkxMFVDQzJfbm9ncHJHdHJZRHRONVoySUVRR0tSdHI0NW1SN1hxWWtnVmdtM2dZUW1nMHFlQXJjT1FiYl96UW5RYg?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2026-12-24T14:59:47+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.66,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
+    {
+      "key": "813d2a8fc5490864",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings stock: CEO retention package goes to January vote",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZU5LUnRMZDRyZ2ZfUXBZTWtMYjVxc041OWwwMEhoTGh1WDlXaUxjMDVhWUJ2Qkg3Q3RfdlRRRVZUMUJBMlE3ejlKZ2xRc3REVW4zTVRueTA0U2hjRGtyd0VkQ0REMERteEZNRGJuNmNpSjFVTUdsMDJENmd6WVZ1VmwyaFpoNFJJeTVMUEx4S25wYmstWUZaQjhyc25uTXo4UFQ4Mk9nNGxBVXNQT01aSG94b1FqX2tRSHRQTnFUbHJPUQ?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 2,
+      "published": "2026-12-24T14:42:21+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.95,
+      "detected_at": "2026-12-24T16:39:11+00:00"
+    },
     {
       "key": "shock_ORCL_2026-12-24_pre-market_surge_t1",
       "symbol": "ORCL",
