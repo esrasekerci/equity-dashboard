@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T10:45:13+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-24T11:06:32+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
     {
@@ -88,6 +88,25 @@
       ],
       "age_hours": 0.52,
       "detected_at": "2026-12-24T10:45:13+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "93882b3eda310fad",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "Dynamite Blockchain acquires 10% stake in AI data center firm By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUVVtYlREZjNTVXJ6VWFTWVZqUFV2TXhyV3ZpMzJxZVJwNkVFbjNacXlVUXBseTIwbEFWZS15SVlmLUo4WUtPMFJoX2NUZjdfcVZSV21EU0ZCdWVsZkR0MXhneG1ycnd1TXdUWUNjckZscUFJZXdEa0xkdklNb1NRVktLd0NaNVAtUmVqV2pROUNiWlp6R1JtS0R0QzdTR1Y4N0hDc0VGTm05S2t5d0ZLRENxbmVNOVRXSjNpWjNn?oc=5",
+      "source": "Investing.com Nigeria",
+      "source_tier": 2,
+      "published": "2026-12-24T10:10:16+00:00",
+      "importance": 100.0,
+      "categories": [
+        "m_and_a",
+        "data_centers_ai",
+        "ownership"
+      ],
+      "age_hours": 0.94,
+      "detected_at": "2026-12-24T11:06:32+00:00",
       "significance": "CRITICAL"
     },
     {
@@ -1013,23 +1032,6 @@
         "general"
       ],
       "age_hours": 1.87,
-      "detected_at": "2026-12-24T02:37:22+00:00"
-    },
-    {
-      "key": "480281283b70d1bf",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Microsoft says attackers are running cyberattacks with cheap AI agent teams",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZGJDTGVPdWtURkk4LUYzZlpYaWxXSUJyQnRIR0haNXZra0Z1cEZPMUlvRm9UQW9vVUcya1Z1dXpBYm9Ed25Oc1oyaDJIeV9WUGVhS1dMTDM4cUZfOG9EbGY0WXp1TUdKaWtJcncyb2lMdC1Fcm9n?oc=5",
-      "source": "Crypto Briefing",
-      "source_tier": 2,
-      "published": "2026-12-24T00:41:04+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.94,
       "detected_at": "2026-12-24T02:37:22+00:00"
     }
   ]
