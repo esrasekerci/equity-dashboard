@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:06:32+00:00",
+  "updated_at": "2026-12-24T17:51:28+00:00",
   "items": [
     {
       "agency": "SEC",
@@ -106,19 +106,6 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Treasury / OFAC",
-      "title": "Notice of OFAC Sanctions Action",
-      "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25813/notice-of-ofac-sanctions-action",
-      "published": "2026-12-18T00:00:00+00:00",
-      "source": "Treasury / OFAC",
-      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons that have been placed on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) based on OFAC's determination that one or more applicable legal criteria were satisfied. All property and interests in property subject ",
-      "categories": [
-        "OFAC Sanctions",
-        "energy"
-      ],
-      "sector": "energy"
-    },
-    {
       "agency": "Commerce / BIS",
       "title": "Export Administration Regulations: Combined Space Reform (CSR)",
       "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
@@ -156,6 +143,58 @@
         "energy"
       ],
       "sector": "energy"
+    },
+    {
+      "agency": "FTC",
+      "title": "Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
+      "published": "2026-12-16T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "In a 1-1 vote, the Federal Trade Commission closed its investigation of Sysco Corporation’s acquisition of Jetro Restaurant Depot. The proposed deal would combine the nation’s biggest food and restaurant supply distributor with the nation’s biggest cash-and-carry food wholesaler. View Press Release",
+      "categories": [
+        "FTC Declaration",
+        "antitrust_tech"
+      ],
+      "sector": "antitrust_tech"
+    },
+    {
+      "agency": "FTC",
+      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "published": "2026-12-16T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "Order blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite",
+      "categories": [
+        "FTC Declaration",
+        "antitrust_tech"
+      ],
+      "sector": "antitrust_tech"
+    },
+    {
+      "agency": "FTC",
+      "title": "FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+      "published": "2026-12-17T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "Significant technology and talent transfers can trigger HSR Act reporting requirements The Federal Trade Commission and Department of Justice issued a joint policy statement today on the Hart-Scott-Rodino Act reportability of “reverse acquihires,” which are transactions typically involving an acquisition of a firm’s key talent and technology witho View Press",
+      "categories": [
+        "FTC Declaration",
+        "antitrust_tech"
+      ],
+      "sector": "antitrust_tech"
+    },
+    {
+      "agency": "FTC",
+      "title": "FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
+      "published": "2026-12-21T12:00:00+00:00",
+      "source": "FTC Official",
+      "summary": "The proposed order will help restore competition for anesthesia services in Texas by unwinding USAP’s decade-long acquisition spree The Federal Trade Commission secured the largest healthcare provider divestiture in recent history by requiring U.S. Anesthesia Partners (USAP), a dominant provider of anesthesia services, to unwind its massive consolidation of ",
+      "categories": [
+        "FTC Declaration",
+        "antitrust_tech"
+      ],
+      "sector": "antitrust_tech"
     },
     {
       "agency": "NHTSA",
@@ -236,19 +275,6 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "White House",
-      "title": "Providing an Order of Succession Within the Department of Justice",
-      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
-      "published": "2026-12-14T00:00:00+00:00",
-      "source": "Federal Register (Executive Office of the President)",
-      "summary": "",
-      "categories": [
-        "Antitrust",
-        "Presidential Document"
-      ],
-      "sector": "macro_policy"
-    },
-    {
       "agency": "Commerce / BIS",
       "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
       "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
@@ -301,58 +327,6 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "FERC",
-      "title": "Combined Notice of Filings #1",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26214/combined-notice-of-filings-1",
-      "published": "2026-12-23T00:00:00+00:00",
-      "source": "Federal Register (Energy Department, Federal Energy Regulatory Commission)",
-      "summary": "",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "Commerce / ITA",
-      "title": "Circular Welded Non-Alloy Steel Pipe From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26207/circular-welded-non-alloy-steel-pipe-from-the-republic-of-korea-preliminary-results-and-rescission",
-      "published": "2026-12-23T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Hyundai Steel Pipe Co., Ltd. (HSP) and Husteel Co., Ltd. (Husteel) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. In addition, we are rescinding the review with respect to 13 companies. Interested parties are invited to comment on",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "US ITC",
-      "title": "Certain Storage Containers and Toolboxes, Organizers, Component Boxes, and Coolers; Notice of a Commission Determination Not To Review an Initial Determination Granting an Unopposed Motion To Terminate the Investigation as to the Only Remaining Patent Based Upon Withdrawal of the Complaint as to That Patent; Termination of the Investigation",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26120/certain-storage-containers-and-toolboxes-organizers-component-boxes-and-coolers-notice-of-a",
-      "published": "2026-12-23T00:00:00+00:00",
-      "source": "Federal Register (International Trade Commission)",
-      "summary": "Notice is hereby given that the U.S. International Trade Commission has determined not to review the presiding chief administrative law judge's (\"CALJ\") initial determination (\"ID\") (Order No. 26) granting an unopposed motion to terminate the investigation as to the remaining patent (U.S. Patent No. 11,952,167 (\"the '167 patent\")) based upon withdrawal of allegations in the complaint as to that pa",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
-      "agency": "US ITC",
-      "title": "Impact on U.S. Industry of China's State Support and Pricing Practices in the Biotechnology Sector",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26118/impact-on-us-industry-of-chinas-state-support-and-pricing-practices-in-the-biotechnology-sector",
-      "published": "2026-12-23T00:00:00+00:00",
-      "source": "Federal Register (International Trade Commission)",
-      "summary": "The U.S. International Trade Commission intends to publish its report in Investigation No. 332-610, Impact on U.S. Industry of China's State Support and Pricing Practices in the Biotechnology Sector, on February 19, 2027.",
-      "categories": [
-        "Tariffs & trade",
-        "Notice"
-      ],
-      "sector": "macro_policy"
-    },
-    {
       "agency": "Treasury Department, Financial Crimes Enforcement Network",
       "title": "Whistleblower Incentives and Protections",
       "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
@@ -366,25 +340,38 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Labor Department, Employee Benefits Security Administration",
-      "title": "Proposed Exemption for Relationship Banking and Brokerage",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26192/proposed-exemption-for-relationship-banking-and-brokerage",
-      "published": "2026-12-23T00:00:00+00:00",
-      "source": "Federal Register (Labor Department, Employee Benefits Security Administration)",
-      "summary": "This document gives notice of a proposed prohibited transaction class exemption. The exemption would allow an individual (and certain family members) to receive benefits from a bank or broker- dealer through a program that takes into account the individual's IRA or similar account to determine the amount or type of such benefits. These transactions otherwise would violate the prohibited transactio",
+      "agency": "US ITC",
+      "title": "Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an Initial Determination Terminating the Investigation in Its Entirety Based on Withdrawal of the Complaint; Termination of the Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26354/certain-beverage-brewing-products-and-components-thereof-notice-of-commission-determination-not-to",
+      "published": "2026-12-28T00:00:00+00:00",
+      "source": "Federal Register (International Trade Commission)",
+      "summary": "Notice is hereby given that the U.S. International Trade Commission has determined not to review an initial determination (\"ID\") (Order No. 9) of the presiding administrative law judge (\"ALJ\") granting complainant's unopposed motion to terminate the investigation in its entirety based on withdrawal of the complaint in view of an infringement finding in a related litigation.",
       "categories": [
-        "Sanctions",
-        "Proposed Rule"
+        "Tariffs & trade",
+        "Notice"
       ],
       "sector": "macro_policy"
     },
     {
       "agency": "Commerce / ITA",
-      "title": "Van-Type Trailers and Subassemblies Thereof From Mexico: Final Affirmative Determination of Sales at Less Than Fair Value",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26097/van-type-trailers-and-subassemblies-thereof-from-mexico-final-affirmative-determination-of-sales-at",
-      "published": "2026-12-23T00:00:00+00:00",
+      "title": "Aluminum Lithographic Printing Plates From the People's Republic of China: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26352/aluminum-lithographic-printing-plates-from-the-peoples-republic-of-china-preliminary-results-of",
+      "published": "2026-12-28T00:00:00+00:00",
       "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) determines that van-type trailers and subassemblies thereof (van-type trailers) from Mexico are being, or are likely to be, sold in the United States at less than fair value (LTFV). The period of investigation (POI) is October 1, 2024, through September 30, 2025.",
+      "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Fujifilm Printing Plate (China) Co., Ltd. (Fujifilm) made sales of subject merchandise at less than normal value during the period of review (POR), May 1, 2024, through October 31, 2025. Interested parties are invited to comment on these preliminary results of review.",
+      "categories": [
+        "Tariffs & trade",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Commerce / ITA",
+      "title": "Crystalline Silicon Photovoltaic Cells, Whether or Not Assembled into Modules, From the People's Republic of China: Final Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2023-2024",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26341/crystalline-silicon-photovoltaic-cells-whether-or-not-assembled-into-modules-from-the-peoples",
+      "published": "2026-12-28T00:00:00+00:00",
+      "source": "Federal Register (Commerce Department, International Trade Administration)",
+      "summary": "The U.S. Department of Commerce (Commerce) determines that the companies to which it granted a separate rate sold subject merchandise at prices below normal value (NV) during the period of review (POR), December 1, 2023, through November 30, 2024. Additionally, Commerce is rescinding this review with respect to three companies and not granting a separate rate to five companies.",
       "categories": [
         "Sanctions",
         "Notice"
@@ -392,12 +379,25 @@
       "sector": "macro_policy"
     },
     {
-      "agency": "Commerce / ITA",
-      "title": "Certain Steel Nails from Socialist Republic of Vietnam: Rescission of Countervailing Duty Administrative Review; 2025",
-      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26095/certain-steel-nails-from-socialist-republic-of-vietnam-rescission-of-countervailing-duty",
-      "published": "2026-12-23T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, International Trade Administration)",
-      "summary": "The U.S. Department of Commerce (Commerce) is rescinding the administrative review of the countervailing duty (CVD) order on certain steel nails (steel nails) from the Socialist Republic of Vietnam (Vietnam). The period of review (POR) January 1, 2025, through December 31, 2025.",
+      "agency": "DOJ",
+      "title": "United States et al. v. General Technologies, Inc., et al.; Proposed Final Judgment and Competitive Impact Statement",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26337/united-states-et-al-v-general-technologies-inc-et-al-proposed-final-judgment-and-competitive-impact",
+      "published": "2026-12-28T00:00:00+00:00",
+      "source": "Federal Register (Justice Department, Antitrust Division)",
+      "summary": "",
+      "categories": [
+        "Sanctions",
+        "Notice"
+      ],
+      "sector": "macro_policy"
+    },
+    {
+      "agency": "Treasury / OFAC",
+      "title": "Notice of OFAC Sanctions Actions",
+      "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26296/notice-of-ofac-sanctions-actions",
+      "published": "2026-12-28T00:00:00+00:00",
+      "source": "Federal Register (Treasury Department, Foreign Assets Control Office)",
+      "summary": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing the names of one or more persons whose property and interests in property have been unblocked and who have been removed from the Specially Designated Nationals and Blocked Persons List (SDN List).",
       "categories": [
         "Sanctions",
         "Notice"
