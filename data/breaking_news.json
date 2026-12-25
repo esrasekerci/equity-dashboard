@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-25T17:52:48+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-25T20:53:33+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "6b097433d8955a8a",
+      "symbol": "OKLO",
+      "name": "Oklo",
+      "title": "OKLO Breaks Above $20.26 Resistance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdzJqQUJRdGExeDBiWkZ6OHRhNFp1WjRPODk5MnhRZnREVTRFSWpWMEtjcVNJcHJrUEFsN3VaN3hUYzhMc0JKcnpZWFYwaWg1WFZvUWFwb1hoWnpob2hBSG0zMUhkWXpLb2o1djNETl9TSVZzNW5UbU1hWVFleURTaDNCaVR6bUM5c29heHp0SUxGMVZFc216a3dEaUVvMEVzbFRUcUlLS21BNE4tazN0elBxd2xpMGZmcWNTN09kMnJDQQ?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-25T20:40:03+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.23,
+      "detected_at": "2026-12-25T20:53:33+00:00"
+    },
+    {
+      "key": "e7149565966ac689",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "A 2x Bet Against CoreWeave Lost 95% Even Though the Stock Fell",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenFVRy01ZENDd2FhRDYtR3VXTF9BWlU3SkxCbGFNR2Q2LUVfZEVkQmRSR0VQeElDdmIwSXlZd3ZObUZqdkExQlVFZFRJOXhoNGt5UGtJMXFUOTdETWhNVEY2NG02UXNrUUhWVUxHdE5YcXJiR21xQXNYc2cyV1dQdk15YnZwaG94VjdVdzhmQ25fMVk?oc=5",
+      "source": "Startup Fortune",
+      "source_tier": 2,
+      "published": "2026-12-25T20:15:37+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.63,
+      "detected_at": "2026-12-25T20:53:33+00:00"
+    },
+    {
+      "key": "fa3e70c70e6983b7",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2026-12-25T19:49:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.08,
+      "detected_at": "2026-12-25T20:53:33+00:00"
+    },
+    {
+      "key": "354d41f22c60a01b",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire’s 10 Biggest Stocks: 6 Up in 2026, Net +$20.3B",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX1Fka2VnZ0VkZHNwQ0ZGOFNsTHl3c0hheWhCMDlycDVCdkVGbUJrNW5UZTF4cEFHcURSNzNjOUd0RkYxdldPaUh3Y29wTzlEQVVYTUtkbm1sVHFaSGc0SW9PTGNiZzFkdzFPTUxoS21Nd1R3LWdkN3ZCOTZ6aFNkMmxYNkJ3VFlSbERwdGN2MA?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-25T19:40:17+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.22,
+      "detected_at": "2026-12-25T20:53:33+00:00"
+    },
+    {
+      "key": "9e32788064f510f9",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "AMD Stock $481: Chip-Bill Week Erases a Third of the Rally",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzBvclVJMVV1bngyZEk0VHJVaFZfX3A4Y1hwNUZRMVhkYkw0VmxzNzktSnR2QjhHYm5qMV8xRGRuSHdCaDgzLW4yVGxObUhFbU1Xd05wZ3FjUE9uUHFZQVVLR2RCZmlQNmEwQjktMkNGNmdOVEtidmhwLXg3emhMWWkxTFlHd3puenlfa3NleEpHUUIxeFpHV2ZQZHhEMlBWSE1B?oc=5",
+      "source": "FinanceFeeds",
+      "source_tier": 2,
+      "published": "2026-12-25T19:28:24+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.42,
+      "detected_at": "2026-12-25T20:53:33+00:00"
+    },
+    {
+      "key": "e8c37a6d86f0cb3e",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Berkshire Hathaway (BRK.B) Stock Still Looks Undervalued Following Its 96% Run",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3VwMnhxT2dBeFlXdjk0aTE0RXZ0UTF4dTVaSTM3dVcyUTNMNUkwUjRveXQ2c0ZLR2JCcUhmY3BNcmxQUEJSQl9uUlh4aWM5RjgtZjkxaWdXcm1rQjUzUjF4WWc3bTlHb3V6LTNYNUdYcjc2ZVRyZmctd2U1ZkROM0MtZ2JiRGlvM0ZjN0ZaNVlpSE9wRTNEd3djOA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-25T19:07:11+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.77,
+      "detected_at": "2026-12-25T20:53:33+00:00"
+    },
+    {
+      "key": "721c6a85201ac672",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdm1HY1F6bkIzRWVHblotUUZ4RThlOWNkczgwMFRNc0xVR0NMV1VZMnVUbnMwc1NSdVIyNU9tcHY2MDMwamQ0NE1ERTJhTWdScU1NRGVTU2pHWFV5RmE0QWNyOWF4aHdvWjVzWnJrS3hzSTllUzkzSTZQX21oby1FQlRUeWxiejd3emJMMTV5RExIcENuMmQ1cmRoaS0xY2hxX21lcDRGMjZ4bGZzSkhPLVI0eGtrTUR2NmM2Y0hiclBvUE43cWZDN251MXZBbjdqa3FBSUY0Q0JxaFR6ZDJKRDdqYW84UlpMbGgyNFpnd0JtNFIyUkV3TnBiMzl1UQ?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-25T19:05:33+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.8,
+      "detected_at": "2026-12-25T20:53:33+00:00"
+    },
+    {
+      "key": "8f3c42ecb478c1af",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Michael Burry Bets on Broadcom as the AI Trade's Next Phase, Warning Nvidia's Dominance Is Fading",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83Zl9hM0FtWnlOUHB3cVB4M3FHSEVKM0JrYlRBbUZDNHhLUEQyTVE4bGJ5V29NR1dfMDdrUG1XaU96TGtPa3o2UEZfZXNhZUp1S3I4d2R3UjMxbm1tVnNwTmFrdDF4MjhyVWYwX0xxUHNSNTZMVGc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-25T19:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.81,
+      "detected_at": "2026-12-25T20:53:33+00:00"
+    },
     {
       "key": "7507cf09de4aa631",
       "symbol": "COIN",
