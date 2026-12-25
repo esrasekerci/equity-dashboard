@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-24T23:08:04+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-25T01:43:06+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "3205e599731ec434",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Anti-Obesity Drug Market Eyes $108 Billion By 2030 As Eli Lilly (NYSE: LLY) And Novo Nordisk (NYSE: NVO) Fuel GLP-1 Race",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNM2hYS2dDT2VGenU0TUJBQkdiNWpqU0lOOTRtMXVBUHdSNnRHcVU3X0l3LWtkVzlmM0ZCVndMOEJsVTY5ejJ2a1J1cFE4TWh3OGRtMm1xU0xudWM1b05NbnluclA2c0c2MEtGVXZwemFwZzFmTmZNMmw1Rlp6Qk43VHcxcGVZaTFWTFlERF9vSGJybFBMZ0lzeVdhWG1nMDYwUjlsMVpLdnRESm1UVlItWldKWXJtc1c2WFVfZWVSNGYtYmJJZS0yYWM3Z093N2l0QjBWM0pIdnVYbXZ4SDU0SG4tX0lqYk8xS3JLdzBrdXV5TTBn?oc=5",
+      "source": "www.foreignpolicyjournal.com",
+      "source_tier": 2,
+      "published": "2026-12-25T01:39:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.07,
+      "detected_at": "2026-12-25T01:43:06+00:00"
+    },
+    {
+      "key": "3864dbafa0a032a6",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNSktOQVJVSERPM2ZWaUhZeEs4R1J5WmQzRnl0LUw1ZUlobHVwaUE0NlVjWDBtcGl5SjhUeVhSN1FfaFlYWnRTTmQtZnZ1M3BhVlBOOHBycEZsUFRjdDdNQzFPUkI5THY5ck9HUUV5Tk1ISkZkT2ZQSW5heFN1cnRQZlNNbm1LVGFnWkNJTnplTzFRY003bEhkZ1I5LUtlY3pFQzNITHpPQTlTdVBtNVl2aFJCa1JHMVFBT0xWTzhxR0w3UWtfekVJVG9FUVVQQjlrVjItUFliWmNGX0QwYUx5bXZYNFd0d3UtNkFEVldwNWFab2c3LUlBS2ExMGprOGZvY0hnWXhYUU9EekFjYTcxRTNSR1diaVVZS3V5d0JPakY0bk92VnpHZ0o4UUNkd0lBbGZLTw?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 1,
+      "published": "2026-12-25T01:30:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.22,
+      "detected_at": "2026-12-25T01:43:06+00:00"
+    },
+    {
+      "key": "53c83cefb5064e73",
+      "symbol": "WMT",
+      "name": "Walmart",
+      "title": "A Four-Day Gap In Walmart (NASDAQ: WMT) Stock Sales Saves A Retiree $5,600 In Federal Taxes",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdkFPT3M2VGlfWm9Pc0ZFazZkYUJSRnAxY0loaHFBSkYwdEllcVZRYW1LQjh5WXcxZTFfcU5uVVJZT3FvQlJkWlRqcnJzaWVtdVBXcUNhbFJMYjc2ZTdiSFJxSTRHSnN6QXFoQWVSMzBPcW1aV3B3VTVSdFVlN1lJY2RsWk9KZm9RU0gzbUh5U1QyOGwyS256ZVh0VUg1WW1KbFZScGpubDBWOU5TRGtVN3NmdXNLQkFaYnJrZklYcU1QSzZuOEU4MF85Nl9ES3NK?oc=5",
+      "source": "Foreign Policy Journal",
+      "source_tier": 2,
+      "published": "2026-12-25T00:22:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.35,
+      "detected_at": "2026-12-25T01:43:06+00:00"
+    },
+    {
+      "key": "8ec82359a0620413",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft $710 Analyst Target and China Chip Rent Send MSFT Stock to Key Resistance",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQXJ6LWhaT0oyck56dEh3RFdReGE0MEZqVnVqLWhnM2ZiRXVWb2pNalBPRW1WSmxXbUhSSmJDV0J5dmJJdUVHaUJvYmlsWXdPWUZPRnJzUEhuYkpqVEliOUM0NnlCTUxnWV9zaTdaYm5pMmwwOW12SG4tbXJqakxQVjZURkc4UFRsd2FMeTl1VWNKTDNnVmpTa0ltZENvV2lLVThfa0JkSzdPT0ZYV09zWEtOVXIzSkdRU1ZwZVBvQk9KME9tM2c?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 2,
+      "published": "2026-12-25T00:21:14+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.36,
+      "detected_at": "2026-12-25T01:43:06+00:00"
+    },
+    {
+      "key": "5a4c8576c020673a",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla’s right to buy back $29,990 Cybercabs could delay revenue",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TdGdWb1VSb29XR2J5Z3laT1BoNVNqZkIxVDJKTmh6cWVrRWJHUVhCRm5kRmJBYXpHNFpBYWRLMjRqYnFSX3R0VUp2LUM1MGF1Q2JqalN2TlVvSjNHTlhIM1NPb21MazAyUlpwT0ZfWThQYllBM0RHWmZR?oc=5",
+      "source": "Techi",
+      "source_tier": 2,
+      "published": "2026-12-25T00:16:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.45,
+      "detected_at": "2026-12-25T01:43:06+00:00"
+    },
+    {
+      "key": "badf8c2593b824df",
+      "symbol": "SLB",
+      "name": "SLB",
+      "title": "OGDC signs contract with SLB to deploy digital drilling platform",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkU4WmdQTGpvd3FNVkdxeFZRZDh3M3drRW5uTmUyOGwwcmdhVVB6SDJrdXVzMVlJUDdzUHRXMlZlYzdrOFpBelJ0OEljc0RHaGhZelJsX0dyRmFNaDIxZ05Vb24tTXJiSmtYcFJ0bXFYU0NUd0xPbXF6UlNnblVpV0I0eE5xbkpsZ29iM3hpZFpzWXB3VktWMFJoRGk1VWdJREJCY042VdIBVkFVX3lxTE1YNHprR2t5cjNBUzd2MlhESk5RWFgzT1ljOWw1b3RyWWpQVk5rSTlmNE0zeDVxSHhTTGJ1dHFvN19xMXVFS01rWVlSME5QQ3d3d21yTmNB?oc=5",
+      "source": "Business Recorder",
+      "source_tier": 2,
+      "published": "2026-12-25T00:12:47+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.51,
+      "detected_at": "2026-12-25T01:43:06+00:00"
+    },
+    {
+      "key": "2c304a53790f0953",
+      "symbol": "SNOW",
+      "name": "Snowflake",
+      "title": "Snowflake (SNOW) Stock Looks Fully Priced On Sales",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2tTVml2ZE5vR045MzdsaVVLbVNpa3pBdVBzNVZtckpoTTJTemphQUxFZWpFdVo5aE5ac3ZIaTZ0NEIxS3c2TDZzTmpwTGRiXzJoRTJOdzM0SzFiYzU3Sm41emVYSXVrcXZmWGpJYWRraHEybGlzRHJqTlJlaGo2SWdBWElNSzRaWVZQWHczanYtRjFheHVvZklHU0JIZw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-25T00:11:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.54,
+      "detected_at": "2026-12-25T01:43:06+00:00"
+    },
+    {
+      "key": "a6c900242a01c1a1",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Cisco, Amazon Lead 7 Newcomers To IBD Growth Stock Watchlists",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1dBVDNwVTJDYlN3ZlY1cndCYTlfUGZ5UGpzcUNyR1hOVEtfVTVTWEU1NkRDM2NUV1BuQURjSmxDNFB0U1hEYWN6OFRLMXFRY1hQS2JTcU9XLXpLb2FhZTJlSE03N2J1TWtXY0NZVUw0RDZ3LXFGOWEyU0pxTU8wU2tfRFYzOS0zUVFGWnZNenBDc3lrQm5XVXFkYm0yUmVX?oc=5",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2026-12-24T23:49:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-12-25T01:43:06+00:00"
+    },
     {
       "key": "bee75ac88e4a0a64",
       "symbol": "BAC",
@@ -826,23 +962,6 @@
       "detected_at": "2026-12-24T16:39:11+00:00"
     },
     {
-      "key": "shock_CRWV_2026-12-24_reg_surge_t1",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) gains +3.34% to $57.60",
-      "url": "https://finance.yahoo.com/quote/CRWV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-24T16:39:11+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-24T16:39:11+00:00"
-    },
-    {
       "key": "7320b682963f2cd8",
       "symbol": "NOW",
       "name": "ServiceNow",
@@ -963,25 +1082,6 @@
       "detected_at": "2026-12-24T16:39:11+00:00"
     },
     {
-      "key": "b5ff4ec7ac49d1e5",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-outperforms-ai-160810385.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-24T16:08:10+00:00",
-      "importance": 100.0,
-      "categories": [
-        "earnings_guidance",
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 1.72,
-      "detected_at": "2026-12-24T17:51:28+00:00",
-      "significance": "CRITICAL"
-    },
-    {
       "key": "cdbb3882b6b57f41",
       "symbol": "WULF",
       "name": "TeraWulf",
@@ -997,23 +1097,6 @@
       ],
       "age_hours": 0.6,
       "detected_at": "2026-12-24T16:39:11+00:00"
-    },
-    {
-      "key": "db38e8fbfa084123",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
-      "url": "https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-24T16:00:00+00:00",
-      "importance": 61.8,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 1.86,
-      "detected_at": "2026-12-24T17:51:28+00:00",
-      "significance": "HIGH"
     },
     {
       "key": "95988b06ec5dbd6a",
