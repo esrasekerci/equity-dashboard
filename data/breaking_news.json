@@ -1,8 +1,161 @@
 {
-  "updated_at": "2026-12-25T03:15:29+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-25T08:08:41+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "64d4bf65bcfcee0a",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "(MSFT) Dynamic Trading Report (MSFT:CA)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaDM3Y09sSkpwNmI4TlNXZEFqTS1ZbV9Td0JPM08xM0tKemxtTXJVNmZ2TW9TODhLenlvekxVMVlCc3NIeEVhZFhfYldUMGo5anRlN2NHNDRSNF90OERQUDU1c2JzTnpsOHo1ejU1NGtsRVRDLUpSdlVpa21pMFM3TmZxZm11ekdTQXk0OU1B?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-25T07:44:07+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.41,
+      "detected_at": "2026-12-25T08:08:41+00:00"
+    },
+    {
+      "key": "9e2ba94a003c080a",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "(META) Trading Report (META:CA)",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSjRCS0oxZjhOSFExQW8tMlZVWW9PUjlYOU9xYS13eHR1MWsyazZXWHN0ZFZHMmhxU0I2M1NTbWZRUmR6UEFXaVNjU29vQWpXamw1cUpRRmJQZWtELXV0SHY4dVRLN3dIMC1BT3lFNWhWRmhuRm5maDYtd3N1a2FkVmx4VQ?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-25T07:37:41+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.52,
+      "detected_at": "2026-12-25T08:08:41+00:00"
+    },
+    {
+      "key": "f82a99e9b56e7514",
+      "symbol": "COST",
+      "name": "Costco Wholesale",
+      "title": "(COST) Stock Trading Blueprint (COST:CA)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVW9yQlhiTjVhMDNoX2pySXA2ZEpsbldIeHphd3ZqYnN4WXoyY1NUdVRCNW5pMXYxSmdsa2lpa3JCOFlKamo0bUJSRWcyNUhmbXlaRzBleXUyQ2hPTjktbDFXZHdJYUhRME43VmZGdHhsX19NM0JMOXhERFBWS09FeVNVU1pKYS1fR1pYd0RqSQ?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-25T07:35:26+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.55,
+      "detected_at": "2026-12-25T08:08:41+00:00"
+    },
+    {
+      "key": "cfd3d7190ebdd913",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Gains 0.72% as Reported $250 Billion SpaceX Spending Lifts Demand Hopes",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZFRNTnREQ1g4YlVhVU5Yd0c1b0x3SWhsMWM5dHNPTXFQZTVnbm82cTdPZF9WWjZQdE5IYV9sUVBNb0J2bnowNFAwZVJIWW1uUGdmbEdIWlBFQWZqblVZc1ppdm1HNFhKWm9GblZtOFhKLVFSU1M2M3pFSzR6NmUxMnhIYVB4VktaRlFWamFDeUFMV1pVUjFvZUhaSTBzLU5aTUQ2WlRSSFhyQ19kVVB3VmdIZ3VSdw?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-25T07:18:19+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-12-25T08:08:41+00:00"
+    },
+    {
+      "key": "7fbc45154e8c2df7",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "(AAPL) Investment Analysis (AAPL:CA)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbHZBWDEyVWpiQklTVWxsSlRVeHptRFJOdHpWTXdfREstQ3h2RjdOX25oMDBad3Z5WkVyUUtPSTF5OE5ZQXJMYU1BQzFFdWVGTW9kTldBRUtLcGN3YzBtQ2hwemszc01BTUZXaXZ1LVZkNmZDdjN5UDFkVXdKU2JvY1gtSFZ2ZW1PMnc?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-25T07:03:49+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.08,
+      "detected_at": "2026-12-25T08:08:41+00:00"
+    },
+    {
+      "key": "69f370e4c946c6f2",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhTGJnUHdyenRBdWRITXYzaERZbWhuYnBaTE1aY0hsQmJCYVdVUmV2WUMtY3dOU0FVVFZQY0htZVF1bHJXUGF6WGlFeTY2T3N2WUZvbnhaZDZMMmZ6dnR0WlNYRTVwYnhSZk5YX0o2NTNfQWJxMmwtUGltRm5zUQ?oc=5",
+      "source": "AOL.com",
+      "source_tier": 2,
+      "published": "2026-12-25T06:42:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.44,
+      "detected_at": "2026-12-25T08:08:41+00:00"
+    },
+    {
+      "key": "103508e9a28e2ebc",
+      "symbol": "ASML",
+      "name": "ASML Holding",
+      "title": "ASML Lobbies for Service Carve-Out as Analysts Slash Targets on MATCH Act Fears",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLTQzUEluZElQSlQzVU5TS3htT2FZR2JuczFsaU9vbmh5ckgxVU9OVmw2ak81eE1RSy00bWJsc2Jwa1NJYzA0MklrTHhmNDB6YlJKME0xcXJEc09IYmZzYmFRdzRaMzhqWXJsOHJYUjk4MUgzc2M4VlF0MFdtRFBISWNTUUJtaHZXQUd4RTRpQjFMNGdFcVhFVzFoNzVMZGFuQWNwUkdLNWhnMEFYMXk0czFiU2VJWkV2aS0tdHdrOXluZkJTVkhrbjBTc2x5bFcxTmw3bVBoa1R2dFV1U1RqaG5sVWxUUQ?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 2,
+      "published": "2026-12-25T06:30:55+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.63,
+      "detected_at": "2026-12-25T08:08:41+00:00"
+    },
+    {
+      "key": "6780bf52874553ab",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Shorting the AI sector while buying Broadcom! Michael Burry, known as The Big Short, bets on NVIDIA's weakening dominance.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUowTldvM0FaTEwtUUdINmJPZWJfMGJ5d0RuU25pNHdFMHJnRDRfajNOTXF0UzZEWVBoeFJaMnpjRGxIYmRINW9nRWF0UWNOdEZJOWxqdjA2aUtIcW1mdDRmMXFISm9IX1VmRG1PTmpBalliY2c0ejFWdUMySHdIV1N3SFNRdWJRT2dkb3dIenkwb0RaR0lQbFRWbWtUN2hmdnBfMnNDNmNjM0k?oc=5",
+      "source": "富途牛牛",
+      "source_tier": 2,
+      "published": "2026-12-25T06:20:24+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.8,
+      "detected_at": "2026-12-25T08:08:41+00:00"
+    },
+    {
+      "key": "f168961f15e21e49",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Investors Pay '60% Less' for Doubled Revenue, Says Shay Boloor - NVIDIA (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaEI2YlFILWxqdnNqOV9WQjRJWTRra0pPQ2hXa044NGVzdjFGQTlwMDlqaVhoWHJEWXVEdzdCX1FsakxyZ1V1b2d3N3lRN3V0RWZud0xDTzlsdFBxeXN1WFpsTERQOXk0UUhMa0Uwa2dkXzZLTEdEWnF3b2ZGNEt1NWx6OHMxQUwzV1U2UmUxUTRsdWdhVDV5Qi1aZE0xLUF6OHF6TXJZZnNTaU1ZdTk1NEtVbFNoZGNPTG1wOGFwMUFvRUlFWi1LTmtUN1A?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-25T06:18:25+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.84,
+      "detected_at": "2026-12-25T08:08:41+00:00"
+    },
     {
       "key": "29be5f9a1f022af8",
       "symbol": "GS",
