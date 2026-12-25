@@ -1,8 +1,212 @@
 {
-  "updated_at": "2026-12-25T11:17:08+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-25T15:41:21+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_IREN_2026-12-25_reg_surge_t3",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) gains +8.62% to $13.74",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-25T15:41:21+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-25_reg_drop_t1",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -3.80% to $35.21",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-25T15:41:21+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "shock_COIN_2026-12-25_reg_surge_t1",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) gains +3.55% to $101.72",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-25T15:41:21+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "fc0ff1b104d2737a",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia’s biggest bull resets his stock price target for 2027",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVh3aXZwLWIzZ0JIZW5OZXJzWkE3dkhncjZkS0x4c1ZOTG1jSGE4ZkNMYjdBMmt1QVhpbk12cUJ2ZGg2c1hkaV9hbVRCTjZCbmU0QlBVM3E5c1lqdno4b2p3WFZyUC15VlJCdEl6a0QtOWFNaWxHUWdvOVNYaW52UWxPWmVrSElvUlEwY1NlRC1VX0t6VnlYZldLdGViTm5qbmc2NQ?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-25T15:17:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.41,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "96f4507537822d5c",
+      "symbol": "NOW",
+      "name": "ServiceNow",
+      "title": "ServiceNow Shares Advance Following AI Contract Milestone Achievement",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94aHlZMUdzTmw5c3hWQ2JxZUt5SGJ4MmRVdnZDS1J4Z0JkYU1GUHE1QjZMSG5ucGlwTVBJeF9kOUZNWTZoa0ViMTZBR3dvTnR0WVdTMXlURG4zTVdrX0VFV0Z3?oc=5",
+      "source": "재경일보",
+      "source_tier": 2,
+      "published": "2026-12-25T15:17:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.41,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "b46d2a04525d3f23",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1dac29hcmppRk11QU5lVVk5dXVKVWluVnZUdXlEdVZzemdIV3F6eWt2eHJkUmx0WVNnaEJoM3RKdmh2U0ZnWkdwNkFkR202NkxxUjNTdjlrUTVNak9KOUNpMGZqT3VDMzhvRmVxNk9aTGRaNzU4ZUV4alExUkw4a3F3RjVlNUU2SWJXTE94OVduUkdSdnZjSklKcE5hVmxYSGRBSzJ0SnI0UkZLQTZN?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-25T14:50:45+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "b2bc854bc00efea6",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Here's How Much $1,000 Invested In NVIDIA 20 Years Ago Would Be Worth Today",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdm1qN1l2c21iWVFCYjdQNmZaRXd0NHBwT1F4S1QxTHBwZ3JJSTE1OVRXMkVOdTRVNVVfZ2JpTzdtbDhHcGJtLURfU2FjYk8wcFFYNDhKXzJHZDJEVlR4a2RwSmM5bWI5bFdWbzJ4RFBSR1BvSUVrQ0JJa2thN3RHZ242VjFQVGxTOHZrV2Z4b1dDQzNGSFhmNGZ3SE14b2Q1QmZHWDNnX0V2M0RjWHZIZFFEWDZGUDVj?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-25T14:40:31+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.01,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "8c5614d6c8cd82d5",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTTRzY295NjFqYnM1Z0l1aURVcVNkS3BFNEk1ZkFoYktoLW9pS2U4b1U2cDhWVUVYN3A2d3Z1WXQtbFNzNXBSTlJrTzBqaE04WTZRd255ZWJPYmxxdmVWUGRTdjBsS25fV1VweHYyTEFaNHUtT29KZXNxZjY3amxyMjJyM2xqMDduMkNDN3hlQVVjTUlmcUE?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-25T14:07:33+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.56,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "f75dc4f7cbfbb310",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Could Miss My 2028 EPS Estimate By $3 And Still Be A $500 Stock (NASDAQ:AVGO)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWExMVkY0ZjNXeU9tQjVIZnNUbzRBUzJUdUU4eEdfY0h6eGo1b0xPaGlqTlBrdzhhRFV5VGNVbTdRTmYzY284ZDhNem9sXzJjMFpNVXQ4aDRGLUhMSFBvdmR0c1RVTndVeDBzOXc5TkZPLUFBRUN2OUh5RFRoX2d2RmpaVVltQjlRMjR5RnV3WHNPZDQxdWk5clUtNTd5RFhoQ0c0MjR2VFpodHNQRlViNA?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-25T14:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.69,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "62dea6a1a5e0c7ac",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaXF5MGpIUm56aEs3R3JDRzRqYjZnTnVJYXBLTEtCWHVWejR5R3N0MlhvSFo1WW1mY2R0dkdVbEE3cXVNUkNabHUtWEZvMkNLYnY0S0Z3MnNLQ083WTdvTGdTQ1hYb1R6bDh1WDhlcmJTaWc5UWhKZHp3ZGZya21fYWhrRUxDMTdfM3E5bTM4LWUwNGtkdTFLbGhOYXlFeGhSRE1z?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-25T13:49:31+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.86,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "747f3b6f0e03302c",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Cathie Wood Cuts Tesla Stake — But Loads Up on This Biotech Stock",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPckZPRElxV0YwRE9oUXl0clhfRUJ5cWxiQnhPLXI5M3EzTDQ0VGgyamhqN3BhMUVTeE9LUzlEcGhnZEREVFcyaFYyMjRucEo2a3NKQVJ6bkFiQXdEVFVra0dncW1HVE14QmZUeGdOeXRja2tBQ1JzdjhXakdvdVVvTmNqaVA4SXVXVGZsQ09PbVB4Wk5ZMjRsZA?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-25T13:45:23+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.93,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
+    {
+      "key": "40649415f0566ed0",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUkZ1YVVjNy1qZTMzT1dtV1dYUWxEdlcxbnFobEhGZTI4WUp3bVlqWnpfdkNpTF94UUhYa1RGQTUxOGhuaDc0UW5wSVc2RGtGUnQtcWZSN0tqOVZjeFVybzhKSkdYYkVWdVJCeFd5QTlha0dHRWJodWNyQWNTQlFQcUVMV3JQa0gzX1BDcERnSERfQ0VBaEJ2SXlHM0pzb0theUFWNm1IS3ZpNXQzakg3VGcxREloemlTZ0pIS1Flb1VCVEFaRFpUMmJBeFNjUGhUWjdCQjFXSnRoYWZnY0tQWWdJaFFnMWVPeTdtajkyMUR4VGhHV0I4UFB0S0JSU0Vj?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-25T13:43:48+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.96,
+      "detected_at": "2026-12-25T15:41:21+00:00"
+    },
     {
       "key": "12c4c996e544260a",
       "symbol": "FED / MACRO",
