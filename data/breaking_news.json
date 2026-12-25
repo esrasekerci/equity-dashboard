@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-25T10:53:35+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-25T11:17:08+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "12c4c996e544260a",
+      "symbol": "FED / MACRO",
+      "name": "FED / MACRO",
+      "title": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+      "source": "Barron's",
+      "source_tier": 1,
+      "published": "2026-12-25T11:06:15+00:00",
+      "importance": 99.3,
+      "categories": [
+        "policy_geopolitics"
+      ],
+      "age_hours": 0.18,
+      "detected_at": "2026-12-25T11:17:08+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "f88e0d000858be28",
       "symbol": "AI / DATA CENTERS",
@@ -1016,23 +1033,6 @@
         "market_move"
       ],
       "age_hours": 4.85,
-      "detected_at": "2026-12-25T03:15:29+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "81f63f3720148890",
-      "symbol": "ANALYST CALLS",
-      "name": "ANALYST CALLS",
-      "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdEFxNm1Ebnc2WUlkZjlyTkNwMnFWSmluYXNzSlJ3Y2VjWFpBLXR3SGVMeHdWWHFXMWUxbHJuVF96RU8wdk9WSWtsWE5iWlVlRWpXb1BNbGRQR2N3Tmoyb1Y1bmlJbUhHTVZBTGwtZ09LeGl3VVJaN1FqUHZxRDUwT1h5aUJHSG41cUlsbkhKM1gwZV9adHJHN0JzeFBEaEVkX2h2eTJ4MnA1UWk0OHZ6UDBtUVNZVWluZWRfRGRIQ2EtRU5kR216V0FMelNaSk1s?oc=5",
-      "source": "Investing.com",
-      "source_tier": 2,
-      "published": "2026-12-24T22:17:46+00:00",
-      "importance": 58.5,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 4.96,
       "detected_at": "2026-12-25T03:15:29+00:00",
       "significance": "HIGH"
     }
