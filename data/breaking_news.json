@@ -1,8 +1,305 @@
 {
-  "updated_at": "2026-12-26T06:47:26+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-26T10:25:24+00:00",
+  "min_importance": 35.0,
+  "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "c36359e42a6c2b0d",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly stock: Truist lifts target to $1,708, keeps Buy rating",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGllem92WGVSOTd5WFJjX01EdTZvMzhtOTU3XzhnQjgxbUw1eDlWT01qZ1ZTZl93alN4UEpyT3ZlS1hKSWdnQU1mMFBjQlNoZ0IxQlZRNkM3dXVnTWZTUDZKbEtDMWVveGxhVWJlOGZFOERTSTRtQ3YxMGVOMk4zSVJFaVZ2eC02YVh0MEUyX29RT0xoakRKR2J1aGNwTHg3dW01Z2U0ODlLUFdROWlwVlFzcXFrSXd1TGt2aUwtQ19NQQ?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 3,
+      "published": "2026-12-26T10:17:55+00:00",
+      "importance": 92.2,
+      "categories": [
+        "earnings_guidance",
+        "analyst"
+      ],
+      "age_hours": 0.12,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "7729d6b57bef1808",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "title": "GE Vernova stock signs Poland grid agreement with Tauron",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUJCYndMcl9FRjdmVXpsWDAxZDFQdkphclZxa0IwQUl5QURsQUZYREZ3OHRleno1Q1NJSE9GRXZROGFnT3VRUjdmVE00T1M1LUdnWGNQOS1oVHdobzdoM19LYkdRZ3kyQWh0NEZtVUt2dVNRVHYyRWxVd0tJRWF5ckJmVW1VM3loaTN2TGRHNW9UWFlXZG5EOXVpSmZfa0tlbmxLbWYzZ203OHZOTDNQWi1PRkpGNDVCMGdB?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 3,
+      "published": "2026-12-26T10:16:25+00:00",
+      "importance": 74.6,
+      "categories": [
+        "supply_chain_producers",
+        "contract_partnership"
+      ],
+      "age_hours": 0.15,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "327fa1b40b91cec8",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Jeff Bezos’ biological father ran a small Arizona bike shop — and had no idea his son founded Amazon until 2012",
+      "url": "https://finance.yahoo.com/small-business/articles/jeff-bezos-biological-father-ran-100000711.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T10:00:00+00:00",
+      "importance": 54.6,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.42,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "6539445e368535e0",
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "title": "Goldman Sachs stock to acquire KraneShares ETF suite",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZWFUc1hIb2R5VWs0ejM4VHBYbUVMS3RHeUR2UUs3LUlITDN1UlJtYm1SM0tSNWpsQ3o3b3l6bkFSZHRrVHZYOHliZ2U4bUVsRnEtZWJJMjJLQkx1eFdyNWZhbnlJZFdaUUV1d2tKNWxaUlM5SzFZY1hJZ2RJN1B5WFc1T2FOQ214cURTVVlJNGdWZkhYZzh0MVZScU1qbjg3cFg5VnU1Mm1UN0VsV252S2dON2s3UQ?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 3,
+      "published": "2026-12-26T09:47:30+00:00",
+      "importance": 78.3,
+      "categories": [
+        "m_and_a",
+        "analyst"
+      ],
+      "age_hours": 0.63,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "e59fc8587511d6e6",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "3 reasons why Nvidia stock could rise 63.7% and beat the S&P 500 in 2027",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzNVNlV1TUc0Sm5mSWRUbnVpQnpObnpZWnBWeTczVnhENldCZXZlM1I4Y250b2gxajFNVldYZUhCU2xITDB4VEhmV0ROUkZxWDRqaFV3VHdhclloWTBhMVdiMzZjdTBXVm9rR0FyQjFFTUNReFdJaHgxdExqMy1ZQw?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2026-12-26T09:45:00+00:00",
+      "importance": 54.4,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.67,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "bfe3e546b9c5af9a",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "Iran Threatens US AI Data Centers Across Gulf Region",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJTFQ1YzIyczN5WEpjSHNlX1U4YklMVXg3ajVGdDZjc3ZicnJUdE1uSWpyWkhiTTJ3OXBjdE5IRG8zX0xzQjBPd3V4bXI1RHpYdXY3YjdYbElHdWkxbzA3ZXJR?oc=5",
+      "source": "Peradaban.id",
+      "source_tier": 3,
+      "published": "2026-12-26T09:44:41+00:00",
+      "importance": 83.4,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 0.68,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "77f61d19281c0fb5",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "New York Governor Kathy Hochul signs bill to require AI data centers to cover their own electricity costs",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNVkVrbl9NWGlGdXV6TzNBZ2Q3bjlVODRnQklmMzZhVWdHY1FUMl9JNDQ4R1B6RmZXazNiOVJsMy1jYXV3ZHlTeDY3dU1jNXJZMHJoNkdmWUI3dGdPYVRZOHAtdlhiekFoSVhDSFpzeFVXVHJmNl9JRDRWSmRyNDAzckRTX3dpYXBkY2lDdHZ2UnY5YWRhOFlPaEFqR1dGLU9fQVlmMVQ4bmVESC0xcUxBOGNDWTlqbTVkbkVBM0xocXJ0Q1lNNnlZeFpuLThlcm5mblVORmZQNGgzZ1B4S1F1eHJWYk9EcHAyUmtRXzItTVdudEloWDRGYlJYZWdMUThIUDhGNmM0d1U2NFJ3R2xfSjdwODJKamh0dXlwUXNpRVhmcUY2VHBFaDY4ZUV5Sy1TTHhWU2pKNkpSc3k4NmpBVWl1WlA2UFFOV2tVcHJWSE5KNEI1a1YxOEZ0Mk05WWVyTzlUTnZVS2IzMGZ3QzB6OHl4VktmRTJuU1MyaEptTkJJU21EcjdyVUU1cVE0aUFmek5KbWswYklORWVpcTVKRlpXX2FZem9WRHh3ZUxzem5mY3dodFU2ZGFWM1puNDVZWGRzbTBWanI3OEdjUkNkWjd2eUY5aGlHcTFzZHAyONIB5ANBVV95cUxOS2FfUk5adHRVREdnYl9GWWNqbDJuVnpHR25SUC1lMVBfR21oYk1GUTE2ejZhVHdqQmVPdXFCcHRjaTNYaUhnX0RoU1dNY2F4WS1iNGVIVG5fMmZxd193WW5lNXhzODRmcjd0ZTdNWnpKbnl5LXRvUUNpT2lOR0d1NWpLdk1BMUpOVFI0Z0ZKOElvWEN3UUE1TDNyXy1DT2hEV1phWDBKbHNqQ1liZFk0YktCcVBUSndrekI4eXJtaTh2SF81azcwZnozNlEwendqektxZGs2RGFEZWM4eG5jOUozN204LTRHb2ZSQjJCQjNtN2JON3VOSnFubE1vdW9ncWFWNVBnWDFIaG1XbjRyb2NYQ0YybUVON3hSZXh0VndtakdiQno0R0FqNXFOSHBvUm1zT2hsTFpIb01WMXVqWTVvNDVrcDQ3NGZ6cVJBS3p1ZWt2MDNWUXhZaDQ2UHB6VzNlQUF5d0FJbDFCLXZUc180TDczcE5HU1VKWHFSdS1jdVlKX2xMaWQtTVprbHFmaTVMZXdtRzRGQ211c1FKQnVBdHh5N0VjWHBoYTBJTThiUDFvYmFGTGdvaENtUzNCWVR6Y2JLN00yX1B5REpraUhXZHYzbHIyU3pSU2YtZy1HVmRT?oc=5",
+      "source": "The Times of India",
+      "source_tier": 3,
+      "published": "2026-12-26T09:24:00+00:00",
+      "importance": 87.3,
+      "categories": [
+        "contract_partnership",
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 1.02,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "3047d8ce1c0b1f57",
+      "symbol": "FED / MACRO",
+      "name": "FED / MACRO",
+      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5",
+      "source": "AP News",
+      "source_tier": 1,
+      "published": "2026-12-26T09:00:00+00:00",
+      "importance": 97.6,
+      "categories": [
+        "policy_geopolitics"
+      ],
+      "age_hours": 1.42,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "62b66a23b828c1e5",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTdxcXcxaVZndGEwRVZLY3NvaVRReUxDTUU4WXZQcDZtU2RFUC1sb0hnVkpVZWQtRExIZFE4UjVPWWtxdHB4Z1ZMd1kwbWtMUlg3OFlYN0pjRXFnZ3ZJSkdncUF0enBIVGZiSGdaUzNTYzRzVWVhc1JTWi11MEhSYWRpcFd0emM?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2026-12-26T08:36:58+00:00",
+      "importance": 53.3,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.81,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "7c68e56bbc770e2d",
+      "symbol": "INTC",
+      "name": "Intel",
+      "title": "Intel Earnings Date 2027: No Date Yet; Was Jan. 22, 2026",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zME1taW5FdDdyVkxPbXpUVGVNNnROV0RiVXpSc0lZTWphWS1aZmp0WkpvRE54YlYwUmpwaDNidjBadGl2U1Via2ZVM0d4LXUzWGpjQ0hTUVpOLVRsY0cwS3U2YmYzYW5jRkhNNWJIZVg?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 3,
+      "published": "2026-12-26T08:17:26+00:00",
+      "importance": 72.1,
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 2.13,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "ef257ea557f9a349",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
+      "url": "https://cryptonews.com/news/coinbase-corporate-cash-stolen-platform-bug/",
+      "source": "Cryptonews",
+      "source_tier": 3,
+      "published": "2026-12-26T08:16:00+00:00",
+      "importance": 59.4,
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 2.16,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "16dec6618f3a4a46",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "Both an artist and an officer on a mission for billions: Details of the Montenegrin delegation's visit to Israel for the data center",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOS05WWs1d09oYlFmQ3hwWDNNcDRTZVBrX3NQUWxrR1ptQ3JmUHRLV3RjUThkUW5jZ0pJd0twSmQ1cHNVQURjS2J4SmNvUE5RYUlkMXVkb2FhcGxzei1OTVAtM0Vla0VrNlBHNXV3ODJBYnVQbHRWY1c1cjM1VXRycE80aThIOG5HLWQ2b3VuZDI4UWlGQnNhY05VVmg4SnkxZ3Vwdmtxd3QwMV9IM3lMNE9lVFpUOWpZXzNScUppeWw1M0czUHI0UTAzOGRiNEpBS1RaVEZkODcwRHlnMjlTNElzbC04MldER3lHeGxrSnp2LXdKeXMzcVU3M2pUd9IB_gFBVV95cUxOOS05WWs1d09oYlFmQ3hwWDNNcDRTZVBrX3NQUWxrR1ptQ3JmUHRLV3RjUThkUW5jZ0pJd0twSmQ1cHNVQURjS2J4SmNvUE5RYUlkMXVkb2FhcGxzei1OTVAtM0Vla0VrNlBHNXV3ODJBYnVQbHRWY1c1cjM1VXRycE80aThIOG5HLWQ2b3VuZDI4UWlGQnNhY05VVmg4SnkxZ3Vwdmtxd3QwMV9IM3lMNE9lVFpUOWpZXzNScUppeWw1M0czUHI0UTAzOGRiNEpBS1RaVEZkODcwRHlnMjlTNElzbC04MldER3lHeGxrSnp2LXdKeXMzcVU3M2pUdw?oc=5",
+      "source": "vijesti.me",
+      "source_tier": 3,
+      "published": "2026-12-26T07:47:36+00:00",
+      "importance": 81.2,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 2.63,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "a9303fe2971a3590",
+      "symbol": "GOLD / SILVER / METALS",
+      "name": "GOLD / SILVER / METALS",
+      "title": "Wall Street sees gold’s 2027 comeback. The Fed could spoil the timing",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwNFN6YV9RZmRQWENoS2k4OWVwUkxkUW1oN0JnaVBXdkJNdXVlR2EtOTk4R3RMQjE5VTU0Nk9CV05JWnd1eUZzS3lPMVpRa3hrZlE?oc=5",
+      "source": "Digg",
+      "source_tier": 3,
+      "published": "2026-12-26T07:39:34+00:00",
+      "importance": 74.8,
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 2.76,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "18cd5d70a16ee38e",
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "title": "Goldman Sachs Earnings Date: January 19, 2027, 7:30 A.M.",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zQVJyLW1Da2xtNHJlTEJMaV9tS2diU2wySjBydko2dzhJSzhYZjRxLVg5SWV1WGhWTXRTZm9ENmw3R0FZYUljVVE0OGNrT0dEOGZRQ3oxVDNKMFBYaXQ3T2gyZzZYaDdwcUJNcFc5ZV9NNXd1aVN3?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 3,
+      "published": "2026-12-26T07:22:38+00:00",
+      "importance": 87.7,
+      "categories": [
+        "earnings_guidance",
+        "analyst"
+      ],
+      "age_hours": 3.05,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "7412339e4b257838",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "title": "3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5%",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGRxcnNEVldfZDg1djRFb1E4RDA0RTBKN0R3ZVMwc1k1X01rSXZPZ0F4ZHJmS0dOZjRFblpyNEU0Z0o3aVlWNWJLd1JLZGJnbkNLWm02Z3d0Sk1zeTNod1Nuc1ZuTUt2dzRKcS1DdXhhQ0tKZHFPWmRkRDdZaEtZM1lJdXNhWWlHeTNwOWROeG4?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T07:07:00+00:00",
+      "importance": 52.0,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 3.31,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "39f9d6279abe5eda",
+      "symbol": "ETN",
+      "name": "Eaton Corporation",
+      "title": "Eaton (ETN) Stock May Trade Near Fair Value As Cash Flow Grows",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXEyYUwweGlneENqTmNYUTJsZlc1TjE1U2NZRHZzRXJLXzFxd1hGd3FEOENhRUR6QTlTaTNuTjNGdjhjdVcwd2VKbEdWQzZWT1dXVDJ6aHpFVnhjSElaNlI3dmNVa0xlaV9URHRiQjZyaG1mQnJ4dlg4Y1h0em92RGN3bmpCWjg1YzlteE9SaHU5T0tv?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T07:06:00+00:00",
+      "importance": 52.0,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 3.32,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "265c15f425f46cf9",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "title": "AI Power Stocks Are Roaring Back. GE Vernova Is Still 30% Off Its High",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWExabWZDSHN0S3BQNjM4Q1g2MW5tcHBTa19hSzJPc1locWREQmVwZ09pVzRXdWxPeUxWdzdXRVBqR3FGOXl5TXFhLTBHUmsyVnV5T3RxdnRaRG1pMUExZE5YTk15N0lrQjBXbDMycFlKU2UzOXA4cG1JZnQ1QjVhQW9qNHlsSDd2dVJoN1JSMmRNdTFJNUNUSw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T06:50:46+00:00",
+      "importance": 66.3,
+      "categories": [
+        "supply_chain_producers"
+      ],
+      "age_hours": 3.58,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "HIGH"
+    },
     {
       "key": "235d3bbbd7968ef9",
       "symbol": "TSLA",
@@ -19,6 +316,60 @@
       ],
       "age_hours": 0.07,
       "detected_at": "2026-12-26T06:47:26+00:00"
+    },
+    {
+      "key": "755dee0af88d301f",
+      "symbol": "GOLD / SILVER / METALS",
+      "name": "GOLD / SILVER / METALS",
+      "title": "S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNblh4N2VZWWpGbmFrV1FScHMyRDFoazVPRGpnODJha1Q1bkZBcU9tbHFMLUJZVmlReEZMTkdVcVFDNWhHcmhWV2JaZ0lHcWtvNTRBc0ZCc3lIbF9BUHhYMjZkN0JUeXFQYWJqX0FLcnhLNDNzN0k0cVRwNV9qd3M3N1EydnJSeDVtNXlRQTJrcVZ5d2QxQ1hGbXlOcDNadzNYUXgxQWRGR3pfdHlYV0Z6c0VPaEtEUQ?oc=5",
+      "source": "Forex.com",
+      "source_tier": 3,
+      "published": "2026-12-26T06:37:46+00:00",
+      "importance": 73.8,
+      "categories": [
+        "earnings_guidance",
+        "market_move"
+      ],
+      "age_hours": 3.79,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "f5ccd2172f470db3",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "India's data center market reaches 1.75 GW amid AI demand",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnNMWDRqdjA1T3FzTzgwZUpzWFU1UzhSV3ZaUGUtRlRvc0w3V2staHVmcEtBcXNreG1CUXMzMks1X1E3Q19RTjJpY3dGWFdIRGh3UGNIUWdVYUcxZWVYYnZwMUJsY2M2YVhpT2tjVzQyeWdZc3pJeUhnYU9YYUlJQlNQYzJLWE9MelJqNDFwOXF4aDJ2RGwwOGxiUTJQZl9hMUlzUHNR?oc=5",
+      "source": "NewsBytes",
+      "source_tier": 3,
+      "published": "2026-12-26T06:15:57+00:00",
+      "importance": 79.6,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 4.16,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "018b2603b3300a50",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "Fights over power lines to data centers could test the question of who benefits from AI",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSEdDM2VteE5STnpRSkozWnVhUkJVa1FMakNsZkl1WDlZWW5RRUdIa1lqUEYwNGR2YkgyYzlkWWNEeTJHczdzWDhaVXpWbElSblAxcVhidTVDdTE5ZHBxRGdUWDUzUkEwNXF1TU9HWi1wUmZ5aEQ4b3RnUlNNVUhpQVJCdGxyMVE3U3NFdmUxV0JzMTBBa08wZmFrS3BiWm1oRnMwZTNFN3AzN2JObnFQbVpnYUNqeUdpbndwZXg0UHl2emVRWi1nVDZMZVVkZFg0YXZDbGltUTRmMW13eVdLLVotQWt5QUNZN2ZRZ2VBczN1azVXNVdabGgzd19PNGVlLXl3a2VHNmJaZw?oc=5",
+      "source": "Messenger-Inquirer",
+      "source_tier": 3,
+      "published": "2026-12-26T06:00:00+00:00",
+      "importance": 79.3,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 4.42,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
     },
     {
       "key": "c722c1e95dfd0d14",
@@ -140,21 +491,92 @@
       "detected_at": "2026-12-26T06:47:26+00:00"
     },
     {
-      "key": "581e4d98fb9562ad",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS1otVXJBYjFOZEtLM3VvQm1acE1zYXJSOW14cmxSTkpvSk9KTk1DcS0tSXZ6VWtiUmZkZGNOVG54dERHZnByVTd4RVlmQmxDT2llRWR6RlVLYW84NFZ4dUJOblhPc21rWkJKam1RQW5pcF9FMGlPWmtudEd1Y2FQMTBublpvRGNEc25MUzl5ZXhCZHY3N01rVjVwa0R5ZW9XdWI1UHB2ZHZ4Q3BBSmszVENiVmloRlhLSllqOGtoczFWcUl5a1drbUF0cXJiN0Y1STRHYmxCUExoRlpNVjQzS2xn?oc=5",
-      "source": "The Globe and Mail",
+      "key": "a70b60bc6ce068cc",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "Big Tech Will Pay $200K for People Who Can Flip the Data Center NIMBYs",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXAwclI2RG55RTQxZFY4ajhYOGhpWUZUSTVpSHhVVV9WV0d4XzZrWWE5anRiUklZVW9LNVdKczR6eVZSeUtRb0Fac1VMdGJRN04xTXNhSFE0Q1pXTFREVUptSVcxLWVwbTJGVFBzalJlTzRTb0VkWnllQkdQLVI4djh6M1J4Rl95VTZhX1BBZmxBME9ZZmt1b0FqVXF6NUJVZEJvR1NaQnJPa2hOTEFBOE9mdw?oc=5",
+      "source": "Business Insider",
       "source_tier": 2,
-      "published": "2026-12-26T04:50:35+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
+      "published": "2026-12-26T05:00:00+00:00",
+      "importance": 65.2,
+      "categories": [
+        "data_centers_ai",
+        "ownership",
+        "capex_expansion"
+      ],
+      "age_hours": 5.42,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "3ccf196d3a7086ae",
+      "symbol": "GOLD / SILVER / METALS",
+      "name": "GOLD / SILVER / METALS",
+      "title": "Gold's 2027 Roadmap: A $5,000 Year-End Target, a $4,600 Average, and a January Rate Hike Standing in",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb1RTS1BGbVl0VVJNQmZJcS1XMUJKbk1NRXJURkZVaFdWdzY1Q0t2VXFQM25tbkR2ZDRfcDUwc2JlNkUwWFVQenFLYWw0S1RTT1Z5TVl5cEU1bktaMUpkc2ZoSGs3S3lrY1EtQWZkVHQtdFpyRXRwdGZyU3pHSjJVZ3g4dDNqVzZCTy1MQ3ZZX2s2RGRjNjdGSU1yU2NieVBsTU1TVXI3RE5JdnplZVBjTUxybTI0WFRVMzBfRXZRX1dCZFRyR08zdzRBd195MDJjQ0hOcy1XTVdxa1U4dXZJMVRjSVp2M3JobXJOd01MbExFS04yakJlYXRPUS01SFFq?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 3,
+      "published": "2026-12-26T04:50:26+00:00",
+      "importance": 81.1,
+      "categories": [
+        "policy_geopolitics",
+        "product_tech"
+      ],
+      "age_hours": 5.58,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "555c6a7a1d61eaf6",
+      "symbol": "CVX",
+      "name": "Chevron",
+      "title": "CVX Dec 2026 180.000 call (CVX261231C00180000) interactive stock chart",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZY2dfbjczNWhfSnhfZnlzRVNqdnRBR01YVjh0UzdWdGZGZHd3Rm8wMDZ2aGdUVGY2WW5WOHhIOXJacURfZEhXLUFqdkJiLTZtVTJxUjI3TzZyZXdyVm5zSHJidU03a1BRVmYwVQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2026-12-26T04:42:34+00:00",
+      "importance": 50.0,
       "categories": [
         "general"
       ],
-      "age_hours": 1.95,
-      "detected_at": "2026-12-26T06:47:26+00:00"
+      "age_hours": 5.71,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "de5851b7d63211c3",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN261231P00026000 interactive stock chart | IREN Dec 2026 26.000 put stock",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kamdhM2RwVWljSmF6eEJjS2daV19wczRxMEFoUzdydzNyZGNzdUVOWUtPREE2WFdKNF96VjNacjhDN2VGVlV2SjF3M0hKT3h1ZmNiblhRbUk1bzA4V3BNMVZUMzQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2026-12-26T04:31:14+00:00",
+      "importance": 49.8,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 5.9,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "8e4d5b6678d4c163",
+      "symbol": "ASML",
+      "name": "ASML Holding",
+      "title": "ASML Dec 2026 1680.000 call (ASML261231C01680000) stock price, news, quote and history",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKSnhLSi1xU1c2SzBZLS01ZGxwdnIyLTVLVlMwV1VpTktUcFpRdUdCMUdYdlRmLWpCU0k2ZHlyZ21lRjdBZXZvcHJWdmtUZnFZR0EzaFBITWRSY0ZrdjY0TWx0QTZyZw?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2026-12-26T04:28:12+00:00",
+      "importance": 49.8,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 5.95,
+      "detected_at": "2026-12-26T10:25:24+00:00",
+      "significance": "NOTABLE"
     },
     {
       "key": "ea06406c45a64ead",
@@ -619,570 +1041,6 @@
       "age_hours": 4.71,
       "detected_at": "2026-12-26T03:12:20+00:00",
       "significance": "NOTABLE"
-    },
-    {
-      "key": "864738891f091447",
-      "symbol": "FNV",
-      "name": "Franco-Nevada",
-      "title": "FNV Jul 2027 140.000 call (FNV270716C00140000) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsbGdORHhCaFZ1UWViTS1tV1RDMzBDbXFRM1hRMXlCZGduT1ZlN1pyc2VkSG8yMlAzdUkwZElxTU03NDltZnhyc3BPbGFLYXRRWGVVY2VBaG9ybkVWQUxzLWNpaTI?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T22:25:35+00:00",
-      "importance": 50.7,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 4.78,
-      "detected_at": "2026-12-26T03:12:20+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "775d3f8d62c91664",
-      "symbol": "FCX",
-      "name": "Freeport-McMoRan",
-      "title": "Why Freeport McMoRan (FCX) Is Back In The Spotlight",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU2FmejlCTVZJMEQwN3lBSHkxOHpSQnRkZHhkSXRzQjhxaU1CTE9IZmhtMXFpNld2SDR6bnVUZ1lteWhNNmNNS21tekZ1NlFhalgtVFdkUC03SkpnLVAzenR0LVFIakVoRVVWMVJPem9qYTZqVXF2MklOZHhlMjhlSWxsWXJ0MGpTeHBVajFGWGc1eHN5U3d4OVhR?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-25T22:07:49+00:00",
-      "importance": 54.1,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.97,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "a59bd81f62abef80",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb0dXSXpzc3NISl9PcXBIdDg0a1U0VzdUend6RW9za0NqbS15WVhNdGdlSTVmSVZMeTBiS0tQWUYwd3Rnd25nVFNDUmdvd3hzMzRCNlpweUw1MUJOUzRkZm5wOEw0VUE3SUFfY0NEY3o0SGt0aXE2T0lMbzMzRTlLZFNrN20tMTJwT2NMOEgwaDB3MnZu?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-25T22:07:07+00:00",
-      "importance": 54.1,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.99,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "2f193f07c054ad2d",
-      "symbol": "BLK",
-      "name": "BlackRock",
-      "title": "BlackRock (BLK) Let Its Second Asia Private Credit Fund Finish Without A New Deal",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcEIzUjJFMXJtbFd5LUxoS24xME5YRGIwRGVWY0hfUVZwTmROMGNtaGFxU0JUZUF6MFFXQnYyLVdsYmdKdTJ6VEliTUhrb2luUk5mM05yX19rRmNjOXJZdUJxT2xYUkRyX0p4UWlXQVhNazYtRmVNMWdPNlNudkxNVVNQQjJaejU3OTdNOUtsTV91NGQwcGtmV2RR?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-25T22:07:04+00:00",
-      "importance": 54.1,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.99,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "0f331638d770e7c5",
-      "symbol": "TRADE / TARIFFS",
-      "name": "TRADE / TARIFFS",
-      "title": "China warns of \"chaos\" if Trump signs chip exports bill",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5",
-      "source": "Axios",
-      "source_tier": 1,
-      "published": "2026-12-25T21:52:36+00:00",
-      "importance": 67.7,
-      "categories": [
-        "contract_partnership"
-      ],
-      "age_hours": 1.23,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "5ab0669711a18aff",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "TSLA Jan 2027 245.000 call (TSLA270122C00245000) interactive stock chart",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ba1ZxNGdtUnc5ZklSVm9tTzdwWFdVcWRYMWh4cnVEOWhaWWdqSHJ1b3hfNG94RU5NcG1vZlBFS0hZaWNJZ2g0UW82UWRKSUxBeUV3Ymd4dkJrc2NfU24zbGhhT1dEdGhMMHdVa2ln?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T21:45:01+00:00",
-      "importance": 50.2,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 5.46,
-      "detected_at": "2026-12-26T03:12:20+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "2ddfa516badecc2d",
-      "symbol": "RTX",
-      "name": "RTX Corporation",
-      "title": "RTX Jan 2029 105.000 call (RTX290119C00105000) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WMGMzRjhpZXItWUJ4d2lqWmo4TVctZ1Fhc3V3a3RDUWJCRGpzdWQzUGo5X2tGUk8wRnMteTlkRkJ0RXkxLXhKeURycHg1TzNINmVEdXhEVjhTYmswSG1UU2dETDc?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T21:39:10+00:00",
-      "importance": 50.1,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 5.55,
-      "detected_at": "2026-12-26T03:12:20+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "738a2de53ef440e6",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "TSLA Dec 2026 350.000 call (TSLA261228C00350000) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jTURyMFdNZHMtN2FOT0JSNlR1U3pGTTF0QjZxM0FIbG9YS001TDNRRDFLVWs0R2dTUy11YWhBdmpqNGRxaVJ3RDJTWnp1bGFYdFRMZVFGdHhHOVhncU1kOW1JZVNIUQ?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T21:38:00+00:00",
-      "importance": 50.1,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 5.57,
-      "detected_at": "2026-12-26T03:12:20+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "eb864138e03876bf",
-      "symbol": "XOM",
-      "name": "Exxon Mobil",
-      "title": "XOM Jan 2027 170.000 put (XOM270129P00170000) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXS0hJMkNndGtJSnBEdEhJRGJKNF9DaUJXWXhiVXRWWm1fN0IyR1dNbzF1Nmt4bnBjOVJ4a3NrQzAtbk5MdTZjYlJyOF9JRlFLelRoeFNsUkllb3BhTTdZb05kMDc?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T21:37:06+00:00",
-      "importance": 50.1,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 5.59,
-      "detected_at": "2026-12-26T03:12:20+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "5630d68fecbbe7fa",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "title": "AMD Dec 2026 300.000 put (AMD261230P00300000) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HTDBQQlpNWk90T3cySTR5Zk1TaUxfM2djUk9qWVlHd0k0ZWdzNXFiNGFqN2dJZFp3NHkxV01EMlA5SnNfcFhwYmNqa0hUTWVXY0wzY0l1WENQZ2Q3a2xPSHhYU2E?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T21:36:45+00:00",
-      "importance": 50.1,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 5.59,
-      "detected_at": "2026-12-26T03:12:20+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "b1305500d139318e",
-      "symbol": "AI / DATA CENTERS",
-      "name": "AI / DATA CENTERS",
-      "title": "Dynamite Blockchain Completes C$7 Million Acquisition Of 10% Stake In SUBT3RRA AI Data Centers",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGtHdGJ4c0FHY0hUdE9lU25kV0d6QVNCcU9sMElsbjdabUpXcGM3M1dBVmZTOTlwbGtTejFIb1FaUnZKYVUxV3MzTEVuWWRPWU9RVUd0azdDMm1aSEJnQU5aTHlEdGdRbHZhTnJuWnJ1UXMyX3F3ZTBqZ1hTQ3RGd1daWkJWTVFrVkRtY2FVbWVRak5HVl9WWDJXU0RMb3IwNHdONnVrN0poUzhGcUduVTJR?oc=5",
-      "source": "Pulse 2.0",
-      "source_tier": 3,
-      "published": "2026-12-25T21:31:09+00:00",
-      "importance": 86.0,
-      "categories": [
-        "m_and_a",
-        "data_centers_ai",
-        "ownership"
-      ],
-      "age_hours": 5.69,
-      "detected_at": "2026-12-26T03:12:20+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "654ec4d96c00ff24",
-      "symbol": "COIN",
-      "name": "Coinbase Global",
-      "title": "Coinbase CEO Brian Armstrong Reveals How Elon Musk, Peter Thiel and Paul Graham Find Startup Ideas",
-      "url": "https://finance.yahoo.com/small-business/articles/coinbase-ceo-brian-armstrong-reveals-213005693.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-25T21:30:05+00:00",
-      "importance": 55.6,
-      "categories": [
-        "management"
-      ],
-      "age_hours": 1.6,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "7b4618a938c03be7",
-      "symbol": "ASML",
-      "name": "ASML Holding",
-      "title": "ASML Apr 2027 2640.000 put (ASML270416P02640000) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOZ3hSNzNjT1VVQjBzNHNrVnRjM0VrTEs0MWZVdDhzTGFPeFVtcVBHYUVjbEhpVEJlNzVzZTJjLTc3ZWx5eUd2Z2dzaFpVR3JFVjA5M0RBeVJfamRWcEZnRlFRTGc2dw?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T21:08:40+00:00",
-      "importance": 53.2,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.96,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "de7796fb3ae2f145",
-      "symbol": "LLY",
-      "name": "Eli Lilly",
-      "title": "What Eli Lilly (LLY) Bulls Got Right",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkoyZDJuTjRMOGhkNWw0enVnVXFNb2VualE0M0oyZV9GTjhaUG5takxtQVdmTlRzcnJoTVhZNmIycW1BVHhCV21mak9HaHN4NWRGUF9HSUEyQlBEMURtZk1wWGR6SWM1NDMyX0RtSkQ5TXpZeERfUmdQTklIREx5SDM4X01NRWpWcy0zYW4xbWRFdw?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-25T21:07:46+00:00",
-      "importance": 53.2,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.98,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "dcca9b9c34cb6c30",
-      "symbol": "MCD",
-      "name": "McDonald's",
-      "title": "McDonald’s (MCD) Stock Could Be 29% Overvalued Despite Upgrade Pushback",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdDFPanMyVms2YzVwRE5kTV90dVFUTVdLd1lzT3JuTG0wOUw4SS1LV29QaFlVbW5ENW4tbWFGNXF5YWpTV0szdUo3eDZCLWlWd3FidVVhUk5pTFJ2b1ZIN3JrS1BQTlptekthOF81azF3MjZWaFVsQ0cyZEtNSWw5SEFVeTN4Vm5OOHJDTkktdXBMVUYzYzlF?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-25T21:07:14+00:00",
-      "importance": 70.2,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 1.98,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "1abe0e55ec5542b6",
-      "symbol": "NOW",
-      "name": "ServiceNow",
-      "title": "NOW Class Notice: ServiceNow Investors are Notified of the",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOU1JVQ2EwQUpQbUhvSl9NN0t3a2VmWVBZU0ZCTlVJcXlWemxSZWNydnlrVzR2YlMtOXlwMjM0RUg0WnppdXBLWWM4eFFPZ1dWLTFOXzB4ekx2ZzU0SG5YZDVMZV9OWnVKWU9fU2pfemlyVTJ5c0xVZEZqUEZicVRocXo2NURzLW1DNXJUd005OEdlcWdYZk4weGVXMTA0ZlBNMUF3QTRlRDVhOWoxRUZja1hjMzVzU0VkcnhaZ0h1UEZZZlJIN2E0VURSQV9IcGJoU3FKTGFyeS0tM1VUd3lUczU5NFVqY1AwQjBEd0toajJNY1pmaWNfaW5nQnZtZzRydWotZFI2dUtHNDZzRGJ6cVd0RVlXV1hxOUg0UWNjTVE2ZGc1a1hkYnRyeEhiQ042TUJqNE5IQ0xQQ2V0TDM3Z2dEaWdMUzhsLVBFbm9iRG5yTmlwY090TktNbw?oc=5",
-      "source": "GlobeNewswire",
-      "source_tier": 1,
-      "published": "2026-12-25T21:07:00+00:00",
-      "importance": 63.8,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.99,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "6b097433d8955a8a",
-      "symbol": "OKLO",
-      "name": "Oklo",
-      "title": "OKLO Breaks Above $20.26 Resistance",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdzJqQUJRdGExeDBiWkZ6OHRhNFp1WjRPODk5MnhRZnREVTRFSWpWMEtjcVNJcHJrUEFsN3VaN3hUYzhMc0JKcnpZWFYwaWg1WFZvUWFwb1hoWnpob2hBSG0zMUhkWXpLb2o1djNETl9TSVZzNW5UbU1hWVFleURTaDNCaVR6bUM5c29heHp0SUxGMVZFc216a3dEaUVvMEVzbFRUcUlLS21BNE4tazN0elBxd2xpMGZmcWNTN09kMnJDQQ?oc=5",
-      "source": "Stock Traders Daily",
-      "source_tier": 2,
-      "published": "2026-12-25T20:40:03+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.23,
-      "detected_at": "2026-12-25T20:53:33+00:00"
-    },
-    {
-      "key": "2d50a283fc33264a",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "DELL Aug 2027 155.000 call (DELL270820C00155000) interactive stock chart",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VMnJoNHI2S1YwdllkbVEyYUpGOS1tRkdDX3BmSUxjMWVpU0d6ZnduRzNRNGk5T1Zqa0puQmdFbWFoY09MTGYzR0doN2I4cVZUdFVlbzNaZGdWQ200eWZlQjN6TUdoSE10bWNSOVFR?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T20:21:41+00:00",
-      "importance": 52.5,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.74,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "e7149565966ac689",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "A 2x Bet Against CoreWeave Lost 95% Even Though the Stock Fell",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenFVRy01ZENDd2FhRDYtR3VXTF9BWlU3SkxCbGFNR2Q2LUVfZEVkQmRSR0VQeElDdmIwSXlZd3ZObUZqdkExQlVFZFRJOXhoNGt5UGtJMXFUOTdETWhNVEY2NG02UXNrUUhWVUxHdE5YcXJiR21xQXNYc2cyV1dQdk15YnZwaG94VjdVdzhmQ25fMVk?oc=5",
-      "source": "Startup Fortune",
-      "source_tier": 2,
-      "published": "2026-12-25T20:15:37+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.63,
-      "detected_at": "2026-12-25T20:53:33+00:00"
-    },
-    {
-      "key": "6cae3c2de870bd02",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "TSLA Dec 2026 440.000 call (TSLA261228C00440000) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QaUhqd2dfemJZdEpMM2trZjVIcXhuTkNTYUphdmJWSll1U05yRTB2eEJNVW14SUVFX3ZlbGJyVWQ3bmZmUHJYNHdPNk9IbHgxdXNhM2JNaGpocGpnaWtNMVZqcDZFQQ?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T20:14:29+00:00",
-      "importance": 52.4,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.86,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "8d049ebf23fa5614",
-      "symbol": "TRADE / TARIFFS",
-      "name": "TRADE / TARIFFS",
-      "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZXQ1NnbUd3NHBOOWJ2cl9DeGprbDMtdTQwYXF4OG9QTjZhc3BkS1BVbjVON2R3UTVpSkZqNnVnemJXV29XYlMyU3B3cHhmZjJCY2xKWURxU3Vsalk2eTlycEd2cUhwM1AtSVhObDd1QnZ6RTZXWkxTYXJnUXgwOExpSFhrdw?oc=5",
-      "source": "WSJ",
-      "source_tier": 1,
-      "published": "2026-12-25T20:02:00+00:00",
-      "importance": 85.9,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 3.07,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "fa3e70c70e6983b7",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
-      "source": "Investor's Business Daily",
-      "source_tier": 2,
-      "published": "2026-12-25T19:49:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.08,
-      "detected_at": "2026-12-25T20:53:33+00:00"
-    },
-    {
-      "key": "1b07169093d259ac",
-      "symbol": "WPM",
-      "name": "Wheaton Precious Metals",
-      "title": "WPM Jan 2029 200.000 call (WPM290119C00200000) interactive stock chart",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtM0NPUTJITV80UlQtU0l4MHVGX2pjZTREbVpXTUxCN05RSDBOMG1xRTlSZWxJQkYtWmk0ZFY4NFR2ZzBfdERBemR2eVRBX1ptOHdjTUlwWEkyX2c4S29pZEFOT0RVaml2Yi16QQ?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T19:44:00+00:00",
-      "importance": 51.9,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 3.37,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "65c87ec8e8dc1140",
-      "symbol": "DELL",
-      "name": "Dell Technologies",
-      "title": "DELL261231P00287500 interactive stock chart | DELL Dec 2026 287.500 put stock",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3WWo0R2RMQWpqV25BWFBzWTFoSjdZcU81QVdXei1nTkhDcExmeHJYSGxQQS1FWDkxdktpdDJ4Um9nZGVfUm1RUnQwcGFZRmhaWW5qblpsYmdvMWFOTEFiWHc0Tks?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T19:40:59+00:00",
-      "importance": 51.9,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 3.42,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "354d41f22c60a01b",
-      "symbol": "BRK-B",
-      "name": "Berkshire Hathaway",
-      "title": "Berkshire’s 10 Biggest Stocks: 6 Up in 2026, Net +$20.3B",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX1Fka2VnZ0VkZHNwQ0ZGOFNsTHl3c0hheWhCMDlycDVCdkVGbUJrNW5UZTF4cEFHcURSNzNjOUd0RkYxdldPaUh3Y29wTzlEQVVYTUtkbm1sVHFaSGc0SW9PTGNiZzFkdzFPTUxoS21Nd1R3LWdkN3ZCOTZ6aFNkMmxYNkJ3VFlSbERwdGN2MA?oc=5",
-      "source": "FourWeekMBA",
-      "source_tier": 2,
-      "published": "2026-12-25T19:40:17+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.22,
-      "detected_at": "2026-12-25T20:53:33+00:00"
-    },
-    {
-      "key": "83d79acafb6edc5a",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "MSFT Jan 2027 450.000 call (MSFT270129C00450000) interactive stock chart",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOak85Z3JwVVQweWlMbEtObURZSEF3eTR5V0xXZG5ERFI0WmFoa3N0VFZ3NDQzejRtc0NBMU96ekhkUGRkN1ZldThBbUUyQ3JNWXNBRWpDQ2dJdmJHb21aTEZ2YVVRem14aHM2Y3lB?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T19:31:26+00:00",
-      "importance": 51.8,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 3.58,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "fa127d5c0c8a7ccc",
-      "symbol": "CVX",
-      "name": "Chevron",
-      "title": "CVX Jan 2027 170.000 put (CVX270129P00170000) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tQVpjVFlxRUk2RHQtcl9WRzNLcV9NY01fX2RSeC16WnJER01makRRckZSSXNhUFhtc0pWNWxGeEs3SmNPdlAyZmJWTlF1OHhHUThsYm5fSXcxYmVpUGppUDFZbjU?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T19:31:06+00:00",
-      "importance": 51.8,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 3.59,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "3f2455820981402d",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "NVDA Dec 2026 65.000 put (NVDA261228P00065000) interactive stock chart",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKSFZzZ2FjYktjaUZJbXZVbnJlVDM2eWY2Vl9ocmotVnJRendfVXJkUjJYdUdsSlg5TDRBS0k3a1hJQ1Vpa2txY1NQTWowdEtKUmhXRFE3dlktNlhCODlSWDEzMUlYSXlLRUVIQWxn?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T19:29:59+00:00",
-      "importance": 51.7,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 3.6,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "9e32788064f510f9",
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices",
-      "title": "AMD Stock $481: Chip-Bill Week Erases a Third of the Rally",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzBvclVJMVV1bngyZEk0VHJVaFZfX3A4Y1hwNUZRMVhkYkw0VmxzNzktSnR2QjhHYm5qMV8xRGRuSHdCaDgzLW4yVGxObUhFbU1Xd05wZ3FjUE9uUHFZQVVLR2RCZmlQNmEwQjktMkNGNmdOVEtidmhwLXg3emhMWWkxTFlHd3puenlfa3NleEpHUUIxeFpHV2ZQZHhEMlBWSE1B?oc=5",
-      "source": "FinanceFeeds",
-      "source_tier": 2,
-      "published": "2026-12-25T19:28:24+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.42,
-      "detected_at": "2026-12-25T20:53:33+00:00"
-    },
-    {
-      "key": "83634f531e4c94a0",
-      "symbol": "ASML",
-      "name": "ASML Holding",
-      "title": "ASML Jan 2027 1300.000 put (ASML270129P01300000) interactive stock chart",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBOU40ZnFOb0JUYUh5SURQUUczSVJDSjZUNmZiNE1ST2pwaF9UUEx4SXc4NTlWbkowWU5DOGFEamtKeVJWTEpTUS1tSlp1TzBXbFU3UFEwdkUzbVlJaGlsXzFtdG9Jd3BvVE9NVzNR?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T19:25:20+00:00",
-      "importance": 51.7,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 3.68,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "08bab038a2cafb1d",
-      "symbol": "AMAT",
-      "name": "Applied Materials",
-      "title": "AMAT Jan 2027 230.000 put (AMAT270122P00230000) stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXUkpCQ2FYUHRXd3JaemNzc0pkd1phWDZGTFN4ZEJ6dm9UeUhBOGs5RmZDZkw3dWF4U2RyZm9EUkhpcE5CeW1MU1Jidk5zYks2WWIwTEJUZExfaFY5Q2JvRmFQV1ZqUQ?oc=5",
-      "source": "Yahoo Finance UK",
-      "source_tier": 2,
-      "published": "2026-12-25T19:21:16+00:00",
-      "importance": 51.6,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 3.75,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "4d0f840de60b076c",
-      "symbol": "GEV",
-      "name": "GE Vernova",
-      "title": "1 Bold Prediction for GE Vernova in 2027",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWExabWZDSHN0S3BQNjM4Q1g2MW5tcHBTa19hSzJPc1locWREQmVwZ09pVzRXdWxPeUxWdzdXRVBqR3FGOXl5TXFhLTBHUmsyVnV5T3RxdnRaRG1pMUExZE5YTk15N0lrQjBXbDMycFlKU2UzOXA4cG1JZnQ1QjVhQW9qNHlsSDd2dVJoN1JSMmRNdTFJNUNUSw?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-25T19:20:02+00:00",
-      "importance": 66.0,
-      "categories": [
-        "supply_chain_producers"
-      ],
-      "age_hours": 3.77,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "dc038db3475f0d34",
-      "symbol": "BA",
-      "name": "Boeing",
-      "title": "UPS to buy 20 Boeing aircraft to boost global air operations",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzlwLUhfQklIT3RDRjMyNXNzZXBfTlJyT0xhZ1Z4ZmlkeDEtbWIxY1ZoVHdOaEJId0xqamNRVngwODRaME5ZMVpibW00SlNqYkIxbl8xYXZMTWt6OXp4RVFqU2pVOTZoXzFmcDZhUFBYdTF4MGRfX09LSktxdXFNdzV6TmFtYnJzek9Zb0FwM1A3OF9xbUE?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-25T19:15:02+00:00",
-      "importance": 68.0,
-      "categories": [
-        "m_and_a"
-      ],
-      "age_hours": 3.85,
-      "detected_at": "2026-12-25T23:06:16+00:00",
-      "significance": "HIGH"
     }
   ]
 }
