@@ -1,8 +1,144 @@
 {
-  "updated_at": "2026-12-26T21:00:14+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-26T22:19:13+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "56cc8f56d7a6b44d",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ0pYUFZyR3ZEenExZ1cwbWt3Zk4yeHZpTklObEFxa053Zy1IODN0cXRlLTg0dEl5Y3U3enBzRVkxTWxKM0hmR2xvOXJGcFNaZFEycFpnRFg5cEtCM3hjNjQ3MGIycVFRdFcwOXQtWjdDY2lueGphQ2kyd3BnaHBiYlJBdGRGbGtWcjBmVVlsY1dKSW5jcXVYUTA4VklaRDhw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T21:30:14+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.82,
+      "detected_at": "2026-12-26T22:19:13+00:00"
+    },
+    {
+      "key": "44e2d4e86b235f18",
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan",
+      "title": "Why Morgan Stanley and Wells Fargo Disagree on Freeport-McMoRan (FCX)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMkw4UVFDTFVzb0VCbVNsWHkxU1JkOFRNREVXd0tFUE5kN0RfaDVlMHBEUlZad3Nid09IMUVYa1FBdG9lcTJ6S19adlVsTDNWRXRZbTBIRDV0UGliczY3Z09BLVpLblJNcWJmSTJLSEZQb2VZZUwtdl9zbG9GUGRUOTNuVlBXMGl0a0xLVGRMdGc3UFk5Y3Y3bkp1RQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-26T21:30:13+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.82,
+      "detected_at": "2026-12-26T22:19:13+00:00"
+    },
+    {
+      "key": "01d1511e81c322b9",
+      "symbol": "COST",
+      "name": "Costco Wholesale",
+      "title": "4 Costco Deals to Look for After Christmas—Including Candles, Dinnerware, and Gift Sets",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdldMN1ozanloWmMwR1FQQTNtcUlWVV9VeEViR3pxd2pIckRIQ0dDVlE5cGczSmpBd1JmNnFVUkQ3RU9mcXA2Y3B6YTlfRGVyc1hVemNtcEpUaVNWRWRPR3NNa3NKUnB0clpXakFIaW9ULWE3VVFoemQ1WWgxZGpoMzAxUF9WbmRsLVFlRW9xNm00Y3FySE1kQTVNdjdDSWlTa0lyb18yOXJTX2Y0Mk1oRlJn?oc=5",
+      "source": "SSBCrack",
+      "source_tier": 2,
+      "published": "2026-12-26T21:30:11+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.82,
+      "detected_at": "2026-12-26T22:19:13+00:00"
+    },
+    {
+      "key": "09977b88e12e1753",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRnpXZDdleXdTZnhlb1EzY0pIdWZGTkxtWjV6a3VmRDNGRm1DaEludHA3X1VzUkxFeHdDU2pINHdTeDlSX0ZPVnM1b055SGtWdEg5UVI2S1hxZmppY1JpV0h6eXBSS3pkZE5IMkVOLVpNNFVBUDk1cDlzakxmeHp4ekRacXpjWGJmaGd1TFNZUk5wdWNCVzNQYXJmYk96VDJhNWxSQzlsd1pmZk9kd0NKcXNld1cxX1R0aE9ubDBUbm1NdHZxcmtfRw?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2026-12-26T21:16:16+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.05,
+      "detected_at": "2026-12-26T22:19:13+00:00"
+    },
+    {
+      "key": "7c9c80dab9ac0cb9",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "XRP Chart Set Against Apple's History Draws $1,002 Long-Term Target",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTFJ6U1U2WjV3Z2NPbjJWa1I4ZVlSQTk4TW4wNkhTM2JucnNqengwYkhOVm4ybk5PUllwbGk3YndGOUV1RkowMzE4bE5yN3RyNE1yRFdrNkFLZlBFZ3FBLWlYVE82RjRMLWZBQVhIU1g0RUF4Znc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T21:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.24,
+      "detected_at": "2026-12-26T22:19:13+00:00"
+    },
+    {
+      "key": "228c415fb29f913e",
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "title": "BlackRock (BLK) CEO Fink Sold $37.7M, About a Year’s Pay",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tWEdja2liU0g3b3I0ZFVuUTZNQUYxd2JBSDVBVFpnMlZXamlnaDBJUTc5bkZOLXI0bk9RT1ZRQ2p5YnlaZXM2VV9Fdl8yMUl2UkRXb1VtbTJtRGNvNkR2STUyTS1XajREckRHNjkxRlo3ZFpsbk1wdHl6dTE?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-26T20:57:37+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.36,
+      "detected_at": "2026-12-26T22:19:13+00:00"
+    },
+    {
+      "key": "ce972d8194c07404",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Palantir's Karp Warns AI Wealth Is a Ticking Time Bomb for the U.S.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WajBTWnV3OW04a0hud1Q1MVRjdkgzUHdJVVVlNWVuYjktalBXSm5ZY1dMR1NNeVhNb3Q0Z1dDWTdfSUJPNWdzQTdQdVBLN3lfQ1pONjJZa3BweTIwWjVvSzlMN21FdlVPUW5IWVVmYUpXVEY0QUE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T20:35:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.74,
+      "detected_at": "2026-12-26T22:19:13+00:00"
+    },
+    {
+      "key": "27c8c9f8b417d576",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Renaissance Cut Its Meta (META) Stake to Just 1,577 Shares",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hS1JoeWJHOVNYNFRNQjhvZzJudC1rZTZyZnE5ZjFVVUYxdDdhM0R6NFdNcjNhYnk0TUFuYzFEbFJlRjVaZmY3MFlKRVNJNVF2VGhxajIyelpqeGRTT1hlOGxEZF9WZ192Sm1ZcGhn?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-26T20:31:36+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.79,
+      "detected_at": "2026-12-26T22:19:13+00:00"
+    },
     {
       "key": "cd87f1a2c3013e5f",
       "symbol": "ABBV",
