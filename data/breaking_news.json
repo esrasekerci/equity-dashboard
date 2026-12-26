@@ -1,8 +1,161 @@
 {
-  "updated_at": "2026-12-26T03:12:20+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-26T06:47:26+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "235d3bbbd7968ef9",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "(TSLA) Strategic Market Analysis (TSLA:CA)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2M5TXF4MmVYVTdFZzMwNGF2NFcyVk9XTlRUbEtMVkJ3TE00TUZXcDFyaEpFaFUtT1ZpY0g0MjFHQjNCcFk4UGp5dmM5Q1R4ZnBRVDVaNnVhSkV0cmh6UlNjSllEZnU5LXFfWUVqREpmNzFxWnQ5Yk9yNG4wZ0Nrb3UzZlZHNGc2NFNERDBsdWt0QQ?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-26T06:43:10+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.07,
+      "detected_at": "2026-12-26T06:47:26+00:00"
+    },
+    {
+      "key": "c722c1e95dfd0d14",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "SpaceX Stock Eyes $250 as Tesla Merger Talk Returns, TSLA Targets $500 on Analysts Upgrades",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXo4OEF4V2NFUThrb0NQZnYxNEZUdVBvLXBoVTAtbmhNTnplVWxxOTA3M29tUjdkWFNsTHJXa2dNTnA1d0xVZnNDSEN0c3dBcDVOQ2NOcml5TnRKcmRmQkoyaDlIdm5CZllRb21Jb1F1eU1oTkg5U1FzVjR1Z3dfWmpQMnU5VmlXUHpiYVdMYkVNNF9XV1NGZWYzZERCVEN5bVF3aFVjUEZMOG8ya2dKbVVLVktsZlhqYXl4UnpEZzNtTzFvU2Mwbks0UQ?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 1,
+      "published": "2026-12-26T05:58:47+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 0.81,
+      "detected_at": "2026-12-26T06:47:26+00:00"
+    },
+    {
+      "key": "ea6de6f072cd9af2",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Reid Hoffman Says Microsoft and OpenAI Rivalry Helps Innovation",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEZtNENRX3ZpcF9ROW4zQ195ZWhPM1R6dXVPcUVLX3Q3NWVJZzRuSU9UdHk4TnZqdkdVRDVIemhBN2VqOGNKa3JyZzUyWVRIS1kxTGpna3o2WnAwNmktdmZsOWdaa3BnZ1dIZGFLWHRrVzgyNVIwMUJxVWotd1N2c1FsSWMzUTlDVXRIOVB6MHE?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-26T05:47:05+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.01,
+      "detected_at": "2026-12-26T06:47:26+00:00"
+    },
+    {
+      "key": "2a62898c097e0f72",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcW42Z21SZERJYlFpOFpMUHcwT3ZyNmNvbDQxNjRJZ0VaRkhQVGJFaTRBSGhjZzB3Q08ySFpTS3hGOVpTUm9pZTJqXzVsLWhMV3JKaU50MVBkVlk0NzFNUnhtQ2h4aVh6TFVaMmp3UXkzd1llaDdBYVhiQ19wYWgzbDRDbG9WSFFfc0NYek9qOWFJblFMWUVmOFV3?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T05:44:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.06,
+      "detected_at": "2026-12-26T06:47:26+00:00"
+    },
+    {
+      "key": "ae11f46a25481d15",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "What does Nvidia's profit margin actually mean for NASDAQ:NVDA by chanceuponatrade",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVZlLW16Z3BSOF9qeXVVTmNHRzV3ckNvTmttcHRPc1lIZ2ZBampncFIwNk1yZ2JXSk5fUTluaTJCVEtSV0plTTEzbEtGcXg5R2F6MXNXWFd5ZXFkYkRSSFhnc2Y5cEJHYTh2UUxGb2UtdklTWnVtd3NRSmdkWk1CYnpISW8tOUt0WjJkVHR2Y3BPVUhNaEVzaDdXbw?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-26T05:30:25+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.28,
+      "detected_at": "2026-12-26T06:47:26+00:00"
+    },
+    {
+      "key": "5df08a0757685414",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdjI4Qno0OEFTY3JEclZlZWtlSFEwZTBCY0hzdERPZ0dxRHl5RnZQWHFmM043V2dNV3VyVllPREpJYm1BcmF0YU1QcDRmbS1QTlhWS2lmNTdIY1k4YnUtdW42QjhpeDA0bnFRMnQ4b1l0ckZfaHc1UlFQT05pTE9uYlFxdzcwY1B2U1FDNExrd3VLSGVQb0tz?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T05:24:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.39,
+      "detected_at": "2026-12-26T06:47:26+00:00"
+    },
+    {
+      "key": "342a4e666f4585e2",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (NASDAQ: TSLA) Prices Cybercab At $29,990 As Private Ownership Expands Robotaxi Network",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlVYV3RWQ2JXQ1k0NTNOemZEWjduN05tc0VLWHc5a19jeThES2k2MjJVWmd0ZXdMYjVKOFozQUVwNE5ySGlUZ1Znb195RkJRS0JrVkdkRnV0bldTVnRqNXlMbzFhZG9xUlFwcl9FU3Z4cE5EUmVYSEU3Tm1ZRTJLZ3kzUEdJbWhza2xDTHVSVjdzd0szdkF0UGxyamJCUjVzbkJ3SHRrQlJxT0dUeEh1MXF2dklvaGJpZi1UNkFIZmJsMmo4T2xiVzJiOXJjTVZuU2VF?oc=5",
+      "source": "Foreign Policy Journal",
+      "source_tier": 2,
+      "published": "2026-12-26T05:22:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.42,
+      "detected_at": "2026-12-26T06:47:26+00:00"
+    },
+    {
+      "key": "d181e5f59a27c22f",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon Stock Is Rewriting Digital Advertising Around The Buy Button",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObC1aLWFSbEt4X28wQktsSkJaYlF0VGxlWG1mTko5SVo1WjBETFBBN002MHNDLS1PMVVHd2VIVFE4ZzdYaW0wMld6ckdfWFRpVlo4SjB3RS1yd1hHdmZheWpiZkh1NjNNcFBwSzUxaENBS1pkR2k5MF9FbHBkVnJuZFFJcEhhVTVVQ1pjZHZNaFF2TndrV090NUg2R001YVN6ZjF0ZklpRHJDUVREcDgw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T05:10:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.62,
+      "detected_at": "2026-12-26T06:47:26+00:00"
+    },
+    {
+      "key": "581e4d98fb9562ad",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS1otVXJBYjFOZEtLM3VvQm1acE1zYXJSOW14cmxSTkpvSk9KTk1DcS0tSXZ6VWtiUmZkZGNOVG54dERHZnByVTd4RVlmQmxDT2llRWR6RlVLYW84NFZ4dUJOblhPc21rWkJKam1RQW5pcF9FMGlPWmtudEd1Y2FQMTBublpvRGNEc25MUzl5ZXhCZHY3N01rVjVwa0R5ZW9XdWI1UHB2ZHZ4Q3BBSmszVENiVmloRlhLSllqOGtoczFWcUl5a1drbUF0cXJiN0Y1STRHYmxCUExoRlpNVjQzS2xn?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-26T04:50:35+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.95,
+      "detected_at": "2026-12-26T06:47:26+00:00"
+    },
     {
       "key": "ea06406c45a64ead",
       "symbol": "MU",
