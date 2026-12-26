@@ -1,8 +1,127 @@
 {
-  "updated_at": "2026-12-25T23:06:16+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-26T00:46:39+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "7043abbc9864d4c7",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Certain Class B Common Stock of Meta Platforms, Inc. are subject to a Lock-Up Agreement Ending on 26-DEC-2026.",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSjQxcEJpMHJVSGV6b2xhaDVnVF9YT2NRRDl4bFlzdE5tRlJHR2VUZEFONzRpemYtb0ZJclRRbFRkME5wTjhBSmNkSE8wdWF5bUV4aHJpcUlWclBSUnhRNDlvZVJCZmRvNllWaFlaSVU0R1N0dzh5dW55UUV0endOYzR5eUhweFJaTWJFdkM1ZUVtR0xzZ05JVFNLNFVmTnFmOFlidGVBVmxVOGtVd1R6STdiQkVNUi1qUjN3UUEwSlBxMXRIdm5CUk5hdnFLb1g3RGktREpIdjJaVndBOTFXN3VxMTlqUQ?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-26T00:21:26+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.42,
+      "detected_at": "2026-12-26T00:46:39+00:00"
+    },
+    {
+      "key": "0b7a02b237c19030",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple shoppers face a surprising deadline after Christmas",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVFjUEZkMDNyMzBKMVVQNW8wUnlwRUx4Z09naTd6SWh6V0dOakN5dGwyTnV6bGJOVklYbm9oQnpZWjFvYV9uTFQ0WHdXVi1NRGY5QU1kQW1RUnNxWldQZ0tmYnp0b0FyVFZFZUt0TVlzeWVJcE42Zzh2S1dFSjJKVkxONGMzY0RRTkxHOHBVMl9DaXJKSzZfd2d3?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-25T23:37:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.16,
+      "detected_at": "2026-12-26T00:46:39+00:00"
+    },
+    {
+      "key": "d1a8eb04ffa1f8d3",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "NFLX,META,GOOGL,NVDA,AAPL,AVGO,SNDK,MU,ORCL,TSM,MSFT,SPCX,IBM,INTC,NOW,AMD,BRK-B,AMZN,MRVL,PLTR | Stock Prices | Quote Comparison - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWTdEQ2ZLLXRrOVljVTFPOXc2a0djVU9BZEhMckNBNVNRTGNPdHlKdDNZUGtVT3l5cWo4MHhwOWpfNHRQV0FNSENzN2NTdVdJUWM4UjNJZWsteXpUSlhhbmtsVHQxbDBkbnh0RTV2TmQta2NOVWQyd1FuNjRFZnNhVkhSM3drM1hmY0w2OWtXam1EdDJfNl9KeGxzdm1MUmxxS29LNmQ4eVdjZEhXQmdHUk9XWFltcjBTb2pIQXRfeGRibEoyZEExWGZ6Tmw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-25T23:36:08+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.18,
+      "detected_at": "2026-12-26T00:46:39+00:00"
+    },
+    {
+      "key": "6b461118dff5d9e6",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "GOOGL,ANET,PFE,TSLA,SBUX,VRT,MDT,MO,TJX,CEG,BSX,AMT,ORCL,LOW,XOM,CAT,ADBE,GEV,MAR,MRVL,BA,AMAT,CVS,C,AVGO,CVX,INTU,MRK,PLD,UNH,DHR,COST,WFC,BX,RTX,LRCX,SPGI,DUK,COF,BKNG,GD,GE,GOOG,NVDA,KO,BAC,COP,",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQdnZONGxkekk1RHBWaFdsRmx0M1g0Nmk0N0h0SmR6eGVpR1RNczdKeURja0twcklMQ0E3aWNYdXM5eDhTN1ZvTHRodll3WGFiTFBuWGRsTkhZZFlpaVBoMzl3aHMwb19KUnVCZkZENHlMMWNCa2xJcm1wY1lmLVRNOUZDOVdqVG9hcEsyUndSRzlvRzl1Znk1Vkt4bHdTNEd1RUx4S2lUaFVyVi1hQ2xfV1g0bVNqSjlLNjFULU9WYkNRVVNzUC1iNEpFMUdnYm4tT2NyY3VxYVNRemQ2bVlfMGtmY2I2X3BlWWF2eEFtUWNiR3EtVTBRUktYaUVmLUxia1RuWGhIN1dDTkQtVnR6ZGlFZ2VUREVjaWF2aFREb3QyMm9uWlA5M21MNms4N1lQTTNadUpzZkNOUnRvUFo1dnFmNFI4ZGNqRHlub1VTVVU0XzNOeW9Ucm50TmNlWDB0dmZuZ283d0F3ak11ZWc3X3BXUG9DQ284UlptN1hOc0pCTngxQW44M3lBUHVCbUxVQTRGMk9GZU5DZw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-25T23:36:08+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.18,
+      "detected_at": "2026-12-26T00:46:39+00:00"
+    },
+    {
+      "key": "b2b01fbf3ab6ec4c",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "SpaceX Eyes $250 as Tesla Merger Talk Returns, TSLA Targets $500 on Analysts Upgrades",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOVVmci1zei1YcU5ncTl6amx5TmFyb0dFZnhOQkVCUmJvd3QzSlgyLUwwY0IyRnh4NGhIeno5MGJ6eml2SnZBQnpsUkV5REZTYl9ZUlRoWEx3QTBoZF9mVGZaWndxVHdYN2hsOTFzSjh6NmZrOTJFd2R4YmtVU3VVcmx0OXNPaFhZQ3Ewd3lyWFRybFFEdXAxWTl1aTVpa041X1Ryb28zVnkxallsT2dFSFN5dnJzS0hKRm4yUHZMeU9ZNG8?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 1,
+      "published": "2026-12-25T23:23:02+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "m_and_a"
+      ],
+      "age_hours": 1.39,
+      "detected_at": "2026-12-26T00:46:39+00:00"
+    },
+    {
+      "key": "557c58c5d0debb4f",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRGNiZ2QzNTVDeU55NlBiOFFpc2UwbjJGQjBaVGJhUUIxRTFLcWZfZzNnVXhSYUk3SGNNWExENjFKaEFMdDZfSzRpMWp6YnRRb1NXdk54WERHWm1pSkdVX3hJQi1tTExMUUJ2RmZhQWJDQjluXzZyQ0xBeXhTSG4xWmtWMkxKZzRBTS1ta2piYmVtYjQ4dGRkdlNFUHhzYkk5SGcyWFVRVHhaYTB4WDc2SE5JTGpXdlZaZDNjUWliaWxmWmp6V0pidUNFTTVianVKVGNpa2lCWUh4d0RLdXRjS1ByY25hbDFsUWwtTThab293ZTJnZVJ3Q1lqUzV2VnQzQ084QXBWWjlSR2xJU0E?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-25T23:22:33+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.4,
+      "detected_at": "2026-12-26T00:46:39+00:00"
+    },
+    {
+      "key": "e021ba981995e182",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3lRQ0U4SFlrRWUzOU5KaGlDUG8tUHRiYkRuakRWNlhmLXd6eXhWNHh3emtUVl95QlhyT214ZFlybG5Jd2dPdXB1Z1JvQkx0Wm8zZDhYenlWZWhWQlJQdGR3T2Z0RzZ4UVVjcEhsWjhyNk9aV1pEMXVBSUp3WldZeUlreFd1Vm4zOU5zYlJ2S0dadjBqUy1iNmpQeGJYMWpo?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-25T23:09:04+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.63,
+      "detected_at": "2026-12-26T00:46:39+00:00"
+    },
     {
       "key": "e93bc2893c6015ed",
       "symbol": "AI / DATA CENTERS",
