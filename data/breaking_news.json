@@ -1,8 +1,110 @@
 {
-  "updated_at": "2026-12-26T16:55:15+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-26T18:29:08+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "a5a96462e6a8ad74",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "Gold loses ground to long-term US Treasuries as GLD to TLT ratio falls 26.3%",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR083dGNGaENvU0xEd2Ezby1NY1c4RU51NFluQWNlWU1KaEFyZ2lfeVJ3NTBfWHNDNE90QjBwZnVnZ3lra3V1YmxVVHk4Q1EyaTZjZFdjbmpYOFFPR190dnNFQnQ0cnNpS2VhcjFfLU1pWkxHTVpzcElwS2tQWGxkQnE5MFRMemllUHdrRXRscTk2aGxnUWp4Mlh0Z1ptcEdsSnZMQldwRVo5dkY3THc1XzVEZGkyRlZPRG55S01RdkVXUQ?oc=5",
+      "source": "Business Upturn",
+      "source_tier": 2,
+      "published": "2026-12-26T18:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.4,
+      "detected_at": "2026-12-26T18:29:08+00:00"
+    },
+    {
+      "key": "e0d240df7ad9002c",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Buffett's Berkshire Holds Both Apple and Alphabet. One Is 22 Times Earnings, the Other 36.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTUZzWXRTYUNhYXczNUN3S1RPdEFUR3MySlFKVkhHNXdCeUd4UEQtMngtWEhjT0FPb2wzQXA0QjVkQ3ZLWXNjczhFdFdNdW43NlFqMk9rOEg3a0NlbEQzZXBhajNWMUd6R2hkN1RmX3k4cTJJVFE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 1,
+      "published": "2026-12-26T17:35:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.9,
+      "detected_at": "2026-12-26T18:29:08+00:00"
+    },
+    {
+      "key": "2afbdb9b73d9aa0b",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVRuajZRWmJBRXJVYTFObGdnSF9EemR4bnlYVXZzb2xqeFNTV2J3Smx4dnY2NXgwTzNieW1CQ1ZYVmVheUVVR3ZRSHJBLWVPenVsT1c3TXowMzRqNEpYbnF4TmxjN0hVT0s5RE1zb0JDWFhQWDhMTndTb1dhTzBFeXhDU2YwU2YzYVkxWU9DcGZrdlBmc09RTHN3RzJHbFR0aFFQZ2FEZlN6ZmhMUEZKSDNFdC0yUzFNWUlCbkNSNS1jRkl5eEtiMzFqYnlLdGp0bVkwMVBxWTRQZ2VDdFFvcQ?oc=5",
+      "source": "Foreign Policy Journal",
+      "source_tier": 2,
+      "published": "2026-12-26T17:27:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.04,
+      "detected_at": "2026-12-26T18:29:08+00:00"
+    },
+    {
+      "key": "46d299ebb6d7fd5b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGxVbHkyM3laYWZ0RkpwVW1FUjNBQ25GcURSdDZGOEk0aWhjc0dSTWZRSl9CU2I3TEV1NGpvMmZfRlZwTXFrR1k2Y3VwVmpITkoyY2FmdTVXdm45Qmp1N0ItbF85NTZXVV9DRFJGT2p0R2tVcWRFaEd3Mm5QeVRFTG9HeGE3NVpOUmZ4VjlKSkloNVFOcVJQX25IVHRtUzhnbktnd1RWOFNmcldMWXc?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-26T17:21:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.14,
+      "detected_at": "2026-12-26T18:29:08+00:00"
+    },
+    {
+      "key": "4c8f08e513db5baa",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2tsWU9nLVJXMVA3RFFaelRWZV9ZT285MHgtTUFiR0labWpoSllFd2p2UHNwZmg2TnI1OEplWWZVZXdSX0s2clBSRE80ald3V2F1UGhFZmd2dXU2b1g2WnVBekRkSnFDNmlKd0pDYnI3alhtQ3RpWW5KME5WSjh2S05QRXlDQl9yR1VrSE5wX2I2ODZLR0ZyMnJR?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T17:20:02+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.15,
+      "detected_at": "2026-12-26T18:29:08+00:00"
+    },
+    {
+      "key": "f1fba8b765444566",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "JPMorgan Cut Its Tesla (TSLA) Stake by 8.9M Shares, or 21%",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRVTJPTDZUSkh1cm5rQk1CZ29ZczlmZnFtRjhnVGI0bUNHVVJTYmQ5NUx0SDllc3h1eEtZWDVTd2dNczRrRGY5ZjExQTVKSGNzeFRwUWZhRjVyQXFnQkZQU01jMVRMRUdyNzEw?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-26T16:55:13+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.57,
+      "detected_at": "2026-12-26T18:29:08+00:00"
+    },
     {
       "key": "8ac494d74fdc075c",
       "symbol": "COST",
@@ -19,6 +121,40 @@
       "age_hours": 0.37,
       "detected_at": "2026-12-26T16:55:15+00:00",
       "significance": "HIGH"
+    },
+    {
+      "key": "299ee37369378563",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Jeff Bezos-backed truck gives Tesla a $24,950 problem",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTkZUbHRiMS1pVzlXenpjR1hDMVN2U0dSV3VqbElMeEJta3ByN05DVHU4dXh2aWE2cy1rVUdzbFZuRGpMWmJaQ1hBNlE4UTl3VHpOWFJnWE1MeV8tNUpYd1VSNWVEcjNhSVRPSUs0dnBrV19lWWQ1RGtEc1hjS25SaEU0c3BmblhxbjdKTmFWYVAxQQ?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-26T16:33:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.94,
+      "detected_at": "2026-12-26T18:29:08+00:00"
+    },
+    {
+      "key": "687c7fee45c23618",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet Could End 2026 in Red. Here’s What GOOGL Stock Investors Can Expect in 2027.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNDRpczNPVW1zTGV3QmxsZG9wMmwtOE11Z2NzMHhmTDRLdjk3SGlhb0FDUGtiZFExcUFFcVZraWJ3WWd4Uzdwam9nUVN4UTlKbDUwcmdHTDRWWXg1cEtaQ25sVEE5TVBvYUJMRlgwcjRzdXdPMmJ3SWlVeXphNXJOdFZiUVotU0dWRF85Z0JXYlRuWUNLTHBMbm9Nc2R3UGlDQ0wtQU5RODhlQVl5Y3NGUC0wSGwzTV9TU3FQZ3UxclU2cUhz?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2026-12-26T16:30:03+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.98,
+      "detected_at": "2026-12-26T18:29:08+00:00"
     },
     {
       "key": "36aa70fbf2790521",
