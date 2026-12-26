@@ -1,8 +1,195 @@
 {
-  "updated_at": "2026-12-26T10:47:19+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-26T13:48:28+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "ab8c6433943b3ca0",
+      "symbol": "CAT",
+      "name": "Caterpillar",
+      "title": "Caterpillar: I'm Downgrading, Though Gas Compression Has My Attention (NYSE:CAT)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEQyZ0wyY1VzdFQ0bTRLemg4WjRzM2EyTl83Zng4VnYwbFB2Q0g1Rk1CUWFjN3VQUE5YVUstbUlORmdCbXdsd1ZRWDlvbW1tdjZIRkZjYV96dkxsb19heS1ZSnhNSTV1SGx6enp1RF92Qjc3OUhLN1RPbmRzWXFCelhkeTV6VldJQmZISllYTW8yVEhlREdWVlJTdDF5bXFDUHV4WVg4ck1wZ2dJb3N5VnRLYktEUkVBbGVLUnR2WG9QSUNX?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-26T13:36:59+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.19,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "f9955c8f78e9d9b3",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon said to be eyeing Meta, OpenAI for AI shopping assistants",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODJSMkl3RUtNeTZQQ251VnZ5V1JNWG1WSWJHd2FtdU5MMWhrMElVMDEtZHRfLUhnTEpDZEJUU0VxTnkwVEZNVllyRmxWM0pOSjVtMElma3ctcDJDVWxFNEZwYkVhMWlFWVBWME1temx5LXpSaUlsRDNycWR0NUNDZnNkTXI1bGkwZjVHQlpGbw?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-26T13:33:32+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.25,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "8229b79dfe5e5517",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "5 things you probably didn’t know about Nvidia CEO Jensen Huang",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUVxTkFSZmREZDlzQ2lqc0lvUVVucTVRb2pqVjlhaUhNYkZGQ3YtWTQwLWNUeTJuZzZja2UtM2dVbE52MGNsMHl3YWhlbVFVWEFreVNpaW43SkZuM0lpdGxMbnc5WGxKdFp6ZDhDeHliVlBBNkQzcnpDUk4yYnhOMUdoaWhSck0?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-26T13:29:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.32,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "5ed048c5c4316128",
+      "symbol": "APP",
+      "name": "AppLovin",
+      "title": "Adtech Consolidation: AppLovin's $1.5 Billion Bid for Criteo",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTVRcFFVZkg0TnNlb3IzQ1lHYnJwVWtaMTk4b3hFOGpLbktieGRRaDg2eWozb3pMTGF3SG1zNDBiLTZ3Q0x0OGgwTFNtR2FxemkyRjdRYlZiQnBYcnpaYU1yZ3ZicWFhMGpKa1dTa1l3bjVjQ1VZUlJ4cXVOT29UQ2JjX3ljRTNnOGRVd01id0o2dUU?oc=5",
+      "source": "MarkHub24",
+      "source_tier": 2,
+      "published": "2026-12-26T13:14:47+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.56,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "e92f864718b20b04",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "OpenAI And Google Squeeze SoundHound AI (NASDAQ: SOUN) As Cash Burn Accelerates And Stock Sits 89% Below Its Peak",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNG5FdDZLcGFsYW5hU1lnQjN1WnQ5eGhxTjc4d2tHSFJUaXJ2Q20wZDJPdTc4VHVlWDVxanNiWG5nRlhvZE04OU8wSnY0QTFBMjlod0NLWl90a1lsZzVIOWVwM1JjM1p5dlU5akxodnlSX3ZjNmxjdlZYVjdndy14TXhyVjFETFg4T3ZYSV9fOGgzU2ctWnh2amo1RHhRcnlWNjMxbVd0VnRSZ1VnNGZXSkF6TUREVktOVmdpN3VyQThFLXpENHI1dHBUSkJVdlFPdTVjWW8xUUluckRmYTU2WjcwM3VlRDRUMkZScTZuRQ?oc=5",
+      "source": "Foreign Policy Journal",
+      "source_tier": 2,
+      "published": "2026-12-26T12:30:32+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.3,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "20ba7dbcc3b107e6",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly Stock (LLY) Is Up 25.6% in 2026; Profit, 51%",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVXZyVWl2bHg0Wmp3VUN6bXZrRHhZMmpxbzJmMG9LRTZ3QmJRNklOZExwdUxLdjNUcVNpaE5tZkh5SXM1VGxYa0RwMG90VnlpaGc5WWFnRk5DX3BrOEVJcVFkN1ZOMUVZX3h1azh5REdFd0VjZGMxZ19TS2V3dnA4QlpwdFlzLVdLbUE?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-26T12:21:56+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.44,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "e43ff1f2f234e179",
+      "symbol": "ASML",
+      "name": "ASML Holding",
+      "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters (NASDAQ:ASML)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjNlTHBSc3pnb0ljNWNmMTN0akhnbUtmQVhPcnhqdG9lVjlLYjJHdHlBeUNsN25sVEVDYzZlRHBUSDFseENLUXB3b3Rsa3V6RlhQbXRoUDdDbUR6T3NERmE3S0Vqdm5JZFU4OGNrU3ZPNnBoNUNET2NXRkxZT1MwRzlNZGN0V3RpS19qcVd4T2RZdzhLYWFBYkVXREZSbV83UENxaFlDdw?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-26T12:11:19+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.62,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "aa6543cf2ea3135c",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker.",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUWhMTkJteGhWdGtVQS1tSDFKQ2tVYi1BRVZ4clE5blpsdmZsOFJEX1M1anpBMXllY2JNTGV6dWtONkRyNkU4RGdQX3NkVDhsa3FVbnJCNGpFelg3VXpIaXdKNkU3cndCVGNUMUZMcWQ1ZFJMMGlFWnRrUFc4Y2xMbFFhVkZUUmhDdDc3b2d6Ymd1YXo0N2FESWtSOWlFMnhrWVVNeUw4VXhTTUlPX2xmZUdTY1VwR0RUZ1ZKWDQ4VGlyalFKaDNna0hJTmE5QWMxYS1xdjZOb2tiSDBZczk5MU5xbjdwaVh2aERaRjZQSTRrZFU4STBJaU5CQnQxV2tsenlOX29R?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-26T12:07:50+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.68,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "a7c777b7fc137fdc",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla's $29,990 Cybercab Is Here, but the Bet Over Musk's Big Promise Isn't Settled Yet",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OS3RjbzNuOWhWcVprMUFtcUZBWUNtcmdrSi13UmR0VmN3empJb0lFdGVRdGJKM2RpYXQ0bUJ0dURxUmU1Rk54YVdiaEF6SXVubDRPUlJreklBWUdwRVFuakNJZFlzekViVmc3RjI5WUlvVXNUMlE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T12:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.72,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "668e673fa3112d8e",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon: Accelerating AWS Growth, Custom Silicon, Improving Retail Margins, And An Attractive Valuation",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMTBwWXBvRVNydUFBQ1hnQ0J2RklGSEItYlBOdFJSRDRaUmpWUUNjYnduT19FaUp3bWh6R3VNMDhHQ0p5S2RSalhJclhxNHdDc2VWMjlwbFp3M1NoRmNaOGJrQmVyZU5kSDFhb0I1N0hQSUM1YTFXMkpnZkxuMXcxbGxYcWo2V0QzUVNoRC1BYm5lcW4zemRhSWR4YmVUaF9pU05PZzRSd3RvR2tWWGxQbnFOaFR0c2w0YTU3QTFmTlYwdW83R0xhanY3M1pQS0hJMzNDbHB3?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-26T11:54:37+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
+    {
+      "key": "5e174aa85c55ee0a",
+      "symbol": "VRT",
+      "name": "Vertiv Holdings",
+      "title": "Vertiv Holdings Co Is 16% of a $3.2 Billion Fund’s Stock Portfolio. It’s Fallen 23% Since Sept. 30",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmdlS05vRmwxVlA2U01JZ05VdDU0Zm9nQXpXcEtFd2FualptUHlOSWZ1bEtrb243WlltRlJ3TEg5cHNKdVNXWXNVRnF5cTh4ak4xRUUyN0pnalFKNFJLcF91NVFyZ1pUVnZ5SVdjTF9xRDM0R0hLYUhlRkFPOVRuZ1YxTWs3QVM5dHdtV0JuM3ViQQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-26T11:50:27+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.97,
+      "detected_at": "2026-12-26T13:48:28+00:00"
+    },
     {
       "key": "c36359e42a6c2b0d",
       "symbol": "LLY",
