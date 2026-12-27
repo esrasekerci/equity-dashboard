@@ -1,8 +1,76 @@
 {
-  "updated_at": "2026-12-27T00:58:09+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-27T01:41:55+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "e244e5b80ff0f600",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "ROSEN, A HIGHLY RECOGNIZED LAW FIRM, Encourages Alphabet",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxON1luM19NWHBKeTIwdEhhWk1sSTJCNHFabFZHVk04cFBPUW84bjI0amxHN2twZWhhdXh4MGJUTFdtMnhTWmpWLUlHcWtkcmE5cGpOR0ROdlJvcVF0QWNZVWRwLXNlMzJVNVotOVI5ZS01eGJfY2tiSWdTTFJZMURpRXpRRnh1QmNlRGpkVC1NRVhpVC1vcHlSdmp0R2NPaGw1Z055MVA0c0E5eEVUZ3h4bG5BN0ZHaFB4VUxLTHNfeGpXdVdfVzFXTEdQeFBLQVU3MUlBeXJhdHVfMzB2SkUyNTVQSFYySGYwTUVOUkFUeUtkRjVkWGFsRUFwQXVWeEtZS2ZqdUYxLUJ6UmtOTTZMSVFhdE80Q1l1NV94WDNSbjlITU1ZeWpUWnUxd1dESDZkUTJhdA?oc=5",
+      "source": "GlobeNewswire",
+      "source_tier": 2,
+      "published": "2026-12-27T01:34:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.13,
+      "detected_at": "2026-12-27T01:41:55+00:00"
+    },
+    {
+      "key": "0cbbba70114bdd70",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPM Stock Gains 0.81%; Japan Payments Reach Expands",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYTNpNWN5dTMtZzY5anRzYVFScjZKallMSElVajh1ZlRydkxRMnVXRnFjQnAyOWkwZGlNNUczaFRMcWktcHR3bzJsRlZkVTRIZVRjanhXNkZDb3g5NTVfT05GQmdiVlRCRkdmZVNwQ0l2RV8xWVBLa0dHeWZUTkpxMWRScWhRbGdDVkZncm1MemNFejhVUy0ybnBoVDZSLTRPYmdzemZNYlV5bnZNZHpKYw?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-27T01:21:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.35,
+      "detected_at": "2026-12-27T01:41:55+00:00"
+    },
+    {
+      "key": "e841e7ab44e0b766",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple Stock Leads Magnificent Seven With 30.5% Gain",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YS2dWQjl1dlBEQ3Rvdmd4TGtkNFZubTdYTTh1bGYyS2g1ekNscW1CUHkyX0RpbmdjVUZZQUFnZkVGRHBfbVl0OE9jNjNsd3pyREZQYTB0TGNyTEItOEtLV1E4cV9YU3J6MWNBekFpQmtKbUpkd3VIQ2xhUDZYdW8?oc=5",
+      "source": "shattered.io",
+      "source_tier": 2,
+      "published": "2026-12-27T01:18:33+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.39,
+      "detected_at": "2026-12-27T01:41:55+00:00"
+    },
+    {
+      "key": "3c33d96a7c1e4782",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPMorgan Tops Five Stocks Below 15 Times Earnings",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUpfTWdRdVdaUXozMnotSlVCRnFycW05Rmp6dm53dDlIRU4yTGtfdkZ6MDBqcUJjOTF5Z1lITGN2SWI1MWJVUmg0Ul95R2E1UkJLTGJza1dnQzdEbGFPWEVVVzEybExIaVpCZkdaSndIcVd4bkV2QUtuVWJOVTRlWXdFajdISlprY0FaUXdxX25teXJjQ3RF?oc=5",
+      "source": "JournalArta",
+      "source_tier": 1,
+      "published": "2026-12-27T01:07:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.58,
+      "detected_at": "2026-12-27T01:41:55+00:00"
+    },
     {
       "key": "af97850a374ec5dc",
       "symbol": "GOLD / SILVER / METALS",
@@ -37,6 +105,23 @@
       "age_hours": 0.7,
       "detected_at": "2026-12-27T00:58:09+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "c296ede8e6da8980",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdjBVMXJtbmEyQUg0ZlMxTVAweHZCZnM5M1ZTdWphUUhEM2xlUFB0alFRdUZ0MkdHbkc5STFiOUFYS0pFVjBmZGdVNkxrbjB3VDhHMG5FNGhZdXNDeGxrQlNJSDVERmkwdjZNSmx6bF9sWkhnT3JOWnBsUllKQmQ5a3FqZXEtU2N0bU9jek9ZTFp4Mm9iVkp0X0k0N1ZOb2RVaFlocEo5V096aXdVUHZia1FIS2dHTUpncVhDYThZWVRiLTJ3VG40by0zX2ZhSlRpZnN3Q1pTTjNzeVFaanZjaEg5a2pTRnRXQ0pZNW84c0tBWGRrd0RvTE5DUi1BMDhFSDNPWVluVDBaYlQwcTZXbjVn?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-27T00:08:01+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.57,
+      "detected_at": "2026-12-27T01:41:55+00:00"
     },
     {
       "key": "31eac080e38d1d2f",
