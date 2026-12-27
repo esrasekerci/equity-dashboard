@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T07:48:57+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-27T10:53:37+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
     {
       "key": "81a6a281bf975f44",
@@ -1040,127 +1040,6 @@
       ],
       "age_hours": 1.36,
       "detected_at": "2026-12-26T22:19:13+00:00"
-    },
-    {
-      "key": "2b60d16af7942a4a",
-      "symbol": "GOLD / SILVER / METALS",
-      "name": "GOLD / SILVER / METALS",
-      "title": "Gold Rate Today Worldwide: Gold Prices in India, Dubai, USA, UK and China – How the World Gold Market Works",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmVrNURvOWQ5XzVIWjZKdnU1ZjdsSEs1YS1SOG5ZMEZTQzFNMW51QkpKdGY5eE56eUZiVkZEVHphdkJ6NGZGcTJac2xfME1MbkRtT1hmZkd2ek04TFdnQ0dESm5NaHVsVE9TcG1zVDlkanZCdUFxSTNXMDZ3YTBlcG5jODVLN25LdDY0?oc=5",
-      "source": "theopenpress.in",
-      "source_tier": 3,
-      "published": "2026-12-26T20:46:00+00:00",
-      "importance": 65.2,
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 4.2,
-      "detected_at": "2026-12-27T00:58:09+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "ce972d8194c07404",
-      "symbol": "PLTR",
-      "name": "Palantir Technologies",
-      "title": "Palantir's Karp Warns AI Wealth Is a Ticking Time Bomb for the U.S.",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WajBTWnV3OW04a0hud1Q1MVRjdkgzUHdJVVVlNWVuYjktalBXSm5ZY1dMR1NNeVhNb3Q0Z1dDWTdfSUJPNWdzQTdQdVBLN3lfQ1pONjJZa3BweTIwWjVvSzlMN21FdlVPUW5IWVVmYUpXVEY0QUE?oc=5",
-      "source": "BigGo Finance",
-      "source_tier": 2,
-      "published": "2026-12-26T20:35:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.74,
-      "detected_at": "2026-12-26T22:19:13+00:00"
-    },
-    {
-      "key": "27c8c9f8b417d576",
-      "symbol": "META",
-      "name": "Meta Platforms",
-      "title": "Renaissance Cut Its Meta (META) Stake to Just 1,577 Shares",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hS1JoeWJHOVNYNFRNQjhvZzJudC1rZTZyZnE5ZjFVVUYxdDdhM0R6NFdNcjNhYnk0TUFuYzFEbFJlRjVaZmY3MFlKRVNJNVF2VGhxajIyelpqeGRTT1hlOGxEZF9WZ192Sm1ZcGhn?oc=5",
-      "source": "FourWeekMBA",
-      "source_tier": 2,
-      "published": "2026-12-26T20:31:36+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.79,
-      "detected_at": "2026-12-26T22:19:13+00:00"
-    },
-    {
-      "key": "50dad2598bb070c6",
-      "symbol": "GS",
-      "name": "Goldman Sachs",
-      "title": "Top Reasons Goldman Sachs, UBS, and Deutsche Bank Are Bullish on S&P 500 in 2027",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzZnaXd1eHZrcU1Qc2RIb0QzRW9KUzR1V2ZqX0tidHEyck50SkFpUnZiQ0NtellUeldKX1lTZlZSUmNqNTZDX1ZBNThBN3MzeS1YM2M0WmxTR3l3YXZLcGVRMUEyT1hBRFZoSm04YlRKZDR4S3pNN3h4aXBPdHBTbFhQSU5tRDRZTFh1bXhMS0VmNG0tX2FNMmFLNzNmdkp3MnRjczFZWG9FU01lR3cweFBib3pWdV9RRmhCVVotdDZZcU9OYnFIcWJjay1BTDg?oc=5",
-      "source": "Benzinga",
-      "source_tier": 3,
-      "published": "2026-12-26T20:30:05+00:00",
-      "importance": 69.4,
-      "categories": [
-        "analyst",
-        "market_move"
-      ],
-      "age_hours": 4.47,
-      "detected_at": "2026-12-27T00:58:09+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "b43ddfe7ef5e7f94",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Broadcom Earnings Date 2027: No Date Yet; Was March 4, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tYkZwVGxOYzdKVnFtbjFxWVIzdUZtQ0J5ejZ0ZFNpZGZIc2gxaXpLdlctd19QOE1ERjRmUWdnb1ZsU3paTWtsVGw5aEEyeVRlY1dnQ1lZenpaNGc?oc=5",
-      "source": "FourWeekMBA",
-      "source_tier": 3,
-      "published": "2026-12-26T20:21:39+00:00",
-      "importance": 69.2,
-      "categories": [
-        "earnings_guidance"
-      ],
-      "age_hours": 4.61,
-      "detected_at": "2026-12-27T00:58:09+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "cd87f1a2c3013e5f",
-      "symbol": "ABBV",
-      "name": "AbbVie",
-      "title": "Here’s How Many AbbVie Shares You’d Need to Own to Collect $10,000 in Yearly Dividends",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjllWUgzTjM3MWdPQzhnSmV2d2lZV1lEWW1uX29HVVZGRzA4NXdmYmEtNHNPUXI1ZTJrWlpadEFvcnlqdHJuUVB0OHdzZmJQUWxmMFJrRHBqQWRDMTIzSUswWnhRYjdKampna3lLRTNRS29ySjBaeGVpdjRhRTdMa2ZmcURMTW9IRWNVTHJKRVhmNVU?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-26T20:20:02+00:00",
-      "importance": 63.1,
-      "categories": [
-        "capital_markets"
-      ],
-      "age_hours": 0.67,
-      "detected_at": "2026-12-26T21:00:14+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "c0030dad32f4b4fc",
-      "symbol": "AI / DATA CENTERS",
-      "name": "AI / DATA CENTERS",
-      "title": "Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUpQUktBcFR4UnVaV25iRnBVaTJnRHVaSm1UVEhVTzl6dDFSa2hiTDlvWE1vcnJWd3FNZGZlODZxMzhjd0JxT3Q3bXBYaXVLT2UxM3ZmYzZkeWQydmRiTlpHc2JiWTlpSFozUlJwa0tSR2Q1WWo2X0pCY1VvN3ByN0pBWkZnc2JjSldjamFuZXJjLTYtcktObEs2cmVUOW1sbVE?oc=5",
-      "source": "The Daily Caller",
-      "source_tier": 3,
-      "published": "2026-12-26T20:00:00+00:00",
-      "importance": 78.7,
-      "categories": [
-        "data_centers_ai",
-        "capex_expansion"
-      ],
-      "age_hours": 4.97,
-      "detected_at": "2026-12-27T00:58:09+00:00",
-      "significance": "CRITICAL"
     }
   ]
 }
