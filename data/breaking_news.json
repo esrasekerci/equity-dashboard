@@ -1,8 +1,229 @@
 {
-  "updated_at": "2026-12-27T10:53:37+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-27T14:52:34+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "c797b2537ba4267c",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Investigators Reveal Details of Coinbase Theft: Attackers Used Automated Scripts to Repeatedly Withdraw 99% of Account Balances",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTGpQcmNZd1hhQmxWcHBjXzZiNTRYY3BlTXhiRjBZQ21GaFVGcWN1OXJkREVGOWtjcFhqMFA0Zi1TTm9lSmRPMXpqeFVfb0Jick9Nd1U3WGZQZHdEdFRkZURoSGpNSVlEMDhaQklyM3AtdWxuV3pIaVF2bEp4ZlJjcFd4V1hGNWhsbkJBMGZmSkdqNW5PRW9QQmg3aV9IWWJobWNEOGFMN1Bvd0NqUjdtbFlyNDBsOVZoUmlxVEhjaUpMbFJxZmJvVDEzbzU1RE5LN0hINGRkaGROZTN2WVRnMjR3M0RoTWxLdkoydDJIZjQ1VDROY3Q3MUk5OWpFcllzRjlMeGx3aVhHNFVQTVNReA?oc=5",
+      "source": "WEEX",
+      "source_tier": 2,
+      "published": "2026-12-27T14:39:13+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.22,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "001674b04732e488",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckpIMlhXekxhdzNqSXMyV0Q0TW13eTNBYlRjVm93dnVmcWhXNXMyeU9ZZnBBU3BXYjFJNzM5ZjBJaDBWQlpiY1NUTmR0dnlfWUNIYUxMVDRlUzNvMWIxaGZhTlVPWmFwdHl5M0VlTWgyZGlQTGtkX19zM3FuX1N5SVpFVVRYZTFadVBqTG5RSC1IWWhXdTZkSFk1S2luWVNiUHFCaHZGYlo1RHFDOFoyRWtn?oc=5",
+      "source": "Trefis",
+      "source_tier": 2,
+      "published": "2026-12-27T14:34:29+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.3,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "1d5b9b0da96abf13",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3lRWmNWcFhWc3V5RTE4WUt2V0N4LXc5YUx2emZoYThBQVgzRk5RMVlCVTJ6YWVPUjNEZXVpd1hleGRTNk1IWDhNTldPOHRObXFaZGFrNE9HdldDbnFrdnpVTFM0WWFEMF83MThnOFpJUUhnS0xCVllyQWo4TUNySHpTTHBvcm5kczB3cmNsbGFEOTZ1SXFlUVMtbU00MEtUV2RnNGN6bGEwOE5IbmszTQ?oc=5",
+      "source": "Trefis",
+      "source_tier": 2,
+      "published": "2026-12-27T14:34:23+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.3,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "08e94b14492e3f16",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Or Anthropic? Own Both, But Not Equally",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlZ3NURQTnJEV0FLa2EyMWdZSklKc2h1bkYwX2dIWkFpNm1zMFlVWVhYOWhTUVBqWFR6MDRkWmI3N3pGa0t4ZGplc3B6X3pGS05hby1ScGNCQlVMcmFDUHV1S3NoXzBnUDhJODZvX1lCeW8xM1k0VHJUc1FvM0xfaVg2UFUyZkJXV3RoX3lnT0pvdzR2aGdFZU1ndnBPVC11Zk5kTEw4eHY?oc=5",
+      "source": "Trefis",
+      "source_tier": 2,
+      "published": "2026-12-27T14:34:18+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.3,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "6049327b518dfc91",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) Record Year: 4,300 Cars Short on One Forecast",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93MEtsMVZrY2NYclYxRkYzM0ZFRFpJcFhNeTMzMHA5SzhLdktLcUJhWldTMDJvNDduR2w4ZVBvc0FUOVRjaGQ0TFprd0lRSWdaeTM0U1lPNFhFY2VOcERPQ200VlFFUHJZVHV4TG5tZURELXZjV1ViLQ?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-27T14:29:04+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.39,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "fe71566cae901e91",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon Stock Has Been In a Trading Range - How to Play AMZN Here",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdTlZTnR2bzJsN0JCQm0zUXZDaEJLSmxWb3NlWVVBWkc3SWxDTHlKVl94NjdFYmtBNml0SDhHYUk1emoxczRIRjA2S1RHVmZlNERRVW5JbWJYM3UwV0RNUHQxVXI0bUZNcnpnMDRYTDNyZk9VWkY5Um9EWlMxVm84N2dNZElVcV9qX08tek80WmVKUlh6SWZnOXI0MTlHb0hDYm5zRGlHSWp4UQ?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2026-12-27T14:00:03+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.88,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "fa5e126cf5ac4df9",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (NASDAQ: MSFT) Bosch Cockpit AI Deal Sharpens Valuation Debate As Stock Trades 11% Above Estimated Fair Value",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUUlJR1hESW9iQzdBd1plVXp2NnhBUVRua1hpU2VYOEtyYjRRMklDRWhkenVxd2hIUE5iQ1B4NTZHSGZVNkI0b3hpYmtaTnNUOGY5YnJDeHAtNWZZeVV6bjJDd2k0YkZvVXFxdTBJTTRIQldma05wekQzLUpEYXZFbVVNVDRidlFCMVoyVHM3MmxkNTl4c3BsRE1fdnEwcGxwNDdxZHlJM0hIVmtOOHFaVTg0R2d1UTRwdC02TmtUbENLRW9fSzVXR1RiSlBCUlVYM1RoQ3dJUFFzN0V1Z3UwNDFaNDlyVUVzUzRwblhubWdsbFJreGtJ?oc=5",
+      "source": "Foreign Policy Journal",
+      "source_tier": 2,
+      "published": "2026-12-27T13:39:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.23,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "0916a44ca4e53335",
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "title": "Michael Burry Warns Netflix Could Make a “Big Dumb Deal.” Its Easy Subscriber Growth Is Over, He Says",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDBRMUhGVkRjY2NyT0pld016dmRlLV8yeENHLXVEbnRqZTVwLWFKUTlRMHZjejdlN1ZyRnB3cm9QM3dJY0ZlNDJoekUtVEJ5TFgydHBLSTRzd2wyYkplU2gxenNYVkVhWldKWmhVQ3dTTlU2ODZERmNnVWdIREVlemNyLVgxSEFNUFBpbVFCMTNxcGstNlR1dkc5d2tiR1k?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-27T13:25:37+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.45,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "45605f0099305160",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron (MU) Stock $760: 7x Earnings on the 2028 Memory Fear",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMUZxM2FmWkh0eGlQWTRiTXVIT0pud2l2VTBTQ2NrcVFuOG5KSmZGREVaRUt3NUZkQWJnSnVUbGlRY3ZGVEpfUW5mSnhTWTE1Wm5rd1Frc3VmYnJZYWMzdkJyanZfR2UzekMyTGNXd0NfUzlFc1hYeXNVNm10dV9pYkZHNklhTS1fdFVmVmttOHFfZ1VFV0p6Zk5QOVJfVEJ1?oc=5",
+      "source": "FinanceFeeds",
+      "source_tier": 1,
+      "published": "2026-12-27T13:25:23+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.45,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "c87f3bd220ff1756",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Is It a Good Idea to Buy Alphabet Stock Before 2027? Yes and No.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa0xrLUZULW5hRnhSVjE0NUgzZ0xoVFIwME4zbWdKRERhUzZBRUZLVV9lUlNIbnFqQm0yV2xjVzcxNWJtNGpyWF9ZbThxR29COFNqQmk3WGJDcEswYnh0dmJYWGswYUVRVmJMNHZIbmFXRDZ1M3Fpc2ZTZHQ4YUdlV21LYXY4dEJWc05lS3RFLXBLYXg3SjNURQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-27T13:22:01+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.51,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "f2ab34cd00243be6",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron (NASDAQ:MU) Stock in Focus as Chip Giant Takes 9.6% Wolfspeed Stake Amid US$25 Billion AI Expansion",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5va2pGbFZrWFo3UTdSakNrOVdCalpwc09YU3hDMFp1NTJXSDFqQ053WTdXbVRQSG9YZ3dsU2ZmNGxJTW9oSjJEdUNZZTRsOTVVTU5RU25fa1NldktkMzVjQjY3azUxX0xtcjZsRFdmZjIxYWJ1dW80STBB?oc=5",
+      "source": "Stocks Down Under",
+      "source_tier": 2,
+      "published": "2026-12-27T13:15:59+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.61,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "b3b08b2b924cad69",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple's Next Earnings Cycle Could Surprise Wall Street (AAPL)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc09GVF80Rm8xamVQUlZSaXJNS3RsUW5uVHpoWmthX2xpYjNLRWZZekVOU3VDRE5VU2FHNUZoZEtOb0std3JHeVE3MnJPRjU5QTI5cmViYUc0RVZlN1pyR2ktNFNVZGtUQmpraWViRi1iQVhEeEtpSEtMcGJmdVJ1M19lc1JxRmlUUE9HVFRabmVvSC1Rd01Qa0hR?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 1,
+      "published": "2026-12-27T12:59:12+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.89,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
+    {
+      "key": "a0aec11d215561e1",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon Stock Tests $274.71 a Fourth Time as AWS Targets 40% Growth",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOay1zYXVPc3VobVVlTllFdzRKVjBudFlQSm01MlhtWGtXYTg4aEFPWUFDUVE0ZGtsaWtjUVEwbzFxUkFjRGdBVXNmdXctTWJ5UktMYm9aakcwUXBhaW5UUlA0b3lFOThtcW9LbXlMd0huMUc3MWlPcmpTRXBzcDVobjZjbUpOdzZyTkZxTHJNWHhZQnhTYzFpWVgyTlY4Q3BmS0JVUWg1dXVFLWc?oc=5",
+      "source": "HK MoneyClub",
+      "source_tier": 2,
+      "published": "2026-12-27T12:56:21+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.94,
+      "detected_at": "2026-12-27T14:52:34+00:00"
+    },
     {
       "key": "81a6a281bf975f44",
       "symbol": "AVGO",
