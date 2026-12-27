@@ -1,8 +1,59 @@
 {
-  "updated_at": "2026-12-27T07:27:55+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-27T07:48:57+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "81a6a281bf975f44",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Michael Burry flags Netflix's slowing growth, favors Broadcom amid Nvidia woes (NFLX)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFEwMW9HdWs0RGFxY1JUVE5jVjROMjFDaXFMVmpQbWJZRlpRNzA5ZUFzWW55M0FtSGZnRDFJYzVJQkh2NmFKblVLLWhkYk85MklXLWtxRmk0d2toTVBxLWY2ZzJJMGo3b0FnYzBpc001LTFDOEt3dDVRY0RoRDFGQlI1YnJXaVZyNl8zWFhWSWg4c0VRbS1rQndYMWFDVU9Bd3hzdHFtbXAwcGstT25feFJETl8?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-27T07:43:56+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.08,
+      "detected_at": "2026-12-27T07:48:57+00:00"
+    },
+    {
+      "key": "b09f42767c756be4",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Stock Index: TSMC Gains 2.19% Over Past Month",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFdSYm9pWmJTTmNLOXVsczhWMXBsQjJvV25uM21aWEZ6NG5YXzd4TW9lX3lQMHpueEtGODI3T2EtRG1wazVtWmtIWWpOUHluQnhfaF91ZHFUZnZENTU3ZG56VEJBcm5zTmVqZlUwM3QxbTlPQkhHXy05eVhaX0pLMGtoUHRXV3NNbHFOblh5NGxQUlJiY3BrQTY0SXYyWU12b2FQa1hoZExFUQ?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-27T07:15:06+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 0.56,
+      "detected_at": "2026-12-27T07:48:57+00:00"
+    },
+    {
+      "key": "a9db848da2fd9e5a",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "TJX vs Tesla Net Income: 1.9x Claim, $1.442B Confirmed",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcURwbS1HR2ZobklFUFFDcFRSVUdhb3luYTdXaFFYVFhnalJfV2Z1QlhoTlBUX3FFWjQ1bUpOQ1Y3YngxVzVFeG8xLTd5TXZaMWM1SVBERzROdVphNENVR2VjRzloNjduTnhoRFBpTW9GZ245NnBraUxvT1RGR2tUTUtLWkdKYkZlbVE?oc=5",
+      "source": "shattered.io",
+      "source_tier": 2,
+      "published": "2026-12-27T07:03:44+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.75,
+      "detected_at": "2026-12-27T07:48:57+00:00"
+    },
     {
       "key": "e11d096db454e85b",
       "symbol": "NVDA",
@@ -38,6 +89,40 @@
       "significance": "HIGH"
     },
     {
+      "key": "660c773d357ccc8e",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia posts $107.6 billion in quarterly data center revenue, up 110%",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54UmtlMUdJS1lUb2QwcHdfaEhxaS1PVzQzS2NNbzE3T3dkeDg0eHRueHpweFhYNXFnV2J5NEdCS2U5UGtzS2NsSW5TMm41ZjN6R3dMMWkyb3VPempZMWNyTUFXOEV3R1dVNkR0cDEwYUR6aTVt?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-27T06:34:55+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.23,
+      "detected_at": "2026-12-27T07:48:57+00:00"
+    },
+    {
+      "key": "4221f26e610d0eab",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA Tokenized bStocks price today, NVDAB to USD live price, marketcap and chart",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tMzZyc21GM1hxRjRzcS1QN1FPY05DMFRCV0ZrV29nX2R3VXR6MFdxVlBFQWxsLVFoajltM0lUaDRBRU1OcWw1QzNmRmc4OEdMaWhZMjVkUFVYQ0JNUWNSSWhCekQ0cHZGQ1lucW55WQ?oc=5",
+      "source": "CoinMarketCap",
+      "source_tier": 2,
+      "published": "2026-12-27T06:31:46+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.29,
+      "detected_at": "2026-12-27T07:48:57+00:00"
+    },
+    {
       "key": "5647d9cf326b5fa7",
       "symbol": "MS",
       "name": "Morgan Stanley",
@@ -54,6 +139,23 @@
       "age_hours": 1.0,
       "detected_at": "2026-12-27T07:27:55+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "e2147bb3f9f8cf69",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "T.J. Maxx’s Owner (TJX) Earns 1.9x as Much as Tesla (TSLA)",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5US3MwWFBDTk5Qam1kTTlkNzFXTjNQeFYyVXRQZnNZamZXNHFsRFpoaU9ZZTFDeEVjUEtydHQ2UzRoaFNxUzFlT1FNaXRMMEw5VEZtNU80UFFRakdNXzRNMlltS09XSFFwaVlFR1pQdFU?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-27T06:24:20+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.41,
+      "detected_at": "2026-12-27T07:48:57+00:00"
     },
     {
       "key": "3bb51ed8dc4a30a2",
@@ -106,6 +208,23 @@
       "age_hours": 1.46,
       "detected_at": "2026-12-27T07:27:55+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "caefaea75fd29be1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Jensen Huang's Christmas Letter Promises to 'Win Back Trust' as NVIDIA Shares Plunge More Than 20% in Six Weeks",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Edk1LYVFmcV9hVTdibk15OWFPdi15WjkwbmhMeG1DbmVLWVVpZUtsREcyaTdvdk9Bc1UxczFocWFKeWNQTldYUHFMdmlWMkpQZFBBVnpkbzZWd211MDdNd19FRUFRaGMxRGQ1YzlrUU1pSGViU2c?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-27T05:55:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-12-27T07:48:57+00:00"
     },
     {
       "key": "e254a36b7a66803d",
