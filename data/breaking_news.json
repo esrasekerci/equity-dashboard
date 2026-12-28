@@ -1,8 +1,94 @@
 {
-  "updated_at": "2026-12-28T10:26:40+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-28T12:41:59+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "shock_AG_2026-12-28_pre-market_drop_t1",
+      "symbol": "AG",
+      "name": "First Majestic Silver",
+      "title": "First Majestic Silver (AG) drops -2.72% to $11.10 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AG",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T12:41:59+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T12:41:59+00:00"
+    },
+    {
+      "key": "shock_APLD_2026-12-28_pre-market_drop_t1",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) drops -4.00% to $11.29 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/APLD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T12:41:59+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T12:41:59+00:00"
+    },
+    {
+      "key": "shock_KLAC_2026-12-28_pre-market_drop_t1",
+      "symbol": "KLAC",
+      "name": "KLA Corporation",
+      "title": "KLA Corporation (KLAC) drops -2.71% to $134.84 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/KLAC",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T12:41:59+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T12:41:59+00:00"
+    },
+    {
+      "key": "shock_LRCX_2026-12-28_pre-market_drop_t1",
+      "symbol": "LRCX",
+      "name": "Lam Research",
+      "title": "Lam Research (LRCX) drops -2.89% to $173.88 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/LRCX",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T12:41:59+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T12:41:59+00:00"
+    },
+    {
+      "key": "8bd4106053bfdcc8",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "AI Data Center Trade Getting Too Hot to Handle, Pulse Survey Shows",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY0NKci1QMFhMUUlRMDMxVk94bGdiYXUyVjQ5bzNBSTl6dWtyZ1E1U3hKTTF2Ry05Q25tcmdkblBfU0l1eWdhVGRfY1dDbzFYTUxENzl1OUZzV1VvY0dkSmFZbjlvejRKNjUxSUlfckFPcUtsaXJTQWwyTl9mTWtRaXdHMVJjX3VHX2JzVVZ3X21KQTRQZlNQaFQxeHhFSElHNTBwdlpHWERaNzZQZXpIdTFqMnEyOVNxTmw0?oc=5",
+      "source": "Bloomberg.com",
+      "source_tier": 1,
+      "published": "2026-12-28T12:01:01+00:00",
+      "importance": 100.0,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 0.68,
+      "detected_at": "2026-12-28T12:41:59+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "shock_APLD_2026-12-28_pre-market_drop_t2",
       "symbol": "APLD",
@@ -128,74 +214,6 @@
       "name": "Intel",
       "title": "Intel (INTC) drops -2.96% to $55.38 (Pre-Market)",
       "url": "https://finance.yahoo.com/quote/INTC",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-28T10:26:40+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:26:40+00:00"
-    },
-    {
-      "key": "shock_MRVL_2026-12-28_pre-market_drop_t1",
-      "symbol": "MRVL",
-      "name": "Marvell Technology",
-      "title": "Marvell Technology (MRVL) drops -3.68% to $154.70 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/MRVL",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-28T10:26:40+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:26:40+00:00"
-    },
-    {
-      "key": "shock_MU_2026-12-28_pre-market_drop_t1",
-      "symbol": "MU",
-      "name": "Micron Technology",
-      "title": "Micron Technology (MU) drops -3.62% to $732.56 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/MU",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-28T10:26:40+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:26:40+00:00"
-    },
-    {
-      "key": "shock_NBIS_2026-12-28_pre-market_drop_t1",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group (NBIS) drops -4.80% to $90.60 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/NBIS",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-28T10:26:40+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:26:40+00:00"
-    },
-    {
-      "key": "shock_OKLO_2026-12-28_pre-market_drop_t1",
-      "symbol": "OKLO",
-      "name": "Oklo",
-      "title": "Oklo (OKLO) drops -3.62% to $19.97 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/OKLO",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
       "published": "2026-12-28T10:26:40+00:00",
@@ -1008,216 +1026,6 @@
         "general"
       ],
       "age_hours": 2.41,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "3ffd5017aa2b8686",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-      "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html",
-      "source": "Investing.com",
-      "source_tier": 2,
-      "published": "2026-12-27T23:00:09+00:00",
-      "importance": 69.7,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 2.43,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "f90f5830942385c5",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia China chip limits set to become law Jan. 2 without Trump",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUxCV1A1dlVzN3lPSlk0am9jdEZGQjNDMWx2NWNmb1JpbUVnNnBYTkdvQ09URVRydUpnRXpwNUNubXl1aURSQVl4dFYxSkZWT09Pc3NCNjI3OTNrdjRub3YzUmhJZmduRTEwWUVrcmx2THZyS0JUVGlyNDBGTHVPZA?oc=5",
-      "source": "www.techi.com",
-      "source_tier": 2,
-      "published": "2026-12-27T22:42:13+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.27,
-      "detected_at": "2026-12-27T22:58:39+00:00"
-    },
-    {
-      "key": "025ab6f2a9cb30f9",
-      "symbol": "INTC",
-      "name": "Intel",
-      "title": "INTC DEADLINE: ROSEN, TRUSTED INVESTOR COUNSEL, Encourages",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQUi1FTmZCd3NyVDZqTkk2WWYyWGUzcUlUeDBEX01lbGNQZ3Y4LWY5TFl6R2JlX2RQaDZxdEVFb2p1ZTlLdTIxNWRaTThZOXVRY3ZQNEcwd3dZSHduV1hLOXQ1ZEpreDNqcUtLVENac250Qmo2VDhkeklraE1WY1RBd2h6T2h6TUxSeEhzQmRiLWNCQXJtUXdaZkMwNjJGcEhsVFBoalZiVGRueUhtZm1YZFdKZ2ZtY19WV1hQQ0ktSU5zdGR1NmhfRHhWdHpCUkh5QnpVR1lkS0QzTTFvUHl1WHVkak5UdU5GTHBQLWlRN0ZCVjBnRjhodS1IdDJSNFBPNGRXbXNMaE95ZHpJaTgyaVh5cXRWRzNMMlNiYWxyQllXTkx3QVJUSnkyVjVnS2xCaVJBNUZfQThJUFZyYjA0RFFFaTdHcUxwTzM3WnFDcnlTbDRMRld0S1dtY3BjYkwzeXhWMFpKQ1VCWEQyMDBJ?oc=5",
-      "source": "GlobeNewswire",
-      "source_tier": 1,
-      "published": "2026-12-27T22:26:00+00:00",
-      "importance": 62.7,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.99,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "f953a78c6ec8e68b",
-      "symbol": "TRADE / TARIFFS",
-      "name": "TRADE / TARIFFS",
-      "title": "Trump says he won't sign chip export control bill, but will allow it to move forward",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNGdqNFQtUHdTc0FINnJDUkZmcGNyQnh6QU0za3RqYkNOVEViQjA0bS01S0Z2TFpyNnJLczhhUDR0REt0QWNFb0dWWDE0eURnMVktRnJzUmxiTjF5aXdxT1FuRHM2T3NQN3dlbHFzLUR1dG5SSUlVNGl0RklHWGo1YnNlX0ZGLUF1Wk9uZ1hiT1pvdw?oc=5",
-      "source": "CBS News",
-      "source_tier": 2,
-      "published": "2026-12-27T22:22:00+00:00",
-      "importance": 75.5,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 3.06,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "5c21e05a8e8655b7",
-      "symbol": "ENERGY / POWER",
-      "name": "ENERGY / POWER",
-      "title": "Trump says he will ban remittances to Somalia from U.S.-based migrants",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVE0tN2x6MTFDYmE3Qk4wQmlOMkJLNFJabFBfamRudFQzUnhwV3hQb0tvR0pSOHhJRzF2Mm5pZW1CeFExWE42RGlrbEtZX3ZPNlJWc1dydHBja3d1SzQzWXFzLTh4QjBNYkprQWtUTXZkbEdvbUtONlpTTDBDVWpHZzdiTDFidmwyalNlbW1aZktXdmVKTW9PU0VXU3lQSnBRS3h3MHVzY1hHblYzc0E1bE5B?oc=5",
-      "source": "The Washington Post",
-      "source_tier": 1,
-      "published": "2026-12-27T22:20:00+00:00",
-      "importance": 68.2,
-      "categories": [
-        "regulatory_legal"
-      ],
-      "age_hours": 3.09,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "a3b8108b31b01054",
-      "symbol": "CHIPS / POLICY",
-      "name": "CHIPS / POLICY",
-      "title": "Donald Trump says China export controls bill will become law without his signature",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnVReGoyM2lrSFc1WjJLX2t3X0ItNUIzc1FUTlJhaWpzcXRzWEpIZGs4Qm9fbFRoVnM5aGJ5amgzRzcxVnBTVVpxMm1VaGYwNE5QcEtxQ1I4NUVYRFN5R3B4WEVHRVJXMFloMi05WWg5dVdJeVhqZUlvbVpaSENwZkczSVc?oc=5",
-      "source": "Financial Times",
-      "source_tier": 1,
-      "published": "2026-12-27T22:18:51+00:00",
-      "importance": 85.9,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 3.11,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "910903ead2235c71",
-      "symbol": "TRADE / TARIFFS",
-      "name": "TRADE / TARIFFS",
-      "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVFsZzlUeHd5b2VsSlVtNC1ITE4zTU94U2xQODVWbEtUek9IWTFCUU9kaF9ScU9YbnVQVktoaEdvcFluZVZWdlhmWVpHQVliVVFQUzAzcXhmbFh5WHVxNTJfNHFnNG8zcXgycTRBNHZpZGxVcDVGam9PZzJSX0R3QUlVcW9iLUtCUEV4OW5zNXlLWmJzdWhyTnJPQkxHblN4LXYwLWktN0dXamtlWC1nQW9oN0dkQVJGV0ZqVEN3QUFjeUVYYXlJdU9OQ3p2TFJQZnk4Z01WaUxlVTVZYl9XbmduOA?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-27T22:15:12+00:00",
-      "importance": 75.4,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 3.17,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "44631263dbd06257",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mSWxCUEJhT3pBM0dSZkFDQzRQaFVrcmd4VHFHMXNWZlh3eFRPc041WHBOV2ExeS1teUdDa0hFdGNwWTBtMmNlcEJ1WU53aklWSExVMGJvWlBhdmVpcDMzRVdIVDNCVkdMTDVBbldPYS0xMkpKZktxOVZHZw?oc=5",
-      "source": "AOL.com",
-      "source_tier": 2,
-      "published": "2026-12-27T22:13:01+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.76,
-      "detected_at": "2026-12-27T22:58:39+00:00"
-    },
-    {
-      "key": "03048ec2537920d9",
-      "symbol": "CHIPS / POLICY",
-      "name": "CHIPS / POLICY",
-      "title": "Trump says he won’t sign AI chips export control bill but it will become law without him",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
-      "source": "PBS",
-      "source_tier": 1,
-      "published": "2026-12-27T22:11:32+00:00",
-      "importance": 100.0,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 3.24,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "77d80859480e682e",
-      "symbol": "TRADE / TARIFFS",
-      "name": "TRADE / TARIFFS",
-      "title": "Trump says he'll let export control bill become law without his signature",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNHpRT3ZBVUsxQ3A4cmRpNXduY1QyUE9BclBuQ0JycXk1T2NTeW44eGZzaHVGR2ZJUGR5cUNxQnJyaXVkWEhKMk1hYUxRUHY2TFFfNFh3eFcxWVdDVFJWZFNvWjROSjdIY1o2NUJGZDBwMTlIN0VaekFxdXpHQ2MwczlycXY4M0pmRHJIMFhiSlZHbDUtUmdfZ3BQM2N1cDBXemdOa1dPWEd2UXFkMmRNUExMLUZzb0M0aDdqa28ydDBUOE9IdXl0N25yVUF3WUVnMzBPOHh1WnlBVlltUElaOWRR?oc=5",
-      "source": "Nikkei Asia",
-      "source_tier": 1,
-      "published": "2026-12-27T22:09:00+00:00",
-      "importance": 85.7,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 3.28,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "33dd551154675a07",
-      "symbol": "JNJ",
-      "name": "Johnson & Johnson",
-      "title": "Johnson & Johnson Has Raised Its Dividend 64 Years in a Row. History Says Year 65 Arrives in 2027.",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSjhuZElkZjlmOVNPV0xFYjlId2hab3FPOHhGNm1SWnlkNEZvMGU2b1VPOW5vVENTam54Y292YlBVQ3lQeWxfd2NBa1l0bzlSWGlHTFhpSDN5WXhocUFwRkZRdEFpblBYVURmaWFINHNlWmdZNnV2djQ3M0wtd0lDbzhuQWp3aDVWQ0xzTkx0MXFiWjRjdDY4bE42RDNlTDc1?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-27T22:05:01+00:00",
-      "importance": 60.3,
-      "categories": [
-        "capital_markets"
-      ],
-      "age_hours": 3.34,
-      "detected_at": "2026-12-28T01:25:41+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "5de97de662195d1c",
-      "symbol": "TRADE / TARIFFS",
-      "name": "TRADE / TARIFFS",
-      "title": "In a reversal, Trump says he will not sign export control bill but will allow it to become law",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2JSOS1sOFlmMDJwaG80cmtZWWJueHZZc3BDX3Z0VS1VQjQ4WTQ2Wm1Pdjd1ZGJodGQ2QXl4aUpEcWpJZkNTYmZ4STJPQVpYd1d6S3RrTzRXdlRxRFkzQktncjdRemxfWkdESXBJQ0xEWHEta2p0Y1IzYWtnYjJLYlViWVlmVExMUEtJTlpaUElpYjQ2ZDVvVm11RmM1Skl5SVZuVWMtb2FmZDdqQlRfZXlnMU1Wdw?oc=5",
-      "source": "NBC News",
-      "source_tier": 2,
-      "published": "2026-12-27T22:03:34+00:00",
-      "importance": 75.2,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 3.37,
       "detected_at": "2026-12-28T01:25:41+00:00",
       "significance": "HIGH"
     }
