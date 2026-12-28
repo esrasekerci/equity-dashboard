@@ -1,8 +1,178 @@
 {
-  "updated_at": "2026-12-28T01:25:41+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-28T02:44:22+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_COIN_2026-12-28_pre-market_drop_t1",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Coinbase Global (COIN) drops -3.21% to $98.45 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/COIN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T02:44:22+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
+    {
+      "key": "shock_CORZ_2026-12-28_pre-market_drop_t1",
+      "symbol": "CORZ",
+      "name": "Core Scientific",
+      "title": "Core Scientific (CORZ) drops -2.61% to $11.21 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CORZ",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T02:44:22+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
+    {
+      "key": "shock_IREN_2026-12-28_pre-market_drop_t1",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) drops -2.69% to $13.37 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T02:44:22+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
+    {
+      "key": "shock_SMCI_2026-12-28_pre-market_drop_t1",
+      "symbol": "SMCI",
+      "name": "Super Micro Computer",
+      "title": "Super Micro Computer (SMCI) drops -3.25% to $26.78 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/SMCI",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T02:44:22+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
+    {
+      "key": "94de381d5d29a6f3",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQUlTREpQSEJvZ0Z0MDcyekJ4WC1XbV85MEVaSWxPMUpJVjJzN2kta1JVejRPWGJyT2pNSDhMZ2NmUWo5NnJXaWhGQjljeHkxTjJaWWdaNXh2ZzlySUxpZXUtUlhOWjhCUDhJTEpmSHRxdGJLOUJxOE5nRGxNdXBvRXh1OW5vTDE0VDRyZWlTTzViam02N1BiZnowV1otV2p3ekRIWURxZTg4OW95b1JvY19lNEE2MmNJTjRvX0J4X3lkRHRtdFNkcW1Gem5hVS05WXNKYk9vY1RlbnlaQ295QWdMeC00VDNqSzNLVld3?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-28T02:13:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.52,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
+    {
+      "key": "6de4fb7d5eed781e",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Trump Says Chip Export Bill Does 'Serious Damage' to China Ties - NVIDIA (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlJOUmhfVWhxdWhyd1liZjZybzRKekpnSnBKVktUeUdoQW9rZzAzckQ3LTZtbl9wT3VhRERPckhicHZGWDI1X09mcnZOd0VyQlEzSUhxT3NtcWV0djhicFBMbDI5WXlsQWw0U0lVcmJ3VXlVaWhUNXR2RGcyUE95UUVXdmxPZmdxZDZaZ0VuTUJ2dEEtTVVxeURXY3Z6RVpINlVjbFZyZDktX0NmZmt0R21VWUktLTQ0SzBLQ2VZb3dFZUk0UWRHOV82TWM?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-28T02:11:46+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.54,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
+    {
+      "key": "53de327f4e8b243a",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNa3c5eU5UaGdaMExZeWlESW5HSXg1NF9MZlA5Y2lwdDlzNkVLNkw3dUgzQ3VBYVBZdlNMOG9UX2pZN29hU0NZSjBlQUg2VnRLNlROVWx0cE1jTDNjMDlScUhJUTdPekdMb2k3TW9XVmNnMUQ5Q3FleVQzVHdrTy1KUXpkVFpqcmJzMXhiOWY3VkpYYlQ5TlBpUXpLQ21zS3VZcW1EUUIwU2RqdUZSeklXdDd3LVpZU3l3NTVQelVSUnV2eGVKaW5tVXcxalZCMWxJQjhPTGl6eXRXZk9LbDk4R2dtWnZSNW1NMDdaZDJGUVJqWExxZ1B6QXNXZzhCd21oU191WnFiU215M2FDd0VMUWFOV18?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-28T01:52:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.87,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
+    {
+      "key": "dab5c9399bf9c45b",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft Corporation (MSF.DE) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxV0NSUThSM2tNdWRkbDZFU2RfRzFfZWxaN055alZvdXB5MmhNSnd4enNKc1pHUklRTjZYWGNnemlLTkhLN3Eyd29LaEs4S3R3dlVkaA?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-28T01:26:14+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.3,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
+    {
+      "key": "d5e1567ae31546ae",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA Corporation (NVDC34.SA) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uZ19LdnNQY19LMjAxZVJYVTY0YTd5U09uZGRkbHAzM0loMlRsbHBEZ3Q0VkV3RVRBY3F2RlRsWWRZenh2SVdobnYwaHI5Y3VDTWo5MXZBNlc?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-28T01:10:28+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.57,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
+    {
+      "key": "76e0e6e446200d0c",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Michael Burry Drops a Christmas Warning on Netflix While Backing Broadcom over Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGtubTVPaDdXNGwzZW1SMzJ2X1dUajNhcVF3OF9MRVZzc3Z3RmNHQzk2OUJsUi1XS0Z0TVpjN0NBQk1tQVpFUVRWMGhPckd0Sl9CNml2OXNwalNNZkZJN3BhRlV6aEl6X0UyTEFXR1ZwMXBkXzNlY0stS1lSdlZBOEdYX3hRLXY2UTFTOFJjVU1CYU5sclJzMXI3M2pkYnhORXNheDVBMEpsR015Zm1fY25URFdRUQ?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-28T00:53:30+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.85,
+      "detected_at": "2026-12-28T02:44:22+00:00"
+    },
     {
       "key": "d763b5fd36c117ec",
       "symbol": "KO",
