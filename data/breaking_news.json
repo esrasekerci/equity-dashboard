@@ -1,109 +1,245 @@
 {
-  "updated_at": "2026-12-28T10:00:48+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-28T10:26:40+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
-      "key": "shock_AXTI_2026-12-28_pre-market_drop_t2",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) drops -5.25% to $33.36 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/AXTI",
+      "key": "shock_APLD_2026-12-28_pre-market_drop_t2",
+      "symbol": "APLD",
+      "name": "Applied Digital",
+      "title": "Applied Digital (APLD) drops -5.19% to $11.15 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/APLD",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-28T10:00:48+00:00",
+      "published": "2026-12-28T10:26:40+00:00",
       "importance": 85.0,
       "significance": "CRITICAL",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:00:48+00:00"
+      "detected_at": "2026-12-28T10:26:40+00:00"
     },
     {
-      "key": "shock_CRWV_2026-12-28_pre-market_drop_t2",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) drops -5.38% to $53.98 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CRWV",
+      "key": "shock_AMD_2026-12-28_pre-market_drop_t1",
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices",
+      "title": "Advanced Micro Devices (AMD) drops -2.80% to $467.65 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AMD",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-28T10:00:48+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:00:48+00:00"
-    },
-    {
-      "key": "shock_IREN_2026-12-28_pre-market_drop_t2",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) drops -5.96% to $12.92 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-28T10:00:48+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:00:48+00:00"
-    },
-    {
-      "key": "shock_NBIS_2026-12-28_pre-market_drop_t2",
-      "symbol": "NBIS",
-      "name": "Nebius Group",
-      "title": "Nebius Group (NBIS) drops -5.04% to $90.37 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/NBIS",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-28T10:00:48+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:00:48+00:00"
-    },
-    {
-      "key": "shock_SMCI_2026-12-28_pre-market_drop_t2",
-      "symbol": "SMCI",
-      "name": "Super Micro Computer",
-      "title": "Super Micro Computer (SMCI) drops -6.11% to $25.99 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SMCI",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-28T10:00:48+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:00:48+00:00"
-    },
-    {
-      "key": "shock_SLV_2026-12-28_pre-market_drop_t1",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) drops -1.59% to $37.69 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape (Pre-Market)",
-      "source_tier": 1,
-      "published": "2026-12-28T10:00:48+00:00",
-      "importance": 70.0,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-28T10:00:48+00:00"
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_ARM_2026-12-28_pre-market_drop_t1",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) drops -3.51% to $178.30 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-28_pre-market_drop_t1",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -4.91% to $33.48 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_CIFR_2026-12-28_pre-market_drop_t1",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) drops -4.50% to $6.58 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_DELL_2026-12-28_pre-market_drop_t1",
+      "symbol": "DELL",
+      "name": "Dell Technologies",
+      "title": "Dell Technologies (DELL) drops -3.33% to $357.40 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/DELL",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_GEV_2026-12-28_pre-market_drop_t1",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "title": "GE Vernova (GEV) drops -2.62% to $792.40 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/GEV",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_INTC_2026-12-28_pre-market_drop_t1",
+      "symbol": "INTC",
+      "name": "Intel",
+      "title": "Intel (INTC) drops -2.96% to $55.38 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/INTC",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_MRVL_2026-12-28_pre-market_drop_t1",
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "title": "Marvell Technology (MRVL) drops -3.68% to $154.70 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MRVL",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_MU_2026-12-28_pre-market_drop_t1",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Technology (MU) drops -3.62% to $732.56 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/MU",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_NBIS_2026-12-28_pre-market_drop_t1",
+      "symbol": "NBIS",
+      "name": "Nebius Group",
+      "title": "Nebius Group (NBIS) drops -4.80% to $90.60 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/NBIS",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "shock_OKLO_2026-12-28_pre-market_drop_t1",
+      "symbol": "OKLO",
+      "name": "Oklo",
+      "title": "Oklo (OKLO) drops -3.62% to $19.97 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/OKLO",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-28T10:26:40+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "606fe2a8103e7fa1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia reorganizes its AI chip testing group, Business Insider reports",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zdmd5QUI0aU96UEtTSWlLd3JvczdhNG9GRUdEel9CV3l1LXdPRzhnWVpDRmp2VUFmdk43aFJNY3pudnpHWm9Mb3RTQko2aVk5aDZWSzJVSktWUmt0TmYzaEJlWlB0QUZkdEJybEIyWjVYMHotRmFr?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-28T10:20:10+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.11,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "1f8b62e851dd30b4",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Erste Group upgrades Broadcom stock rating to Buy on AI growth",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdzRReDVTVVFaVW4wMlFIY3FCYWxoSjZuTW5qcmVfRXgtX29POVI0clhTdDZWR2RjaEJjXzVjbnk3ZGdaR1p1ZktvZmU3Z3RfYUlvYVhTXzN0OG42cE5jUmZqUkhld3AwdS0wNnZUc0JES2VKb3YtemdHckFXeDQ3OFRlTlRCeUJ0MTNFMWJGMU5BOXZZRndjdHJZcjhTcUF6bnd1V1B3cW9LZXczckdQVHVqclhDSEI3Vm5ORkxmams?oc=5",
+      "source": "Investing.com India",
+      "source_tier": 2,
+      "published": "2026-12-28T10:11:52+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.25,
+      "detected_at": "2026-12-28T10:26:40+00:00"
     },
     {
       "key": "af319383c822d50b",
@@ -123,6 +259,23 @@
       "significance": "HIGH"
     },
     {
+      "key": "1713899e03ed12b3",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPMorgan Chase & Co. (JPM) stock price, news, quote and history",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YQTBfc3M3NWJWNmRNSDJnTnh2bzNmRm9lNXNkOWlpLVU5MXRZYmFtYk1RaExTSEppVFBwMkRxSmF2MUZtQlYzUWlmaGVGY0JzTDB5RlQwMDI4bzFPNjBqYQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 1,
+      "published": "2026-12-28T09:39:42+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.78,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
       "key": "fb8f94f9e540d388",
       "symbol": "COIN",
       "name": "Coinbase Global",
@@ -139,6 +292,40 @@
       "age_hours": 0.51,
       "detected_at": "2026-12-28T10:00:48+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "a79fe2a122981c94",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "3 Things Tesla Needs to Get Right in 2027",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcC1GdGFyNWc2SmVhUmtzUWc1a0YzNDJORWVhYnZmalhRZ2ZQT1pobmVKNWxIUUs4YVJEV2pQUWFWc2pIZHE1SGNxbWE4aGNJZVlXdU9rS0k5UEpWTVhWUUFrU2ltX1J6MExGZm5odkl1UlpkVEVTMjVxNk02NmJQb0VNWDFzc3Bmc01XNmN3Zw?oc=5",
+      "source": "Investing.com",
+      "source_tier": 2,
+      "published": "2026-12-28T08:47:24+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.65,
+      "detected_at": "2026-12-28T10:26:40+00:00"
+    },
+    {
+      "key": "8af868ce81f00d26",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY29YSGduX2c3OGx2UDZNbWJhbmNGMHE0UG9zR2RIMGJQeF9odWg5QnVac0ZEbGk0U0N5UGxmU2xpZlJQRjJtMktZeE5TclVNVURxRDhSX1UxRXZzWHRrb1EwSkJfT2N3NXNQZnJzSlJxX0FxRzExeXBGRHpoNmhzd3BBM1lScTlkMUZJRzJWMVNUX2pEdkVNNFBpXzF5eVpQZ2ZoR3YtUGxxNTlQMVdoWlVVdms5bFEyZWxnQmdpcjJiUjVqRU1QRHRsVUp4MVBZTlFSd3pERWFKNk1IbXZEcmVGRExZdTBzTXJob0lOb3p5c1VZQVZVcjRxVWp6MXI1ZmxNR0daMDVzWHPSAZACQVVfeXFMUGJrQzFKS1hiMVdQYjY4SWYwMU4xZDFtYkFSY3YxZW1DNTdIbVptTlFWRGdRQ2pzU012RkJpemdsekZVMHdHeE1YUW5EOVNWb3Q4MldITDJQUTl1d1VUdUFCRjZjalVGWkpIUkItaU5aMzJkZ2ctQXFzbFp1bFJVQ0NxdDNUWjNCZEIwcEtabUFmWVZ1RXlTYWQxUndLUXRiYXlEajdCcjRXSU1leWctblFEajAtQzRxTk15cmlOdFM0MHhhbGozdlJDVU1jTHRtNXFyY2psN01NaG5ZNDFOZnB1MUlZTFZUZlVKajgwWndxOFdmVVVvOTZ3WWJxTjZGY3J0eFZ4eVR5R1BfYV9CZUg?oc=5",
+      "source": "Asianet Newsable",
+      "source_tier": 1,
+      "published": "2026-12-28T08:40:02+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.78,
+      "detected_at": "2026-12-28T10:26:40+00:00"
     },
     {
       "key": "097ada0780f7f085",
