@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T20:57:12+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-28T20:59:48+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
     {
       "key": "shock_CIFR_2026-12-28_reg_surge_t2",
@@ -140,6 +140,40 @@
       "detected_at": "2026-12-28T20:57:12+00:00"
     },
     {
+      "key": "d8edf1647fe52fc3",
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "title": "MS: SEC Form FWP filed by Morgan Stanley",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV81WXpOck1FQ0psUDUwUGdxY01KenFFSVdrcTAtQmdVWDl5M2dCV3ZGbElsMzQwOXp4Q2R0aXp6MUZ2VzgxQjdRUkRYUXdhejFPSHkzWTQyOUZabDRBd1psdHBIc3hBU2h5d2U0dzNDZHo0NWV1QzBoajQ3WHZiOVBaTlNOdw?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 1,
+      "published": "2026-12-28T20:49:27+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 0.17,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "bd5d61982d854028",
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "title": "MS: Morgan Stanley sets SPX buffered securities due January 2032",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcjFUWXdwS3d2bWgtUFFHeDNMbnF1MlFScnFBS2FjM0JWVjlycDRuc0FpSGhWdDFGajhEclJhNlVmT3FjaHZ0UkRhcmYzZ1p0SjVld2sxSGUzQ0xjM3BBYllXQW83WjBhcXI3UUJkSHlmTVhLZnpLQkV3Sms1b053ZlBFM2k4QQ?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-28T20:49:22+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.17,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
       "key": "b5c4bd97959f0ca6",
       "symbol": "AAPL",
       "name": "Apple",
@@ -155,6 +189,40 @@
       "age_hours": 0.14,
       "detected_at": "2026-12-28T20:57:12+00:00",
       "significance": "NOTABLE"
+    },
+    {
+      "key": "05c31bbeba95a0c7",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Dear Broadcom Stock Fans, Mark Your Calendars for January 1",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0FudjlaOXRGRW9HTWFLYlRKdE5xall0aXY1QmJQWEwwRlhYZjBjZVR5WjBoUDdlTXRPYnNud1pQRl85dzlwODUyNS1aa0ZzeXZlUGQ3U19RZVNJT3RGSDBqWWlIS2JJUk1DcDlSaFMyN3V1VXVheERZMGF1aHdoUTZRTkd3OGxFbGhGNlQwY0NLdm0zMGtIUGtrcFB6VkJNaHFUTg?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2026-12-28T20:44:51+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.25,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "48ad0de1377d49bb",
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "title": "MS: Morgan Stanley sets terms on buffered auto-callable jump notes",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa010TUJrWkNZejZzTEt2NzZMaDZOYmg3VE5LeENyeEVWWXVFLTVKMFdObEg1bVJJVUNndWZ2NVZDX214Rkd5dDFzOXRhT1dHbWh1MHJtc1dwc1NWX3BiSUtxTUhMazUySTZJWnVxSGxJenNQcGk4cjhKaUEwbFpIM04tekE3dw?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-28T20:44:01+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.26,
+      "detected_at": "2026-12-28T20:59:48+00:00"
     },
     {
       "key": "1d8b341cfb91e29c",
@@ -212,6 +280,23 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "b1231bec992d17be",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Sold Its First Cybercab With No Steering Wheel for $29,990 and YouTuber Marques Brownlee May Have to Shave His Head. What It Means for TSLA Stock.",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPLTBLcjRWNVFYUlUyb2Q3VUF5M1FxRTJoLVZwdU9ybzBCTTJ0X1haV2tNems2c0FKOHd5QkxWcEV5NDNFaFdqeDRKTTNVUGNlZnhmVU1RVHNjOFBQMmZsbkR5QWpTYTl4ZkR5cUpYNXJQM2tTMmVIdHhuU0RjYk1RLTgxWV9ueGppZ1FiZVhzd3AzbWgwbndlVmtJMDl0c3U4aUZiQ2ZRWGdzUi1pLUdUTGVld2kxb0Q4NjJPOGM1X3lJcjJReUwxRkVvemxaSUJFVE9ia1g2QTRuODJEbXliUXFQWW94XzZoMUxBN1ZmWmRBb3QtQUVnS2lwQTZERVJiVTEyd0dFbldpYUZlcGNacmN1eDd0NUQzVnR4ejN3?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2026-12-28T20:23:11+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.61,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
       "key": "0b996b29f68affd7",
       "symbol": "MACRO",
       "name": "MACRO",
@@ -230,6 +315,23 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "afd79f9bdd2d7f3f",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia's Biggest Threat: When Customers Become Competitors (Rating Upgrade) (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkFJUjRsSS10U1lUeEJGdTVCQm9Cb0hNNWwxbk00eXdxQ3dDLVQ1dEd2Sk1RbVNWOGVxRkdZekxtME9mSzVJNDItMlZDRXZ5NEJLZlR3SmhPcG8xMGVDejVRN3RPWGlQSTBFV0djRElHZzFfa3dJX2ZpNmhldHctekp5cXZuckJXRmRZWm1BaVpIMUVRUWtDWU1pSVN2WGU4cEI3eE05bWlKNnB2S214cw?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-28T20:16:37+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.72,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
       "key": "6e1bb97142797c2c",
       "symbol": "NVDA",
       "name": "NVIDIA",
@@ -245,6 +347,23 @@
       "age_hours": 0.74,
       "detected_at": "2026-12-28T20:57:12+00:00",
       "significance": "HIGH"
+    },
+    {
+      "key": "500f107b2027a2ab",
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "title": "MS: Morgan Stanley FWP: auto-callable worst-of index notes due 2031",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWVUtcmF0OEdzc0FHb3R6cWJrNEtVb0N5Y1BpZ0ZZdUVFSmlFazlxNko4MFZCeThLUXRabU1iZ2ozZ083emNER3BqVkxEZGR3V21TeU1URkYtUW9PQzBtMFhaSzBlUndEeE9FV3dxT0FRUEd1UHcydzNfQndIc2V4WTVUZnpmUQ?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-28T20:08:55+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.85,
+      "detected_at": "2026-12-28T20:59:48+00:00"
     },
     {
       "key": "8609c0af14f4912d",
@@ -266,6 +385,91 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "6154ffbaff23165e",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia's CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXRSRER4Zkw4QzR4MTB2aVNrR2pMU3JjVWtVMFA2UWd4Yy1INVZldjh6RlFBdGhiYjRFbkxIX2cxOXVQMzhaLXU5US1oZGQxQzZKYVRGeTZDbTZNcDFrUXd1bDNPYm1hcDY2WnU3VHl0RlZxUFJUZm8zMEpkamczbHZzQ0lrSGNCWDRRenpHZ2F1LW5YbnRUb0lXQmo?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-28T20:00:06+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.0,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "bd79d33f26a3363c",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia: What 576 GPUs Could Reveal About The Future Of The AI Capex Cycle (Rating Upgrade)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjNSVk1jVE5pLU1lbGZPQWh4clZUUGVpQkg0Umk3N1JLUXliaWxrQzRqNEdESnFEaVBxOGZIa09oNmtaR25aRElUdk5YLWNsNjgyaV9zTmhvOVNUNEwwZHBubjdmZmlfZHdRVktGeV82WlVnT3I4dE5JMlowSXB3UVc1WHRiNXJobF9xVEFZUmxhSm80TWJIb0h2M2RCbjZ2Wk1xalI5TEhzVWZQQkctZDBYaGZBaTEzUlV0eXVB?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-28T19:56:46+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.05,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "cbd38e8021ee71cb",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Pre-Shipment \"Real-World Test\" Upgrade! NVIDIA Restructures AI Chip Testing Team to Soaring GPU Complexity",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54QzRsR3dJeHFZcExEUXZ0Ym50TkduWHE0N3FoTGxSNVQ4Ull6dWJjOXM1VjNDcWZKZHkzQnBJXzVielpOUVBvSGxxVEZSLS1IalE?oc=5",
+      "source": "Longbridge",
+      "source_tier": 2,
+      "published": "2026-12-28T19:52:20+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.12,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "d865853324f4dd01",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly Stock (LLY): $77M of Profit a Day Through Sept. 30",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHVMalFPU0FxMVpvRmdqdFBLYXVQOG9kNDdIajlxTjE0R0pabE0yd1hWcUlpa1QxMVJ1OThOOEFSQlJVYXZyUlUxbXRDaDJXVGUwTVZoSC1MLUVZX0dwODk0aGRZTlkyeUpaVHpmWnIySnV6bkdLcm1QZG5TYmFxLTFWMThtUFNJZFluTTRB?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-28T19:46:40+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.22,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "752890357cb9a0d8",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Faces A January 1 Chip Deadline After A Messy Holiday Week - TalkMarkets",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE42Q2QwQzQ5a3BwQk9qdFRYYXJYMlItMlhib2U1UHZYaWlyZmVUdjhZUWd1cWwyMHBuUHZB?oc=5",
+      "source": "Howl.Link",
+      "source_tier": 2,
+      "published": "2026-12-28T19:46:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.23,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
       "key": "55f7d00e00722260",
       "symbol": "BA",
       "name": "Boeing",
@@ -283,6 +487,57 @@
       "age_hours": 1.2,
       "detected_at": "2026-12-28T20:57:12+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "960d3c542970d24c",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft trades lower amid regulatory scrutiny on government job offshoring practices",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVMxWVlzYVVQanNHcG9yTTBUMkl2b3Y2eFBTYm51YU9KU0JzVUlqUGVWMHZQbkFEOE5vTDFJeWpKMEszRE9DQmVQWDRQNHAtUFpUWHRzd2pQVGhwa25tVy1rZ0xYUFpmMjRxY1d5dzNTTGVBUnhPazVvVXR0OEFRa3VfWjRhT3lzX3dOUTBwSmdDNW8?oc=5",
+      "source": "Traders Union",
+      "source_tier": 2,
+      "published": "2026-12-28T19:43:49+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.27,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "2fdb4373f4571e50",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Trump Warned the Chip Bill Could Hurt Stocks Like Nvidia ‘Very Substantially.’ He’s Letting It Become Law Anyway. What It Means for NVDA Investors.",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNmpHc2tpREFvdmNGYlNDRm5oSHZMWG55R1BrUkFNcW5EUU1mVjl3U0dqMHpLS0dXLWZGZXFpTHU2TXR4SGFpN0R1SkZlLWNncWVLNDlxMFNKajItVHZZcHZ1UmowSW8tV0lUSnUzeGpFdld0ZWJYSmJPbjhIbVV2N2FvSE1vcmhhdk1NZGVjLU1DSHc0VGkwOGNQdkEwN0lUR0JPM0hqN2NBallTdUpPWURBbTRFbmFSTW15WmFtdk9uQ0ZlTXRnRGJjaHhwSHlQaFRRT2ZlaUdsSFMza0RIX3NfQzZMQy1DNTlGdzdlX013YmE5Vi1NbzdJekdaVUZ3OXhQRFdfQkZvelhMZ2ZtVmVZNA?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2026-12-28T19:39:55+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.33,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "6141f1b5ee807574",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft (NASDAQ: MSFT) CEO Nadella Warns AI Era Could Mirror Renaissance's Dark Side As Stock Slides Toward First Annual Loss Since 2022",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNYUZqeUFRR3lONEgta3ltOU91SThnNmtiREJ0LW1hdkpIN0ZsbzZScHFjdlhQcS1wdGozTk1PbzVMYWlfbkFySm5oWlQtQ2QyM2stODJNOGhkMGVwWFJQVE82cEM0LWJQRHUyWUdwY19jNDZkblRZNThHbHpmOXd3SVBfQUJnRXVsQ1psbkJkMHNZekdGY1d3Ym9sZWRkWlBoeUZPZ01xUTduYjVFbDBNY0JtNkZLUjN5YzN2Rlh5RHJPVkwyQzZ0TmpsN1BKMnFYLVptaXJHdm9aWHVRdG5RbmlLZ05aNnFHWWxTdGtGY284ZXFfU1J2NVVjQXRqUnZtLVBVZ3FFQWZ2WDhsdktPQw?oc=5",
+      "source": "www.foreignpolicyjournal.com",
+      "source_tier": 2,
+      "published": "2026-12-28T19:39:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.35,
+      "detected_at": "2026-12-28T20:59:48+00:00"
     },
     {
       "key": "bd43c5fc16b4cc8c",
@@ -303,6 +558,57 @@
       "significance": "CRITICAL"
     },
     {
+      "key": "219597573ff271e4",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-28T19:33:17+00:00",
+      "importance": 68.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.44,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "45faa5f81efa4edb",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) Sentiment Weakens on Pricing Pressure and Chinese EV Rivalry",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNzlpbldDS0hLeVV0OF9BbF9GRXNqNFBiQk00VlBPSFdzR00wc3BDUWNpcXpLNDhEa19LdW9qcTVUS3QyZDh5UGVSZnljbTcwOEZUdkQ5dUtNYmFoU28wODN5RjRTYjdaLVhweEtoZWtFUDFXSXhPMjl2UU5NVlkyYWYxMm9IRFMwSjhOaFllSG5KVnhDc01XR3pYRzIzMUZFbDhB?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-28T19:30:03+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.5,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "913479c8779ca6f2",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFNSd0JPUnUtbEs3LTd3SlpQNVZ4MUNHNjdZdWNmNElEWXVndDlWNk1vSnNpYWkzMERkdm84bUM5bVlhWlNFcGx6bUtwWFpWMGNaMlU2Ynp5dVI4aF9DWEdvTU1JRmlhblJsTXNWT0o5NG9jNEdwaTQ3SWRHenZJT0JMT0hhSWJwU3huZWVnWlMtZlBXYjhHZmhESTZmS1VrWTZGQ0ZCOVY?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 1,
+      "published": "2026-12-28T19:27:54+00:00",
+      "importance": 79.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.53,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
       "key": "80174f4ead3102be",
       "symbol": "KLAC",
       "name": "KLA Corporation",
@@ -319,6 +625,40 @@
       "age_hours": 1.75,
       "detected_at": "2026-12-28T20:57:12+00:00",
       "significance": "CRITICAL"
+    },
+    {
+      "key": "7745ab57ee896dfb",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Oracle, Tesla among market cap stock movers on Monday",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZmZkM21RSUY0MHZNcmc5M3NzNzQ2OWxzRHd6Nng4SGtSdzdiSjQ1aVdtY045Si1EQk55OTloVUl0SWRkeDNqUV9FMDhEZ0N2SUlSQTJjMlpWY0FEdUkyeG8wYlVCM3FiRUoweEVkSXB3Z0FXQkREZEQtQmVTZGJlMXpjVjVMRnprR0IwYU9ZbDN6UnV2VUREc3lvVXRJckFWWHVJOXctVmIteElPN1Nsd2M5Z08?oc=5",
+      "source": "Investing.com",
+      "source_tier": 2,
+      "published": "2026-12-28T19:05:46+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.9,
+      "detected_at": "2026-12-28T20:59:48+00:00"
+    },
+    {
+      "key": "4fe24ee66cc83546",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Amazon Has 285 Ways to Get to Orbit",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1BObFVuc2owRE9kckdEdHRQRWtUMGpxcFJ0R05TSFBzWVhXU1IwTmJqWXN1bWhnTnNQNDVjblF6VUMzcE5wOWVaeUFLMFA0ZVo1QmMtU2RObUZNdFV4UDEyV1FTeFdqZ2RPVDZQdXNQbGVnME9Lbm5MZlJUblJ5QklYQl8tQXBPb0E?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-28T19:05:01+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.91,
+      "detected_at": "2026-12-28T20:59:48+00:00"
     },
     {
       "key": "f1d62b91bba71263",
