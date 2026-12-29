@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T11:36:22+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2026-12-29T11:51:20+00:00",
+  "min_importance": 99.0,
+  "max_age_hours": 6.0,
   "items": [
     {
       "key": "ecaefc1a8b15ab0a",
@@ -72,6 +72,24 @@
       "detected_at": "2026-12-29T11:36:22+00:00"
     },
     {
+      "key": "3f07910ed8e5365a",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN1pDV3pVSXFjeEhDbnJ3T2c4OVREUnctbS1fd3RaV0o5Y3hvNmppTGZDYTFmWDJSMmNlaEU1TFhUMnRNNzVuX1R3R1o5YzUyZ05pQ2NSVVhwV1A4dEZ2UFl3TzJHbk4xdDhrTjh2X2o0cXN3RHhRTi1NUkVDVnl4dFpPSWNNYl9LMTZ1dzFaN3BCYUI0d2k0S1l0eHBTRVdSelFWY1BXOGFBT3pmQVFyTlpfdzhFWFEwVkQ3Z3RWdw?oc=5",
+      "source": "Reuters",
+      "source_tier": 1,
+      "published": "2026-12-29T11:04:35+00:00",
+      "importance": 100.0,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 0.78,
+      "detected_at": "2026-12-29T11:51:20+00:00",
+      "significance": "CRITICAL"
+    },
+    {
       "key": "91d9abd914cbe30a",
       "symbol": "MU",
       "name": "Micron Technology",
@@ -86,23 +104,6 @@
         "general"
       ],
       "age_hours": 0.56,
-      "detected_at": "2026-12-29T11:36:22+00:00"
-    },
-    {
-      "key": "2175952af7f84271",
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor",
-      "title": "Taiwan pushes back at Trump over China claims, says 'America's AI ambitions need Taiwan'",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdHprTGlzSGxuWHJmZ2xCX1loNENod0JHSVJQMC1xcjBFTUZhblVOYmR3QUtFVUlnV0RxWnFrY2d5WWF2eDVlWVMxXzdpdmdLLWlrLVdTYTVqX3k4dkp5VmFIaHB4NTdXSmxsc0pGNzQxcGVKTzk3U0ZBV1ZBeWI5c05vZS1nYmpYUUdESklUOVUtYWkwMEd4eVFBbWItb2dYMVJpZnNVbTgwaVk4VXRmRDlTekpKaFVYM1E5M0FMWQ?oc=5",
-      "source": "Seeking Alpha",
-      "source_tier": 2,
-      "published": "2026-12-29T10:52:32+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.73,
       "detected_at": "2026-12-29T11:36:22+00:00"
     },
     {
@@ -1033,265 +1034,6 @@
       ],
       "age_hours": 0.02,
       "detected_at": "2026-12-28T20:57:12+00:00"
-    },
-    {
-      "key": "d8edf1647fe52fc3",
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "title": "MS: SEC Form FWP filed by Morgan Stanley",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaV81WXpOck1FQ0psUDUwUGdxY01KenFFSVdrcTAtQmdVWDl5M2dCV3ZGbElsMzQwOXp4Q2R0aXp6MUZ2VzgxQjdRUkRYUXdhejFPSHkzWTQyOUZabDRBd1psdHBIc3hBU2h5d2U0dzNDZHo0NWV1QzBoajQ3WHZiOVBaTlNOdw?oc=5",
-      "source": "Quantisnow",
-      "source_tier": 1,
-      "published": "2026-12-28T20:49:27+00:00",
-      "importance": 74.0,
-      "significance": "HIGH",
-      "categories": [
-        "regulatory_legal"
-      ],
-      "age_hours": 0.17,
-      "detected_at": "2026-12-28T20:59:48+00:00"
-    },
-    {
-      "key": "bd5d61982d854028",
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "title": "MS: Morgan Stanley sets SPX buffered securities due January 2032",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcjFUWXdwS3d2bWgtUFFHeDNMbnF1MlFScnFBS2FjM0JWVjlycDRuc0FpSGhWdDFGajhEclJhNlVmT3FjaHZ0UkRhcmYzZ1p0SjVld2sxSGUzQ0xjM3BBYllXQW83WjBhcXI3UUJkSHlmTVhLZnpLQkV3Sms1b053ZlBFM2k4QQ?oc=5",
-      "source": "Quantisnow",
-      "source_tier": 2,
-      "published": "2026-12-28T20:49:22+00:00",
-      "importance": 63.0,
-      "significance": "HIGH",
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 0.17,
-      "detected_at": "2026-12-28T20:59:48+00:00"
-    },
-    {
-      "key": "b5c4bd97959f0ca6",
-      "symbol": "AAPL",
-      "name": "Apple",
-      "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-28T20:49:00+00:00",
-      "importance": 54.9,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.14,
-      "detected_at": "2026-12-28T20:57:12+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "05c31bbeba95a0c7",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Dear Broadcom Stock Fans, Mark Your Calendars for January 1",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0FudjlaOXRGRW9HTWFLYlRKdE5xall0aXY1QmJQWEwwRlhYZjBjZVR5WjBoUDdlTXRPYnNud1pQRl85dzlwODUyNS1aa0ZzeXZlUGQ3U19RZVNJT3RGSDBqWWlIS2JJUk1DcDlSaFMyN3V1VXVheERZMGF1aHdoUTZRTkd3OGxFbGhGNlQwY0NLdm0zMGtIUGtrcFB6VkJNaHFUTg?oc=5",
-      "source": "Barchart.com",
-      "source_tier": 2,
-      "published": "2026-12-28T20:44:51+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.25,
-      "detected_at": "2026-12-28T20:59:48+00:00"
-    },
-    {
-      "key": "48ad0de1377d49bb",
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "title": "MS: Morgan Stanley sets terms on buffered auto-callable jump notes",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa010TUJrWkNZejZzTEt2NzZMaDZOYmg3VE5LeENyeEVWWXVFLTVKMFdObEg1bVJJVUNndWZ2NVZDX214Rkd5dDFzOXRhT1dHbWh1MHJtc1dwc1NWX3BiSUtxTUhMazUySTZJWnVxSGxJenNQcGk4cjhKaUEwbFpIM04tekE3dw?oc=5",
-      "source": "Quantisnow",
-      "source_tier": 2,
-      "published": "2026-12-28T20:44:01+00:00",
-      "importance": 63.0,
-      "significance": "HIGH",
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 0.26,
-      "detected_at": "2026-12-28T20:59:48+00:00"
-    },
-    {
-      "key": "1d8b341cfb91e29c",
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "title": "Why CrowdStrike Stock (CRWD) Could Stall Despite Strong Demand",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-crwd-could-203300446.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-28T20:33:00+00:00",
-      "importance": 81.9,
-      "categories": [
-        "analyst",
-        "product_tech"
-      ],
-      "age_hours": 0.4,
-      "detected_at": "2026-12-28T20:57:12+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "9cb92b6c17a24626",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
-      "url": "https://finance.yahoo.com/technology/articles/amazon-trails-musks-starlink-satellite-203122570.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2026-12-28T20:31:22+00:00",
-      "importance": 74.2,
-      "categories": [
-        "incident",
-        "capex_expansion",
-        "product_tech"
-      ],
-      "age_hours": 0.43,
-      "detected_at": "2026-12-28T20:57:12+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "b1231bec992d17be",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla Sold Its First Cybercab With No Steering Wheel for $29,990 and YouTuber Marques Brownlee May Have to Shave His Head. What It Means for TSLA Stock.",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPLTBLcjRWNVFYUlUyb2Q3VUF5M1FxRTJoLVZwdU9ybzBCTTJ0X1haV2tNems2c0FKOHd5QkxWcEV5NDNFaFdqeDRKTTNVUGNlZnhmVU1RVHNjOFBQMmZsbkR5QWpTYTl4ZkR5cUpYNXJQM2tTMmVIdHhuU0RjYk1RLTgxWV9ueGppZ1FiZVhzd3AzbWgwbndlVmtJMDl0c3U4aUZiQ2ZRWGdzUi1pLUdUTGVld2kxb0Q4NjJPOGM1X3lJcjJReUwxRkVvemxaSUJFVE9ia1g2QTRuODJEbXliUXFQWW94XzZoMUxBN1ZmWmRBb3QtQUVnS2lwQTZERVJiVTEyd0dFbldpYUZlcGNacmN1eDd0NUQzVnR4ejN3?oc=5",
-      "source": "Barchart.com",
-      "source_tier": 2,
-      "published": "2026-12-28T20:23:11+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.61,
-      "detected_at": "2026-12-28T20:59:48+00:00"
-    },
-    {
-      "key": "0b996b29f68affd7",
-      "symbol": "MACRO",
-      "name": "MACRO",
-      "title": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
-      "url": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
-      "source": "CNBC Investing",
-      "source_tier": 1,
-      "published": "2026-12-28T20:19:04+00:00",
-      "importance": 83.6,
-      "categories": [
-        "analyst",
-        "capital_markets"
-      ],
-      "age_hours": 0.64,
-      "detected_at": "2026-12-28T20:57:12+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "afd79f9bdd2d7f3f",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia's Biggest Threat: When Customers Become Competitors (Rating Upgrade) (NASDAQ:NVDA)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSkFJUjRsSS10U1lUeEJGdTVCQm9Cb0hNNWwxbk00eXdxQ3dDLVQ1dEd2Sk1RbVNWOGVxRkdZekxtME9mSzVJNDItMlZDRXZ5NEJLZlR3SmhPcG8xMGVDejVRN3RPWGlQSTBFV0djRElHZzFfa3dJX2ZpNmhldHctekp5cXZuckJXRmRZWm1BaVpIMUVRUWtDWU1pSVN2WGU4cEI3eE05bWlKNnB2S214cw?oc=5",
-      "source": "Seeking Alpha",
-      "source_tier": 2,
-      "published": "2026-12-28T20:16:37+00:00",
-      "importance": 63.0,
-      "significance": "HIGH",
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 0.72,
-      "detected_at": "2026-12-28T20:59:48+00:00"
-    },
-    {
-      "key": "6e1bb97142797c2c",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia’s Jensen Huang backup plan has a $273 million problem",
-      "url": "https://www.thestreet.com/investing/nvidias-jensen-huang-backup-plan-has-a-273-million-problem?.tsrc=rss",
-      "source": "thestreet.com",
-      "source_tier": 2,
-      "published": "2026-12-28T20:13:00+00:00",
-      "importance": 56.5,
-      "categories": [
-        "management"
-      ],
-      "age_hours": 0.74,
-      "detected_at": "2026-12-28T20:57:12+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "500f107b2027a2ab",
-      "symbol": "MS",
-      "name": "Morgan Stanley",
-      "title": "MS: Morgan Stanley FWP: auto-callable worst-of index notes due 2031",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWVUtcmF0OEdzc0FHb3R6cWJrNEtVb0N5Y1BpZ0ZZdUVFSmlFazlxNko4MFZCeThLUXRabU1iZ2ozZ083emNER3BqVkxEZGR3V21TeU1URkYtUW9PQzBtMFhaSzBlUndEeE9FV3dxT0FRUEd1UHcydzNfQndIc2V4WTVUZnpmUQ?oc=5",
-      "source": "Quantisnow",
-      "source_tier": 2,
-      "published": "2026-12-28T20:08:55+00:00",
-      "importance": 63.0,
-      "significance": "HIGH",
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 0.85,
-      "detected_at": "2026-12-28T20:59:48+00:00"
-    },
-    {
-      "key": "6154ffbaff23165e",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia's CUDA Moat Ended for AI Inference in 2026, SemiAnalysis Says",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXRSRER4Zkw4QzR4MTB2aVNrR2pMU3JjVWtVMFA2UWd4Yy1INVZldjh6RlFBdGhiYjRFbkxIX2cxOXVQMzhaLXU5US1oZGQxQzZKYVRGeTZDbTZNcDFrUXd1bDNPYm1hcDY2WnU3VHl0RlZxUFJUZm8zMEpkamczbHZzQ0lrSGNCWDRRenpHZ2F1LW5YbnRUb0lXQmo?oc=5",
-      "source": "Benzinga",
-      "source_tier": 2,
-      "published": "2026-12-28T20:00:06+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.0,
-      "detected_at": "2026-12-28T20:59:48+00:00"
-    },
-    {
-      "key": "bd79d33f26a3363c",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia: What 576 GPUs Could Reveal About The Future Of The AI Capex Cycle (Rating Upgrade)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjNSVk1jVE5pLU1lbGZPQWh4clZUUGVpQkg0Umk3N1JLUXliaWxrQzRqNEdESnFEaVBxOGZIa09oNmtaR25aRElUdk5YLWNsNjgyaV9zTmhvOVNUNEwwZHBubjdmZmlfZHdRVktGeV82WlVnT3I4dE5JMlowSXB3UVc1WHRiNXJobF9xVEFZUmxhSm80TWJIb0h2M2RCbjZ2Wk1xalI5TEhzVWZQQkctZDBYaGZBaTEzUlV0eXVB?oc=5",
-      "source": "Seeking Alpha",
-      "source_tier": 2,
-      "published": "2026-12-28T19:56:46+00:00",
-      "importance": 63.0,
-      "significance": "HIGH",
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 1.05,
-      "detected_at": "2026-12-28T20:59:48+00:00"
-    },
-    {
-      "key": "cbd38e8021ee71cb",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Pre-Shipment \"Real-World Test\" Upgrade! NVIDIA Restructures AI Chip Testing Team to Soaring GPU Complexity",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54QzRsR3dJeHFZcExEUXZ0Ym50TkduWHE0N3FoTGxSNVQ4Ull6dWJjOXM1VjNDcWZKZHkzQnBJXzVielpOUVBvSGxxVEZSLS1IalE?oc=5",
-      "source": "Longbridge",
-      "source_tier": 2,
-      "published": "2026-12-28T19:52:20+00:00",
-      "importance": 63.0,
-      "significance": "HIGH",
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 1.12,
-      "detected_at": "2026-12-28T20:59:48+00:00"
     }
   ]
 }
