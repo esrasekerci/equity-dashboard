@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-29T12:53:55+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-29T19:05:50+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_CIFR_2026-12-29_reg_drop_t2",
+      "symbol": "CIFR",
+      "name": "Cipher Mining",
+      "title": "Cipher Mining (CIFR) drops -5.91% to $6.85",
+      "url": "https://finance.yahoo.com/quote/CIFR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-29T19:05:50+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "shock_GLD_2026-12-29_reg_drop_t1",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "SPDR Gold Shares (GLD) drops -1.36% to $324.53",
+      "url": "https://finance.yahoo.com/quote/GLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-29T19:05:50+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "shock_SLV_2026-12-29_reg_drop_t1",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) drops -1.75% to $37.06",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-29T19:05:50+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "shock_ARM_2026-12-29_reg_drop_t1",
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "title": "Arm Holdings (ARM) drops -3.38% to $180.80",
+      "url": "https://finance.yahoo.com/quote/ARM",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-29T19:05:50+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "shock_AXTI_2026-12-29_reg_drop_t1",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -3.74% to $32.63",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-29T19:05:50+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "shock_MU_2026-12-29_reg_drop_t1",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Technology (MU) drops -4.56% to $712.22",
+      "url": "https://finance.yahoo.com/quote/MU",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-29T19:05:50+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "f4102f04b56756c6",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Stock (AVGO): $39 of Orders a Share, Up From $7",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaUxpSGQ1cVJkZWVxRF9NSTk0WmFzbng1OXlEZ1VVZGpQMmlBTG9QRE1Cb1VhVVdDNFNSS0xqTy1UcE5QQ0hQc1dWRm1ITnYwRnBvenFZaWpNMkNqd0diSGVicU1UN200d3hhVlJES0k2c3ZvUUw0dzlLWkFVRHE1SVpwbksxMG9tY0E?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-29T19:01:53+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.07,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "5b2c2a3740dcdc72",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Dow Jones Tech Titan Apple Stock, Elon Musk-Led SpaceX Approach New Buy Points",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGxJa3NXeElUNmZybzVZdWp4Qjc3OWFIUDc5aVhGMnBIZG8tN1FNTVZjOGthNUNNTm4yZkkzTzhrYVZ3Y0s2MmI1MjlYZGdESldMb3cyTjhzZkdIbEVZQmxHakpFMkh6WURieEpiS29laGVPdG1zMjZzUWxYajZUaGRwdGNMWHgxSTMtdmVhTzEzcHBkNlZXVTJGOUFsZWRQQUd2TE1MWEk4dw?oc=5",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2026-12-29T19:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.1,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "c1769ced561f4f1a",
+      "symbol": "MS",
+      "name": "Morgan Stanley",
+      "title": "Morgan Stanley (MS): Structured note tied to worst of three indexes, due 2030",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLXpWOXZWdmNqeEFCRmE5X2tWcEMxdzZFU0xZYm5ZemZseWtlaFFfMmppcjFHNE84U2V6U3dfRVRFLVE1bHl2SG9sUmdGbHhTejJKQ1hTR3ljT2IwZVlEY2U5eG1UYlVPTW9aLU84MkNGTGpuYU5KREVaUDh0SEYwalVaVXBOZw?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-29T18:54:55+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.18,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "264b4132525134bd",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-29T18:51:49+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.23,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "7a96b48e7d3c2e12",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "Here's How Much $1,000 Invested In JPMorgan Chase 15 Years Ago Would Be Worth Today",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXNlNVJ6Ql9JbmZPalBFVnZMMjR6MUU0VVZ2QWtaTG5aZGR6TnBCd3N4dFpZajFhMjlfZGNESXBUY0FYeWs1UGdhRU1zbVZFaW11eDNkdF9pQXdYMVJyV2NveGs5WUlFUzRCMlhqVlFxazNGRzRkRk81N2VvdF81WFRNa3MwVmhtV19NQ1h3VlMwTElCRDFPMWpvXzlrakpvSFllSDRhNVI2VDM3V2F1UVJ0M3NQcHVFTEhPbGdBNWo2NUU?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-29T18:40:16+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.43,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "5632f009fe19de23",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "TSMC: Upgrading To Buy After 38% P/E Compression (NYSE:TSM)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcVE3Zk1Pa1BBNlpoOTJmc3BzbTZYeTdUQjk4dThub183WGllSVpaWWxaamJwX0x0SWlJam5LV0NiQmF2aEF2ejJCbDg2Tldaa0M4XzUwREthVmZVemIyaU9JUkhFOFFVcmJVaFFaVGpDZFEyZWRmVEFyOUI2ZXVwQm1ZOFVoenVmNXNBa1B1SDZOd3cya2gtaDVn?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-29T18:27:10+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 0.64,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "8d5735974b863dd5",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Kalshi, Coinbase and Bitnomial face temporary halt in single-stock futures trading",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZm14a25CU2ZValZoZmZWcVJRNE1NSGtpT0NlNmVFWXhvVWp6RlMzcHlVemhNb2lvRXdESXFlRmhtTW1IYXZDUjN4UEJOdEFwdmtFRVJJWl9oQlcxNFNzWTNXb3pEV09mSXJfazB6ck4xTDBkVXNReEZtd09FLTY1Znp1X3pKUXJ5WVhlczdaajk5QQ?oc=5",
+      "source": "Traders Union",
+      "source_tier": 1,
+      "published": "2026-12-29T18:24:45+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 0.68,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "a5141254b0399773",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Stock Scored an Upgrade From Erste Group as AI Sales Explode",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDV1cEt0WW5iOW9MR3hpV2RkVXBKb1pLZnBVY2tZSGx3aE9UclFha0p5SDdpMFBRUjdRdEhyZjZ0ZVBEdk1waHNQUjVwdmREOWZQbVV1SEgteDMyaUp4UWNSNzNWbURqakhPVV9jVGNZV2FNMU0tVi1NT0Q1UzJ4RU1GMEZNNWsweGttWkRjbWhHc1E1bXFaV2pfWjAzOG4xS1F1VnhJdzNaTXpnMGE0YklWVQ?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2026-12-29T18:22:55+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 0.72,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "2f2d50f8f068d86f",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Sells Out of 2027 HBM as Nvidia, Google Drive Demand - Alphabet (NASDAQ:GOOGL), Alphabet (NASDAQ:G",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcHYwZVVuSFVkQUZIX1hObkxHdV9yS3NNTUJiY0ZMbFcwSWI4WWdNMEQ3cGhLZ3FGYVlZcFJFMlFEcF83Sl9uNzcxQkcxZHowM1V0bWczN2lHRkFVaDVneHFvRWkzcnp5aWRPNEpaWlZmRUtDU3JlSWlYdmFFczhKMlp0Z05tdVVuak41cFFCTG1RR3dSSVRubk1Yakc?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-29T18:14:36+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 0.85,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "7faf68a96b668400",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFJkTE5kQVNEeUgzVUF2YzlSNE9tUzV5WXJpbXNNUXNwVjYyVF9CYUNjSFJwTXM5aGdWenNZVHE2M25pbDN0X1puTVNIczc4Q2IxM0FPTUZQNndkSGRhTXdIalRYUDBPNzhVNl9LeC0ycXhCVHZDUEpyemk5Q3h6US1JR1k1eUZHdUM4T1RabU94bm1IS1RaTHZacHVzbk1lNENIM2h6UlVwcU5jZjhmX09jTXpqTW9iNkU3cEdCZmM5eFptQVF4MEpQMkUyU25tdjdxaQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-29T17:58:55+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.12,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "134633afa7de98ef",
+      "symbol": "COIN",
+      "name": "Coinbase Global",
+      "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTElQUllncDB3VkF4LWFWdFBFQXdzTEViLUx4NXNWTTN2STRkY3FSWVhXRzdTV3pCN1UxYkZaX2NOb3pLNGxlc2tJN3NkMm5id0NBNkJrbzBVVlhhRjNod29ZZ2V6UjZKSEFwanhnSUYyY1JMcHhhMWhvcnpJVTVlZ1Bzcm9jMW9XLWswS1V2dnNDOU9KWUpCbHFIYw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-29T17:58:09+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.13,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "102d6c1aeaa23271",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia: Why I'm Finally Leaning Bullish - With Reservations (Rating Upgrade) (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0xlX196MGx1MGdaMVEzSFcyVTJkVzBTWTVvNjhGb3h5VXlRUFBPV2MwUVdzdEdvWUVSOXZYYXBsN3RJRXQ0aERzX1VuM01aeXJaR1VvX2pCMnI1UFlVdGtXWDNIU1VxcFB1Y25hNzNTZXNlZXgwaXV2UHliZzZ4QmhDOE5pLXpqRGN3bWZGcWswRzFYbWhxMGFnRTlkdUVsVVJTYUxZOGJQd0plaWRjSw?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-29T17:46:16+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.33,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "db1e62f2a4c52dbf",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+      "source": "CNBC Tech",
+      "source_tier": 1,
+      "published": "2026-12-29T16:16:00+00:00",
+      "importance": 84.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 2.83,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
+    {
+      "key": "a3bfcde06627a1e0",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "SEC Form 8-K Material Current Report filed by Alphabet (Filed:  2026-12-29  AccNo:  0001652044-26-000091  Size:  469 KB)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm",
+      "source": "SEC EDGAR 8-K",
+      "source_tier": 1,
+      "published": "2026-12-29T14:24:27+00:00",
+      "importance": 90.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "sec_8k"
+      ],
+      "age_hours": 0.05,
+      "detected_at": "2026-12-29T19:05:50+00:00"
+    },
     {
       "key": "07f21057882b70db",
       "symbol": "NVDA",
