@@ -1,8 +1,280 @@
 {
-  "updated_at": "2026-12-29T03:48:54+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-29T11:36:22+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "ecaefc1a8b15ab0a",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JP Morgan Chase & (JPM): Structured notes tied to volatility index, 60% barrier, 2032 maturity",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWUU1ZWhnTWo2cGVSWXNTdEFVNFBYN1hxLUtfSjlnZFRjMFE2YXlQemtCWWtpdUh5RlFQQXIwejZRZW9CczNTSDQxaXdGMTk5QUE3aG9Qa1VlWFFBYXhPZUgwOW50ZjJZTW8zSGRSSmI5SDIxSkFWakxpZUhXQ1Y5TS0yOFN2dHhteEVKSmp3?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 2,
+      "published": "2026-12-29T11:29:48+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.11,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "8a916c2bd7322f3b",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Teams Up With Frore Systems to Cool Next-Generation AI XPUs",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS3BmR09LMExsZEhMY2lTWS1KdUcwRlVhd0ZjNExrMmhhdnVvLW8tZGdIWFhFM0tIOGZJVE9sbGxNT3Z0N3lKN19pVzluYXExMWR0T1UxXzJGVl9tMG92c1ZWYVBseVk1ZnpZYlhya3gwTnBxN0IxSWdUU2VtVEVZdTZ2ZE50UVRWb0lObXQ1SGo3RU4yVjFyV185d0xQR1BDLUVPZVZmYzcyV1ByZHNVY3NlQjFzQTcyMmtaSmtR?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-29T11:22:11+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.24,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "ea995a585a0043ca",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom: The Footnote Answered For The CEO (AVGO)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2R0Vm1qMlRHbWk3LXhwVjJkcENDOUd4UDZPNGlDNzdQRS11OGYzdktnam5POENQTGZGWmp6MGE0TVdJcFRJWFgtNThWSDh5N3NZTm5Rd0dkS1NiSUtWYUxNdVBCd0xHeDlPeXhKZGxmRVBiWWdwV3JHSHg3QVcyVHFjVnZfZWRpZmU4?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-29T11:13:56+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.37,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "81ce8e7ec940038b",
+      "symbol": "BAC",
+      "name": "Bank of America",
+      "title": "Bank of America Likely To Report Higher Q4 Earnings; These Most Accurate Analysts Revise Forecasts Ahead",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdkxDeTNVOGpRbDFfcXdjVmNNS3B1Y2dQOUQzS2FzdXU2di1DUTdLeVdfZVBtNUpaYmJyOFRRbnc5NlFVZENSaUR4MHh1ZWM0S0tLcElnMDBWcWNLQVF3N0dkOXFLMHJJWS1rY1FUR1ZfeUIxWmYzS2FVZXF4ZXU2SFpWVloyc0lCMHM0VERKcld1YklocHF6SDJ5QWw2R0puYjBkT3hNRVdIclg3LWtiSFlsS2NGbXNrWmlldnIyZDNiYnVGX3BQd0lvQTlvSkpDUGpvRzFzb0NXcTVuYm1vYThlLUxTSHZwZ1BFS1liN193NFltS1owcVdmbHpKSmFuR2pGRlpSLWpDcnRoOFJJS1RaYkJkRGJ1d0w4N2E3Zjg?oc=5",
+      "source": "Benzinga",
+      "source_tier": 1,
+      "published": "2026-12-29T11:11:06+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.42,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "91d9abd914cbe30a",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron’s AI boom carries a costly warning for shoppers",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRlRrcVZfTlRNbEZaWC1LeF8tRzVMV2wwUV9UTlhhVHVuMmY0X2FIUkpVbTV0WTJaWUR1RmJTZHNPWlFONzNtazFMd0RaQTVLZXNOd2hrZGNuUDh1eFVFekVrQUNNaF9rTlI2eFNaWkk5UlVTRTlqU3pIaWlBdmpZQVNQTzdyU2ZWR2ZIb2VwM01FeDg?oc=5",
+      "source": "TheStreet",
+      "source_tier": 2,
+      "published": "2026-12-29T11:03:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.56,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "2175952af7f84271",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan pushes back at Trump over China claims, says 'America's AI ambitions need Taiwan'",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdHprTGlzSGxuWHJmZ2xCX1loNENod0JHSVJQMC1xcjBFTUZhblVOYmR3QUtFVUlnV0RxWnFrY2d5WWF2eDVlWVMxXzdpdmdLLWlrLVdTYTVqX3k4dkp5VmFIaHB4NTdXSmxsc0pGNzQxcGVKTzk3U0ZBV1ZBeWI5c05vZS1nYmpYUUdESklUOVUtYWkwMEd4eVFBbWItb2dYMVJpZnNVbTgwaVk4VXRmRDlTekpKaFVYM1E5M0FMWQ?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-29T10:52:32+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.73,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "b682fb948438037d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWmdQSUx3N0w0akJYdHZ1MWw0NWQtLXVUYko1cmdvaXFvVU0zeG5zalpRaFJndHpmMl9pUHdMWFZhN0hUUFRwenRqalhfLTE0VzM2NUNQdnZ6UHowRDgtSXRlZGMzYmJhanRMUEE1N3RLM2R4NHIxU3ZNWXNOLVdrUW1CWXk0V3RlQ0oxcnFweC1icTgyZnphV2NiMjJlX2JkSGRYenZoQnBuN29hUUx2ZUpOSm5TM2xmNlFnRmp6UW8wWUtMNnV6c0VlTVpESjNZb2FiNDNsSklKYmMwNnJXWmN4eFFUemZjNE5VM0paZndROEZDdFF0X0ZLZlVlUllrX281UEhjamJKalJjdzNz?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-29T10:45:51+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.84,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "3824f58aad78dc7d",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft tests suggest AI coding agents work better without a boss",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VOUJsdWhIaDh5MTgtYlktVTFrNkI4TXRZYkVGZWZ1WVlLcHJGeTN1dXB4SVg4c1JCbk9rV0R3NW8wNUxFeEpHZFdjV2hQQzN3YUYtazVselpiLUFYZ0NPamdNR0RPdW84OW83Z0lJVDRWbzRnYUtnek9udlM?oc=5",
+      "source": "Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-29T10:42:29+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.9,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "b07c1a7748f52e22",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "US markets today: Meta shares fall continues in pre-market session; Facebook parent doubles AI investment opting layoffs",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN29qdzdXUU1QR0ptVnJGcER3cVJQb1N5ZjVZbUJMckx2R2V6RHQtVER3aDRiVktMVXBzM3VaWktVQk9GQXpyUDlsVzRBcURzNWRVUG1hTEV0YkI5VFhUSnFCNkFJUV82ZUQxR2FsWkRKNGxSRlBScGlwUTRXQy1wUmtvU0hKckRZUHhTVF9CZTJ3MUh5QTZuamxka2hpNzJER3ZHd0V2RmtGcWxaSGhUNGFFOEd0UkM5UkN1SkcxMVkta1ptQ0lHM1VnRUwtNXZZbE81aEVfT01qQmduTzI2UnBHV2RaOW1mLXFOWDZXT0w4c3ZsYXAtNE5XclBua1HSAYQCQVVfeXFMTkFwWEJUSmw2dGhuaWY5Q0M3S05zZFlSQnJGSXA3SWtWRjd6ZEY3SkctRE4ta0FXSTlMbVVHaHdVVmx6eU1kSDJ5Z2JldjJqcW0zQkduc3E2dnF2RnpmemIyT1k5bmRHRmNEbFFyM2NZV183Z0hvX09hczhGbERYUTRBWE81NFhaUy1XY3dkd0xKdDdCejNvTU9iZHNWYjI3VDNlYm9IOU9MQmRIeU4yRTQ3ZTUyel9NbThpem84ejVYX0Z5Z2VzVmNIMFhaOGNoN0FqMDlZcktCdlFuLWtJZEdpcUJkM05yalV6MmVZRUFiTmJwdGRqZ2RhWVN0eGlYS2xfMWw?oc=5",
+      "source": "Livemint",
+      "source_tier": 2,
+      "published": "2026-12-29T10:37:13+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.99,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "382c3e2bd91377a1",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CRWV Stock: 57.79 USD | Valuation & Key Levels",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OOWNrTXE1dDJURkpLQjRNUGNGdGhza3NUdFd3a2UyZElHT2xUV0hpeGpSa3NQY2pZNFlZUE5fTFVtSlZiZVNvUlVBOWFlX0Z0ekhWem9leFBuZGM?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-29T10:36:24+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.0,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "2d3f7db1be776c11",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla, Musk SEC Settlement Fund Closed by Judge After $41.5 Million Investor Payout",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWHZQblVQNGkydjczWE5NU2dPZVdzUlpFZWhyWFdua25NNkREVTRhZHJJVHJGeVNHam1KSFF1MHdTdkJfZmEtaFVRUHljRWtJTEo2Q0xsSkVtT1FLX2p4dUxMV2lPTUVRT1lJLWlUTzN3T0hKV1hndHNRNUg0Vmd3SWg0VTJnNzEzZW9zYlphVFJGbWtMVVRZaDFpN3pQLTVPZVcyTFdmSnQ1Qm9abjJMMlBCLWlLUllzVnN4VnZQa1lmemtpNVNUM3IxYVdhb00?oc=5",
+      "source": "marketscreener.com",
+      "source_tier": 1,
+      "published": "2026-12-29T10:11:47+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 1.41,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "3ff568d5be94a2ec",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CRWV Stock Alert: Why Steve Eisman Warns That CoreWeave Could Go Bankrupt",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQjlWSndhQmxSNGlhRFlPQVZXUUlmWnVSMnJQMHQ2VFRpckszX1dtV19LU3dSUWEzNm1TeFM4aWVsczlLZVBnaWtMS0JYc3Z5aHNjSEc5VjB0MnB2QWgzN052YllLMmVTU0lGNkRCNDhjWkJ0MGVnZjc4QjJfX3lxelk3aHZ6bDREUUlKSTVXTmh5cktWZU82RXNSNkpDa0kzYVplbkZ6eXRZWjY0TWQtYWJfSkFZbDQ?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2026-12-29T10:02:12+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.57,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "9aa73c05d084e1ca",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTFBkQUJ1QWhOSW9kVlVhWFhWVzRqc3ZhQ1h6NW00QVVKSkdMc2lMSmo3anRsbGZYcU9aRzZSUlZxV1lHMS1DclFoZjFqd2s4UDVTZlJCTFNxTlhsbkRCZUFRV1QyeDI0TncxR0lKU21UZ3RNYnFOeVBKNnJhb3gxU2w0Wm5oYjY3M0tXTXlhaGVMZ1VyN0w4UGZ1OTI4azF6OU1oRTRvU09HdzBZVlZnbXNwaVJqZlo0RzRncG13?oc=5",
+      "source": "www.marketscreener.com",
+      "source_tier": 2,
+      "published": "2026-12-29T09:54:23+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.7,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "7f8aa597716dc9bb",
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "title": "Netflix Showed the ‘$400 Million Dog’ Was a Front. What Gunther’s Story Says About What a Pet Can Legally Own",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdFh1WmxyU3JmTERLUGFnel9QWmtIY1lHQUpndk9VWHNBdXRFc0k3c0pMekIxYm1VRzhsU2VvbzRsc3hWMzJmZ2x0TVRNY3c1WEVmdjJEWTdsR3dUaG16aFZhYjJjUGh1SlQwN1Y0OG16V2FndUhZeVEtdWU1ODBQLVlVRk00VzM5ZFI1OFJoRHBXRGR4cG1DbjdraTg0M0EzaFd2ZnhmNHNhZzdlS0gyU3FSVzhRcGdkTGhnRThFT2IzNnVKV0ZseTdNeWVRYlBUM0hsSGxKblhLdDF5cC1oTUNFWmNXMU9fUjhtRnNUMUFXY01HUXRremprVTZuX0RINWpCYXVmTUVqUlBOVFhaZm9YZVVWUWZJ?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-29T09:53:12+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.72,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "37d6a15f276ea467",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Best Value Stocks for 2027: Microsoft, Salesforce, and Capital One Make Boyar’s Forgotten Forty",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVtN2FZeFBzNU9sQndoankyQ0RXTktPczk3NzNGVmZ1Q0ZpTHRRLWJPREx0dzdZQzNDZGcwRXQ1V3B5dTVvdm9YMVRQcHlUUEtqdVh3Y2xkRE5zTjVRUnhmYU9HLWFOQ19IbEZWN0FNVm8tNVBWYU9Kd2lOVE4wYllUOTdHcHVoc0c4?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2026-12-29T09:45:00+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.86,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
+    {
+      "key": "11da58fcb068114c",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Why Micron Stock Dropped on Monday",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYWJzM1BZUnBuUXRGeGQxMWp3Yl92eXVNaTNTS3NhNUhpUDJrVGNVd1hyTDZxb3FpREt3SUowRUl6V0NOeUpFUzhMZ29oUkxRU25reDZGS0Z4dFlZZWF1d01XU2VfTzdDMlFDWktiYnhFNWFWLVZ3bmdDV0M0NE1uQ0w4LU9hb2ozUnhwY1JNa085UmFDWFg2YWFUYTBvV2VncXV3RWNWY29GdnpYTWtxMEk1UnZCaHVSSUh2Vw?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-29T09:39:51+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.94,
+      "detected_at": "2026-12-29T11:36:22+00:00"
+    },
     {
       "key": "shock_SLV_2026-12-29_pre-market_surge_t1",
       "symbol": "SLV",
