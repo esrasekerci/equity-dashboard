@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-30T11:28:03+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-30T15:01:08+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_CRWD_2026-12-30_reg_surge_t2",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "title": "CrowdStrike (CRWD) gains +5.37% to $277.26",
+      "url": "https://finance.yahoo.com/quote/CRWD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-30T15:01:08+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "shock_DDOG_2026-12-30_reg_surge_t2",
+      "symbol": "DDOG",
+      "name": "Datadog",
+      "title": "Datadog (DDOG) gains +5.91% to $206.57",
+      "url": "https://finance.yahoo.com/quote/DDOG",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-30T15:01:08+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "shock_PANW_2026-12-30_reg_surge_t1",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "title": "Palo Alto Networks (PANW) gains +4.71% to $531.60",
+      "url": "https://finance.yahoo.com/quote/PANW",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-30T15:01:08+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "shock_PLTR_2026-12-30_reg_surge_t1",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Palantir Technologies (PLTR) gains +3.22% to $215.25",
+      "url": "https://finance.yahoo.com/quote/PLTR",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-30T15:01:08+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "shock_SNOW_2026-12-30_reg_surge_t1",
+      "symbol": "SNOW",
+      "name": "Snowflake",
+      "title": "Snowflake (SNOW) gains +4.06% to $315.94",
+      "url": "https://finance.yahoo.com/quote/SNOW",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-30T15:01:08+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "shock_WULF_2026-12-30_reg_drop_t1",
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "title": "TeraWulf (WULF) drops -3.48% to $10.24",
+      "url": "https://finance.yahoo.com/quote/WULF",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2026-12-30T15:01:08+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "119abe781e76ea92",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "META Rejected at $725.59 Resistance, $651.70 Support Next",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN3VlY2lhTzlYN0V6QVJOeFVwYWpMOTdBZnh5V1VhZWRsTXNsb0ZMRTVwRlFaQmZRU1ROVjVLNnVnbFdFMmRUXzN5Q3J2LWVIcU5kWjIxSXExR1JzMjdaYWFuWDdGUzNJSTRubGVoaTFCcEFyRW9mNlh1SmJCdkw2U25JV0FvYmRHUXhTNEYxWXphT0NhYnNkYTBIWjVsc3JhdGxuczV5VWlLM1lTdGd5UFlhQVdYdUp6c0VOMlZQZw?oc=5",
+      "source": "Stock Traders Daily",
+      "source_tier": 2,
+      "published": "2026-12-30T14:56:03+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.08,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "5e2588520b51b2bb",
+      "symbol": "CVX",
+      "name": "Chevron",
+      "title": "Chevron Stock Gains 0.90% as Iraq Deals Add Growth Stakes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdmNMazNvNWlieXNEbHJKbU5XZ3daTDBTUjRIQjl6ZWRBbzVON1h2VG1TN2R6Rkk2Y1g2dHpNM0JzY1dkV0NzMW4wWUdTNFUzUlU0VGdMYUlHTm4xUGlOeGRpR1ZtOW5qUlh2ekgtR0poQ1EtYlJ4dFc1bmdoZmpyMHQ2clR3Z3pOeGpmVnRVZktXbFpOYW4yc01ReXhLNmFVX0JZb2RKNXlNN0NPT0x2eTlaQ2xJWVNF?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2026-12-30T14:54:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.12,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "8cf88bc5167bd354",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "Meta Platforms shares technical analysis: Sellers dominate but $705.02 support holds for now",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMzltMmRpZUtvUVBCa2NUd3phdzRsQzU3N0liLTBrRVdrNHp6dDZkZDRWel9jaUZScWQwbVYxRFA0c0FzejA1WWVVVHREYl9hQmdrblp6T3pERHo1LXBWb3hJdnFqOWk5UG1JdW9XaVdiaXlqazJUeUphT0N5VFBPVi1VNVpYNllrcVNUYUdCUQ?oc=5",
+      "source": "Traders Union",
+      "source_tier": 2,
+      "published": "2026-12-30T14:49:48+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.19,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "93fdc3115bb8727b",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet stock discloses Gemini code theft in SEC cybersecurity filing",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMk9NSElMSFhjeW9oUV94M21QYWFWQmU2M2RxclJxV1pyZ0tTNGdEZXNlQzFuWGNpM25KZF9Vc3NfbnI4T3hYbG1BTkxmc01renJWQjNfc2hvVVdaY0tOS2xCQ2lubHBMQU9aUmhZYkJQRDVfZVVfZEp6UTFQaU5vVE5mcWltdjU4aGVnWEJsR1U0Z0MzLVBEWnBfUUFTS1NldkNhMnlpaG5HQ2phTmg4d3NRTnFNSy1VUEF4YXc3WkpuUUdQbUNiUTZXWUcxQQ?oc=5",
+      "source": "AD HOC NEWS",
+      "source_tier": 1,
+      "published": "2026-12-30T14:48:10+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 0.22,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "8bf8e76f5711f78e",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet (GOOGL): FBI on Gemini 4 Code Theft; Stock $285.55",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTl9jYzBLWmFYS2JiNFphMXNXcVpFbm5HVTZTR2ZKUEc5NnlaUmctQl9aQzhKYkU0eGpBa0RLXzA5azZwV0xkM0I1QjRWaTA5M2VyX1h2YklKSFE1SEd4cDRWU1hSQ0ZfR0tOOVYxeE5xbHlMN003NFNyRjJXcDdSY0xsa1NmeTh5S3FKLUZ0Q0pLa2du?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-30T14:46:22+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.25,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "82f1ec4562c22539",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia: Why I Just Doubled My Position Before 2027 (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNmFJZUlxYUNQdHE0UU1TakFoMWh3NE5WMmxoWFdJV1RSRW9oSFQzQi1nY3dmOWR0YkttMmo5N1NCRGhMdEp1UUxRM09wczFHN0N3Rmh1bFVCRjdrU2R0bThkMWgxNGVLemxpOUNmTnA4Ulo3cGcxZXphbDU2ajdlZnpsR3hYaFg1WDdFZUExdGVyNkdJ?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-30T14:43:55+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.29,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "ccb55a66e7615e92",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Nvidia Stock: Could a US-China 'AI Hotline' Be the Next Catalyst? - Microsoft (NASDAQ:MSFT)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0F5Uk1TOU95U19xRGNsQ1lGVlFYVlRKTE1TdjNKYm1ZTDZYdWFkSE1ETWtHT3hJNmloeGVRYlJWR2IxRWNzYTdyaVk1WXU2UWxxcHBYbG11cEczOTRYZ01ZbWtjVTgzVV8yTlZCYzlhTDVaLXVicTlGc3hxOVNqcHY1T1ozWXctMGl2Zk1ORGZJd3M?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-30T14:31:49+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.49,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "1182998096948c6d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "‘You Can’t Put the Genie Back in the Bottle,’ Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFZERk4zU005Y0hhUkM5UU1jLWtNbE9YRmRERThSZzFMQWJoYUp3enljclY0WkYwSmtsRGExT3VjdzM1Z2l1MDN3N2dZcEFFck1DMk5BV3V4Q2ZSZHVVVmJnalVGSnJUcV82LTk2eHA4VU9IWFZKVlNvNkNvbjRtMFBtaWlPOHc1bHpCakM1SFVGdw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T14:17:48+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.72,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "0ef71af86750a2fc",
+      "symbol": "CVX",
+      "name": "Chevron",
+      "title": "Chevron Stayed in Venezuela When Exxon Walked Away. History Shows How That Strategy Plays Out.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2NWYUFZa05IQXB5MGN0M3djX0xtZm1lRy1wRnFHSEI1NHBwczRHMExnRkE5NG9fQ29xVHpseTlBcTRNTVdDVDhxY19xdGNQalNGMm1ab05sRUI3Q2tlbE55T1lKSDIwSTJGS2NaOTlEZWJTaG1sLUpGdjhIeVFySW9EYXZRelVYS2dXdmRQODl5Z3h4cTd4a0lR?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T14:05:38+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.93,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "3d87b61e6d198998",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPM: SEC Form 424B3 filed by JP Morgan Chase & Co.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRU83bjVleW9CUDFpYTN3bEFBTEJTeXJ1U3daWTk2eGUzak5KSjNBdVVTZmFVLWJDbkxId3FFZ0R0ZXV3NFEzVmtCNVU0MTBSVjE2M2M4c3ZHSU05c2MwemZqQ1JDNVVEcHpuUmtMSERiS3NFd01MR1llUEYzZTVwWkpwRWFZSWV0cjc0aDJR?oc=5",
+      "source": "Quantisnow",
+      "source_tier": 1,
+      "published": "2026-12-30T13:50:13+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 1.18,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "ffc27f5d92110cc2",
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "title": "Applied Materials, KLA Corp may benefit as 3D-stacked DRAM usage rises: Wedbush (AMAT)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGJrUlFkQUtnWVhVTUNON0F6dk9GeGtFUlMybVRYaDA2Y19iTGEtRGotNHRXS3piak52ZGhETll5R05rS0F0SWQ0RjhXcEFmaFhzVVNyM1ZxeHE4bG5iMnBvMHlsV0ZrZWt0RVZEcnoyc0pzcUIwQ2hZVFNsWi0xYk9tT1FvemUtYmVkTWhBeGVlQjE2UnlxQXBFYWJONmpLNXlubGtEcWlFYmJfWTV0b3ZxX3phdw?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-30T13:42:30+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.31,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "b1eb35a72d5b0af8",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1RhT1NmWUtYRkZaZDNJdEx4LWpXX29zdFJpUGVCMVUzYXV6NUFITGx0ODFNRTQzVkx1ZFJkR3RhLUpYVVd4N0t0QlRZay1WTk02Z0g1RURrQXRvTUEzVEdTYXNOelM3X1RRaVczT2lJQTJfcE5DaXRyRnBwc292SkVaTUNTRnN1SEc1UFdEU3B0STdKRGxKVnNSQnh2amNhaWJfbnJKaw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T13:24:02+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.62,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "bae67e5a57297ea7",
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "title": "Your Qualcomm Stock Is Cheaper, Not Safer",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeURWZjUwMFg3SWR2Y3lWYzBPOFBRTUV4a2xQcmYzallzNWxaN0NDSUdrNU9JM2lXOURRcFVtUmNqSE12cEIydGFHZjUta1lpbl9ieXRYbUJ5LXJqVHFLSlNrSmFfVVB1U2I5RXhkWGVuZ2lUemFyYWhCM2R5SHRkVFJ1Q3ltVURXR2hGc29aQ0NaWVZnb25mMDJZZjZnUQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T13:10:35+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.84,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
+    {
+      "key": "9fc55e625a250993",
+      "symbol": "NOW",
+      "name": "ServiceNow",
+      "title": "ServiceNow, Salesforce, and Datadog: three SaaS stocks to watch in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmFsem1kRG90Q191WEphVWcyT2JBYVZQYlhJd3dTVWl0YnhOVDgtMTN2eFlSUDFJNzNmQnZ5UU1RaUx4Y0hfR0xDNkc0UWp6bU00R3pZbVBYU1BWZU9WcnQxNTdDY2RIZGhwUzQxcTY5NTlzYlRMcXlMTWNsWE1nX0hRSFhhaUtlMUhmenloaVhpbDdMTDM1dGxqNG1UQ0V6dDVyUzBsZ2E3RndTT3JmaVBGRXlSN0oyN3dZT05pNGxLa3RwTVRMNHJB?oc=5",
+      "source": "Investing.com",
+      "source_tier": 2,
+      "published": "2026-12-30T13:01:35+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.99,
+      "detected_at": "2026-12-30T15:01:08+00:00"
+    },
     {
       "key": "shock_TSM_2026-12-30_pre-market_surge_t1",
       "symbol": "TSM",
