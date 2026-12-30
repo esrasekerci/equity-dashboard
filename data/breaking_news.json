@@ -1,8 +1,246 @@
 {
-  "updated_at": "2026-12-29T20:53:47+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-30T00:29:23+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "70b7f0103ba6f816",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUzdRWjRXVUV0X20zY3l4YkpWQ2UyamJPVmtJNXAyUFFVV1NSa0x2U3lFWVBVaTZhSW9oQjY3U3czemVNQVNVU2o4LUNiSDlqV2xfemVmQTVuR21VemFaZ1VwZG5DbVdfNGpURmFlSFgxWjdDc0V4eGxxTWNIUUJfcHhoUnU3a3lZMWtYZVMweGRweWY0dkZ1SDExUnAzbnp1XzhXaEZwY2RnVC1qOWVZdWFoX1JEaFozTElzNDg4X25PWlJqWThnS2pnYlR5alk?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-30T00:17:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.21,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "d198cd6fe64fec6e",
+      "symbol": "AEM",
+      "name": "Agnico Eagle Mines",
+      "title": "Agnico Eagle's Calmer Year Still Spans $110 To $268",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXdmYThNTXQtWVFxTlpsSzlsakpoVTJMTUVoLXJRanNYS3BwWmRMWDdnazhMbW5vbjRWVmpmZXd5THZ2TFBoS01SU2F4cjdXX1FGam9mbTkxSV9nZDU4bmI1aTVRT1Zub2FsSzdLcllLWnI4cjB0aDI1ODBjRWh5WnQ1cERteHhkR2czejgxTno3VUR2SmtvZTg3TU9hQQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-29T23:53:18+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.6,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "8f01a6af6222ce84",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Wall Street Analysts See NVDA Upside as Elon Musk Strengthens Nvidia’s Bullish Outlook",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0kyS0thbGRvSXU5cjIzSk1BUVhKLUxUaVZtSDF1ZGwtTnBObkRqZU5UdlNVU2ZVTXpzd3pPWHVhYy1vRVlvUWQ2Z2Y2THB4cHZhczZVWU05SFgwMEdHMG1zTk5NcTJXX3EwX2Y3Mk5fek1EbjZKbTBaZF9jNTVMYlhsOUtZTU9kR1M1QmROVnVhNFdGSlJUYzZadFhCS1NzeDAxOGdiR3FnWEtHN0h0S2g1cF9XWEEtMUZ6bDBGckdySk5xV3pZ?oc=5",
+      "source": "FXLeaders",
+      "source_tier": 1,
+      "published": "2026-12-29T23:43:39+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 0.76,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "87cfac1e61837142",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "US Options Traders Position for a Tech Rebound: Bullish Buying Shifts to Early 2027, With Long Bets on Google, Nvidia and Others",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWG5kYXB6UlNLWW0tSzZKUkFzcVdKNVBLall3bkRwRjNLa0loaHJHM0RxZVVqaUMxSnhBQ0VVUWxkME8zTDJxOVdCamViQUVkcFQ0ekhIVl9lWmhQU2RQVW8zNFVLbnFnaHNFMTdCRXpVOEdWc2g0SDBUdzhONkROSHZua2JfLThBbklqLWtFZGp0MGdCX2gzdS1iNV81Ul8tV191bHBmRWpyQ1NjNXZxcEFTdnczcVZuRE55aVdIYWQ5WkQyaWZpQlV4bnBzNkFhWDhhWGtrUEFMdHBjcWROa0RTWGMyVzdqejI4RXhULUtHbEFqTnJfRGlmZHV1OHdEYnZiQWZvaW9GRnluT2NtVA?oc=5",
+      "source": "WEEX",
+      "source_tier": 2,
+      "published": "2026-12-29T23:35:52+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.89,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "1c6063cae66c4ad6",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia (NVDA) Customers Weigh Rivals; Its Sales Doubled",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJS1pHdF96MlhSU1hSV0ExajlBVzFZVEVMY1ZkQUJGZVhtUTA1ZlBhM1NsSlVwUHY5V2F1T01lek1uWHVCeXVjSmZWSXE5WGhWc29DVlNWYmlkQ3FwLXhuQXBuXzR5VTZoR28w?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-29T23:32:24+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.95,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "31eacaf9d7e3ccdc",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Tepper’s Apple (AAPL) Puts on 835,000 Shares Are Gone",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaVNPbXF1T2RpaE1DZS0yM0w1RWpsVU5aYUt3aDhzd0JOMmpHMVU0RHhoVW5Fd1RkLU1LYUJhNWd6ZFlJZFh2ZjZsTmE3RjJLc0hmZXpmR2doTW55ZlY0UG9uNHktTmZiU2ZsQ2c5eDg1N2xDTzdHaEN5WUVoc2Vob3k2QWJtREdBQjQ2bQ?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-29T23:30:27+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.98,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "7f4588b10b6ef8c9",
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway",
+      "title": "Warren Buffett Companies: All 70 Berkshire Owns (2026)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81Q0F5MHJSbjFhSUZVM3Z1TjRQVmNuckRjMVh1TG8wMEtOUlpCU2VuanFJZl9YZ1Naa0F4eGRaQnpZbFBfVjl6eThsTGVTekRvUWZ5VFBzd2dRWm9relE?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-29T23:30:26+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.98,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "20d8990ee7bf2ab5",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet, Nvidia and Micron Fall as US Stocks Close Lower for a Second Day",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGpzWE1MUlNaZjRMeDFJY1pmSDU2TkJaVXpXdnJZQWdQd055SmNRREhuTVkzX2pIbnNRWFlRa0hVSUVQdFRCOHM4RWtnM0o4NTl2QmJ0QmNiOUJvM21RN1lmaGZKVkdxMTlzemx0Y2o5a1JjZk05YlZzSzFTOUVCRjBn?oc=5",
+      "source": "StockTitan",
+      "source_tier": 2,
+      "published": "2026-12-29T23:24:08+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.09,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "e4393dedd65409c0",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Tim Cook Was Told He’d Be ‘a Fool’ to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
+      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNdlFDcXZ0cTZ6SHE3a3EzWk1oMDZia1JiWGljM3g4ZG9QLWZJTmRmX2VEUkV4dkdrbkpfWEh5azBCaDJ6MzFLakZjc2pGWXFQVGl0R3g4akdNbmdUc3A1QmRxNUhVbnFKZDJDM0FhendMSmRONFlTc1BTLUpGbUprb1l0eC1vQjdKRVpXckgzRnVHeWdteXVvMkozWUdDRllzOU5fVF84Yl94WV9XRk12YkFRWEUxVnFLZkg0bDJWRHJCbEVmQmJqMnIyWC11eE9oaXFhcFhDUDhXdXVEVHZBZXhJVngxZ2ZWSDJ1MTMzbHhzanluTjVITWJIMU40M3Y5QzNBcWVqblBiQVAyZlBUZ0l6VllqbnJBaXNzbVN2MUpOZi1BaUIteTVLTnFGSlhHblhjVkZ4SFg1cU85NWV6bEYyajBHd3ZxY1I0NTVHOHFtYzlFQ2NzSmxZd01NM1E2ZnB0ZzFNZGZ5R01DTzJNSG1fR09mbW5Bc2pZOGpkSDRCOUU1U01ueFhrWURwWW1abjdvZ1k5TS1yNlFQTEdkcQ?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-29T23:00:21+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.48,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "3af4567749b4b472",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet (GOOGL): 100 Shares Carry 14 Anthropic Shares",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDRks0TVdVa0FyMFZiMGp2UXB0S3hwbWZ5eDRLVGdHaXFPUWpwNjlHSTRDMms3UEVKMVVBbFJiYW5nYnNsaTYyRk5LUzJiLUhLQVhqRWxxZWRiRlBDVzV3TjV4V2VBVm8tbE9PNFEyNU5Fc09NR0E?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 2,
+      "published": "2026-12-29T22:58:20+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.52,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "c072038c94a1bb48",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Tokenized Stock (Ondo) price today, TSLAon to USD chart, marketcap and volume",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FRjBQMU0tV1VpZk9rZkpWaXVkWjFZN3RWNlVhU1VLalpxZVFwVEFGUEhFN0xaMXl3NDRpa0FSSnRnbDhQU0xJbU1mNjFpdFIzX0J1ZlU5V3RDNTQ2R08weXlaRXN2aWNf?oc=5",
+      "source": "CryptoSlate",
+      "source_tier": 2,
+      "published": "2026-12-29T22:57:58+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.52,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "655f46f341e8bfd6",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdndMSkNSVmN2WWNUYWY0MFIxNFhrbmQwTktrWFBISm1YLWdDNVN5ZndkUFdENFk1RzFDdnV3d3pmeFp2SmhnVE8wNjJEN3hSMTM0VDIxeE51dko3M1ZjaHdnb0Nra3pFOFdNRFJ3d2JhR3lUcVdCYmdaaEJIRm5RMVhZcXNJcU52Y1dadTVPeXU?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-29T22:53:25+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.6,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "781954d99198e68b",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Cathie Wood’s ARK Boosted Its TSMC Stake 29% in Two Weeks. Now TSMC Reportedly Plans to Raise Chip Prices Up to 10%, and the Stock Has Jumped 15% This Year",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWE5iZUEycExVOXB3dkpyQVZHMlF2c1pReTgtOXJwenZrUWdDNDA1enNUSEhYUVliTnI0Q1gyMGlOeXlQZmhDM0VMZzFPQnRYY1JHanJPZk83a0RwcDRCYzFUS09YM1RzNVp1MDJqRlNvSlpYWGJoNm5yUWpjdzAtN24wNXQ4bG1kT1lIMTJNX3NKaVBTdk9zcW5jSQ?oc=5",
+      "source": "The Taiwan Times",
+      "source_tier": 2,
+      "published": "2026-12-29T22:38:21+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "data_centers_ai"
+      ],
+      "age_hours": 1.85,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
+    {
+      "key": "5c1bad4fd2d407fd",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Google AI Model Code Stolen, 10-Year Treasury Yield Hits 5.1% as US Stocks Fall for Second Straight Day",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MTmJCV0NVV1VpZldjNUU4ZTdHWkJ3YVNyUHJUTGtuN0hqX2hzZXVyalZCVHZpZmFhcnZSTXpubXJzOG5YT1JpQU9pb0NIblZLaXltYVJzVV9LWTlJMUphV2xybHp0dHlUTlVJTENHM3BGbG10amc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-29T22:35:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.91,
+      "detected_at": "2026-12-30T00:29:23+00:00"
+    },
     {
       "key": "shock_AG_2026-12-29_reg_drop_t1",
       "symbol": "AG",
