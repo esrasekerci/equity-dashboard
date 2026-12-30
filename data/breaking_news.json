@@ -1,8 +1,348 @@
 {
-  "updated_at": "2026-12-30T01:59:56+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-30T07:05:09+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "a290327961891332",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report (ORCL)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMk9VSmZBRld1SEdoam9ya1ZvWG82Z3paQlpvc0RVY1p1azRzdlU4UUFCZkxmNTlDOGxyMUIwSURvTlZibE5IUXRJTXlpaFpxX1VpSnJxaVh1NkpWMnhHNzN0bDljbnc2OS1UV2tkMFNZUWRiR2tGcXVGUEJQaXBDenpWcDlCeER3amJZLUtzZ1liX29EbzBCQlBGcjFGQ295Vkk1SUlzc0hRbmJlRENUcGlHR0Nydw?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-30T06:27:18+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.63,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "ed874fbacea70b78",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "title": "Micron Stock Looks Too Cheap Versus Walmart, Says Investor Ross Gerber - Micron Technology (NASDAQ:MU)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdU1heFNQZlF5WDRuRFdYOWZkbG5vZTdLQWU2N0RzVXkyT1g1Qnh5WmNCdy1hR1ZTMERZN2tKUTBfcnQ4OFpFelJPRE1jZjJ4R3VEanptVE1jMncySUtRWDlpQmNHcVEySlZ4eFAwQ0Q3cVUtM195azZTMUdMS3RLUDk1TnUxQmVLTlZqTmFhekpBeC1VU3hsX1FUd2V1b1VJZnlUS2JyeUFHZnB6MGhkWmxpWnh3QTJ1RkxocnJlVWMzdw?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-30T06:25:13+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.67,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "bb6a12a6abf4c72b",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "source": "CNBC Tech",
+      "source_tier": 2,
+      "published": "2026-12-30T06:23:11+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.7,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "26d081f79a8c56b9",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV24xakN4TmJKNXplVnpOSW80TTJudTJZc2ZLX0ZqdDR3c1pKTHFUZDZLYXFXU2FJdUxoa0hOeGJLRGRhQnJxa3lnS3Q5UzhqbnlCck9SZjVLcU14ajNGazBZMldheEFzUnJ1bXB5OEx3ampodVhBTEpRUURKeC1pX3NLREFFc3VLTEl0dUpTNXYwQkt3SXNlYTRrMmlBNnc?oc=5",
+      "source": "Nasdaq",
+      "source_tier": 2,
+      "published": "2026-12-30T06:20:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.75,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "5dfcf3497e2194c1",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "‘I Don’t Need to Care About Nvidia’: Dan Niles Says He’s Avoiding Jensen Huang’s Chip Giant — Reveals Wha",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR3FLRk1tTWh1Z0I3RG5adUNXNWVobVdCVjBrcjgzVm5FVGlzVGlfR2FPaUVxWmw2aDRNbXZjZ2FuMmZXaHFMbVRiWXp2cTZvT1AxN2xpOVVCNm1NT0tKVVktcEZtcU8wSmFtbXM3emZrZDhvODlJR0ItMnZqcDRKUzdvODRGakhRamUtZV9fN3RIQXc0d0xXNVBpMURxcTc0QkZrYWNqMm9VSU5ZcjdLNFM3STdUbHlPNGxhTk0xbms1a2Qwa1VhY3hqelpsVEtaRno2QVpONnloYU5fbjZsaFNhemNoZUh2bllONF83dWExdGliQTlDbDVsbFQ5TVMy?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-30T06:17:57+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.79,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "d059c0a40db71060",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZVlOa1RkSVctVjhIUzR5dWNENE95MDNhLVZxcncybU5JcWxJRHpFdGtFYmFQU3hNbVBIcDZqVWxUeDZIT01JSXhuNklZTzFFd1lJdURpVElhTllsUjl0bll2Y0dLOHRzeEQydDdFU01UZ29JaUJWbWhaWXdlOTVqQk1hTWNvVzZSS0ttdG5rVlNRd3Q5RnRZT1dRS21UczNBVmhRRG9UT3dXSmF6Y1ZSRVBvVVR0R0pPRExDalNkS2NSMjVmNFpMeGxUbWlWaVZ6WFVaZDYyTF9FNmdJdERKR1N0dm1jOFB4RHB6TWlxUE5rWUtHeHNXWVo0SmJ5a2VqVlhZ?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-30T06:06:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.99,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "cf3c178938f67e7a",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom CEO Says Custom Chips Are Stealing Share From Nvidia GPUs. Here Is What It Means for 2027",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44WEo1aGpEM21VTkwyNDJzc3N3M2E0anlNWmVWTWhuZEtRU3ZEUmNLYm55d19rZTRpcTlUZWtLSWZtMVhnT1g4RkJndGxxdE1QclEtUHpOQjZtdVA4dlRHOFo1Q284SjhjbVJaRWljMGpyNHRiaXc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T06:05:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.0,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "03e6a338a517acc7",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) Cybercab Sale Is a Milestone, Ex-Ford CEO Says",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0haby1DS0JfejRZZzh3ckppdlJxaFZaSEpsd1YyMDZJNzEzOTRrQzNfVTBSd2x0bFlBd0ZkNWhoMVFpMHlqTDRSaEUxUGJwVFdTSWdqQU83OTBkb0dkdWpTbGxWekExTVliNC1RQmRJX2VtODdZLXVTb2l0VVV2TmVraTNSTzlLNGpuZnlTODZjNzJ0dVQ0?oc=5",
+      "source": "Gotrade",
+      "source_tier": 2,
+      "published": "2026-12-30T06:00:00+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.09,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "6aff9dec274f2d3f",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS3JNeFQ3b2d1cEVsTUxscDdlLXM2dmJOd2NRV0xUUmtEVlVwOEdaXzVLNUZ3RVFob3hTUmtnNldEVHRRdXpOZW1uWVZfel96anppUTNmckt5S0hGV000THVqZ3hSQlVIeU54QUthWmhTV0E0LVBhcnRRNGhBNExiTGRUeDBnMGhBdDdmQmowUXc5bHI2aHc?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T06:00:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.09,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "7e9d9664f2292c7c",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla (TSLA) Door Handle Probe Widens to 3.7M Vehicles",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnOVZ3N3NlYWIwSjJfNG9xclRtTTRYdUUxa0lWeG8zX0V0cTJLWDJLeU01dGw1MkF3QjRQWk02WmFIWnl6T0tQWVZwR0ludTZYS0RFanlxR1RncmwyakxpaXh2NUx6ejk0Y2ZETEN4cGtUdkZFVmdLMGpR?oc=5",
+      "source": "Gotrade",
+      "source_tier": 2,
+      "published": "2026-12-30T06:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.09,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "826acd9659ba47e9",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Alphabet: The December Rally Does Not Fix The Per-Share Math (Downgrade To Hold)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXpIUzJKd3AybTlZSHE3WDlfX19ORXViX3dkdkFnV2RJVkpxdE5Pbm9Xa1Y2QUN6UHpCUGYwdWw0eXctRks3UktVSDh6b1BmaHlsSEdSamQxWXBhTXpsbVJoZll2d1JtY1dJR1d1aVFDSy1ENFhaNUlFd3hxdjBRN0xIa0RMczNKTWpLMnJGMThEbjM0YnBJUk1WOTVsVWpJNUlkM0tIYW5lek1Nek5oellFbGpkUDk2T2c?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-30T05:58:13+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "analyst"
+      ],
+      "age_hours": 1.12,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "f1162009422174cd",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Oracle Taps $15.7B Broadcom-Backed Loan for OpenAI Chips as Stock Heads for Worst Year Since 2001",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8weFdJa0l0WmhtTW5WenhaUkU3QUR2dUhVcEpaUVZXUmVCLUQwdDdXb1I0UWprMnBhd1NCTEk1TVR1dGl5TVJhd3hvc1BGekF5TW55QmJoV0RuMFh1WUE0eTFfZ0JVR1ZCMHhkQlNHTkM3dDItUlE?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T05:55:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.17,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "153db76566cbd743",
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "title": "SPCX, GOOGL, META, ANT: Why Big Tech and AI Stocks Face More Regulatory Scrutiny Ahead of February Hearing",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeWhWUlA3SkUwb19wMWk3S1BubFFtM1p0WXJmVS01dU42ckd5Y05UemJoRkEzalN1X3NVNWU3bXdqbTVnckhTMVQ1bUExS0hSQWJsNURtUWtZQXZPSnRQcTJ6UnpsZ2JfWk5HMFQyaHMzamxCTGxRaXFCNlJxT19qWmc4RWVmcUxnV1ZJa044ZExldk0xUGJKNTJWWkNwRS1OWHVyR2k0TlVVRENoT1lXaENFSDZENHFIQUh5dTl4VGRMSEhCZW1ydzY3M0g?oc=5",
+      "source": "TipRanks",
+      "source_tier": 2,
+      "published": "2026-12-30T05:50:22+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.25,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "962d575ee4a32a3e",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTZ4Nm00aFBXVzBTbGRwY0gxVkJxUlh0NTJVcExjS2twUFhEYUl4N3pzcFNqN2tMd3VOR25GeERicmg2RHNvUVUzVTlkRllUdjBGN0pQVjBqNEJjRy1iQXQ3d3hGOVlQYU80OVdjY29PRnVVLVZOcWFJdU1qbGVSSGYxeXpiM2hHN2c0SEJPRmpPeFlxM0VuVllkQ1dGSkNLdGZLRVplOEZzV3prRHRxNFVwNFlzZnIxcmpr?oc=5",
+      "source": "Investing.com India",
+      "source_tier": 2,
+      "published": "2026-12-30T05:33:55+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.52,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "4c7bbb1dddedd306",
+      "symbol": "APP",
+      "name": "AppLovin",
+      "title": "AppLovin vs. Snap: Revenue Trends Provide Key Insights for Investors About These Digital Ad Companies",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORnBEQTVOQmpCODRBbkVfZnJhQS01MnJEam1ob2RRc08tWTlveHU3ODhYSklpLThDQURMbFQzNUlkOFlFSGRldjF2VjNZTFlLSy1uMEpwNUNkUWM4ZE5zN0dFeTlGUjNxcHFXRnBMNzhmaGpfUFNWOUlIWGtYaXVtcUx5X1h6QUlsYVhFRlhETVA0MVZVVXU0WDJNYUQtOWhQU2dabkpsR1NYb3ZyUUZyUzhFNDdidEdjTll3Nk5wWHMya2FPOHpIRGZzT25TS1d4eGMwR2ttTmZVRGRJMTktOHctV0RlMy1oYVp3SklQUWlXeTZxb2JRUUQ5UzQyRnRWOVNzS1VoMFE0ZGxJT2psdFhrNA?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-30T05:30:13+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.58,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "63d1492c90469998",
+      "symbol": "GEV",
+      "name": "GE Vernova",
+      "title": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUWVVdXFQc3haOURSYURXcllCN292ai1fazNjdFo4aFNVQjJ3YU9hQVlsOGNfc0I1VHBHQ21WbXNtczF2OXNUdF9LTW54MURaZHI1OUlOSU5aZlRVb0hNUXFuaXVsMG5ic2dQU0xTNWxsaUVSMFV6NXJJdmNNdmsyZ3pMc0pibFFFVUE?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T05:29:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.6,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "eac33f05fcac3c44",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "5 Stocks I Like More Than Nvidia for 2027",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUms1WHlmMExmWVlNSmpqQ1dNM05Zc2lKY0czVHkxMDItbG80a2lIbXFHeWtJb1pEbUZEMGFISl9IemwzSnF5Q1BxOFZ1RzBHWnp5d0ZZRWN0OVl5dmhQbVVpQ0tRWkh2TEJHenpOck85a1RMNktfM0stWEZqR29DWEFxc0tmTTY2N3lOZFhxdXRHX3Q5?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T05:26:30+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.64,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "c62bc2a9f231877c",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Form 4 Alphabet Inc Class A: John Kent Walker (President, Global Affairs, CLO) For: 25 December",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRXFEaGo3Z1ZSek80ZzJ1by0tTUZvY0R2RkJMVWFrT1RreEdXRHFCVFo3Um9aWXdBZ1JWRzBnb0V4akVqTFZJekIwNVVpVUpEWnZqUktRZDA1T25ORldLUDk3YlN6TzRjRFJMRDEzSGl6NGkzc3RJZlhkeUNEcXZweGxkUkJ3OEpkQUVmVFpvY2lUVnc2VE5hM1dRNkNVeUhLRFVaaUd5Z2x1d3NKb1VNU0UwUlZ2WUkyR2h2MG1VSV9ydS1iTnNRRWQ2S0Y1T1lSOVlxU1dhU1dKel9WMWk3bi10Nmo?oc=5",
+      "source": "Investing.com India",
+      "source_tier": 2,
+      "published": "2026-12-30T05:26:15+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.65,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "e67ed4bcb9b7813e",
+      "symbol": "BLK",
+      "name": "BlackRock",
+      "title": "BlackRock® Canada Announces Final December Cash Distributions for the iShares® ETFs",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVERQTGFuMmNOYkRCYmtIVmtxaU5fSWJkZ1NDMXdkMjhjZzZ4aFIzdlVRXzJRejFISzQ3czROUTRONXhqMVhSUU1sU1E4cmhJd0piQ1VrM2VBYW94MVdlRjk2M2R6bFpHV0htQXdLTUVRWnNzNDRFQTFVTmNwWEZGc2h4enppc1JnRS0yMUhva2U?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-30T05:19:38+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.76,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
+    {
+      "key": "e07d10f0db6d7fec",
+      "symbol": "RTX",
+      "name": "RTX Corporation",
+      "title": "RTX’s Raytheon awarded $137.4M logistics contract for ALR-67(V)3 systems",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjByVUlvUkxCa2ZpOG5SSjNNOG5PTWlPbzRoRzlldnFoNHgtM3pIYU5vUmN1dm9Sazk2OHVMVUFrLUxqV1gxNVV4eVFYb1JBdC10OGtwQXROQlE0U0hSSWNXOVlBbW0xRXBtZkZueV9tZk91dWdQNmp5YkJUNjdwb2pZUmhUb2FSNm45WFhTT09pZWkxY1B5RzdwVUlRU2g2WHZxQ2xvSTY?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-30T05:10:27+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 1.91,
+      "detected_at": "2026-12-30T07:05:09+00:00"
+    },
     {
       "key": "854905ad6b1c16f9",
       "symbol": "KLAC",
@@ -967,40 +1307,6 @@
       "source_tier": 1,
       "published": "2026-12-29T19:05:50+00:00",
       "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-29T19:05:50+00:00"
-    },
-    {
-      "key": "shock_ARM_2026-12-29_reg_drop_t1",
-      "symbol": "ARM",
-      "name": "Arm Holdings",
-      "title": "Arm Holdings (ARM) drops -3.38% to $180.80",
-      "url": "https://finance.yahoo.com/quote/ARM",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-29T19:05:50+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2026-12-29T19:05:50+00:00"
-    },
-    {
-      "key": "shock_AXTI_2026-12-29_reg_drop_t1",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) drops -3.74% to $32.63",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2026-12-29T19:05:50+00:00",
-      "importance": 64.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
