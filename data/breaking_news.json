@@ -1,42 +1,43 @@
 {
-  "updated_at": "2026-12-30T09:39:10+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2026-12-30T11:28:03+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
     {
-      "key": "shock_CRWD_2026-12-30_pre-market_surge_t1",
-      "symbol": "CRWD",
-      "name": "CrowdStrike",
-      "title": "CrowdStrike (CRWD) gains +4.10% to $273.92 (Pre-Market)",
-      "url": "https://finance.yahoo.com/quote/CRWD",
+      "key": "shock_TSM_2026-12-30_pre-market_surge_t1",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "Taiwan Semiconductor (TSM) gains +2.03% to $349.56 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Live Market Tape (Pre-Market)",
       "source_tier": 1,
-      "published": "2026-12-30T09:39:10+00:00",
-      "importance": 64.0,
+      "published": "2026-12-30T11:28:03+00:00",
+      "importance": 66.0,
       "significance": "HIGH",
       "categories": [
         "market_move"
       ],
       "age_hours": 0.02,
-      "detected_at": "2026-12-30T09:39:10+00:00"
+      "detected_at": "2026-12-30T11:28:03+00:00"
     },
     {
-      "key": "05d2225add047ecc",
-      "symbol": "GOOGL",
-      "name": "Alphabet",
-      "title": "Fed minutes, AI financing and cyberattacks - what’s moving markets",
-      "url": "https://finance.yahoo.com/markets/articles/fed-minutes-ai-financing-cyberattacks-093439242.html",
-      "source": "Investing.com",
-      "source_tier": 2,
-      "published": "2026-12-30T09:34:39+00:00",
-      "importance": 48.3,
+      "key": "49bc6391540ea8e1",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "D-Link Launches Data Center Switches and Optical Transceivers for AI and Cloud Networks",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTUd4dTFMQmZJRHViaWlGS1FFWkdHSmVGUTJ5UVhYUTVmR015eWttTmFRMFBZQkREOFVhVTAteHY2UDJKaXVPTHdvUVJQMkVma3VBTGdsVHl2cU5xblhLSTdTZGRIRnlDVzFIVzAzU1lZNnJuQXlXWjA0YTQzYWtrNHhhbWFjbXl2aWItdmE1aHNEUEQ5ZHdDa1V0b2FvdjhFa2ZHSzFFNTFidTFWSW42UGFZU2Fmd3JIa2VySFo1REd2Qk1KQndlR3dlZUdhM1ZkSGZwUG41SXBwTzg?oc=5",
+      "source": "PR Newswire",
+      "source_tier": 1,
+      "published": "2026-12-30T10:06:00+00:00",
+      "importance": 100.0,
       "categories": [
-        "incident",
-        "capex_expansion"
+        "data_centers_ai",
+        "capex_expansion",
+        "product_tech"
       ],
-      "age_hours": 0.08,
-      "detected_at": "2026-12-30T09:39:10+00:00",
-      "significance": "NOTABLE"
+      "age_hours": 1.37,
+      "detected_at": "2026-12-30T11:28:03+00:00",
+      "significance": "CRITICAL"
     },
     {
       "key": "2b79e29ad7d747b2",

@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-29",
-  "updated_at": "2026-12-29T11:51:20Z",
+  "latest": "2026-12-30",
+  "updated_at": "2026-12-30T11:28:03Z",
   "dates": [
+    {
+      "date": "2026-12-30",
+      "last_bar": "2026-12-29",
+      "n_tickers": 100,
+      "spy_ret_1d": -0.31,
+      "avg_ret_1d": -0.81,
+      "top": [
+        "UBER",
+        "NFLX",
+        "TSLA"
+      ]
+    },
     {
       "date": "2026-12-29",
       "last_bar": "2026-12-28",
@@ -24,18 +36,6 @@
         "AVGO",
         "GS",
         "CRWV"
-      ]
-    },
-    {
-      "date": "2026-12-27",
-      "last_bar": "2026-12-24",
-      "n_tickers": 100,
-      "spy_ret_1d": 0.79,
-      "avg_ret_1d": 0.62,
-      "top": [
-        "AMD",
-        "GS",
-        "AVGO"
       ]
     }
   ]
