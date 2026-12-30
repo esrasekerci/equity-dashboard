@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-29T20:53:47+00:00",
+  "updated_at": "2026-12-30T01:59:56+00:00",
   "items": [
-    {
-      "agency": "SEC",
-      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
-      "published": "2026-12-15T18:00:14+00:00",
-      "source": "SEC Official",
-      "summary": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
-      "categories": [
-        "SEC Declaration",
-        "markets_enforcement"
-      ],
-      "sector": "markets_enforcement"
-    },
     {
       "agency": "SEC",
       "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
@@ -200,7 +187,7 @@
       "agency": "NHTSA",
       "title": "NHTSA Recall 25V359000 (Tesla Model Y): VISIBILITY:WINDSHIELD WIPER/WASHER:LINKAGES",
       "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V359000",
-      "published": "2026-12-29T00:00:00+00:00",
+      "published": "2026-12-30T00:00:00+00:00",
       "source": "NHTSA Official",
       "summary": "30/05/2025: Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. The hose connector may block the windshield washer nozzles, preventing washer fluid from reaching the windshield. As such, these vehicles fail to comply with the requirements of Federal Motor Vehicle Safety Standard (FMVSS) number 104, \"Windshield Wiping and Washing Systems.\"",
       "categories": [
@@ -213,7 +200,7 @@
       "agency": "NHTSA",
       "title": "NHTSA Recall 25V410000 (Tesla Model Y): SEATS:CRITICAL FASTENERS",
       "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V410000",
-      "published": "2026-12-29T00:00:00+00:00",
+      "published": "2026-12-30T00:00:00+00:00",
       "source": "NHTSA Official",
       "summary": "18/06/2025: Tesla, Inc. (Tesla) is recalling certain 2026 Model 3 and Model Y vehicles. The fasteners attaching the seat back to the seat bottom may have been improperly tightened.",
       "categories": [
@@ -226,7 +213,7 @@
       "agency": "NHTSA",
       "title": "NHTSA Recall 25V490000 (Tesla Model Y): ELECTRICAL SYSTEM:HORN",
       "url": "https://www.nhtsa.gov/recalls?nhtsaId=25V490000",
-      "published": "2026-12-29T00:00:00+00:00",
+      "published": "2026-12-30T00:00:00+00:00",
       "source": "NHTSA Official",
       "summary": "28/07/2025: Tesla, Inc. (Tesla) is recalling certain 2026 Model Y vehicles. The ring terminal of the horn ground wire may be improperly secured, allowing the circuit to open and preventing the horn from sounding.",
       "categories": [
@@ -234,32 +221,6 @@
         "ev_energy"
       ],
       "sector": "ev_energy"
-    },
-    {
-      "agency": "FERC",
-      "title": "Implementation of the Executive Order Entitled “Zero-Based Regulatory Budgeting to Unleash American Energy”",
-      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25535/implementation-of-the-executive-order-entitled-zero-based-regulatory-budgeting-to-unleash-american",
-      "published": "2026-12-15T00:00:00+00:00",
-      "source": "FERC",
-      "summary": "The Commission is revising its regulations to insert a conditional sunset date. This action is in response to Executive Order (E.O.) 14270, \"Zero-Based Regulatory Budgeting to Unleash American Energy.\" The Commission has considered public input received on a previous rulemaking to sunset Commission regulations and provides in this document the Commission's r",
-      "categories": [
-        "FERC Power Grid",
-        "power_utilities"
-      ],
-      "sector": "power_utilities"
-    },
-    {
-      "agency": "Commerce / BIS",
-      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
-      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-      "published": "2026-12-15T00:00:00+00:00",
-      "source": "Federal Register (Commerce Department, Industry and Security Bureau)",
-      "summary": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power deli",
-      "categories": [
-        "Export controls",
-        "Rule"
-      ],
-      "sector": "macro_policy"
     },
     {
       "agency": "Commerce / ITA",
