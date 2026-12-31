@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-30",
-  "updated_at": "2026-12-30T11:28:03Z",
+  "latest": "2026-12-31",
+  "updated_at": "2026-12-31T11:46:32Z",
   "dates": [
+    {
+      "date": "2026-12-31",
+      "last_bar": "2026-12-30",
+      "n_tickers": 100,
+      "spy_ret_1d": -0.9,
+      "avg_ret_1d": -1.25,
+      "top": [
+        "AMD",
+        "NXPI",
+        "AVGO"
+      ]
+    },
     {
       "date": "2026-12-30",
       "last_bar": "2026-12-29",
@@ -24,18 +36,6 @@
         "GS",
         "APLD",
         "NFLX"
-      ]
-    },
-    {
-      "date": "2026-12-28",
-      "last_bar": "2026-12-24",
-      "n_tickers": 100,
-      "spy_ret_1d": 0.79,
-      "avg_ret_1d": 0.62,
-      "top": [
-        "AVGO",
-        "GS",
-        "CRWV"
       ]
     }
   ]
