@@ -1,8 +1,246 @@
 {
-  "updated_at": "2026-12-31T06:58:17+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2026-12-31T08:38:15+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_CRWD_2026-12-31_pre-market_surge_t1",
+      "symbol": "CRWD",
+      "name": "CrowdStrike",
+      "title": "CrowdStrike (CRWD) gains +2.94% to $280.10 (Pre-Market)",
+      "url": "https://finance.yahoo.com/quote/CRWD",
+      "source": "Live Market Tape (Pre-Market)",
+      "source_tier": 1,
+      "published": "2026-12-31T08:38:15+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "2666558b048a6aed",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Google, Meta and TikTok lose bid to block California's youth social media law (GOOG)",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON3paWndzREZBXzhjV3JVaVlYczdDdVJ5dGV5VlR3VXJobHVVMl9seml0cm13b0JvU0dnX2tNTk9fSG9BTXgtUmtiTnBCNW9RMGRLR0wzYjNlQjlVUS1Vek9VQ0p3c3MxUnNXRDNicFNwTi1JbHZoa0stV1RMUURaZDhqLTFxWDk2cjV6cnB4aUtRSDB0TTdvd0xORDQ3d3FaUHNwVEJQbHZfUjNYM2ZDVVVsVExvWFNOd2R5TXZTQncxN3Z2Si0tYzIwdEVGb2otX1ZQZXZiaThlUGxDcEFVMTQ5ZjZEMjFLZ1RpUUJMMWpGVm0zd2ZDYmFNeTQ5Qy1pdVpfU0tEUWdyQQ?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-31T08:23:48+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.24,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "ccfebd4d48a9175b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY21lYklmUS1idG1kYThrdDE5UE54RDVyRFFuSmtKQVIwRHVlY2l3SzZpNWlTYWdWS2cycWVoOFQ1QzRZVGVZY3dPOWxsTWkyc2hoRjJPZGJCb0FMcVFJb0RVUVUxVFRwWEhYWEVubDhJZlkyLW4tY3BleTNlUmlJMjZWSkhFREMwMlpmU3AyZVBaOXFMNTRHd0dyYW9ldzcwbE1CVjdtMGk?oc=5",
+      "source": "Invezz",
+      "source_tier": 2,
+      "published": "2026-12-31T08:15:55+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.37,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "b5dbe60c46ece1ef",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Why Nvidia Stock Is Down 44% Despite 103% Revenue Growth",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcWp3YkxDRGdDVFFiM1J4cTNVbnJJbUE1eEhuQXB2QXJwcFYxTU5QNnQ2aXhkSkppY2VBdDhVUmFtY0JFa0NQdEpaR2p6TVdUSUh4aTJpVmtySzVXT2dGSkI4emFWQmJLMmp3NDI1NExPWWtJdjl6NDhZQ2ZkMkM2elREMktZVlo5dUxzN2FtYi1vQ01Wa3ZjbDBxejBxZjdhMmxBdWxn?oc=5",
+      "source": "MEXC",
+      "source_tier": 2,
+      "published": "2026-12-31T08:07:11+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.52,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "5bfb3e016a3822f3",
+      "symbol": "CORZ",
+      "name": "Core Scientific",
+      "title": "Core Scientific (CORZ) Stock Looks Above Fair Value Following Its 32% Slump",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS01PTWgydm5BaHppWVdYMUdoMUMwemt3QWo1Zk81ZGNFUzVVbHlWM09paFFmUVpqWlZZeE9NZklQSVlNUjFWYzB4SVFmTVBoUjN6a0p0SUgyLVFFMkN2QXc4SE1DdHc1aGhsYXJELUNTcXRFdFFNTEtEV3J2R0NtZkxLMUVvcXdxYWRVYkhROFZsUEtwT0RtNG9GVWN1Zw?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-31T08:06:57+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.52,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "9b47e8f856aec616",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "Doubling from the June low, Palantir's stock hits an all-time high: analysts are bullish on its growth prospects and expect the Pentagon's AI business to double next year.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNT3pzVzFUSkY2NkJDQ3lTTC12UmtuTEhxc1ZRRUV4bFRSZktpbUJneWlHb1NPcm10Vlk5LUxscDB1WlRUbWFVa1pFNjk2R1o3VVdDMUd1V0p1MHA0MnUxQTZJa1FMcjNscjIyem8xTm5CMXV0b25UQ3pscEF6SFlEdW1mN2Y5M1h3NEFhTWNkMG5tTTBLcEdTd1hn?oc=5",
+      "source": "富途牛牛",
+      "source_tier": 2,
+      "published": "2026-12-31T08:05:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.55,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "ce9e00934ddfd31e",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft Is A Fortress Worth Owning (NASDAQ:MSFT)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Dc0NGek15UFVLNnFkSVJMLWlLUTM2ck4waGpzVFVCR1ktZ0gwQTRZZlhCMUVfbFg5Vkl2TzZ6YUhJSDhnZTZOUEhjWUVOZVFKX3JJNHluMEVHU0RsTENLX051UDc4U3dKelhNSHY4Q2RKbWFpVXZUTnBVekE?oc=5",
+      "source": "Seeking Alpha",
+      "source_tier": 2,
+      "published": "2026-12-31T08:04:23+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.56,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "4358ab4c9445373b",
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWE1YUGVjWmwxRTNEMC1IYU9WRmpZWDFDZDhfU2JrbzdGR2RETEVWYXFwRkdyTkNna0VhSTRCX0hVWFZGOU9iT1lqVHdnVUxudzZyOHdhRXZ3OVNfaEdlZERGQUM0eU56cXFtWUU0MGJ3bVFZX25hWEs3NGlhV1BySmdzZV9lMEdYZ3RVV0tJY21mSXZlWGhQLXVDNA?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-31T08:02:08+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.6,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "59a9303cfc57f8af",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Key facts: Amazon sets record margin; California seeks up to $12.6B; FTC trial set Mar. 29",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZlBqbk9CNlB4dXNuVjZKNlNsR1ZJR1NBSEpjZDJSbEFfbDVicTZDZmtTSlMzXzZhRFZIdWlFVjNyOEgwNU11SjdFZ2psTHFDOG9iRkdsM0FQTXNJZ3p2QjlRdG1kLWg0OGlJSWhSZC1QN2pFXzdtVF9lZ0t3NF8zSDZnWk4yUFZSWm8zNUV5SUZ0ZFdzX1lfdXBXMlMyQ1dFZjk2WUtVOHZqMGtpTFRMUmV1N19Sa1lOQmdfcTNVVU5NT0tleFVDcFNOSHBoSmQtcVlCY0ZqVE1mbFdSMTZ2SA?oc=5",
+      "source": "TradingView",
+      "source_tier": 1,
+      "published": "2026-12-31T08:00:00+00:00",
+      "importance": 74.0,
+      "significance": "HIGH",
+      "categories": [
+        "regulatory_legal"
+      ],
+      "age_hours": 0.64,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "047046f9dd928d65",
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "title": "Key facts: Alphabet's Gemini code stolen; TPUs near Nvidia's in 2027; plans wider sales",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRVN3Z3htNUxzeVZqQ2V6Vmh3WUItcGRtblIwdml1eG90Z3NnbkUxTEgyc3FvbEFpVWE0Nm1DT1hsS2t3Xzl3SmJLckoxWEpBanNmMHlpN2lHcHdjX2lWeEkzdHpPalZ5X2k5SHdZekJuaUNhOWROLWpmVWFLR1FZR25KMHB2TC16ZTZZUlptNVhnRkoyajhKV3I4cjdfZU9wV3JoWGMxWXVZZXZGdTVabVEwUXlXZjBsVHJpYnYzSEVuUFlBdURNTm00MWpfd1o2SmV1NWIzTFNNejR5SkY0?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-31T08:00:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.64,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "876b488c458ba44a",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "MEXC Cash Dividend Settlement for JPM, CMCSA and STRC Stock Futures",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWQzUk05WXktTVNCbVFxSlctZnJkV3JTZzkyTjdNSV9Td1ZUUDNxZmhRNWEzYUQ3cHhxSmR5OUxUSWV0RVJUVW16cThaQy03WXhfVjAzVTNibWRselRTMHdQdGxtS1MtR3ZyQXdxeV9fRzEzalpBSjEwRVpGbnFHc2ZFaU5mOWdMNFFKSGRDS1ZlMXV3MExrMGtKOVFJRlFIbERLMnBQemtnTVpfYXRyOUhETEUtT29zeEp5M0J1dlpKc3l6Ni1fcU53?oc=5",
+      "source": "MEXC",
+      "source_tier": 2,
+      "published": "2026-12-31T07:42:59+00:00",
+      "importance": 63.0,
+      "significance": "HIGH",
+      "categories": [
+        "contract_partnership"
+      ],
+      "age_hours": 0.92,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "24f6bc89987895c0",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "How often is Amazon stock in a clear trend for NASDAQ:AMZN by chanceuponatrade",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVjZVUVhRcmFrYTFFeVhRNkpsNzd4cnhRRXRiWnFoeFhrYlZmTENkcEVWdkV2VmNMRFhNTWVSb05mME8zblk5aWQwZEkzelhBRkIxY0o5a1RhMWpnakp5WlJDcThzRDUyQWlNQTctYWljSkJ3elBlc290cEFCNFBsQXk5UUMyV1lvS2psYkRyNGg2cnZMRnc?oc=5",
+      "source": "TradingView",
+      "source_tier": 2,
+      "published": "2026-12-31T07:31:26+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.11,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "99ab02662c25155b",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "AMD ROCm vs Nvidia CUDA: Can AMD GPUs Run CUDA, and Why Software Matters",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ybVlnWFlBUmh6Q1IzeFZZMm1fOGhBNnJMME1BNXBZekZoXzQwaTdHeEQ2S3o1Wl9kd25ZRms1WXo2UEd5S1hwOFhSTjRLVmVKSlgweVRwcHNsTnVVYkVBT05qRmlndVNlMlE?oc=5",
+      "source": "MEXC",
+      "source_tier": 2,
+      "published": "2026-12-31T07:30:24+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.13,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "e6a06a6e8c5369df",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Dan Ives Top Stock Picks for 2027: Microsoft, Amazon and Apple Lead His AI Bets, Palantir and CrowdStrike",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbk9ZaVVFMy0yX1NKMGNaZVNYZHZGdUdWaEZVVUQ1S1hVdHFIekxVWHpJVWJ4MktrUk0zSkJzWjByS1R4WlE0dUZRNTJJS1d4ME91SEZ2UmduUlVDYlRJWlRmd2tvdWNCbnlEbjZVTUFxeFFuWnN2SlpQSmFMUGxTZWZYakplMWI5LTRGdEFXTGhMQloyVlVudHhsMnVDUGZNcmRmX1ZpU19lSG5vam91UnhQakNveGZJTFJqVGNvUEpJTjlYaE5VNG1Ec2Q5NF9LWHQ0MEhhRXhsTmhLdlhLcHJabFVVMXplclpnaW5CeTc2M25RcmI5MVA2ODZvYVBGZ0hZUzVQZGt2dw?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-31T07:13:24+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.41,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
     {
       "key": "shock_FCX_2026-12-31_pre-market_surge_t3",
       "symbol": "FCX",
@@ -121,6 +359,74 @@
       ],
       "age_hours": 0.02,
       "detected_at": "2026-12-31T06:58:17+00:00"
+    },
+    {
+      "key": "9e462b2ab26b026e",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPN0ZkbkxJZUJURl95bDQteTVIWkl0SEo0T3FzbWU2al9tUGxueHJKb1hqa1hJT1Fqd1pKOXRwMkJBdWNGNlVSTTJENnhmdjY2WWtYRmdNRFZWaDNfd2dpR19mLXl1RTBfMTBCVzh6cEoyZ2FTcDllM1hXM2tlV2VBd1JjckJvWUh0eGlZZ085bkRzeFlwVldneVZteWh6a3BZQmNIUVdLMkZnb0ZKcWVQaVBESVZEalA5eUlZazFXSlgzbFpPOUhOMDRkT3VtTl9HLUVMdFJRbGVMM0ItaXoweGxQbTYwU0dhSWVSZTBhSEl3UjJrZlFaQnNhajNjRkNtRlBLNjZPbw?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2026-12-31T06:47:24+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.85,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "e3e4ca99d14d1522",
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor",
+      "title": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnhROVBIcW1PalhUdlJpWmY2Ni1kODlzOG10ZzFlZ1NpbVU2MURiMjNiRVQwZTZYX1NlTzctYWhzSEl3bEhaenhyMGZJXzd4dzNUSWdVS1Y3WXFxSXNjcEs5X2RxVnlfSWRVZDd0cDlEelo4VUdkZ3VPaTJnSzYxN3NmQ3hrNE1CNVRKSVRKOA?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "source_tier": 2,
+      "published": "2026-12-31T06:45:00+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.89,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "dfcff079671abc4d",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "NVIDIA Corporation (1NVDA.MI) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83RG1YbmR0WFVpY1g5Z3lNMUQyNWQ2MU8zQlgwMmozc1FaVGU0REQ5RC1WVmNYclNDWWYxT05oanBnMkRZWVFOYkNjX3dhaXBmX2E4Yl9HYw?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "source_tier": 2,
+      "published": "2026-12-31T06:41:54+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.94,
+      "detected_at": "2026-12-31T08:38:15+00:00"
+    },
+    {
+      "key": "f8a78d6138aa5107",
+      "symbol": "PLTR",
+      "name": "Palantir Technologies",
+      "title": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSjI1TldiUFlZRDRwZnQwcXhoalpkTGlXaGVpQ1hld2E3RFpiNHM3UW5LQzBMS3VvMzkwV1praG1MN3JCZGR1QjFNVGNBNHJCd3Yzb2xZRVJ1bE5xWDJQUVM0UmFDbEI0TmVSei1SR21oYzFfSHhRZEVsSWgwWjZrcXA3bmZNdzM4RE93NTJ3czRQaVdsNm9fUHQ2dE8yLVUtVVd6MkJfMFVTZjBkNm5rQWU4SnJVR2dQNjh5QkhnMjQwLVMyOUQ1RlRsTk5tbGtwckVXUEY0cVlCSU5LdkduamV5WUFlWFlqV3JkMkJzNG90WmRnQmVHc04tSEg1MjF6QmN5cm1B0gGLAkFVX3lxTFBQTW50d19hbHF4aXF2ZVh1VUVXWWdRM2l1MS0tb2Vtai1kOUJsUk84WU5VX3h5SU9IbGdNWFg4QnhMVlBIbnNmN3NkeXBwb2NKbmtLUXFWQXFMR1RLNTZma085YUlPa0JuRzdPMkx3TlVEd1VQRXYxVWN4QXU2WDFDbDdqUzNOUkJNZ1JmYTFBR01tUEx4Z3FGV1l3SEpyREV2RnEycUNDbFZhU0E3M242eGh3WTdZbC1lY29QVUY4TFVtMnA0QnlsUldNTFp1MXNZVUFRNThNdVkxdGhpY0VEX1RvOThPc2N2aTlpQ2FiY04yYjR5Z2VmTDB0a1JoT0VWRGJLODB4SnNJQQ?oc=5",
+      "source": "Asianet Newsable",
+      "source_tier": 2,
+      "published": "2026-12-31T06:40:02+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.97,
+      "detected_at": "2026-12-31T08:38:15+00:00"
     },
     {
       "key": "8ba456b6f701e56e",
