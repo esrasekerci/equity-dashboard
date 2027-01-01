@@ -1,8 +1,348 @@
 {
-  "updated_at": "2027-01-01T12:00:46+00:00",
-  "min_importance": 99.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2027-01-01T18:30:38+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "shock_FCX_2027-01-01_reg_surge_t3",
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan",
+      "title": "Freeport-McMoRan (FCX) gains +12.53% to $56.30",
+      "url": "https://finance.yahoo.com/quote/FCX",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2027-01-01T18:30:38+00:00",
+      "importance": 95.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "shock_SLV_2027-01-01_reg_surge_t2",
+      "symbol": "SLV",
+      "name": "iShares Silver Trust",
+      "title": "iShares Silver Trust (SLV) gains +4.42% to $38.03",
+      "url": "https://finance.yahoo.com/quote/SLV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2027-01-01T18:30:38+00:00",
+      "importance": 88.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "shock_AXTI_2027-01-01_reg_drop_t2",
+      "symbol": "AXTI",
+      "name": "AXT Inc",
+      "title": "AXT Inc (AXTI) drops -5.14% to $30.65",
+      "url": "https://finance.yahoo.com/quote/AXTI",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2027-01-01T18:30:38+00:00",
+      "importance": 85.0,
+      "significance": "CRITICAL",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "shock_GLD_2027-01-01_reg_surge_t1",
+      "symbol": "GLD",
+      "name": "SPDR Gold Shares",
+      "title": "SPDR Gold Shares (GLD) gains +1.44% to $326.88",
+      "url": "https://finance.yahoo.com/quote/GLD",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2027-01-01T18:30:38+00:00",
+      "importance": 70.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "shock_CRWV_2027-01-01_reg_drop_t1",
+      "symbol": "CRWV",
+      "name": "CoreWeave",
+      "title": "CoreWeave (CRWV) drops -4.18% to $51.57",
+      "url": "https://finance.yahoo.com/quote/CRWV",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2027-01-01T18:30:38+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "shock_IREN_2027-01-01_reg_drop_t1",
+      "symbol": "IREN",
+      "name": "IREN Limited",
+      "title": "IREN Limited (IREN) drops -3.14% to $12.63",
+      "url": "https://finance.yahoo.com/quote/IREN",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2027-01-01T18:30:38+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "shock_SCCO_2027-01-01_reg_surge_t1",
+      "symbol": "SCCO",
+      "name": "Southern Copper",
+      "title": "Southern Copper (SCCO) gains +4.53% to $145.92",
+      "url": "https://finance.yahoo.com/quote/SCCO",
+      "source": "Live Market Tape",
+      "source_tier": 1,
+      "published": "2027-01-01T18:30:38+00:00",
+      "importance": 64.0,
+      "significance": "HIGH",
+      "categories": [
+        "market_move"
+      ],
+      "age_hours": 0.02,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "2ee30bb310f62adc",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple Shares Close Lower Following Market Activity in New York",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42dXB6TDJPY2c0RjVfdmU4QWJEN2N0UksxVjRwQmg4VDhLYzBsTThxbHZrV0ZRb0JTMHRlUE5OZ2ZyaUpBWmxWa3NZTDhzVXBmZVJLZDItV3YxZm1seFNoNklR?oc=5",
+      "source": "재경일보",
+      "source_tier": 2,
+      "published": "2027-01-01T18:18:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.21,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "b6c4d9bad22b6922",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla may post first annual delivery growth since 2023, estimates show",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmo0WFdtYkxoSHpraUNQMk5weF9KazdKOEJpVHQxcXB3NmJYTzFOVWY1a2ZSRFlMZUZUWUNGZXFEMGdsRzBhY085bmVQQWF6MGMyRG1wbFZKcWx5X1VrOVNDdVBOSnFJTmRpV3ZMaDZoMjNoLVo4ak41cm41LWdQcVdIVmY5VDhBS25UZXNNMW5wVllUY2p0WUV6dw?oc=5",
+      "source": "PrimeXBT",
+      "source_tier": 2,
+      "published": "2027-01-01T18:02:04+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.48,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "891d57bcb7b2fd00",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "Nvidia Stock Price Forecast — NVDA ($134.85) $164 Upside Target on $130B Revenue Guide, China Chip Law",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUk1La0I4QjRMMDN5Rm92RUgzYi1iMks0aGo3Nmh6SXhwdzU4NEhoYkJuQ3M0X2YyRGZnT09SYk1YUFVYczlXbTdtM2hxb1RoTVVjeXZNbXIzTTRNZU1STjkyeDFsd205aDdDR08ycVdlaEQzbjg3UHBjdnVSSWx5RWNnUFBEbmkwbGRLY0huV1k4c19HZkwycFZja29US2VEZjgxNkFoaURjQWtubmZWdjFDU3JNRWs?oc=5",
+      "source": "TradingNEWS",
+      "source_tier": 2,
+      "published": "2027-01-01T17:54:54+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.6,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "c1707ecc8a3c2347",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly Closes Lower on Wall Street amid Mild Pullback",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxNFBSOUFDbXZHWEI4NXRHS0ZBVHRoNDV1YzRjZ2d6NDFHODhVdGl2WVl1R0RlOFlLdWtseXNxanh0SndwTjRTSDJpb2YtTmZFT2phQ1Z4RWRuYWV1SV9OM2xB?oc=5",
+      "source": "재경일보",
+      "source_tier": 2,
+      "published": "2027-01-01T17:47:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.73,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "eba0505732c24baa",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzN5c3lxVWIwQ09WUnNWdFRseEdrOGdkcVBOM3g5eTl0aTZvR1Y5V182cjFnc2V2d0ppT1BBaVhzNWc5NzdZUEYwZUVPVUo5VTc2ejJPaWxVMU1EdWVTdEdpRlZqY2xsbjhKbGJYQTZtTmwtRk1QNGdiUjBhaENmTUZRSEdxbU83LUZ0YmZfWk5xem05MlF0b1R4U04wUQ?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2027-01-01T17:45:43+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.75,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "ec76a904ba610eeb",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft Launches MAI Cyber 2 Flash for Security",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREFpWFFNT0hCcklXUlJOVTN4blNBVXBZM0FwYjJhRUVuVE12dlp2SmVHTHFKcVNRWGdSai1zTzllUUoxdVlFSHFWZVctZFEyc20zb2c5OEJoU2FsalJ0eUR6cGVYUk1RZ2UtY3JfSUliNHBoM2h2M0xMT2k3T2JMQnE3bFhxTnJwTmVaVm9PMTRXczJMR1E?oc=5",
+      "source": "JournalArta",
+      "source_tier": 2,
+      "published": "2027-01-01T17:44:02+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.78,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "a7298417efe407ea",
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "title": "Microsoft Shares Decline Amid Sector Caution and Capital Expenditure Concerns",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hSWZacGstQW8wX1ZhXzVoVFhfeXlQWTVKZHB4VDY3RGFnSjNTZjFzZDFXSFNxc04yclp6V0ZoMGdHN1E1Y2FKMm9BRW1vUXpCZ2MxMlBEY2lGWXh4RXp6OU1n?oc=5",
+      "source": "재경일보",
+      "source_tier": 2,
+      "published": "2027-01-01T17:36:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.91,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "b57d728e573fdb4e",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMLTdxbExqel9mMkhBcmlDeFBocTZRMVdOS0VxMnEwZmxvb2V4bkVoWGpVLVdQaWVJeXdEMUtHanU1T1U4d1M3VTFhcjF1QVlpMnRIbEFZbHpVMVNrTXllY1lZQU5NM2FjT19GMVU5Qnc5OElhU0E?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 2,
+      "published": "2027-01-01T17:35:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.93,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "ad335bcb311cb588",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Elon Musk Is Betting Tesla's Future on Robotaxis and Optimus — But Can the EV Giant Afford to Take Its Fo",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd2FyTTJ3WGRhME5MMXhocG1LRjQtUE0xMnpCMmRQenFsdEFoaE5hanI1eXBxMjVUUmNWQUEyUm82S2xrWjVCN0lBT0Y0QzgyS3RXMC1icEdWZWFsd3NqMl9CV3RSalpXU2l4U1FPZXExa3pPTnlsLTZSSFBmNW53ckszZUM5SlBBa2lJMGd6eHFZS1JMQTc5bjJLTFM0SjFDWVN4eDVNaThRUTZZb2k1b3A3X3ZXdG8xcHBYem8yX29mVExhQTcyeU1fZkZnNXRTcXBkS1pla0lxVHBhRTlRTXQzZnhCV3c1Q0lPMy1LaHdRbml3SUJnUHJ5dnRFZ1dUeGZnUTRZZGVOalNjMERLa3owVDJfYlE?oc=5",
+      "source": "Benzinga",
+      "source_tier": 2,
+      "published": "2027-01-01T17:30:05+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.01,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "32d73fd7bcfa30bf",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONm9JYk5xT0QxNTJVRHloNDhaMGtSa3VYMlFTOUt4RWNid19OLUdVX2hoQURrUGxVc3RCZVNoSmFuMi1XaDFLeTAwYVFIRThDSjk3aE1ONzV2SnBBazRJek0wZ3p6WlFac09va0ZBT3dPaFAzcWFxSDZzbGdmc05seVcyVHkyTnZ6ODdkd1dMbGk1WGxEd0cyckF1TDJ0RGhNMEZKNE1NWjl6U3hvcTg2Tl9JeWFodw?oc=5",
+      "source": "Barchart.com",
+      "source_tier": 2,
+      "published": "2027-01-01T17:29:44+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.02,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "75fb86e546fc0cb4",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVE0yVDVpdlNiSnBueEFnVG55WU1vcHo5T1pRSHRndDFNS0pWWjRma3VGY1pZR3FVTy10dDg2emJ3aXRua0xZRGJ6a2ZyS1lRUkRCQmIxZXROaXVrYlRWd2VPVTQySDV3bjB0ZEN0NExPUTBrelM1MzhkVlBtcWpBYWt4dXpabERVVUNF?oc=5",
+      "source": "AOL.com",
+      "source_tier": 2,
+      "published": "2027-01-01T17:11:12+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.32,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "9c49ccf4eeebcc0c",
+      "symbol": "LLY",
+      "name": "Eli Lilly",
+      "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFFHbzZYbEdyUFVlem1RUWxBUWROTmNQR29pWGxTdEpZUmJoNUFpeXRtMGdteW4xbl81bTdJWmpuOXJFZ24tQlZyU0hlY01JMHNMM0RiQ1NTRG41LUEyVkVUWG9aUHRHOXQweXgzelBYOEM2WFE0LTI2eU81dUtxOE9mOER1UC1HdHo3aTExeUdHQWtQVkdnUg?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2027-01-01T17:01:02+00:00",
+      "importance": 53.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.49,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
+    {
+      "key": "b1e14777b822b6f3",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVWd4aFFKZlNuMUkwTDQxbDJqWEFDRDBKaWlveVdWVDNsYkYzSE9lWWV3Wk5fSEMyRmpIbDZ6cW9DQ3BZS3cwVHNVUm43SUFuWWRtNWp0N0lZOXNKRDZNakIxVWdkVXRjSHd5VW1jdzRGOWpqby1samx6SF9ucHRFRGc3NEZxTVZmeDY2RF9HRW5iOGVJZkRyN25OWG5Pd2ljNExTMVBqaUJyS2JhTzExT1FoQ0d2VHExd2dmMnNDRmdlRkFzbXJiN3pWa2pBMzFIc3dsVmJRUzdtWXZ3MElLTHpfcEI?oc=5",
+      "source": "The Globe and Mail",
+      "source_tier": 2,
+      "published": "2027-01-01T16:53:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.63,
+      "detected_at": "2027-01-01T18:30:38+00:00"
+    },
     {
       "key": "58a52ded46e7aff9",
       "symbol": "FNV",
