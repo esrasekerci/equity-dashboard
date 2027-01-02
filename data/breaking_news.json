@@ -1,8 +1,26 @@
 {
-  "updated_at": "2027-01-02T08:10:47+00:00",
-  "min_importance": 35.0,
+  "updated_at": "2027-01-02T11:01:43+00:00",
+  "min_importance": 99.0,
   "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "1141a3e79a99db51",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "Colt DCS eyes nearly fivefold Japan data center capacity, betting on AI",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ0xLRG9PRkZTSmd3cTVkX0tuTEJkcjRoYjgzRDA1YzRtQmhDTGtVSkJ3UVJMT0pWa0NzWGRHdk91MVhqckZYal9OUmozQUlqbGlEVDRLX1hOanFRY2ZrRWk2eXh4SWpCREpJY3IyMVJSNGNrZDZwX2Z0Q3pGSC01blFZOVA0VVhaa3VjWGhjbzIwX0JwaXMxY2VnOVJJYXdCcS1oS1N4cUxubVBpU0tJdXB1aFBzZzRTRkNZM09BdTZUQ2M3MWx1TERZSzhDZVNzREEwRQ?oc=5",
+      "source": "Nikkei Asia",
+      "source_tier": 1,
+      "published": "2027-01-02T09:57:00+00:00",
+      "importance": 100.0,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 1.08,
+      "detected_at": "2027-01-02T11:01:43+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "ecb744865581573b",
       "symbol": "TRADE / TARIFFS",
@@ -1039,23 +1057,6 @@
         "supply_chain_producers"
       ],
       "age_hours": 1.11,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "e836d10330c99480",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla faces a looming test that could redefine its future",
-      "url": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test",
-      "source": "TheStreet",
-      "source_tier": 2,
-      "published": "2027-01-01T19:03:00+00:00",
-      "importance": 69.0,
-      "categories": [
-        "regulatory_legal"
-      ],
-      "age_hours": 1.15,
       "detected_at": "2027-01-01T20:11:44+00:00",
       "significance": "HIGH"
     }
