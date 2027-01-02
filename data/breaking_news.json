@@ -1,8 +1,42 @@
 {
-  "updated_at": "2027-01-01T20:11:44+00:00",
-  "min_importance": 35.0,
-  "max_age_hours": 6.0,
+  "updated_at": "2027-01-02T00:01:48+00:00",
+  "min_importance": 42,
+  "max_age_hours": 4,
   "items": [
+    {
+      "key": "bf05ade8b66a8e74",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "title": "Dow Jones Futures: U.S., Israel Launch New Iran Attacks To Start 2027; Meta, SpaceX, Amazon, Tesla Near Buy Points",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUpqaXBYeDRtSTdqNDBCVFhXU1luSllBVUZzZk9jcFR3dVlYSU1GVHZ0b1lGNHRMX0JRSnNFZ3ZKS2x2LUxKMTBSRmtNNHFsTmhuR2JFSUZtZXRfQm9WSGlPLUFCT0ZpdnRaQkVoQ2R4NFk5QnZIMGgtQkF5Rzg4RmNNVjFyRzlDVmFCd1JtTEtibmRZZnlhcjBlcVRUV2VhRmpDekg0Y2R6V2IycGVkVGdNSk9hb0NIbzR1U1c0d3o5VGJNSVg1NUhLcVdleTRqdzZqMXlHcVVQYkxlZG1ScQ?oc=5",
+      "source": "Investor's Business Daily",
+      "source_tier": 2,
+      "published": "2027-01-01T23:50:00+00:00",
+      "importance": 48.0,
+      "significance": "NOTABLE",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 0.2,
+      "detected_at": "2027-01-02T00:01:48+00:00"
+    },
+    {
+      "key": "8f791dad7e39addc",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "title": "Tesla Unveils Optimus Gen 3 Robot: What the Viral Video Means for the Stock",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EMW8yeTZsUkRLVU9qUkpKU1ZiWlRiczJZUHJwb3RiaXhaVDNzZ2dOX2tUcldxSWJjRGNjazJMamF4bllUM1BQNTZNZzkxZ2JnWmFPZXZGdktBelJDZDU2WmFFaFFQT1QzT0xpdjBRZEVmS2ZFZE9YTU1B?oc=5",
+      "source": "Barron's",
+      "source_tier": 2,
+      "published": "2027-01-01T22:10:00+00:00",
+      "importance": 58.0,
+      "significance": "HIGH",
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.86,
+      "detected_at": "2027-01-02T00:01:48+00:00"
+    },
     {
       "key": "e64f58988bc05980",
       "symbol": "TRADE / TARIFFS",
