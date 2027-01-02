@@ -1,8 +1,78 @@
 {
-  "updated_at": "2027-01-02T05:52:52+00:00",
-  "min_importance": 42,
-  "max_age_hours": 4,
+  "updated_at": "2027-01-02T08:10:47+00:00",
+  "min_importance": 35.0,
+  "max_age_hours": 6.0,
   "items": [
+    {
+      "key": "ecb744865581573b",
+      "symbol": "TRADE / TARIFFS",
+      "name": "TRADE / TARIFFS",
+      "title": "Sony sues US government seeking full refund of Trump era tariffs",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTjh1WEw2VG1kdEt1UDN1TDZIS1RxdUU0RXpJbkROSWZySGxSc0xzOWJSb0w2UW1BNWdPcGtUNG1uS0lTT08yZ0NxSzFXV0pidGprVnV2ZEVRa1NfYUdFMjhSVGptNk5JQjlyenIxNjFDaDN0ZTFPUHFQcnJKSU9WODgydDA2eUNPVVRwNFFIRXZ1Wkc2c3ltdEhPTlVfV0otNUVZ?oc=5",
+      "source": "Indian Television Dot Com",
+      "source_tier": 3,
+      "published": "2027-01-02T07:22:41+00:00",
+      "importance": 67.0,
+      "categories": [
+        "policy_geopolitics",
+        "regulatory_legal"
+      ],
+      "age_hours": 0.8,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "8af67a52e8fa5536",
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "title": "Netflix (NFLX) Stock Trades At A Discount To Fair Value",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa096X0stUXNYajVBd0tNYnotY0o4ekx5ZFRIQjZxNmdKTHN5TFJTTXZkN2hpbEx1ay1kRFBQT0cxSUVxbkZKdU94dWpGUzl5dGFZQll3S2s1ak9ST2hXaGVHUmlGUHcxWVUtSGFWMjI1RkFYZGRlT2NPWHlPUzRzWF8zTS1BZnJGVGs5MkJFTy1TQ05DUEQyekxqV3N6a1V5?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2027-01-02T07:05:00+00:00",
+      "importance": 54.0,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 1.1,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "2c03f68d4180c500",
+      "symbol": "MA",
+      "name": "Mastercard",
+      "title": "Mastercard stock gained 27% ahead of Jan. 28 earnings",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1BiUEZaajVBMHpQXzlrM0dPMWpNeGZEZDVaWHh2US1UUEtkekJuNS1LRGRPazlCT1N6UG9jYS1OZFRGdkp0UXhWcWRaeVkwQjVOLWFxczBjaURjajZjd2xnUndRQzk4R2trZkM1RDNNTDM4b0lnUUxwdW5JdGJSUlFNa2U3ODU2T3Q5MmhvYUJpR2dKbXlsSEJHYmp5aDNCcVNpYw?oc=5",
+      "source": "JournalArta",
+      "source_tier": 3,
+      "published": "2027-01-02T06:52:14+00:00",
+      "importance": 73.1,
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 1.31,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "95ce4028ad3d2818",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "US Chip Export Bills Pressure Asian Data Centers, Disrupt AI Supply Chains",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUpBM19OSEhmS1lITGhfdlpQR1VZNnVNSkl4cHhWS1VDUWR2aDNJOFJRblFVUEc5QjgxTy15MlNIUGpoQmR1WkdTUkFtMG5SaE0tOTlJSVhseWZNMXRneldkb3lWTkdQNHJDWUVqOUtHMGJ3Mlc1YnhhMmRUY1pFbjJDMU5FZ2FqNDBDU1BHdGwxQlFDUkd0cWY2NERuWkVrWkUyRWZn?oc=5",
+      "source": "MenaFN",
+      "source_tier": 3,
+      "published": "2027-01-02T06:46:08+00:00",
+      "importance": 82.6,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 1.41,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
     {
       "key": "fdee441fffb64640",
       "symbol": "META",
@@ -19,6 +89,23 @@
       ],
       "age_hours": 0.3,
       "detected_at": "2027-01-02T05:52:52+00:00"
+    },
+    {
+      "key": "3c07c09205ab4119",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "title": "US restricts China's access to AI chips following Nvidia scandal",
+      "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html",
+      "source": "Reuters",
+      "source_tier": 1,
+      "published": "2027-01-02T05:32:34+00:00",
+      "importance": 63.1,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 2.64,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "HIGH"
     },
     {
       "key": "71e2b3ab96c57505",
@@ -38,6 +125,169 @@
       "detected_at": "2027-01-02T05:52:52+00:00"
     },
     {
+      "key": "88ddfbc631d54623",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "title": "Broadcom Stock Outlook 2027: 9 Analysts Say $425 to $600",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVzAxNnlNdEg3TGV3MGlmTF9vcmJEOUxaUGYtdG42WDNZS3EwcGRFMEZuZ2E2YlVETFVsdWdtQ0VRMmFQdmVFVlJaUS1Ec01TNllYcUNOM01PQm9ibVpwZUg2ZGdfTGs4YnN1SFRyWDlkNDBZVVJz?oc=5",
+      "source": "FourWeekMBA",
+      "source_tier": 3,
+      "published": "2027-01-02T05:27:07+00:00",
+      "importance": 88.2,
+      "categories": [
+        "earnings_guidance",
+        "analyst"
+      ],
+      "age_hours": 2.73,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "24bc78e70bbe46a0",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "McLean startup focused on powering data centers is acquired",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGJ3NllZbTJJRDEtY1VvRlI0bzJobzZBdXBoZ09obWRVLTlfdy1kdTVKUmF2azVOSXVIbUFxbjlVb0dRQm1zanQzSWtmRHlNQl9yeGtUX0xyZmxvMFpXRURDSnFZZUZuWWNGMVl4X2YtOWI1SmlaVUhCX0QxeWZha09oQ1ZEaU02MmdQY29XdTBBWGc?oc=5",
+      "source": "Virginia Business",
+      "source_tier": 3,
+      "published": "2027-01-02T05:09:38+00:00",
+      "importance": 64.1,
+      "categories": [
+        "m_and_a",
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 3.02,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "0685383f30648828",
+      "symbol": "GOLD / SILVER / METALS",
+      "name": "GOLD / SILVER / METALS",
+      "title": "Gold Rate 2027: How Interest Rates Could Change Gold Prices in India? What Investors Should Watch",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuU1pxZmZpUFVITEd4ZUw5WjJabUtkSE4zQXpSZ0hiclFXd0x4cjkwQTZ1T2t1dzNEVjNKa3Zrc0trNmEtaWI2M1J4enJxTmJLYlFiX2tub2NBZmU4NV9wRFJxc25tNkUxVEd3S0E2Um5vSHlqREZDc3dFWl90NTA?oc=5",
+      "source": "theopenpress.in",
+      "source_tier": 3,
+      "published": "2027-01-02T04:55:00+00:00",
+      "importance": 86.8,
+      "categories": [
+        "policy_geopolitics",
+        "market_move"
+      ],
+      "age_hours": 3.26,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "93583862976764f9",
+      "symbol": "AXP",
+      "name": "American Express",
+      "title": "AXP Apr 2027 230.000 call (AXP270416C00230000) interactive stock chart",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iazZBOXlSbGxhMFdjZ2xYR1oyV2JnQTV3X1RUeG1IM1dPOVNXeG5wcVJ5Qm13WTk0bXdGcHZhVnZxS3BQMVBnLWVOQllKbjQ1MUwwTG9GQWhzcHdtaV93Y1JsZ2xIYUpwOEUtOA?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2027-01-02T04:54:01+00:00",
+      "importance": 52.0,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 3.28,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "75bf2a1ce0a73648",
+      "symbol": "CHIPS / POLICY",
+      "name": "CHIPS / POLICY",
+      "title": "Donald Trump says he will not sign US export controls bill on chips that will ban China's access to US chip; what will happen if he does not veto the bill by January 8",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPX3RPY3dfdGNGTDNnRDZlWFJ5X3NEdWlkakRpNnYzLUpGcUZVM1hRemNrYW9sVkdvN0dDWGNlNUpfVXZnV2stZ3Ruc2RUQXVjTjFHdFhYNmxDR2pvSnc1VnpVZUg0d01leHE1TERseV9QNGV5aVZQT1NqMTBkYk1ickVwcjY2QnBFTGVVN284bzZKZ1IxVzVTbjY2WExqWjQtOUZ1R3ozd09ZMFZjaTVSUXlQVURiSFIzN1ZhSkE4RVBTLWxJTlRXSmI4Y0VvVWxScEMxMVA0X0xzcFB2c3pWamFiOW90YTV6a204bWhFNk41VXR1bEJscVpHSnJQdHJHSkwxN0FnaHJyNXNHcVhzVDBEZGVrcHFBVzJCX0JHSTA3M0xXSTlNYTJjQ1lsbXVheDBWQ2pkXzRqWUJ6QnNJVl82MFpUb1BvQklSWUUwdjIxUWdTc0ktSFhrQkY4N0RqVlFsQmZObw?oc=5",
+      "source": "The Times of India",
+      "source_tier": 3,
+      "published": "2027-01-02T04:40:00+00:00",
+      "importance": 89.6,
+      "categories": [
+        "policy_geopolitics",
+        "regulatory_legal"
+      ],
+      "age_hours": 3.51,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "477c223e64971b24",
+      "symbol": "CHIPS / POLICY",
+      "name": "CHIPS / POLICY",
+      "title": "US House passes bill to tighten export controls on advanced technology",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnY2w2TFRmdEFvanNtc0JXeEY5MVJ2c2lZendCS0liRndjWmVSaVhxRk5tU21TUVlIODZDUU93MWhNdHlqODctY0tiRWFaU042RXE2aWViMG9WU2NFTnNyb01qRQ?oc=5",
+      "source": "Nation Thailand",
+      "source_tier": 3,
+      "published": "2027-01-02T04:16:00+00:00",
+      "importance": 64.4,
+      "categories": [
+        "policy_geopolitics",
+        "regulatory_legal"
+      ],
+      "age_hours": 3.91,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "510ea4663d4f5eed",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "1 Ex-SpaceX Exec Says Orbital AI Data Centers Cost Too Much",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRmlRUXJLejlCeGh6YTFJeUhhajFRM0wya2pleHhSbTVsSlN3clFtV2plS1VVRUwzcmV0eTYzYmdRSEl0dE5VOW1CNGMzcy1iZ0pXOXRHUDJ4S0U0aHYxQ2l4SFN4cHVZQjZpWkgwS2tlQzNvcmYxT3YwS1hRbTNJc0VpYzVlTmFjRXpqR01oUF94MlluWU1mYjdyUWxpRXo2ekJiQzlCcUVYMldEZ2swSGJwc1ZyeGRuMlExcDRXeUw?oc=5",
+      "source": "shattered.io",
+      "source_tier": 3,
+      "published": "2027-01-02T04:15:58+00:00",
+      "importance": 79.8,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 3.91,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "2d8aa81352a44ff0",
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "title": "TeraWulf (WULF) Stock Fair Value Edges Lower After Split Analyst Revisions",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-stock-fair-value-040924838.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2027-01-02T04:09:24+00:00",
+      "importance": 82.2,
+      "categories": [
+        "analyst",
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 4.02,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "4a83cff6088de117",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "Newcastle-area residents petition against more data centers over habitat and water concerns",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTDlCS3lfcnowOUhBWm15VlZMaFpvWUNfS2VIcnp1UkEtOTF6Sml1X05fX21iRUM4R1JmcmYzSHhrTlp4MHZXa0RMOWtQenBMMDZueEVaeXBjTzZpSXhZVUtkWE5xTTJrd19FbHY4SjE3ZkNJSXZQME5KT2diaGtyRnpqQ3d5ZC1peWt3T2lsdmpKd3ZiQmdubWNGVUVaVUdrZUR4b2kzNk5CVVdPTC1EYkI1YXlUNkEzTkxybVdsQ0RTUFU?oc=5",
+      "source": "Superpower Daily",
+      "source_tier": 3,
+      "published": "2027-01-02T04:03:00+00:00",
+      "importance": 79.6,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 4.13,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
       "key": "31b082f707213425",
       "symbol": "META",
       "name": "Meta Platforms",
@@ -53,6 +303,201 @@
       ],
       "age_hours": 1.95,
       "detected_at": "2027-01-02T05:52:52+00:00"
+    },
+    {
+      "key": "3f4b4d32cacabdcf",
+      "symbol": "TRADE / TARIFFS",
+      "name": "TRADE / TARIFFS",
+      "title": "House Democrats Move To Curb President Trump's Tariff Powers, Roll Back Duties On Canada",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFJjSHdDLWtxVGFPMy13ckd2VWs5cVJ5bGo5em4ySkZSTWt1aERvem5ySmx0VVJVWW1uVnV2WkMwelhOSjFmNTA3SmZZeEdnbTJRSVphMHJWZlhVbFZsdjZqdUN1T2p3RERMX1BvcFhKcVBha3B3TUswcFRyY2RzcXl5c05DaGZTRHItT0ZEOWwwTHFZVk5Va29yOWNuUWtfc1Y5TFFhTVhBelVCci1B?oc=5",
+      "source": "indica News",
+      "source_tier": 3,
+      "published": "2027-01-02T03:50:33+00:00",
+      "importance": 64.0,
+      "categories": [
+        "policy_geopolitics",
+        "regulatory_legal"
+      ],
+      "age_hours": 4.34,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "29b00c296848ef95",
+      "symbol": "TRADE / TARIFFS",
+      "name": "TRADE / TARIFFS",
+      "title": "Trump Orders 35% Tariffs on Canadian Vehicles and Auto Parts: 11 outlets compared",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOTdGNUxLQmdGek51TzJvdktYbFlmVHQyOENnNWtpaUJaaVRidGY4SEROSUhJRjRDS0JENE0xVl9wMmMyRVBXVlRIcWM2ZXJmbUV2dmd1b00tUHQyRTBZdTNyV2pPSE0xVF9CT2ppcENtZ25veTJYN3hQSDZFVFpucXFJS0pMczFfVlpVTER5bzRQYndjZ3RWYlJtc3BGRGJaOVVpUUtTQUpyRHlqcmFIUngybVh0SHJtZEt0RnZtT0w4aXlKZ0hWYWhfclNsQQ?oc=5",
+      "source": "NewsCord",
+      "source_tier": 3,
+      "published": "2027-01-02T03:37:16+00:00",
+      "importance": 63.9,
+      "categories": [
+        "policy_geopolitics",
+        "regulatory_legal"
+      ],
+      "age_hours": 4.56,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "9d985e87852249ef",
+      "symbol": "TRADE / TARIFFS",
+      "name": "TRADE / TARIFFS",
+      "title": "Trade minister calls Trump's tariff threat not surprising or helpful",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oV2tTWlQ2YlY2eVZFYkRaYkdLT0JDblZwOXFQRVhfZENjNkxURllLVUZxMVZiWVU2SW5DNFBoQmFycUphRDlwTHUtZHBFaHNOdzRGbzh0b3E4dw?oc=5",
+      "source": "CBC",
+      "source_tier": 3,
+      "published": "2027-01-02T03:30:25+00:00",
+      "importance": 88.2,
+      "categories": [
+        "policy_geopolitics",
+        "regulatory_legal"
+      ],
+      "age_hours": 4.67,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "c9fb26c9695de035",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "A Maine town is pushing back against a proposed underwater AI data center powered by Bay of Fundy tides",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnN1V3J3bWZMdGRFdlZXR3d1M0FKaVIyT2hRYXpzVFBuMXNITHdfSFlfSVN2dUpLUnBvWjJzZ2d4d2xuVjlGTDFSM1hyNmM4OU5fRXRYOF8wYzV3akd3YkdydGIxcFpCdlY0cEowRTItNzIxb0VaSW5hdEI3eHdid0hMTzBrSnRFM2Y2LVFB?oc=5",
+      "source": "Latin Times",
+      "source_tier": 3,
+      "published": "2027-01-02T03:20:15+00:00",
+      "importance": 78.9,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 4.84,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "ef5fc8277291c9c9",
+      "symbol": "WULF",
+      "name": "TeraWulf",
+      "title": "TeraWulf (WULF) Fell While It Turned A Profit",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3BuWEdlMDVDWWVWSHFucmhqTVgxRzRhWUFMODlFaUJOc2tUMF9CWmk5WkQ3N3JCODhlVHIzWUxSbmt6Zk9fUE42ZGYzUldzcGpXdE9CajN6ZEMwazlsd3E0eXU0dUZ6NDkyUzlDSENDUmgzUXRtMjMweEotTmxocHpUcnpXMTVJekhLcFhfV0UwZzMxTVNFdmFXYzM?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2027-01-02T03:12:00+00:00",
+      "importance": 50.6,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 4.98,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "a6ae1d95a15706c3",
+      "symbol": "KO",
+      "name": "Coca-Cola",
+      "title": "Pepsi Loses KFC Deal as Coca Cola Takes Over US Outlets",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hR19FNXlEbXhiZ3NjRWt6NGVJNE5vT05PWndFSXhyNkg4Qk0zQ3NsbzBvWmlvNUdUeU96RDh3dzl0eDcydm9WeDdCaHp5d1RyNXRsSGFjT004dnd6?oc=5",
+      "source": "bsinews.id",
+      "source_tier": 3,
+      "published": "2027-01-02T03:08:59+00:00",
+      "importance": 68.7,
+      "categories": [
+        "earnings_guidance"
+      ],
+      "age_hours": 5.03,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "d27a45b54f230a81",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "The FCC has approved two AI data center constellations, more are coming",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDNwUl8wQ2dYbUc3RlN6T0tsQ2FUVHNwMW1qV3owUFFBbFdtdFNwYkQ2M2h6b292YmtxUTE1czd0YnczbXJIMGxRV05rNzNPcU8xNnVhSTgzbFdLa29ib0p6VUlUQTZpVGN1WUM4UExpVlZHVGNlb2VGT1NPd2pfa0laaFNfUDN0c0hkdVpXdXJ1VzNFbFRsWUVtQzlyUXFmVVhiNEpJU0tXN0tJ?oc=5",
+      "source": "Space Explored",
+      "source_tier": 3,
+      "published": "2027-01-02T02:53:00+00:00",
+      "importance": 78.4,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 5.3,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "a6c99f065d58e2e6",
+      "symbol": "JPM",
+      "name": "JPMorgan Chase",
+      "title": "JPM Jan 2027 270.000 call (JPM270129C00270000) Seasonal returns chart",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PTlJ0c0czZnZiZzZBQnFXMWdsUEViSS03dlUxVFVobjliV1doMFJkejM4cGxkcDNUb25uZHI5Q0JlRzhVRTBKQk9CUXYyYlRjMGgycmtPc3N0NERfWDd5X0xra2Q3UmhBM25uelRCeU5TcGwt?oc=5",
+      "source": "Yahoo Finance UK",
+      "source_tier": 2,
+      "published": "2027-01-02T02:38:57+00:00",
+      "importance": 50.1,
+      "categories": [
+        "general"
+      ],
+      "age_hours": 5.53,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "NOTABLE"
+    },
+    {
+      "key": "2aa6f4f5dd01b1fd",
+      "symbol": "GS",
+      "name": "Goldman Sachs",
+      "title": "Goldman Sachs Sets NT$5,000 Target Price for TSMC; Foreign Brokerages Name Three Major AI Investment Themes",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14dUs5Q2tRaHozX1BBZWZhSEdyVy1yNHltdmRkMy1hSnVZRWt3Z0NNVEhxcExYUDZzS05ORmNrQkI1ZTlKWjBOdVF5WGh3MVgzRktFSE5YWEdZQUNSQ2MtYV93X2ZJc3ZfR0dWci1HTEVyeEtvTWc?oc=5",
+      "source": "BigGo Finance",
+      "source_tier": 3,
+      "published": "2027-01-02T02:35:00+00:00",
+      "importance": 71.1,
+      "categories": [
+        "analyst",
+        "supply_chain_producers"
+      ],
+      "age_hours": 5.6,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "HIGH"
+    },
+    {
+      "key": "bace9f176895277f",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "SpaceX Is ‘All In’ on Orbital AI Data Centers, but Former Executive Questions Elon Musk’s Vision: ‘It’s Hard to Make Them Cost-Competitive’",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmRJSHBSV0Y2Zl9jczU0N08yeDJLeWRnaTFtZWNXWjYxWnpTX1JUcFBBZ3hqRnp3dmlQUEtoUVpMbFNxRHZDX21oLWFzQjhTSk9qNFdIM2dIU0lsVUpTNEIwMFoxeTNJQ0hNWWowOWdjanY4VGR3Yl95LXd3NEtRZldQb24yM0J6aXJ0UllLYkw2TVlDVU1pVGx3?oc=5",
+      "source": "Yahoo Finance",
+      "source_tier": 2,
+      "published": "2027-01-02T02:30:00+00:00",
+      "importance": 88.0,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 5.68,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
+    },
+    {
+      "key": "7ed391d6f5d9d7e5",
+      "symbol": "AI / DATA CENTERS",
+      "name": "AI / DATA CENTERS",
+      "title": "Residents fear being surrounded by AI data centers as developers target more countryside",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWV3LTNTckkxV1VnNnNOYkR4Qm8xUEhoaXRuZ1hrT3dsVW1naV9sQkwzUF9UbE9mcFZ1NGROeGV4V2paRlB6MjQ5dHR0c3pRR3FrT0EzUXhUdnVEVjc4WW5hdlNWd0lzSXV6N19vdnczblFvQUhFQWVraUhLM0pnTXhzNVh6Ny0y?oc=5",
+      "source": "The Cool Down",
+      "source_tier": 3,
+      "published": "2027-01-02T02:27:00+00:00",
+      "importance": 78.0,
+      "categories": [
+        "data_centers_ai",
+        "capex_expansion"
+      ],
+      "age_hours": 5.73,
+      "detected_at": "2027-01-02T08:10:47+00:00",
+      "significance": "CRITICAL"
     },
     {
       "key": "8bdb59553eb2153d",
@@ -613,486 +1058,6 @@
       "age_hours": 1.15,
       "detected_at": "2027-01-01T20:11:44+00:00",
       "significance": "HIGH"
-    },
-    {
-      "key": "f11600e6cd8f18cd",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2027-01-01T19:00:08+00:00",
-      "importance": 76.5,
-      "categories": [
-        "contract_partnership",
-        "product_tech",
-        "management"
-      ],
-      "age_hours": 1.19,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "85ea8874e4808a81",
-      "symbol": "GS",
-      "name": "Goldman Sachs",
-      "title": "Goldman Sachs, JPMorgan split on S&P 500 price targets for 2027",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQVU1Wm9QUmJSV3hJVmc3WHZ0aDhYblBlbzFjQ3A4RF9FV01US184QUp1ZUE0QVltenp1eWZVZjlnNTA1SXhjLUxFM21KaWplWmt1VVEycFpWd2l4NTVrUzAtMldYcWVGZ0Z5V2JQTkJtRmI1T29tVkxONll2Ynd2V2F3ZTJta0VWa1puV1NpdHhPcmtZUUZTSHRKcXNSMlBfVHk5RnVoTHV6NTRYUDZZb3g4T1FIYS16?oc=5",
-      "source": "TheStreet",
-      "source_tier": 2,
-      "published": "2027-01-01T18:50:35+00:00",
-      "importance": 70.9,
-      "categories": [
-        "analyst"
-      ],
-      "age_hours": 1.35,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "aef13c63c00a9b41",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "title": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
-      "url": "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai",
-      "source": "TheStreet",
-      "source_tier": 2,
-      "published": "2027-01-01T18:32:37+00:00",
-      "importance": 57.7,
-      "categories": [
-        "capex_expansion"
-      ],
-      "age_hours": 1.65,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "shock_FCX_2027-01-01_reg_surge_t3",
-      "symbol": "FCX",
-      "name": "Freeport-McMoRan",
-      "title": "Freeport-McMoRan (FCX) gains +12.53% to $56.30",
-      "url": "https://finance.yahoo.com/quote/FCX",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2027-01-01T18:30:38+00:00",
-      "importance": 95.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "shock_SLV_2027-01-01_reg_surge_t2",
-      "symbol": "SLV",
-      "name": "iShares Silver Trust",
-      "title": "iShares Silver Trust (SLV) gains +4.42% to $38.03",
-      "url": "https://finance.yahoo.com/quote/SLV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2027-01-01T18:30:38+00:00",
-      "importance": 88.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "shock_AXTI_2027-01-01_reg_drop_t2",
-      "symbol": "AXTI",
-      "name": "AXT Inc",
-      "title": "AXT Inc (AXTI) drops -5.14% to $30.65",
-      "url": "https://finance.yahoo.com/quote/AXTI",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2027-01-01T18:30:38+00:00",
-      "importance": 85.0,
-      "significance": "CRITICAL",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "shock_GLD_2027-01-01_reg_surge_t1",
-      "symbol": "GLD",
-      "name": "SPDR Gold Shares",
-      "title": "SPDR Gold Shares (GLD) gains +1.44% to $326.88",
-      "url": "https://finance.yahoo.com/quote/GLD",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2027-01-01T18:30:38+00:00",
-      "importance": 70.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "shock_CRWV_2027-01-01_reg_drop_t1",
-      "symbol": "CRWV",
-      "name": "CoreWeave",
-      "title": "CoreWeave (CRWV) drops -4.18% to $51.57",
-      "url": "https://finance.yahoo.com/quote/CRWV",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2027-01-01T18:30:38+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "shock_IREN_2027-01-01_reg_drop_t1",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN Limited (IREN) drops -3.14% to $12.63",
-      "url": "https://finance.yahoo.com/quote/IREN",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2027-01-01T18:30:38+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "shock_SCCO_2027-01-01_reg_surge_t1",
-      "symbol": "SCCO",
-      "name": "Southern Copper",
-      "title": "Southern Copper (SCCO) gains +4.53% to $145.92",
-      "url": "https://finance.yahoo.com/quote/SCCO",
-      "source": "Live Market Tape",
-      "source_tier": 1,
-      "published": "2027-01-01T18:30:38+00:00",
-      "importance": 64.0,
-      "significance": "HIGH",
-      "categories": [
-        "market_move"
-      ],
-      "age_hours": 0.02,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "6d2372ea1ad2f246",
-      "symbol": "TRADE / TARIFFS",
-      "name": "TRADE / TARIFFS",
-      "title": "Opinion | Trump’s Cuba rationale exposes the contradictions of his tariffs",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdG1tT0Q0THEyYnVJR2dKNi13aHhzWGROMHZQY1J2ZEROUHp3OG51OVZIZ1A1MTVmbU1Yc1RNY2xWeE40eThLV1N5RWpJUDlNbk5zazdlQlRsVkxmZDh1RVRZMkp4dHl0WlNsM2VmQ24xMmFXNDhNdVFFbTF1aVJkdVdQUmRzVkpqeDdnRUoxRW5kYTNDdEZtdVd3b1VPa0kyMzJneWE2aXBTWkti?oc=5",
-      "source": "The Washington Post",
-      "source_tier": 1,
-      "published": "2027-01-01T18:23:56+00:00",
-      "importance": 87.5,
-      "categories": [
-        "policy_geopolitics",
-        "regulatory_legal"
-      ],
-      "age_hours": 1.8,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "CRITICAL"
-    },
-    {
-      "key": "f9d5453e71a5de50",
-      "symbol": "LLY",
-      "name": "Eli Lilly",
-      "title": "Zepbound offering $100 discounts on GLP-1s for patients paying out-of-pocket in first 3 months of 2027",
-      "url": "https://nypost.com/2027/01/01/business/zepbound-offering-100-discounts-on-glp-1s-for-patients-paying-out-of-pocket-in-first-three-months-of-2027/?.tsrc=rss",
-      "source": "nypost.com",
-      "source_tier": 3,
-      "published": "2027-01-01T18:23:36+00:00",
-      "importance": 51.2,
-      "categories": [
-        "capital_markets"
-      ],
-      "age_hours": 1.8,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "2ee30bb310f62adc",
-      "symbol": "AAPL",
-      "name": "Apple",
-      "title": "Apple Shares Close Lower Following Market Activity in New York",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42dXB6TDJPY2c0RjVfdmU4QWJEN2N0UksxVjRwQmg4VDhLYzBsTThxbHZrV0ZRb0JTMHRlUE5OZ2ZyaUpBWmxWa3NZTDhzVXBmZVJLZDItV3YxZm1seFNoNklR?oc=5",
-      "source": "재경일보",
-      "source_tier": 2,
-      "published": "2027-01-01T18:18:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.21,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "d8250062c9c32088",
-      "symbol": "ABBV",
-      "name": "AbbVie",
-      "title": "AbbVie (ABBV) Resubmitted Its FDA Application For TrenibotE",
-      "url": "https://finance.yahoo.com/healthcare/articles/abbvie-abbv-resubmitted-fda-application-180730791.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2027-01-01T18:07:30+00:00",
-      "importance": 59.5,
-      "categories": [
-        "ownership"
-      ],
-      "age_hours": 2.07,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "4b7c90868728d526",
-      "symbol": "IREN",
-      "name": "IREN Limited",
-      "title": "IREN (IREN) Challenges 150 MW Texas Grid Ruling With Formal Complaint",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLUlpZHBkMFBiZVVKNUNlX2dFV2tObGtCQTFLQnZjcGhqMVhRWGJCVUtFR1hocDhjLUV3MnROUjZxeFJqSlVBYU1MU3JOd3JNNm12ODBhN2dSUjBvRTZPREsydk1iVGFXQnlvRkwyY0oybWJxemFXNktFa3ZoMU9HdWJiZHh0WHZFMGl3ag?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2027-01-01T18:06:42+00:00",
-      "importance": 53.1,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.08,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "b6c4d9bad22b6922",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Tesla may post first annual delivery growth since 2023, estimates show",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmo0WFdtYkxoSHpraUNQMk5weF9KazdKOEJpVHQxcXB3NmJYTzFOVWY1a2ZSRFlMZUZUWUNGZXFEMGdsRzBhY085bmVQQWF6MGMyRG1wbFZKcWx5X1VrOVNDdVBOSnFJTmRpV3ZMaDZoMjNoLVo4ak41cm41LWdQcVdIVmY5VDhBS25UZXNNMW5wVllUY2p0WUV6dw?oc=5",
-      "source": "PrimeXBT",
-      "source_tier": 2,
-      "published": "2027-01-01T18:02:04+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.48,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "891d57bcb7b2fd00",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "title": "Nvidia Stock Price Forecast — NVDA ($134.85) $164 Upside Target on $130B Revenue Guide, China Chip Law",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUk1La0I4QjRMMDN5Rm92RUgzYi1iMks0aGo3Nmh6SXhwdzU4NEhoYkJuQ3M0X2YyRGZnT09SYk1YUFVYczlXbTdtM2hxb1RoTVVjeXZNbXIzTTRNZU1STjkyeDFsd205aDdDR08ycVdlaEQzbjg3UHBjdnVSSWx5RWNnUFBEbmkwbGRLY0huV1k4c19HZkwycFZja29US2VEZjgxNkFoaURjQWtubmZWdjFDU3JNRWs?oc=5",
-      "source": "TradingNEWS",
-      "source_tier": 2,
-      "published": "2027-01-01T17:54:54+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.6,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "30cd571fec556258",
-      "symbol": "COST",
-      "name": "Costco Wholesale",
-      "title": "Costco and Sam's Club add a risky new payment option",
-      "url": "https://www.thestreet.com/retail/this-costco-and-sams-club-offer-can-wipe-out-your-savings?.tsrc=rss",
-      "source": "thestreet.com",
-      "source_tier": 2,
-      "published": "2027-01-01T17:47:00+00:00",
-      "importance": 52.8,
-      "categories": [
-        "general"
-      ],
-      "age_hours": 2.41,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "NOTABLE"
-    },
-    {
-      "key": "c1707ecc8a3c2347",
-      "symbol": "LLY",
-      "name": "Eli Lilly",
-      "title": "Eli Lilly Closes Lower on Wall Street amid Mild Pullback",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxNFBSOUFDbXZHWEI4NXRHS0ZBVHRoNDV1YzRjZ2d6NDFHODhVdGl2WVl1R0RlOFlLdWtseXNxanh0SndwTjRTSDJpb2YtTmZFT2phQ1Z4RWRuYWV1SV9OM2xB?oc=5",
-      "source": "재경일보",
-      "source_tier": 2,
-      "published": "2027-01-01T17:47:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.73,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "eba0505732c24baa",
-      "symbol": "AAPL",
-      "name": "Apple",
-      "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQzN5c3lxVWIwQ09WUnNWdFRseEdrOGdkcVBOM3g5eTl0aTZvR1Y5V182cjFnc2V2d0ppT1BBaVhzNWc5NzdZUEYwZUVPVUo5VTc2ejJPaWxVMU1EdWVTdEdpRlZqY2xsbjhKbGJYQTZtTmwtRk1QNGdiUjBhaENmTUZRSEdxbU83LUZ0YmZfWk5xem05MlF0b1R4U04wUQ?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2027-01-01T17:45:43+00:00",
-      "importance": 53.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.75,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "ec76a904ba610eeb",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Microsoft Launches MAI Cyber 2 Flash for Security",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREFpWFFNT0hCcklXUlJOVTN4blNBVXBZM0FwYjJhRUVuVE12dlp2SmVHTHFKcVNRWGdSai1zTzllUUoxdVlFSHFWZVctZFEyc20zb2c5OEJoU2FsalJ0eUR6cGVYUk1RZ2UtY3JfSUliNHBoM2h2M0xMT2k3T2JMQnE3bFhxTnJwTmVaVm9PMTRXczJMR1E?oc=5",
-      "source": "JournalArta",
-      "source_tier": 2,
-      "published": "2027-01-01T17:44:02+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.78,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "a7298417efe407ea",
-      "symbol": "MSFT",
-      "name": "Microsoft",
-      "title": "Microsoft Shares Decline Amid Sector Caution and Capital Expenditure Concerns",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hSWZacGstQW8wX1ZhXzVoVFhfeXlQWTVKZHB4VDY3RGFnSjNTZjFzZDFXSFNxc04yclp6V0ZoMGdHN1E1Y2FKMm9BRW1vUXpCZ2MxMlBEY2lGWXh4RXp6OU1n?oc=5",
-      "source": "재경일보",
-      "source_tier": 2,
-      "published": "2027-01-01T17:36:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.91,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "b57d728e573fdb4e",
-      "symbol": "LLY",
-      "name": "Eli Lilly",
-      "title": "Eli Lilly's 10-Year Streak Turns $1,000 Into $21,000, But 2027 Tests Loom",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMLTdxbExqel9mMkhBcmlDeFBocTZRMVdOS0VxMnEwZmxvb2V4bkVoWGpVLVdQaWVJeXdEMUtHanU1T1U4d1M3VTFhcjF1QVlpMnRIbEFZbHpVMVNrTXllY1lZQU5NM2FjT19GMVU5Qnc5OElhU0E?oc=5",
-      "source": "BigGo Finance",
-      "source_tier": 2,
-      "published": "2027-01-01T17:35:00+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 0.93,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "ad335bcb311cb588",
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "title": "Elon Musk Is Betting Tesla's Future on Robotaxis and Optimus — But Can the EV Giant Afford to Take Its Fo",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd2FyTTJ3WGRhME5MMXhocG1LRjQtUE0xMnpCMmRQenFsdEFoaE5hanI1eXBxMjVUUmNWQUEyUm82S2xrWjVCN0lBT0Y0QzgyS3RXMC1icEdWZWFsd3NqMl9CV3RSalpXU2l4U1FPZXExa3pPTnlsLTZSSFBmNW53ckszZUM5SlBBa2lJMGd6eHFZS1JMQTc5bjJLTFM0SjFDWVN4eDVNaThRUTZZb2k1b3A3X3ZXdG8xcHBYem8yX29mVExhQTcyeU1fZkZnNXRTcXBkS1pla0lxVHBhRTlRTXQzZnhCV3c1Q0lPMy1LaHdRbml3SUJnUHJ5dnRFZ1dUeGZnUTRZZGVOalNjMERLa3owVDJfYlE?oc=5",
-      "source": "Benzinga",
-      "source_tier": 2,
-      "published": "2027-01-01T17:30:05+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.01,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "32d73fd7bcfa30bf",
-      "symbol": "AAPL",
-      "name": "Apple",
-      "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONm9JYk5xT0QxNTJVRHloNDhaMGtSa3VYMlFTOUt4RWNid19OLUdVX2hoQURrUGxVc3RCZVNoSmFuMi1XaDFLeTAwYVFIRThDSjk3aE1ONzV2SnBBazRJek0wZ3p6WlFac09va0ZBT3dPaFAzcWFxSDZzbGdmc05seVcyVHkyTnZ6ODdkd1dMbGk1WGxEd0cyckF1TDJ0RGhNMEZKNE1NWjl6U3hvcTg2Tl9JeWFodw?oc=5",
-      "source": "Barchart.com",
-      "source_tier": 2,
-      "published": "2027-01-01T17:29:44+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.02,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "7a02b1894e1922c1",
-      "symbol": "AI / DATA CENTERS",
-      "name": "AI / DATA CENTERS",
-      "title": "Virginia's data center rate starts as a family's power payment rises $91",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd0pkVjNKT3dhc2VGdE5WN2ZkVER4RklxdXVrNVdUWEU2X0tmcktsdUVpdnNjTGFyNkdnUHN2Z2Z2SFZOVHRyVl95c3lOcF9ra3ZaeElZN3BWVC02UVhsMHNoRWdGb1dpRFoxWHZwWm01U3VjVDVEbmd1MFZlTEVRTTh3RGdackRfRTNjZ3FGNXpkbkJiV3ZxTGxIaXczdw?oc=5",
-      "source": "Startup Fortune",
-      "source_tier": 2,
-      "published": "2027-01-01T17:16:40+00:00",
-      "importance": 66.2,
-      "categories": [
-        "data_centers_ai",
-        "capex_expansion"
-      ],
-      "age_hours": 2.92,
-      "detected_at": "2027-01-01T20:11:44+00:00",
-      "significance": "HIGH"
-    },
-    {
-      "key": "75fb86e546fc0cb4",
-      "symbol": "AMZN",
-      "name": "Amazon",
-      "title": "Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVE0yVDVpdlNiSnBueEFnVG55WU1vcHo5T1pRSHRndDFNS0pWWjRma3VGY1pZR3FVTy10dDg2emJ3aXRua0xZRGJ6a2ZyS1lRUkRCQmIxZXROaXVrYlRWd2VPVTQySDV3bjB0ZEN0NExPUTBrelM1MzhkVlBtcWpBYWt4dXpabERVVUNF?oc=5",
-      "source": "AOL.com",
-      "source_tier": 2,
-      "published": "2027-01-01T17:11:12+00:00",
-      "importance": 48.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.32,
-      "detected_at": "2027-01-01T18:30:38+00:00"
-    },
-    {
-      "key": "9c49ccf4eeebcc0c",
-      "symbol": "LLY",
-      "name": "Eli Lilly",
-      "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFFHbzZYbEdyUFVlem1RUWxBUWROTmNQR29pWGxTdEpZUmJoNUFpeXRtMGdteW4xbl81bTdJWmpuOXJFZ24tQlZyU0hlY01JMHNMM0RiQ1NTRG41LUEyVkVUWG9aUHRHOXQweXgzelBYOEM2WFE0LTI2eU81dUtxOE9mOER1UC1HdHo3aTExeUdHQWtQVkdnUg?oc=5",
-      "source": "Yahoo Finance",
-      "source_tier": 2,
-      "published": "2027-01-01T17:01:02+00:00",
-      "importance": 53.0,
-      "significance": "NOTABLE",
-      "categories": [
-        "general"
-      ],
-      "age_hours": 1.49,
-      "detected_at": "2027-01-01T18:30:38+00:00"
     }
   ]
 }
